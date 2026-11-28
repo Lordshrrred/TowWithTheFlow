@@ -28992,3 +28992,33 @@
 [2026-11-28 11:25:00] === SYNDICATE DONE: how-long-can-a-car-sit-on-side-of-highway-before-towed | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-11-28 11:25:00] SYNCED | how-long-can-a-car-sit-on-side-of-highway-before-towed marked in synced-posts.txt
 [2026-11-28 11:25:00] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-11-28 13:26:19] === SYNDICATE START: does-trip-interruption-insurance-cover-towing-and-hotel ===
+[2026-11-28 13:26:19] PREFLIGHT | title: Does Trip Interruption Insurance Cover Towing and Hotel?
+[2026-11-28 13:26:19] PREFLIGHT | date: 2026-11-28
+[2026-11-28 13:26:19] PREFLIGHT | timestamp: 2026-11-28 13:26:19
+[2026-11-28 13:26:19] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-11-28 13:26:19] PREFLIGHT | TUMBLR:  configured
+[2026-11-28 13:26:19] PREFLIGHT | BLOGGER: configured
+[2026-11-28 13:26:19] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-11-28 13:26:19] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-11-28 13:26:19] DEVTO | does-trip-interruption-insurance-cover-towing-and-hotel | START
+[2026-11-28 13:26:19] DEVTO | does-trip-interruption-insurance-cover-towing-and-hotel | account=TWTF2
+[2026-11-28 13:26:19] DEVTO | does-trip-interruption-insurance-cover-towing-and-hotel | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-11-28 13:26:19] --- waiting 60s before next platform ---
+[2026-11-28 13:27:19] TUMBLR | does-trip-interruption-insurance-cover-towing-and-hotel | START
+[2026-11-28 13:27:19] TUMBLR | does-trip-interruption-insurance-cover-towing-and-hotel | SUCCESS | https://towwiththeflow.tumblr.com/post/834559163048804352
+[2026-11-28 13:27:19] --- waiting 60s before next platform ---
+[2026-11-28 13:28:19] BLOGGER | does-trip-interruption-insurance-cover-towing-and-hotel | START
+[2026-11-28 13:28:19] BLOGGER | does-trip-interruption-insurance-cover-towing-and-hotel | step 1/3: refreshing access token
+[2026-11-28 13:28:19] BLOGGER | does-trip-interruption-insurance-cover-towing-and-hotel | step 2/3: converting markdown to HTML
+[2026-11-28 13:28:19] BLOGGER | does-trip-interruption-insurance-cover-towing-and-hotel | step 3/3: posting to blog 1959471973457654666
+[2026-11-28 13:28:20] BLOGGER | does-trip-interruption-insurance-cover-towing-and-hotel | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/11/does-trip-interruption-insurance-cover.html
+[2026-11-28 13:28:20] --- waiting 60s before next platform ---
+[2026-11-28 13:29:20] WORDPRESS | does-trip-interruption-insurance-cover-towing-and-hotel | START
+[2026-11-28 13:29:31] WORDPRESS | does-trip-interruption-insurance-cover-towing-and-hotel | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/11/28/does-trip-interruption-insurance-cover-towing-and-hotel/
+[2026-11-28 13:29:31] --- waiting 60s before next platform ---
+[2026-11-28 13:30:31] FEEDER | does-trip-interruption-insurance-cover-towing-and-hotel | START
+[2026-11-28 13:30:32] FEEDER | does-trip-interruption-insurance-cover-towing-and-hotel | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/does-trip-interruption-insurance-cover-towing-and-hotel-guide/
+[2026-11-28 13:30:32] === SYNDICATE DONE: does-trip-interruption-insurance-cover-towing-and-hotel | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-11-28 13:30:32] SYNCED | does-trip-interruption-insurance-cover-towing-and-hotel marked in synced-posts.txt
+[2026-11-28 13:30:32] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
