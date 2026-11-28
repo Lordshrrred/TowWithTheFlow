@@ -46,18 +46,18 @@
     {
       "backlinks": 4,
       "clicks": 0,
-      "impressions": 1,
-      "path": "/car-wont-start-clicking-noise-what-to-do/",
-      "position": 79.0,
-      "syndications": 4
+      "impressions": 2,
+      "path": "/car-died-while-driving-what-now/",
+      "position": 62.0,
+      "syndications": 5
     },
     {
       "backlinks": 4,
       "clicks": 0,
       "impressions": 1,
-      "path": "/car-died-while-driving-what-now/",
-      "position": 76.0,
-      "syndications": 5
+      "path": "/car-wont-start-clicking-noise-what-to-do/",
+      "position": 79.0,
+      "syndications": 4
     }
   ],
   "cannibalization": [],
@@ -69,10 +69,10 @@
     "weak_engagement": []
   },
   "comparison": {
-    "current_gsc_rows": 3,
+    "current_gsc_rows": 4,
     "previous_gsc_rows": 3
   },
-  "generated_at": "2026-11-27T16:58:08.727420+00:00",
+  "generated_at": "2026-11-28T15:49:07.042652+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -80,12 +80,12 @@
   },
   "periods": {
     "current": [
-      "2026-10-30",
-      "2026-11-26"
+      "2026-10-31",
+      "2026-11-27"
     ],
     "previous": [
-      "2026-10-02",
-      "2026-10-29"
+      "2026-10-03",
+      "2026-10-30"
     ]
   },
   "request_counts": {
@@ -96,14 +96,14 @@
     {
       "cached": false,
       "message": "Fetched Search Console query/page data.",
-      "rows": 6,
+      "rows": 7,
       "source": "search_console",
       "status": "ok"
     },
     {
       "cached": false,
       "message": "Fetched GA4 organic landing-page behavior.",
-      "rows": 574,
+      "rows": 572,
       "source": "ga4",
       "status": "ok"
     }
@@ -112,7 +112,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-11-27T16:58:08.727420+00:00",
+    "generated_at": "2026-11-28T15:49:07.042652+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -124,14 +124,14 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 6,
+        "rows": 7,
         "source": "search_console",
         "status": "ok"
       },
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 574,
+        "rows": 572,
         "source": "ga4",
         "status": "ok"
       }
@@ -161,7 +161,7 @@
     },
     "top_actions": [],
     "top_landing_page_count": 3,
-    "top_query_count": 3,
+    "top_query_count": 4,
     "winning_page_count": 0
   },
   "tool_engine": {
@@ -211,6 +211,31 @@
     },
     {
       "categories": [
+        "general roadside"
+      ],
+      "clicks": 0,
+      "ctr": 0.0,
+      "id": "/car-died-while-driving-what-now/",
+      "impressions": 2,
+      "position": 62.0,
+      "queries": {
+        "car died": 1,
+        "engine died": 1
+      },
+      "top_queries": [
+        [
+          "car died",
+          1
+        ],
+        [
+          "engine died",
+          1
+        ]
+      ],
+      "weighted_position": 124.0
+    },
+    {
+      "categories": [
         "roadside emergency"
       ],
       "clicks": 0,
@@ -228,26 +253,6 @@
         ]
       ],
       "weighted_position": 79.0
-    },
-    {
-      "categories": [
-        "general roadside"
-      ],
-      "clicks": 0,
-      "ctr": 0.0,
-      "id": "/car-died-while-driving-what-now/",
-      "impressions": 1,
-      "position": 76.0,
-      "queries": {
-        "engine died": 1
-      },
-      "top_queries": [
-        [
-          "engine died",
-          1
-        ]
-      ],
-      "weighted_position": 76.0
     }
   ],
   "top_queries": [
@@ -270,6 +275,26 @@
         ]
       ],
       "weighted_position": 266.0
+    },
+    {
+      "categories": [
+        "general roadside"
+      ],
+      "clicks": 0,
+      "ctr": 0.0,
+      "id": "car died",
+      "impressions": 1,
+      "position": 48.0,
+      "queries": {
+        "car died": 1
+      },
+      "top_queries": [
+        [
+          "car died",
+          1
+        ]
+      ],
+      "weighted_position": 48.0
     },
     {
       "categories": [

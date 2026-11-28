@@ -1,24 +1,25 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-11-27T16:58:08.727420+00:00
+Generated: 2026-11-28T15:49:07.042652+00:00
 
 ## 1. Data Connection/Freshness
 
-- **search_console**: ok. Fetched Search Console query/page data. Rows: 6.
-- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 574.
+- **search_console**: ok. Fetched Search Console query/page data. Rows: 7.
+- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 572.
 - **Normal-run API requests**: Search Console 2; GA4 2; paid LLM/web-search/rank-check 0.
 
 ## 2. Top Organic Landing Pages
 | Page | Clicks | Impressions | CTR | Avg position |
 | --- | --- | --- | --- | --- |
 |  | 0 | 3 | 0.0% | 88.7 |
+|  | 0 | 2 | 0.0% | 62.0 |
 |  | 0 | 1 | 0.0% | 79.0 |
-|  | 0 | 1 | 0.0% | 76.0 |
 
 ## 3. Top Real Queries
 | Query | Clicks | Impressions | CTR | Avg position |
 | --- | --- | --- | --- | --- |
 | car broke down on the road at night | 0 | 3 | 0.0% | 88.7 |
+| car died | 0 | 1 | 0.0% | 48.0 |
 | car won't start clicking | 0 | 1 | 0.0% | 79.0 |
 | engine died | 0 | 1 | 0.0% | 76.0 |
 
@@ -44,8 +45,8 @@ No city/local opportunities found with current thresholds.
 | Page | Backlinks | Syndications | Impressions | Clicks |
 | --- | --- | --- | --- | --- |
 | /what-to-do-if-your-car-breaks-down-at-night/ | 4 | 5 | 3 | 0 |
+| /car-died-while-driving-what-now/ | 4 | 5 | 2 | 0 |
 | /car-wont-start-clicking-noise-what-to-do/ | 4 | 4 | 1 | 0 |
-| /car-died-while-driving-what-now/ | 4 | 5 | 1 | 0 |
 
 ## 11. Recommended Authority Assets
 No Search Console asset-pattern evidence yet. Backlog order remains the fallback.
