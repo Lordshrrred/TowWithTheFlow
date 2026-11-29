@@ -29112,3 +29112,33 @@
 [2026-11-29 11:53:49] === SYNDICATE DONE: does-state-farm-roadside-assistance-cover-lockout-service | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-11-29 11:53:49] SYNCED | does-state-farm-roadside-assistance-cover-lockout-service marked in synced-posts.txt
 [2026-11-29 11:53:49] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-11-29 13:46:29] === SYNDICATE START: roadside-assistance-worth-it-if-i-already-have-aaa ===
+[2026-11-29 13:46:29] PREFLIGHT | title: Is Roadside Assistance Worth It If I Already Have AAA?
+[2026-11-29 13:46:29] PREFLIGHT | date: 2026-11-29
+[2026-11-29 13:46:29] PREFLIGHT | timestamp: 2026-11-29 13:46:29
+[2026-11-29 13:46:29] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-11-29 13:46:29] PREFLIGHT | TUMBLR:  configured
+[2026-11-29 13:46:29] PREFLIGHT | BLOGGER: configured
+[2026-11-29 13:46:29] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-11-29 13:46:29] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-11-29 13:46:29] DEVTO | roadside-assistance-worth-it-if-i-already-have-aaa | START
+[2026-11-29 13:46:29] DEVTO | roadside-assistance-worth-it-if-i-already-have-aaa | account=TWTF2
+[2026-11-29 13:46:29] DEVTO | roadside-assistance-worth-it-if-i-already-have-aaa | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-11-29 13:46:29] --- waiting 60s before next platform ---
+[2026-11-29 13:47:29] TUMBLR | roadside-assistance-worth-it-if-i-already-have-aaa | START
+[2026-11-29 13:47:30] TUMBLR | roadside-assistance-worth-it-if-i-already-have-aaa | SUCCESS | https://towwiththeflow.tumblr.com/post/834651029328052224
+[2026-11-29 13:47:30] --- waiting 60s before next platform ---
+[2026-11-29 13:48:30] BLOGGER | roadside-assistance-worth-it-if-i-already-have-aaa | START
+[2026-11-29 13:48:30] BLOGGER | roadside-assistance-worth-it-if-i-already-have-aaa | step 1/3: refreshing access token
+[2026-11-29 13:48:30] BLOGGER | roadside-assistance-worth-it-if-i-already-have-aaa | step 2/3: converting markdown to HTML
+[2026-11-29 13:48:30] BLOGGER | roadside-assistance-worth-it-if-i-already-have-aaa | step 3/3: posting to blog 1959471973457654666
+[2026-11-29 13:48:30] BLOGGER | roadside-assistance-worth-it-if-i-already-have-aaa | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/11/is-roadside-assistance-worth-it-if-i.html
+[2026-11-29 13:48:30] --- waiting 60s before next platform ---
+[2026-11-29 13:49:30] WORDPRESS | roadside-assistance-worth-it-if-i-already-have-aaa | START
+[2026-11-29 13:49:38] WORDPRESS | roadside-assistance-worth-it-if-i-already-have-aaa | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/11/29/roadside-assistance-worth-it-if-i-already-have-aaa/
+[2026-11-29 13:49:38] --- waiting 60s before next platform ---
+[2026-11-29 13:50:38] FEEDER | roadside-assistance-worth-it-if-i-already-have-aaa | START
+[2026-11-29 13:50:39] FEEDER | roadside-assistance-worth-it-if-i-already-have-aaa | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/roadside-assistance-worth-it-if-i-already-have-aaa-help/
+[2026-11-29 13:50:39] === SYNDICATE DONE: roadside-assistance-worth-it-if-i-already-have-aaa | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-11-29 13:50:39] SYNCED | roadside-assistance-worth-it-if-i-already-have-aaa marked in synced-posts.txt
+[2026-11-29 13:50:39] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
