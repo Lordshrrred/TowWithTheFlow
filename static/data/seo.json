@@ -1,39 +1,19 @@
 {
-  "generated_at": "2026-11-28T15:49:07.118284+00:00",
+  "generated_at": "2026-11-29T15:51:15.131660+00:00",
   "keywords": {
     "total": 1064,
-    "live": 882,
-    "pending": 182,
+    "live": 886,
+    "pending": 178,
     "local": {
       "live": 289,
       "pending": 0
     },
     "pain_point": {
-      "live": 593,
-      "pending": 182
+      "live": 597,
+      "pending": 178
     }
   },
   "next_targets": [
-    {
-      "keyword": "how long can a car sit on side of highway before towed",
-      "score": 7,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "does trip interruption insurance cover towing and hotel",
-      "score": 7,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "does lyft or uber cover towing if car breaks down during ride",
-      "score": 7,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "does aaa plus cover towing more than 100 miles",
-      "score": 7,
-      "type": "pain_point"
-    },
     {
       "keyword": "does state farm roadside assistance cover lockout service",
       "score": 7,
@@ -63,6 +43,26 @@
       "keyword": "who pays towing cost if other driver hit me",
       "score": 7,
       "type": "pain_point"
+    },
+    {
+      "keyword": "tow truck damaged my car during towing who pays",
+      "score": 7,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "car submerged in flood water total loss or tow and repair",
+      "score": 7,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "does aaa cover towing cost for all members",
+      "score": 7,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "geico roadside assistance towing limit per incident",
+      "score": 7,
+      "type": "pain_point"
     }
   ],
   "content_clusters": [
@@ -79,7 +79,7 @@
     {
       "slug": "insurance-coverage",
       "label": "Insurance & Roadside Coverage",
-      "count": 123
+      "count": 125
     },
     {
       "slug": "battery-starting",
@@ -89,12 +89,12 @@
     {
       "slug": "highway-safety",
       "label": "Highway & Freeway Safety",
-      "count": 57
+      "count": 58
     },
     {
       "slug": "roadside-help",
       "label": "General Roadside Help",
-      "count": 44
+      "count": 45
     },
     {
       "slug": "tire-wheel",
@@ -156,27 +156,27 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-11-28T11:39:15.236252+00:00",
+    "generated_at": "2026-11-29T12:09:58.626442+00:00",
     "platforms": {
       "blog": {
-        "checked": 522,
-        "verified": 522
+        "checked": 228,
+        "verified": 228
       },
       "dev": {
-        "checked": 435,
-        "verified": 435
+        "checked": 458,
+        "verified": 458
       },
       "feeder": {
-        "checked": 854,
-        "verified": 854
+        "checked": 858,
+        "verified": 858
       },
       "tumblr": {
-        "checked": 851,
-        "verified": 851
+        "checked": 855,
+        "verified": 855
       },
       "wordpress": {
-        "checked": 859,
-        "verified": 859
+        "checked": 863,
+        "verified": 863
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-11-28T15:49:07.042652+00:00",
+    "generated_at": "2026-11-29T15:51:15.054705+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -196,37 +196,37 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 7,
+        "rows": 6,
         "source": "search_console",
         "status": "ok"
       },
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 572,
+        "rows": 570,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 55,
-      "completion_rate": 0.9821428571428571,
-      "opens": 56,
+      "completes": 58,
+      "completion_rate": 0.9830508474576272,
+      "opens": 59,
       "top_events": [
         {
-          "count": 319,
+          "count": 328,
           "event": "estimate_generated"
         },
         {
-          "count": 192,
+          "count": 197,
           "event": "field_change"
         },
         {
-          "count": 56,
+          "count": 59,
           "event": "calculator_open"
         },
         {
-          "count": 55,
+          "count": 58,
           "event": "calculator_complete"
         }
       ]
@@ -237,23 +237,23 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-11-28T15:49:07.156631+00:00",
+    "generatedAt": "2026-11-29T15:51:15.171521+00:00",
     "keywordGeneration": {
-      "currentInventory": 182,
-      "liveKeywords": 882,
-      "estimatedDaysRemaining": 45.5,
+      "currentInventory": 178,
+      "liveKeywords": 886,
+      "estimatedDaysRemaining": 44.5,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
-      "status": "paused",
-      "reason": "45.5 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
+      "status": "running",
+      "reason": "44.5 publishing days of inventory remain, at or below the 45 day resume threshold."
     },
     "backlinks": {
-      "backlogPosts": 140,
-      "backlogUnits": 150,
-      "verificationGaps": 624,
+      "backlogPosts": 144,
+      "backlogUnits": 154,
+      "verificationGaps": 899,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-11-28T11:39:15.236252+00:00",
+      "generatedAt": "2026-11-29T12:09:58.626442+00:00",
       "source": "backlink_audit.json",
       "completedPerDay": 16.0,
       "newPostsPerDay": 4.0,

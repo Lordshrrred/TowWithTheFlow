@@ -70,9 +70,9 @@
   },
   "comparison": {
     "current_gsc_rows": 4,
-    "previous_gsc_rows": 3
+    "previous_gsc_rows": 2
   },
-  "generated_at": "2026-11-28T15:49:07.042652+00:00",
+  "generated_at": "2026-11-29T15:51:15.054705+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -80,12 +80,12 @@
   },
   "periods": {
     "current": [
-      "2026-10-31",
-      "2026-11-27"
+      "2026-11-01",
+      "2026-11-28"
     ],
     "previous": [
-      "2026-10-03",
-      "2026-10-30"
+      "2026-10-04",
+      "2026-10-31"
     ]
   },
   "request_counts": {
@@ -96,14 +96,14 @@
     {
       "cached": false,
       "message": "Fetched Search Console query/page data.",
-      "rows": 7,
+      "rows": 6,
       "source": "search_console",
       "status": "ok"
     },
     {
       "cached": false,
       "message": "Fetched GA4 organic landing-page behavior.",
-      "rows": 572,
+      "rows": 570,
       "source": "ga4",
       "status": "ok"
     }
@@ -112,7 +112,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-11-28T15:49:07.042652+00:00",
+    "generated_at": "2026-11-29T15:51:15.054705+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -124,37 +124,37 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 7,
+        "rows": 6,
         "source": "search_console",
         "status": "ok"
       },
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 572,
+        "rows": 570,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 55,
-      "completion_rate": 0.9821428571428571,
-      "opens": 56,
+      "completes": 58,
+      "completion_rate": 0.9830508474576272,
+      "opens": 59,
       "top_events": [
         {
-          "count": 319,
+          "count": 328,
           "event": "estimate_generated"
         },
         {
-          "count": 192,
+          "count": 197,
           "event": "field_change"
         },
         {
-          "count": 56,
+          "count": 59,
           "event": "calculator_open"
         },
         {
-          "count": 55,
+          "count": 58,
           "event": "calculator_complete"
         }
       ]
@@ -165,24 +165,24 @@
     "winning_page_count": 0
   },
   "tool_engine": {
-    "completes": 55,
-    "completion_rate": 0.9821428571428571,
-    "opens": 56,
+    "completes": 58,
+    "completion_rate": 0.9830508474576272,
+    "opens": 59,
     "top_events": [
       {
-        "count": 319,
+        "count": 328,
         "event": "estimate_generated"
       },
       {
-        "count": 192,
+        "count": 197,
         "event": "field_change"
       },
       {
-        "count": 56,
+        "count": 59,
         "event": "calculator_open"
       },
       {
-        "count": 55,
+        "count": 58,
         "event": "calculator_complete"
       }
     ]
