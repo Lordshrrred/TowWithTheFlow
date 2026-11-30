@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-13T07:48:43.389322+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "The Dev.to API key for account TWTF1 (secret DevTO_TWTF1_API_Key) is being rejected with HTTP 401 \u2014 it is invalid or has been revoked. The TWTF2 key also returns 401 in the failure log, so both Dev.to keys appear to be unauthorized, and the health check confirms the same failure path. The other platforms (Tumblr, Blogger, WordPress, Feeder) are succeeding, so the problem is isolated to Dev.to credentials, not code.",
-        "instructions": "1. Log in to dev.to with the account that owns TWTF1 (and separately TWTF2).\n2. Go to Settings > Extensions > DEV Community API Keys.\n3. Check whether the existing keys are still listed; if revoked or missing, generate a new API key and copy it immediately (it is shown only once).\n4. In the GitHub repository, open Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key with the new TWTF1 key value (repeat for DevTO_TWTF2_API_Key if TWTF2 is also dead).\n5. Optionally verify locally: curl -H 'api-key: <KEY>' https://dev.to/api/articles/me/published should return HTTP 200.\n6. Re-run the syndication workflow or the health check (check_platform_health.py) to confirm Dev.to reports healthy.\n7. Note: if the Dev.to account was deactivated or the key was revoked for policy reasons, review the account status on dev.to before generating a new key.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-13T08:49:12.119953+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "The Dev.to API key for account TWTF1 (secret DevTO_TWTF1_API_Key) is being rejected with HTTP 401, meaning the key has been revoked, expired, or was never valid. Both the syndication run and the health check fail on this same credential, while Tumblr, Blogger, WordPress, and Feeder continue to succeed, so the fault is isolated to the Dev.to key rather than the code.",
         "instructions": "1. Log in to dev.to as the TWTF1 account (earthlingoflight or the account that owns TWTF1).\n2. Go to Settings > Extensions > DEV Community API Keys and check whether the TWTF1 key is listed; if not, generate a new key with a descriptive name such as 'TWTF syndication'.\n3. Copy the new key value (it is shown only once).\n4. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret named exactly DevTO_TWTF1_API_Key with the new value.\n5. Optionally verify locally with: curl -H 'api-key: <NEW_KEY>' https://dev.to/api/articles/me/published (expect HTTP 200).\n6. Re-run the failed syndication for the two affected slugs (does-lyft-or-uber-cover-towing-if-car-breaks-down-during-ride and does-aaa-plus-cover-towing-more-than-100-miles) or wait for the next scheduled run.\n7. Consider also checking the TWTF2 key, since the health check tries it as well; if it is also invalid, repeat steps 1-4 with DevTO_TWTF2_API_Key.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-11-30T08:27:16.523294+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "Dev.to returns HTTP 401 for account TWTF1 and TWTF2 keys, meaning the API keys stored in GitHub secrets (DevTO_TWTF1_API_Key / DevTO_TWTF2_API_Key) are invalid or have been revoked. Tumblr, Blogger, WordPress, and Feeder succeed, so the failure is isolated to Dev.to credentials, which cannot be regenerated or verified from the logs alone.",
+        "instructions": "1. Log in to dev.to with the TWTF1 account (and separately TWTF2 if it is also in use).\n2. Go to Settings > Extensions > DEV Community API Keys and either generate a new key or confirm the existing key is still listed.\n3. If the key was revoked or the account was changed, create a new API key with a descriptive name (e.g. 'TWTF syndication').\n4. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key (and DevTO_TWTF2_API_Key if applicable) with the new value.\n5. Re-run the health check (check_platform_health.py) or trigger a manual syndication for one post to confirm the 401 is gone.\n6. Optionally set DEVTO_ENABLED=false in the environment if Dev.to syndication should be paused until the keys are fixed.",
         "status": "human_required"
       }
     }
