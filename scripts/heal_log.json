@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-13T08:49:12.119953+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "Dev.to API key for account TWTF1 (secret DevTO_TWTF1_API_Key) is returning HTTP 401 unauthorized, meaning the key is invalid, expired, or revoked. The TWTF2 key also returned 401, so both Dev.to account keys appear unusable; the code and health check are working correctly and only the credentials need rotation.",
-        "instructions": "1. Log in to dev.to with the TWTF1 account and go to Settings > Extensions > DEV Community API Keys.\n2. Generate a new API key (description e.g. 'TWTF automation').\n3. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key with the new key value.\n4. Repeat steps 1-3 for the TWTF2 account, updating secret DevTO_TWTF2_API_Key, since its key also returned 401.\n5. Re-run the Dev.to syndication for the failed posts (progressive-roadside-assistance-towing-coverage-limit and towing-cost-in-charlotte-north-carolina-average-price) or wait for the next scheduled run, then confirm check_platform_health.py reports devto as healthy.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-14T06:27:11.459345+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "Dev.to returns HTTP 401 for account TWTF1 and TWTF2 keys, meaning the API keys stored in GitHub secrets (DevTO_TWTF1_API_Key / DevTO_TWTF2_API_Key) are invalid or have been revoked. Tumblr, Blogger, WordPress, and Feeder succeed, so the failure is isolated to Dev.to credentials, which cannot be regenerated or verified from the logs alone.",
         "instructions": "1. Log in to dev.to with the TWTF1 account (and separately TWTF2 if it is also in use).\n2. Go to Settings > Extensions > DEV Community API Keys and either generate a new key or confirm the existing key is still listed.\n3. If the key was revoked or the account was changed, create a new API key with a descriptive name (e.g. 'TWTF syndication').\n4. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key (and DevTO_TWTF2_API_Key if applicable) with the new value.\n5. Re-run the health check (check_platform_health.py) or trigger a manual syndication for one post to confirm the 401 is gone.\n6. Optionally set DEVTO_ENABLED=false in the environment if Dev.to syndication should be paused until the keys are fixed.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-11-30T09:27:22.217593+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "Both Dev.to API keys (DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key) are being rejected with HTTP 401 'unauthorized', meaning the keys are invalid or have been revoked on the Dev.to side. The code is working correctly; the credentials stored in GitHub secrets are no longer valid. Since the actual replacement key cannot be derived from any visible data, a human must generate a new key in Dev.to and update the secret.",
+        "instructions": "1. Log in to dev.to with the account associated with TWTF1 (and separately TWTF2 if that account is also in use).\n2. Go to Settings -> Extensions -> 'DEV Community API Keys' and click 'Generate a new key' (give it a description such as 'TWTF syndication 2026-11').\n3. Copy the newly generated key immediately (it is shown only once).\n4. In the GitHub repository, go to Settings -> Secrets and variables -> Actions.\n5. Update the secret DevTO_TWTF1_API_Key with the new TWTF1 key value.\n6. If the TWTF2 account is in use, repeat steps 1-3 for that account and update DevTO_TWTF2_API_Key.\n7. Optionally revoke the old, invalid keys in the Dev.to settings page.\n8. Re-run the health check (check_platform_health.py) or the next scheduled syndication to confirm the Dev.to platform returns healthy.\n9. Note: the two most recent Dev.to posts (how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder and does-renters-insurance-cover-roadside-assistance) failed to publish to Dev.to and will need to be re-syndicated to Dev.to once the key is fixed.",
         "status": "human_required"
       }
     }
