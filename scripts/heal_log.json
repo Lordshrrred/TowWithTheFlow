@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-14T08:28:02.722653+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "Dev.to returns HTTP 401 for account TWTF1 (and TWTF2 in the health check), meaning the stored API keys are invalid or revoked. Other platforms succeed, so the failure is isolated to Dev.to credentials, which must be regenerated and updated in GitHub secrets.",
-        "instructions": "1. Log in to dev.to with the TWTF1 account (earthlingoflight@gmail.com or the account that owns TWTF1).\n2. Go to Settings > Extensions > DEV Community API Keys (https://dev.to/settings/extensions).\n3. Revoke the existing key labeled for TWTF1 if it still appears, then generate a new API key.\n4. Copy the new key immediately (it is shown only once).\n5. Repeat steps 1-4 for the TWTF2 account if its key is also invalid (the health check reported 401 for both TWTF1 and TWTF2).\n6. In the GitHub repository, go to Settings > Secrets and variables > Actions.\n7. Update the secret DevTO_TWTF1_API_Key with the new TWTF1 key.\n8. Update the secret DevTO_TWTF2_API_Key with the new TWTF2 key (if regenerated).\n9. Re-run the failed syndication for 'catalytic-converter-gone-can-i-still-drive-the-car' and 'towing-cost-in-indianapolis-indiana-flatbed-average-rate' to backfill Dev.to, or allow the next scheduled run to pick them up if they were not marked as Dev.to-complete.\n10. Run check_platform_health.py manually to confirm the devto check reports 'healthy'.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-15T06:36:12.601380+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "The Dev.to API key for account TWTF2 (secret DevTO_TWTF2_API_Key) is being rejected with HTTP 401 as invalid or revoked; the health check's TWTF1 key is also returning 401, so both configured Dev.to keys appear unauthorized. The code cannot repair an expired or revoked credential, so the keys must be regenerated in Dev.to account settings and updated in GitHub secrets.",
         "instructions": "1. Log in to dev.to with each affected account (TWTF1 and TWTF2).\n2. Go to Settings > Extensions > DEV Community API Keys.\n3. Revoke the existing key(s) if listed and generate a new API key for each account.\n4. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions.\n5. Update DevTO_TWTF2_API_Key with the new TWTF2 key, and DevTO_TWTF1_API_Key with the new TWTF1 key.\n6. Re-run the failed syndication for car-battery-dead-in-parking-lot-what-to-do (or wait for the next scheduled run) and re-run check_platform_health.py to confirm the devto check reports healthy.\n7. Confirm the password-reset/alert email from the health check is cleared by a successful run.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-01T03:10:01.792719+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "The Dev.to API key for account TWTF2 (GitHub secret DevTO_TWTF2_API_Key) is being rejected with HTTP 401, meaning it is invalid, expired, or has been revoked. Since TWTF1 also returned 401 in the health check, both Dev.to keys appear to be failing, so the credentials need to be regenerated in the Dev.to account settings and updated in GitHub secrets.",
+        "instructions": "1. Log in to dev.to with the account that owns TWTF2 and go to Settings > Extensions > DEV Community API Keys.\n2. Generate a new API key with a descriptive name (e.g., 'TWTF2 Syndication').\n3. Repeat for the TWTF1 account if its key is also invalid (health check reported 401 for TWTF1).\n4. In the GitHub repository, go to Settings > Secrets and variables > Actions.\n5. Update the secret DevTO_TWTF2_API_Key with the new TWTF2 key value.\n6. Update the secret DevTO_TWTF1_API_Key with the new TWTF1 key value if needed.\n7. Re-run the syndication workflow for the two posts that failed on Dev.to (car-battery-dead-in-parking-lot-what-to-do and tow-truck-cost-denver-colorado), or wait for the next scheduled run.\n8. Confirm the next platform_health check reports devto as healthy.",
         "status": "human_required"
       }
     }
