@@ -1,34 +1,19 @@
 {
-  "generated_at": "2026-11-30T20:36:48.635594+00:00",
+  "generated_at": "2026-12-02T03:31:24.698185+00:00",
   "keywords": {
     "total": 1099,
-    "live": 890,
-    "pending": 209,
+    "live": 894,
+    "pending": 205,
     "local": {
-      "live": 289,
-      "pending": 8
+      "live": 291,
+      "pending": 6
     },
     "pain_point": {
-      "live": 601,
-      "pending": 201
+      "live": 603,
+      "pending": 199
     }
   },
   "next_targets": [
-    {
-      "keyword": "tow truck cost denver colorado",
-      "score": 9,
-      "type": "local"
-    },
-    {
-      "keyword": "car battery dead in parking lot what to do",
-      "score": 9,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "jump start car without jumper cables",
-      "score": 9,
-      "type": "pain_point"
-    },
     {
       "keyword": "car stalled on railroad tracks what to do",
       "score": 9,
@@ -45,11 +30,6 @@
       "type": "pain_point"
     },
     {
-      "keyword": "how much does towing cost in denver",
-      "score": 8,
-      "type": "local"
-    },
-    {
       "keyword": "towing cost denver no insurance",
       "score": 8,
       "type": "local"
@@ -63,13 +43,33 @@
       "keyword": "spare tire not holding air emergency",
       "score": 8,
       "type": "pain_point"
+    },
+    {
+      "keyword": "flatbed tow cost new york city",
+      "score": 8,
+      "type": "local"
+    },
+    {
+      "keyword": "car stalled in left lane highway what to do",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "clutch failed car stuck in traffic",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "power steering failed while driving emergency",
+      "score": 8,
+      "type": "pain_point"
     }
   ],
   "content_clusters": [
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 316
+      "count": 318
     },
     {
       "slug": "engine-mechanical",
@@ -84,7 +84,7 @@
     {
       "slug": "battery-starting",
       "label": "Battery & Starting Problems",
-      "count": 75
+      "count": 77
     },
     {
       "slug": "highway-safety",
@@ -156,7 +156,7 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-11-30T13:26:41.811289+00:00",
+    "generated_at": "2026-12-01T20:55:00.086979+00:00",
     "platforms": {
       "blog": {
         "checked": 218,
@@ -167,16 +167,16 @@
         "verified": 458
       },
       "feeder": {
-        "checked": 862,
-        "verified": 862
+        "checked": 866,
+        "verified": 866
       },
       "tumblr": {
-        "checked": 859,
-        "verified": 859
+        "checked": 863,
+        "verified": 863
       },
       "wordpress": {
-        "checked": 867,
-        "verified": 867
+        "checked": 871,
+        "verified": 871
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-11-30T19:42:52.920046+00:00",
+    "generated_at": "2026-12-02T03:31:24.634202+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -203,30 +203,30 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 568,
+        "rows": 576,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 59,
-      "completion_rate": 0.9672131147540983,
-      "opens": 61,
+      "completes": 60,
+      "completion_rate": 0.967741935483871,
+      "opens": 62,
       "top_events": [
         {
-          "count": 355,
+          "count": 360,
           "event": "estimate_generated"
         },
         {
-          "count": 225,
+          "count": 228,
           "event": "field_change"
         },
         {
-          "count": 61,
+          "count": 62,
           "event": "calculator_open"
         },
         {
-          "count": 59,
+          "count": 60,
           "event": "calculator_complete"
         }
       ]
@@ -237,30 +237,30 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-11-30T20:36:48.656347+00:00",
+    "generatedAt": "2026-12-02T03:31:24.720281+00:00",
     "keywordGeneration": {
-      "currentInventory": 209,
-      "liveKeywords": 890,
-      "estimatedDaysRemaining": 52.2,
+      "currentInventory": 205,
+      "liveKeywords": 894,
+      "estimatedDaysRemaining": 51.2,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "running",
-      "reason": "52.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
+      "reason": "51.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
     },
     "backlinks": {
-      "backlogPosts": 148,
-      "backlogUnits": 158,
-      "verificationGaps": 913,
+      "backlogPosts": 152,
+      "backlogUnits": 162,
+      "verificationGaps": 917,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-11-30T13:26:41.811289+00:00",
+      "generatedAt": "2026-12-01T20:55:00.086979+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 16.0,
+      "completedPerDay": 14.9,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 20.0,
-      "netBacklinkUnitsPerDay": 4.0,
+      "netBacklinkUnitsPerDay": 5.1,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 4.0 platform links/day at the current rate."
+      "reason": "Backlog is growing by 5.1 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
