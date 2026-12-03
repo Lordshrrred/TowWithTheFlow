@@ -1,38 +1,23 @@
 {
-  "generated_at": "2026-12-02T03:31:24.698185+00:00",
+  "generated_at": "2026-12-03T08:13:15.816038+00:00",
   "keywords": {
     "total": 1099,
-    "live": 894,
-    "pending": 205,
+    "live": 898,
+    "pending": 201,
     "local": {
-      "live": 291,
-      "pending": 6
+      "live": 293,
+      "pending": 4
     },
     "pain_point": {
-      "live": 603,
-      "pending": 199
+      "live": 605,
+      "pending": 197
     }
   },
   "next_targets": [
     {
-      "keyword": "car stalled on railroad tracks what to do",
-      "score": 9,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "transmission slipping stuck in gear need tow",
-      "score": 9,
-      "type": "pain_point"
-    },
-    {
       "keyword": "fuel pump failure car stopped on highway",
       "score": 9,
       "type": "pain_point"
-    },
-    {
-      "keyword": "towing cost denver no insurance",
-      "score": 8,
-      "type": "local"
     },
     {
       "keyword": "car wont start after gas station fill up",
@@ -43,11 +28,6 @@
       "keyword": "spare tire not holding air emergency",
       "score": 8,
       "type": "pain_point"
-    },
-    {
-      "keyword": "flatbed tow cost new york city",
-      "score": 8,
-      "type": "local"
     },
     {
       "keyword": "car stalled in left lane highway what to do",
@@ -63,18 +43,38 @@
       "keyword": "power steering failed while driving emergency",
       "score": 8,
       "type": "pain_point"
+    },
+    {
+      "keyword": "car losing coolant steam from hood pull over",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "towing cost phoenix arizona heat",
+      "score": 8,
+      "type": "local"
+    },
+    {
+      "keyword": "tow truck cost houston texas flood damage",
+      "score": 8,
+      "type": "local"
+    },
+    {
+      "keyword": "water in engine after driving through flood",
+      "score": 8,
+      "type": "pain_point"
     }
   ],
   "content_clusters": [
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 318
+      "count": 320
     },
     {
       "slug": "engine-mechanical",
       "label": "Engine & Mechanical Breakdown",
-      "count": 130
+      "count": 132
     },
     {
       "slug": "insurance-coverage",
@@ -137,13 +137,13 @@
       "count": 2
     },
     {
-      "slug": "state-towing-laws",
-      "label": "State Towing Laws",
+      "slug": "trailer-rv-towing",
+      "label": "Trailer & RV Towing",
       "count": 1
     },
     {
-      "slug": "trailer-rv-towing",
-      "label": "Trailer & RV Towing",
+      "slug": "state-towing-laws",
+      "label": "State Towing Laws",
       "count": 1
     }
   ],
@@ -156,7 +156,7 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-01T20:55:00.086979+00:00",
+    "generated_at": "2026-12-03T02:02:47.989815+00:00",
     "platforms": {
       "blog": {
         "checked": 218,
@@ -167,16 +167,16 @@
         "verified": 458
       },
       "feeder": {
-        "checked": 866,
-        "verified": 866
+        "checked": 870,
+        "verified": 870
       },
       "tumblr": {
-        "checked": 863,
-        "verified": 863
+        "checked": 867,
+        "verified": 867
       },
       "wordpress": {
-        "checked": 871,
-        "verified": 871
+        "checked": 875,
+        "verified": 875
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-02T03:31:24.634202+00:00",
+    "generated_at": "2026-12-03T08:13:15.746668+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -196,7 +196,7 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 6,
+        "rows": 5,
         "source": "search_console",
         "status": "ok"
       },
@@ -209,12 +209,12 @@
       }
     ],
     "tool_engine": {
-      "completes": 60,
-      "completion_rate": 0.967741935483871,
+      "completes": 61,
+      "completion_rate": 0.9838709677419355,
       "opens": 62,
       "top_events": [
         {
-          "count": 360,
+          "count": 369,
           "event": "estimate_generated"
         },
         {
@@ -226,7 +226,7 @@
           "event": "calculator_open"
         },
         {
-          "count": 60,
+          "count": 61,
           "event": "calculator_complete"
         }
       ]
@@ -237,23 +237,23 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-12-02T03:31:24.720281+00:00",
+    "generatedAt": "2026-12-03T08:13:15.836297+00:00",
     "keywordGeneration": {
-      "currentInventory": 205,
-      "liveKeywords": 894,
-      "estimatedDaysRemaining": 51.2,
+      "currentInventory": 201,
+      "liveKeywords": 898,
+      "estimatedDaysRemaining": 50.2,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "running",
-      "reason": "51.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
+      "reason": "50.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
     },
     "backlinks": {
-      "backlogPosts": 152,
-      "backlogUnits": 162,
-      "verificationGaps": 917,
+      "backlogPosts": 156,
+      "backlogUnits": 166,
+      "verificationGaps": 921,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-12-01T20:55:00.086979+00:00",
+      "generatedAt": "2026-12-03T02:02:47.989815+00:00",
       "source": "backlink_audit.json",
       "completedPerDay": 14.9,
       "newPostsPerDay": 4.0,

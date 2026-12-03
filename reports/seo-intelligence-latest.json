@@ -46,9 +46,9 @@
     {
       "backlinks": 4,
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "path": "/car-died-while-driving-what-now/",
-      "position": 62.0,
+      "position": 64.33333333333333,
       "syndications": 5
     },
     {
@@ -70,9 +70,9 @@
   },
   "comparison": {
     "current_gsc_rows": 4,
-    "previous_gsc_rows": 2
+    "previous_gsc_rows": 1
   },
-  "generated_at": "2026-12-02T03:31:24.634202+00:00",
+  "generated_at": "2026-12-03T08:13:15.746668+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -80,12 +80,12 @@
   },
   "periods": {
     "current": [
-      "2026-11-04",
-      "2026-12-01"
+      "2026-11-05",
+      "2026-12-02"
     ],
     "previous": [
-      "2026-10-07",
-      "2026-11-03"
+      "2026-10-08",
+      "2026-11-04"
     ]
   },
   "request_counts": {
@@ -96,7 +96,7 @@
     {
       "cached": false,
       "message": "Fetched Search Console query/page data.",
-      "rows": 6,
+      "rows": 5,
       "source": "search_console",
       "status": "ok"
     },
@@ -112,7 +112,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-02T03:31:24.634202+00:00",
+    "generated_at": "2026-12-03T08:13:15.746668+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -124,7 +124,7 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 6,
+        "rows": 5,
         "source": "search_console",
         "status": "ok"
       },
@@ -137,12 +137,12 @@
       }
     ],
     "tool_engine": {
-      "completes": 60,
-      "completion_rate": 0.967741935483871,
+      "completes": 61,
+      "completion_rate": 0.9838709677419355,
       "opens": 62,
       "top_events": [
         {
-          "count": 360,
+          "count": 369,
           "event": "estimate_generated"
         },
         {
@@ -154,7 +154,7 @@
           "event": "calculator_open"
         },
         {
-          "count": 60,
+          "count": 61,
           "event": "calculator_complete"
         }
       ]
@@ -165,12 +165,12 @@
     "winning_page_count": 0
   },
   "tool_engine": {
-    "completes": 60,
-    "completion_rate": 0.967741935483871,
+    "completes": 61,
+    "completion_rate": 0.9838709677419355,
     "opens": 62,
     "top_events": [
       {
-        "count": 360,
+        "count": 369,
         "event": "estimate_generated"
       },
       {
@@ -182,7 +182,7 @@
         "event": "calculator_open"
       },
       {
-        "count": 60,
+        "count": 61,
         "event": "calculator_complete"
       }
     ]
@@ -216,23 +216,23 @@
       "clicks": 0,
       "ctr": 0.0,
       "id": "/car-died-while-driving-what-now/",
-      "impressions": 2,
-      "position": 62.0,
+      "impressions": 3,
+      "position": 64.33333333333333,
       "queries": {
-        "car died": 1,
+        "car died": 2,
         "engine died": 1
       },
       "top_queries": [
         [
           "car died",
-          1
+          2
         ],
         [
           "engine died",
           1
         ]
       ],
-      "weighted_position": 124.0
+      "weighted_position": 193.0
     },
     {
       "categories": [
@@ -283,18 +283,18 @@
       "clicks": 0,
       "ctr": 0.0,
       "id": "car died",
-      "impressions": 1,
-      "position": 48.0,
+      "impressions": 2,
+      "position": 58.5,
       "queries": {
-        "car died": 1
+        "car died": 2
       },
       "top_queries": [
         [
           "car died",
-          1
+          2
         ]
       ],
-      "weighted_position": 48.0
+      "weighted_position": 117.0
     },
     {
       "categories": [

@@ -1,10 +1,10 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-12-02T03:31:24.634202+00:00
+Generated: 2026-12-03T08:13:15.746668+00:00
 
 ## 1. Data Connection/Freshness
 
-- **search_console**: ok. Fetched Search Console query/page data. Rows: 6.
+- **search_console**: ok. Fetched Search Console query/page data. Rows: 5.
 - **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 576.
 - **Normal-run API requests**: Search Console 2; GA4 2; paid LLM/web-search/rank-check 0.
 
@@ -12,14 +12,14 @@ Generated: 2026-12-02T03:31:24.634202+00:00
 | Page | Clicks | Impressions | CTR | Avg position |
 | --- | --- | --- | --- | --- |
 |  | 0 | 3 | 0.0% | 88.7 |
-|  | 0 | 2 | 0.0% | 62.0 |
+|  | 0 | 3 | 0.0% | 64.3 |
 |  | 0 | 1 | 0.0% | 79.0 |
 
 ## 3. Top Real Queries
 | Query | Clicks | Impressions | CTR | Avg position |
 | --- | --- | --- | --- | --- |
 | car broke down on the road at night | 0 | 3 | 0.0% | 88.7 |
-| car died | 0 | 1 | 0.0% | 48.0 |
+| car died | 0 | 2 | 0.0% | 58.5 |
 | car won't start clicking | 0 | 1 | 0.0% | 79.0 |
 | engine died | 0 | 1 | 0.0% | 76.0 |
 
@@ -45,7 +45,7 @@ No city/local opportunities found with current thresholds.
 | Page | Backlinks | Syndications | Impressions | Clicks |
 | --- | --- | --- | --- | --- |
 | /what-to-do-if-your-car-breaks-down-at-night/ | 4 | 5 | 3 | 0 |
-| /car-died-while-driving-what-now/ | 4 | 5 | 2 | 0 |
+| /car-died-while-driving-what-now/ | 4 | 5 | 3 | 0 |
 | /car-wont-start-clicking-noise-what-to-do/ | 4 | 4 | 1 | 0 |
 
 ## 11. Recommended Authority Assets
@@ -55,13 +55,13 @@ No Search Console asset-pattern evidence yet. Backlog order remains the fallback
 No evidence-ranked actions yet — Search Console and GA4 are connected, but current traffic/impressions haven't crossed the action thresholds. Expected for a newly verified property or low current volume; rerun as more data accumulates.
 
 ## 13. Tool Engine Usage
-- Calculator opens: 62 · Completions: 60 · Completion rate: 96.8%
+- Calculator opens: 62 · Completions: 61 · Completion rate: 98.4%
 | Event | Count |
 | --- | --- |
-| estimate_generated | 360 |
+| estimate_generated | 369 |
 | field_change | 228 |
 | calculator_open | 62 |
-| calculator_complete | 60 |
+| calculator_complete | 61 |
 
 ## 14. Data Limitations
 
