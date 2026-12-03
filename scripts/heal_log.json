@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-16T07:33:54.145554+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "Dev.to API returns HTTP 401 for account TWTF1 (and TWTF2 in the health check), meaning the API keys stored in the DevTO_TWTF1_API_Key / DevTO_TWTF2_API_Key GitHub secrets are invalid or have been revoked. The syndication script itself is functioning correctly; only the Dev.to credentials need to be regenerated.",
-        "instructions": "1. Log in to dev.to with the TWTF1 account (and separately the TWTF2 account if it is also in use).\n2. Go to Settings > Extensions (https://dev.to/settings/extensions) and scroll to 'DEV Community API Keys'.\n3. Generate a new API key, giving it a descriptive name such as 'TWTF syndication'. Copy the key immediately; it will not be shown again.\n4. In the GitHub repository, go to Settings > Secrets and variables > Actions.\n5. Update the secret DevTO_TWTF1_API_Key with the new TWTF1 key (and DevTO_TWTF2_API_Key with the TWTF2 key if applicable).\n6. Re-run the health check workflow (check_platform_health.py) to confirm the devto check reports 'healthy'.\n7. Re-run syndication for the two failed posts (does-progressive-insurance-cover-roadside-assistance-towing and car-overheated-and-wont-start-should-i-call-a-tow-truck) on Dev.to only, since the other four platforms already succeeded.\n8. Note: API keys are secrets and must not be pasted into logs, chat, or this system; only the GitHub secret store should receive the new value.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-16T08:34:29.403276+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "The Dev.to API key for account TWTF1 (GitHub secret DevTO_TWTF1_API_Key) is being rejected with HTTP 401 as invalid or revoked, so every Dev.to syndication attempt fails for that account. The TWTF2 key also returned 401 in the health check, indicating both Dev.to keys are no longer valid, and the other four platforms are succeeding.",
         "instructions": "1. Log in to dev.to with the TWTF1 account and go to Settings > Extensions > DEV Community API Keys.\n2. Generate a new API key for TWTF1 (revoke the old one if still listed).\n3. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key with the new key value.\n4. Repeat steps 1-3 for the TWTF2 account using the secret DevTO_TWTF2_API_Key.\n5. Re-run the Dev.to health check (check_platform_health.py) to confirm both accounts return healthy.\n6. Optionally re-syndicate the two affected posts (transmission-slipping-stuck-in-gear-need-tow and flatbed-tow-cost-new-york-city) to Dev.to once the key is confirmed working.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-03T09:27:58.049867+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "Dev.to API key for account TWTF1 is invalid or revoked (HTTP 401), causing all Dev.to syndication to fail while other platforms succeed. The code and logs confirm the key stored in GitHub secret DevTO_TWTF1_API_Key is no longer accepted; this cannot be fixed by code changes and requires a human to generate and store a new key.",
+        "instructions": "1. Log in to dev.to as the TWTF1 account (the account associated with the failing key).\n2. Go to Settings > Account > DEV Community API Keys (https://dev.to/settings/extensions).\n3. Revoke the old key if still listed, then generate a new API key with a descriptive name (e.g., 'TWTF syndication').\n4. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions.\n5. Update the secret named exactly DevTO_TWTF1_API_Key with the new key value.\n6. Optionally verify the key locally with: curl -H \"api-key: <NEW_KEY>\" https://dev.to/api/articles/me/published (expect HTTP 200).\n7. Re-run the syndication workflow for the failed posts (transmission-slipping-stuck-in-gear-need-tow and flatbed-tow-cost-new-york-city) or wait for the next scheduled run, and confirm Dev.to succeeds.\n8. Also check the DevTO_TWTF2_API_Key secret, since the health check and syndication code fall back to it; if it is also invalid, rotate it the same way.",
         "status": "human_required"
       }
     }
