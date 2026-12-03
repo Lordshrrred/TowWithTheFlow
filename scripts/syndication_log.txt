@@ -29522,3 +29522,33 @@
 [2026-12-03 02:33:34] KEYWORD_RESEARCH:   [6] car broke down on hill how to keep from rolling back
 [2026-12-03 02:33:34] KEYWORD_RESEARCH:   [6] towing cost columbus ohio no roadside assistance
 [2026-12-03 02:33:34] KEYWORD_RESEARCH:   [6] car caught fire while driving what to do first
+[2026-12-03 05:46:36] === SYNDICATE START: fuel-pump-failure-car-stopped-on-highway ===
+[2026-12-03 05:46:36] PREFLIGHT | title: Fuel Pump Failure: Car Stopped on Highway? Do This Now
+[2026-12-03 05:46:36] PREFLIGHT | date: 2026-12-03
+[2026-12-03 05:46:36] PREFLIGHT | timestamp: 2026-12-03 05:46:36
+[2026-12-03 05:46:36] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-12-03 05:46:36] PREFLIGHT | TUMBLR:  configured
+[2026-12-03 05:46:36] PREFLIGHT | BLOGGER: configured
+[2026-12-03 05:46:36] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-03 05:46:36] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-03 05:46:36] DEVTO | fuel-pump-failure-car-stopped-on-highway | START
+[2026-12-03 05:46:36] DEVTO | fuel-pump-failure-car-stopped-on-highway | account=TWTF2
+[2026-12-03 05:46:36] DEVTO | fuel-pump-failure-car-stopped-on-highway | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-12-03 05:46:36] --- waiting 60s before next platform ---
+[2026-12-03 05:47:36] TUMBLR | fuel-pump-failure-car-stopped-on-highway | START
+[2026-12-03 05:47:37] TUMBLR | fuel-pump-failure-car-stopped-on-highway | SUCCESS | https://towwiththeflow.tumblr.com/post/834983225535430656
+[2026-12-03 05:47:37] --- waiting 60s before next platform ---
+[2026-12-03 05:48:37] BLOGGER | fuel-pump-failure-car-stopped-on-highway | START
+[2026-12-03 05:48:37] BLOGGER | fuel-pump-failure-car-stopped-on-highway | step 1/3: refreshing access token
+[2026-12-03 05:48:37] BLOGGER | fuel-pump-failure-car-stopped-on-highway | step 2/3: converting markdown to HTML
+[2026-12-03 05:48:37] BLOGGER | fuel-pump-failure-car-stopped-on-highway | step 3/3: posting to blog 1959471973457654666
+[2026-12-03 05:48:37] BLOGGER | fuel-pump-failure-car-stopped-on-highway | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/fuel-pump-failure-car-stopped-on.html
+[2026-12-03 05:48:37] --- waiting 60s before next platform ---
+[2026-12-03 05:49:37] WORDPRESS | fuel-pump-failure-car-stopped-on-highway | START
+[2026-12-03 05:49:47] WORDPRESS | fuel-pump-failure-car-stopped-on-highway | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/03/fuel-pump-failure-car-stopped-on-highway/
+[2026-12-03 05:49:47] --- waiting 60s before next platform ---
+[2026-12-03 05:50:47] FEEDER | fuel-pump-failure-car-stopped-on-highway | START
+[2026-12-03 05:50:48] FEEDER | fuel-pump-failure-car-stopped-on-highway | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/fuel-pump-failure-car-stopped-on-highway-help/
+[2026-12-03 05:50:48] === SYNDICATE DONE: fuel-pump-failure-car-stopped-on-highway | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-03 05:50:48] SYNCED | fuel-pump-failure-car-stopped-on-highway marked in synced-posts.txt
+[2026-12-03 05:50:48] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
