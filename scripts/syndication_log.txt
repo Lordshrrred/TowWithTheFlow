@@ -29552,3 +29552,33 @@
 [2026-12-03 05:50:48] === SYNDICATE DONE: fuel-pump-failure-car-stopped-on-highway | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-03 05:50:48] SYNCED | fuel-pump-failure-car-stopped-on-highway marked in synced-posts.txt
 [2026-12-03 05:50:48] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-03 08:12:21] === SYNDICATE START: tow-truck-cost-denver-colorado-no-insurance ===
+[2026-12-03 08:12:21] PREFLIGHT | title: Tow Truck Cost Denver Colorado No Insurance: What You'll Pay
+[2026-12-03 08:12:21] PREFLIGHT | date: 2026-12-03
+[2026-12-03 08:12:21] PREFLIGHT | timestamp: 2026-12-03 08:12:21
+[2026-12-03 08:12:21] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-12-03 08:12:21] PREFLIGHT | TUMBLR:  configured
+[2026-12-03 08:12:21] PREFLIGHT | BLOGGER: configured
+[2026-12-03 08:12:21] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-03 08:12:21] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-03 08:12:21] DEVTO | tow-truck-cost-denver-colorado-no-insurance | START
+[2026-12-03 08:12:21] DEVTO | tow-truck-cost-denver-colorado-no-insurance | account=TWTF2
+[2026-12-03 08:12:21] DEVTO | tow-truck-cost-denver-colorado-no-insurance | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-12-03 08:12:21] --- waiting 60s before next platform ---
+[2026-12-03 08:13:21] TUMBLR | tow-truck-cost-denver-colorado-no-insurance | START
+[2026-12-03 08:13:21] TUMBLR | tow-truck-cost-denver-colorado-no-insurance | SUCCESS | https://towwiththeflow.tumblr.com/post/834992395167907841
+[2026-12-03 08:13:21] --- waiting 60s before next platform ---
+[2026-12-03 08:14:21] BLOGGER | tow-truck-cost-denver-colorado-no-insurance | START
+[2026-12-03 08:14:21] BLOGGER | tow-truck-cost-denver-colorado-no-insurance | step 1/3: refreshing access token
+[2026-12-03 08:14:22] BLOGGER | tow-truck-cost-denver-colorado-no-insurance | step 2/3: converting markdown to HTML
+[2026-12-03 08:14:22] BLOGGER | tow-truck-cost-denver-colorado-no-insurance | step 3/3: posting to blog 1959471973457654666
+[2026-12-03 08:14:23] BLOGGER | tow-truck-cost-denver-colorado-no-insurance | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/tow-truck-cost-denver-colorado-no.html
+[2026-12-03 08:14:23] --- waiting 60s before next platform ---
+[2026-12-03 08:15:23] WORDPRESS | tow-truck-cost-denver-colorado-no-insurance | START
+[2026-12-03 08:15:30] WORDPRESS | tow-truck-cost-denver-colorado-no-insurance | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/03/tow-truck-cost-denver-colorado-no-insurance/
+[2026-12-03 08:15:30] --- waiting 60s before next platform ---
+[2026-12-03 08:16:30] FEEDER | tow-truck-cost-denver-colorado-no-insurance | START
+[2026-12-03 08:16:31] FEEDER | tow-truck-cost-denver-colorado-no-insurance | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/tow-truck-cost-denver-colorado-no-insurance-guide/
+[2026-12-03 08:16:31] === SYNDICATE DONE: tow-truck-cost-denver-colorado-no-insurance | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-03 08:16:31] SYNCED | tow-truck-cost-denver-colorado-no-insurance marked in synced-posts.txt
+[2026-12-03 08:16:31] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
