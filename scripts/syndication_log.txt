@@ -29711,3 +29711,33 @@
 [2026-12-04 12:24:34] === SYNDICATE DONE: car-overheating-on-highway-what-to-do-now | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-04 12:24:34] SYNCED | car-overheating-on-highway-what-to-do-now marked in synced-posts.txt
 [2026-12-04 12:24:34] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-04 14:04:28] === SYNDICATE START: towing-cost-phoenix-arizona-heat ===
+[2026-12-04 14:04:28] PREFLIGHT | title: Towing Cost Phoenix Arizona Heat: What You'll Pay When It's 110°F
+[2026-12-04 14:04:28] PREFLIGHT | date: 2026-12-04
+[2026-12-04 14:04:28] PREFLIGHT | timestamp: 2026-12-04 14:04:28
+[2026-12-04 14:04:28] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-12-04 14:04:28] PREFLIGHT | TUMBLR:  configured
+[2026-12-04 14:04:28] PREFLIGHT | BLOGGER: configured
+[2026-12-04 14:04:28] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-04 14:04:28] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-04 14:04:28] DEVTO | towing-cost-phoenix-arizona-heat | START
+[2026-12-04 14:04:28] DEVTO | towing-cost-phoenix-arizona-heat | account=TWTF2
+[2026-12-04 14:04:28] DEVTO | towing-cost-phoenix-arizona-heat | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-12-04 14:04:28] --- waiting 60s before next platform ---
+[2026-12-04 14:05:28] TUMBLR | towing-cost-phoenix-arizona-heat | START
+[2026-12-04 14:05:29] TUMBLR | towing-cost-phoenix-arizona-heat | SUCCESS | https://towwiththeflow.tumblr.com/post/835105145394167809
+[2026-12-04 14:05:29] --- waiting 60s before next platform ---
+[2026-12-04 14:06:29] BLOGGER | towing-cost-phoenix-arizona-heat | START
+[2026-12-04 14:06:29] BLOGGER | towing-cost-phoenix-arizona-heat | step 1/3: refreshing access token
+[2026-12-04 14:06:29] BLOGGER | towing-cost-phoenix-arizona-heat | step 2/3: converting markdown to HTML
+[2026-12-04 14:06:29] BLOGGER | towing-cost-phoenix-arizona-heat | step 3/3: posting to blog 1959471973457654666
+[2026-12-04 14:06:30] BLOGGER | towing-cost-phoenix-arizona-heat | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/towing-cost-phoenix-arizona-heat-what.html
+[2026-12-04 14:06:30] --- waiting 60s before next platform ---
+[2026-12-04 14:07:30] WORDPRESS | towing-cost-phoenix-arizona-heat | START
+[2026-12-04 14:07:37] WORDPRESS | towing-cost-phoenix-arizona-heat | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/04/towing-cost-phoenix-arizona-heat/
+[2026-12-04 14:07:37] --- waiting 60s before next platform ---
+[2026-12-04 14:08:37] FEEDER | towing-cost-phoenix-arizona-heat | START
+[2026-12-04 14:08:38] FEEDER | towing-cost-phoenix-arizona-heat | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/towing-cost-phoenix-arizona-heat-guide/
+[2026-12-04 14:08:38] === SYNDICATE DONE: towing-cost-phoenix-arizona-heat | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-04 14:08:38] SYNCED | towing-cost-phoenix-arizona-heat marked in synced-posts.txt
+[2026-12-04 14:08:38] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
