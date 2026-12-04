@@ -29771,3 +29771,33 @@
 [2026-12-04 15:09:32] === SYNDICATE DONE: spare-tire-not-holding-air-emergency | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-04 15:09:32] SYNCED | spare-tire-not-holding-air-emergency marked in synced-posts.txt
 [2026-12-04 15:09:32] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-04 16:24:07] === SYNDICATE START: tow-truck-cost-houston-texas-flood-damage ===
+[2026-12-04 16:24:07] PREFLIGHT | title: Tow Truck Cost Houston Texas Flood Damage: What You'll Pay Right Now
+[2026-12-04 16:24:07] PREFLIGHT | date: 2026-12-04
+[2026-12-04 16:24:07] PREFLIGHT | timestamp: 2026-12-04 16:24:07
+[2026-12-04 16:24:07] PREFLIGHT | DEVTO:   configured (account=TWTF1)
+[2026-12-04 16:24:07] PREFLIGHT | TUMBLR:  configured
+[2026-12-04 16:24:07] PREFLIGHT | BLOGGER: configured
+[2026-12-04 16:24:07] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-04 16:24:07] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-04 16:24:07] DEVTO | tow-truck-cost-houston-texas-flood-damage | START
+[2026-12-04 16:24:07] DEVTO | tow-truck-cost-houston-texas-flood-damage | account=TWTF1
+[2026-12-04 16:24:07] DEVTO | tow-truck-cost-houston-texas-flood-damage | FAIL | HTTP 401: account TWTF1 key is invalid or revoked — rotate GitHub secret DevTO_TWTF1_API_Key
+[2026-12-04 16:24:07] --- waiting 60s before next platform ---
+[2026-12-04 16:25:08] TUMBLR | tow-truck-cost-houston-texas-flood-damage | START
+[2026-12-04 16:25:08] TUMBLR | tow-truck-cost-houston-texas-flood-damage | SUCCESS | https://towwiththeflow.tumblr.com/post/835113931836211200
+[2026-12-04 16:25:08] --- waiting 60s before next platform ---
+[2026-12-04 16:26:08] BLOGGER | tow-truck-cost-houston-texas-flood-damage | START
+[2026-12-04 16:26:08] BLOGGER | tow-truck-cost-houston-texas-flood-damage | step 1/3: refreshing access token
+[2026-12-04 16:26:08] BLOGGER | tow-truck-cost-houston-texas-flood-damage | step 2/3: converting markdown to HTML
+[2026-12-04 16:26:08] BLOGGER | tow-truck-cost-houston-texas-flood-damage | step 3/3: posting to blog 1959471973457654666
+[2026-12-04 16:26:09] BLOGGER | tow-truck-cost-houston-texas-flood-damage | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/tow-truck-cost-houston-texas-flood.html
+[2026-12-04 16:26:09] --- waiting 60s before next platform ---
+[2026-12-04 16:27:09] WORDPRESS | tow-truck-cost-houston-texas-flood-damage | START
+[2026-12-04 16:27:18] WORDPRESS | tow-truck-cost-houston-texas-flood-damage | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/04/tow-truck-cost-houston-texas-flood-damage/
+[2026-12-04 16:27:18] --- waiting 60s before next platform ---
+[2026-12-04 16:28:18] FEEDER | tow-truck-cost-houston-texas-flood-damage | START
+[2026-12-04 16:28:18] FEEDER | tow-truck-cost-houston-texas-flood-damage | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/tow-truck-cost-houston-texas-flood-damage-help/
+[2026-12-04 16:28:18] === SYNDICATE DONE: tow-truck-cost-houston-texas-flood-damage | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-04 16:28:18] SYNCED | tow-truck-cost-houston-texas-flood-damage marked in synced-posts.txt
+[2026-12-04 16:28:18] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
