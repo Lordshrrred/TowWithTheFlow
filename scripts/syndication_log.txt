@@ -29831,3 +29831,33 @@
 [2026-12-05 11:56:08] === SYNDICATE DONE: car-stalled-in-left-lane-highway-what-to-do | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-05 11:56:08] SYNCED | car-stalled-in-left-lane-highway-what-to-do marked in synced-posts.txt
 [2026-12-05 11:56:08] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-05 13:46:38] === SYNDICATE START: tow-truck-cost-chicago-illinois-no-insurance ===
+[2026-12-05 13:46:38] PREFLIGHT | title: Tow Truck Cost Chicago Illinois No Insurance: What You'll Pay
+[2026-12-05 13:46:38] PREFLIGHT | date: 2026-12-05
+[2026-12-05 13:46:38] PREFLIGHT | timestamp: 2026-12-05 13:46:38
+[2026-12-05 13:46:38] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-12-05 13:46:38] PREFLIGHT | TUMBLR:  configured
+[2026-12-05 13:46:38] PREFLIGHT | BLOGGER: configured
+[2026-12-05 13:46:38] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-05 13:46:38] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-05 13:46:38] DEVTO | tow-truck-cost-chicago-illinois-no-insurance | START
+[2026-12-05 13:46:38] DEVTO | tow-truck-cost-chicago-illinois-no-insurance | account=TWTF2
+[2026-12-05 13:46:38] DEVTO | tow-truck-cost-chicago-illinois-no-insurance | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-12-05 13:46:38] --- waiting 60s before next platform ---
+[2026-12-05 13:47:38] TUMBLR | tow-truck-cost-chicago-illinois-no-insurance | START
+[2026-12-05 13:47:38] TUMBLR | tow-truck-cost-chicago-illinois-no-insurance | SUCCESS | https://towwiththeflow.tumblr.com/post/835194620237463552
+[2026-12-05 13:47:38] --- waiting 60s before next platform ---
+[2026-12-05 13:48:38] BLOGGER | tow-truck-cost-chicago-illinois-no-insurance | START
+[2026-12-05 13:48:38] BLOGGER | tow-truck-cost-chicago-illinois-no-insurance | step 1/3: refreshing access token
+[2026-12-05 13:48:39] BLOGGER | tow-truck-cost-chicago-illinois-no-insurance | step 2/3: converting markdown to HTML
+[2026-12-05 13:48:39] BLOGGER | tow-truck-cost-chicago-illinois-no-insurance | step 3/3: posting to blog 1959471973457654666
+[2026-12-05 13:48:39] BLOGGER | tow-truck-cost-chicago-illinois-no-insurance | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/tow-truck-cost-chicago-illinois-no.html
+[2026-12-05 13:48:39] --- waiting 60s before next platform ---
+[2026-12-05 13:49:39] WORDPRESS | tow-truck-cost-chicago-illinois-no-insurance | START
+[2026-12-05 13:49:48] WORDPRESS | tow-truck-cost-chicago-illinois-no-insurance | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/05/tow-truck-cost-chicago-illinois-no-insurance/
+[2026-12-05 13:49:48] --- waiting 60s before next platform ---
+[2026-12-05 13:50:48] FEEDER | tow-truck-cost-chicago-illinois-no-insurance | START
+[2026-12-05 13:50:49] FEEDER | tow-truck-cost-chicago-illinois-no-insurance | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/tow-truck-cost-chicago-illinois-no-insurance-guide/
+[2026-12-05 13:50:49] === SYNDICATE DONE: tow-truck-cost-chicago-illinois-no-insurance | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-05 13:50:49] SYNCED | tow-truck-cost-chicago-illinois-no-insurance marked in synced-posts.txt
+[2026-12-05 13:50:49] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
