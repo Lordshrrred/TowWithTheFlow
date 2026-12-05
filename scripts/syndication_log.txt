@@ -29801,3 +29801,33 @@
 [2026-12-04 16:28:18] === SYNDICATE DONE: tow-truck-cost-houston-texas-flood-damage | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-04 16:28:18] SYNCED | tow-truck-cost-houston-texas-flood-damage marked in synced-posts.txt
 [2026-12-04 16:28:18] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-05 11:51:57] === SYNDICATE START: car-stalled-in-left-lane-highway-what-to-do ===
+[2026-12-05 11:51:57] PREFLIGHT | title: Car Stalled in Left Lane on Highway: What to Do Right Now
+[2026-12-05 11:51:57] PREFLIGHT | date: 2026-12-05
+[2026-12-05 11:51:57] PREFLIGHT | timestamp: 2026-12-05 11:51:57
+[2026-12-05 11:51:57] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-12-05 11:51:57] PREFLIGHT | TUMBLR:  configured
+[2026-12-05 11:51:57] PREFLIGHT | BLOGGER: configured
+[2026-12-05 11:51:57] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-05 11:51:57] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-05 11:51:57] DEVTO | car-stalled-in-left-lane-highway-what-to-do | START
+[2026-12-05 11:51:57] DEVTO | car-stalled-in-left-lane-highway-what-to-do | account=TWTF2
+[2026-12-05 11:51:57] DEVTO | car-stalled-in-left-lane-highway-what-to-do | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-12-05 11:51:57] --- waiting 60s before next platform ---
+[2026-12-05 11:52:57] TUMBLR | car-stalled-in-left-lane-highway-what-to-do | START
+[2026-12-05 11:52:57] TUMBLR | car-stalled-in-left-lane-highway-what-to-do | SUCCESS | https://towwiththeflow.tumblr.com/post/835187404861210624
+[2026-12-05 11:52:57] --- waiting 60s before next platform ---
+[2026-12-05 11:53:57] BLOGGER | car-stalled-in-left-lane-highway-what-to-do | START
+[2026-12-05 11:53:57] BLOGGER | car-stalled-in-left-lane-highway-what-to-do | step 1/3: refreshing access token
+[2026-12-05 11:53:57] BLOGGER | car-stalled-in-left-lane-highway-what-to-do | step 2/3: converting markdown to HTML
+[2026-12-05 11:53:57] BLOGGER | car-stalled-in-left-lane-highway-what-to-do | step 3/3: posting to blog 1959471973457654666
+[2026-12-05 11:53:58] BLOGGER | car-stalled-in-left-lane-highway-what-to-do | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/car-stalled-in-left-lane-on-highway.html
+[2026-12-05 11:53:58] --- waiting 60s before next platform ---
+[2026-12-05 11:54:58] WORDPRESS | car-stalled-in-left-lane-highway-what-to-do | START
+[2026-12-05 11:55:07] WORDPRESS | car-stalled-in-left-lane-highway-what-to-do | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/05/car-stalled-in-left-lane-highway-what-to-do/
+[2026-12-05 11:55:07] --- waiting 60s before next platform ---
+[2026-12-05 11:56:07] FEEDER | car-stalled-in-left-lane-highway-what-to-do | START
+[2026-12-05 11:56:08] FEEDER | car-stalled-in-left-lane-highway-what-to-do | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/car-stalled-in-left-lane-highway-what-to-do-help/
+[2026-12-05 11:56:08] === SYNDICATE DONE: car-stalled-in-left-lane-highway-what-to-do | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-05 11:56:08] SYNCED | car-stalled-in-left-lane-highway-what-to-do marked in synced-posts.txt
+[2026-12-05 11:56:08] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
