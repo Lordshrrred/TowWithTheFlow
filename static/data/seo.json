@@ -1,29 +1,19 @@
 {
-  "generated_at": "2026-12-04T16:30:36.036956+00:00",
+  "generated_at": "2026-12-05T15:55:41.404936+00:00",
   "keywords": {
     "total": 1171,
-    "live": 902,
-    "pending": 269,
+    "live": 906,
+    "pending": 265,
     "local": {
-      "live": 295,
-      "pending": 32
+      "live": 297,
+      "pending": 30
     },
     "pain_point": {
-      "live": 607,
-      "pending": 237
+      "live": 609,
+      "pending": 235
     }
   },
   "next_targets": [
-    {
-      "keyword": "car overheating on highway what to do now",
-      "score": 9,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "spare tire not holding air emergency",
-      "score": 8,
-      "type": "pain_point"
-    },
     {
       "keyword": "car stalled in left lane highway what to do",
       "score": 8,
@@ -45,16 +35,6 @@
       "type": "pain_point"
     },
     {
-      "keyword": "towing cost phoenix arizona heat",
-      "score": 8,
-      "type": "local"
-    },
-    {
-      "keyword": "tow truck cost houston texas flood damage",
-      "score": 8,
-      "type": "local"
-    },
-    {
       "keyword": "water in engine after driving through flood",
       "score": 8,
       "type": "pain_point"
@@ -63,18 +43,38 @@
       "keyword": "tow after hitting deer what to do",
       "score": 8,
       "type": "pain_point"
+    },
+    {
+      "keyword": "insurance cover towing after deer collision",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "does car insurance pay for tow after accident",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "does state farm roadside assistance include towing",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "towing limit roadside assistance policy how many miles",
+      "score": 8,
+      "type": "pain_point"
     }
   ],
   "content_clusters": [
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 322
+      "count": 324
     },
     {
       "slug": "engine-mechanical",
       "label": "Engine & Mechanical Breakdown",
-      "count": 133
+      "count": 134
     },
     {
       "slug": "insurance-coverage",
@@ -99,7 +99,7 @@
     {
       "slug": "tire-wheel",
       "label": "Tire & Wheel Issues",
-      "count": 39
+      "count": 40
     },
     {
       "slug": "accident-liability",
@@ -156,27 +156,27 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-04T04:09:24.660309+00:00",
+    "generated_at": "2026-12-05T11:49:41.687329+00:00",
     "platforms": {
       "blog": {
-        "checked": 256,
-        "verified": 256
+        "checked": 262,
+        "verified": 262
       },
       "dev": {
         "checked": 458,
         "verified": 458
       },
       "feeder": {
-        "checked": 874,
-        "verified": 874
+        "checked": 878,
+        "verified": 878
       },
       "tumblr": {
-        "checked": 871,
-        "verified": 871
+        "checked": 875,
+        "verified": 875
       },
       "wordpress": {
-        "checked": 879,
-        "verified": 879
+        "checked": 883,
+        "verified": 883
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-04T15:20:59.362363+00:00",
+    "generated_at": "2026-12-05T15:55:41.338300+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -203,7 +203,7 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 560,
+        "rows": 556,
         "source": "ga4",
         "status": "ok"
       }
@@ -214,11 +214,11 @@
       "opens": 63,
       "top_events": [
         {
-          "count": 387,
+          "count": 382,
           "event": "estimate_generated"
         },
         {
-          "count": 232,
+          "count": 229,
           "event": "field_change"
         },
         {
@@ -237,23 +237,23 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-12-04T16:30:36.066349+00:00",
+    "generatedAt": "2026-12-05T15:55:41.433795+00:00",
     "keywordGeneration": {
-      "currentInventory": 269,
-      "liveKeywords": 902,
-      "estimatedDaysRemaining": 67.2,
+      "currentInventory": 265,
+      "liveKeywords": 906,
+      "estimatedDaysRemaining": 66.2,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "running",
-      "reason": "67.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
+      "reason": "66.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
     },
     "backlinks": {
-      "backlogPosts": 160,
-      "backlogUnits": 170,
-      "verificationGaps": 887,
+      "backlogPosts": 164,
+      "backlogUnits": 174,
+      "verificationGaps": 885,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-12-04T04:09:24.660309+00:00",
+      "generatedAt": "2026-12-05T11:49:41.687329+00:00",
       "source": "backlink_audit.json",
       "completedPerDay": 14.9,
       "newPostsPerDay": 4.0,
