@@ -1,11 +1,11 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-12-05T15:55:41.338300+00:00
+Generated: 2026-12-06T15:57:05.436673+00:00
 
 ## 1. Data Connection/Freshness
 
-- **search_console**: ok. Fetched Search Console query/page data. Rows: 6.
-- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 556.
+- **search_console**: ok. Fetched Search Console query/page data. Rows: 7.
+- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 550.
 - **Normal-run API requests**: Search Console 2; GA4 2; paid LLM/web-search/rank-check 0.
 
 ## 2. Top Organic Landing Pages
@@ -13,13 +13,14 @@ Generated: 2026-12-05T15:55:41.338300+00:00
 | --- | --- | --- | --- | --- |
 |  | 0 | 3 | 0.0% | 88.7 |
 |  | 0 | 3 | 0.0% | 64.3 |
-|  | 0 | 1 | 0.0% | 85.0 |
+|  | 0 | 2 | 0.0% | 88.5 |
 
 ## 3. Top Real Queries
 | Query | Clicks | Impressions | CTR | Avg position |
 | --- | --- | --- | --- | --- |
 | car broke down on the road at night | 0 | 3 | 0.0% | 88.7 |
 | car died | 0 | 2 | 0.0% | 58.5 |
+| car starting problems clicking noise | 0 | 1 | 0.0% | 92.0 |
 | engine died | 0 | 1 | 0.0% | 76.0 |
 | trying to start car clicking noise | 0 | 1 | 0.0% | 85.0 |
 
@@ -44,9 +45,9 @@ No city/local opportunities found with current thresholds.
 ## 10. Backlink-Supported Pages
 | Page | Backlinks | Syndications | Impressions | Clicks |
 | --- | --- | --- | --- | --- |
+| /car-died-while-driving-what-now/ | 5 | 5 | 3 | 0 |
+| /car-wont-start-clicking-noise-what-to-do/ | 5 | 4 | 2 | 0 |
 | /what-to-do-if-your-car-breaks-down-at-night/ | 4 | 5 | 3 | 0 |
-| /car-died-while-driving-what-now/ | 4 | 5 | 3 | 0 |
-| /car-wont-start-clicking-noise-what-to-do/ | 4 | 4 | 1 | 0 |
 
 ## 11. Recommended Authority Assets
 No Search Console asset-pattern evidence yet. Backlog order remains the fallback.
@@ -55,13 +56,13 @@ No Search Console asset-pattern evidence yet. Backlog order remains the fallback
 No evidence-ranked actions yet — Search Console and GA4 are connected, but current traffic/impressions haven't crossed the action thresholds. Expected for a newly verified property or low current volume; rerun as more data accumulates.
 
 ## 13. Tool Engine Usage
-- Calculator opens: 63 · Completions: 62 · Completion rate: 98.4%
+- Calculator opens: 66 · Completions: 65 · Completion rate: 98.5%
 | Event | Count |
 | --- | --- |
-| estimate_generated | 382 |
-| field_change | 229 |
-| calculator_open | 63 |
-| calculator_complete | 62 |
+| estimate_generated | 397 |
+| field_change | 239 |
+| calculator_open | 66 |
+| calculator_complete | 65 |
 
 ## 14. Data Limitations
 

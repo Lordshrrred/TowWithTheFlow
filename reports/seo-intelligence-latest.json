@@ -36,15 +36,7 @@
   ],
   "backlink_supported": [
     {
-      "backlinks": 4,
-      "clicks": 0,
-      "impressions": 3,
-      "path": "/what-to-do-if-your-car-breaks-down-at-night/",
-      "position": 88.66666666666667,
-      "syndications": 5
-    },
-    {
-      "backlinks": 4,
+      "backlinks": 5,
       "clicks": 0,
       "impressions": 3,
       "path": "/car-died-while-driving-what-now/",
@@ -52,12 +44,20 @@
       "syndications": 5
     },
     {
+      "backlinks": 5,
+      "clicks": 0,
+      "impressions": 2,
+      "path": "/car-wont-start-clicking-noise-what-to-do/",
+      "position": 88.5,
+      "syndications": 4
+    },
+    {
       "backlinks": 4,
       "clicks": 0,
-      "impressions": 1,
-      "path": "/car-wont-start-clicking-noise-what-to-do/",
-      "position": 85.0,
-      "syndications": 4
+      "impressions": 3,
+      "path": "/what-to-do-if-your-car-breaks-down-at-night/",
+      "position": 88.66666666666667,
+      "syndications": 5
     }
   ],
   "cannibalization": [],
@@ -69,10 +69,10 @@
     "weak_engagement": []
   },
   "comparison": {
-    "current_gsc_rows": 4,
+    "current_gsc_rows": 5,
     "previous_gsc_rows": 2
   },
-  "generated_at": "2026-12-05T15:55:41.338300+00:00",
+  "generated_at": "2026-12-06T15:57:05.436673+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -80,12 +80,12 @@
   },
   "periods": {
     "current": [
-      "2026-11-07",
-      "2026-12-04"
+      "2026-11-08",
+      "2026-12-05"
     ],
     "previous": [
-      "2026-10-10",
-      "2026-11-06"
+      "2026-10-11",
+      "2026-11-07"
     ]
   },
   "request_counts": {
@@ -96,14 +96,14 @@
     {
       "cached": false,
       "message": "Fetched Search Console query/page data.",
-      "rows": 6,
+      "rows": 7,
       "source": "search_console",
       "status": "ok"
     },
     {
       "cached": false,
       "message": "Fetched GA4 organic landing-page behavior.",
-      "rows": 556,
+      "rows": 550,
       "source": "ga4",
       "status": "ok"
     }
@@ -112,7 +112,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-05T15:55:41.338300+00:00",
+    "generated_at": "2026-12-06T15:57:05.436673+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -124,65 +124,65 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 6,
+        "rows": 7,
         "source": "search_console",
         "status": "ok"
       },
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 556,
+        "rows": 550,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 62,
-      "completion_rate": 0.9841269841269841,
-      "opens": 63,
+      "completes": 65,
+      "completion_rate": 0.9848484848484849,
+      "opens": 66,
       "top_events": [
         {
-          "count": 382,
+          "count": 397,
           "event": "estimate_generated"
         },
         {
-          "count": 229,
+          "count": 239,
           "event": "field_change"
         },
         {
-          "count": 63,
+          "count": 66,
           "event": "calculator_open"
         },
         {
-          "count": 62,
+          "count": 65,
           "event": "calculator_complete"
         }
       ]
     },
     "top_actions": [],
     "top_landing_page_count": 3,
-    "top_query_count": 4,
+    "top_query_count": 5,
     "winning_page_count": 0
   },
   "tool_engine": {
-    "completes": 62,
-    "completion_rate": 0.9841269841269841,
-    "opens": 63,
+    "completes": 65,
+    "completion_rate": 0.9848484848484849,
+    "opens": 66,
     "top_events": [
       {
-        "count": 382,
+        "count": 397,
         "event": "estimate_generated"
       },
       {
-        "count": 229,
+        "count": 239,
         "event": "field_change"
       },
       {
-        "count": 63,
+        "count": 66,
         "event": "calculator_open"
       },
       {
-        "count": 62,
+        "count": 65,
         "event": "calculator_complete"
       }
     ]
@@ -241,18 +241,23 @@
       "clicks": 0,
       "ctr": 0.0,
       "id": "/car-wont-start-clicking-noise-what-to-do/",
-      "impressions": 1,
-      "position": 85.0,
+      "impressions": 2,
+      "position": 88.5,
       "queries": {
+        "car starting problems clicking noise": 1,
         "trying to start car clicking noise": 1
       },
       "top_queries": [
+        [
+          "car starting problems clicking noise",
+          1
+        ],
         [
           "trying to start car clicking noise",
           1
         ]
       ],
-      "weighted_position": 85.0
+      "weighted_position": 177.0
     }
   ],
   "top_queries": [
@@ -295,6 +300,26 @@
         ]
       ],
       "weighted_position": 117.0
+    },
+    {
+      "categories": [
+        "general roadside"
+      ],
+      "clicks": 0,
+      "ctr": 0.0,
+      "id": "car starting problems clicking noise",
+      "impressions": 1,
+      "position": 92.0,
+      "queries": {
+        "car starting problems clicking noise": 1
+      },
+      "top_queries": [
+        [
+          "car starting problems clicking noise",
+          1
+        ]
+      ],
+      "weighted_position": 92.0
     },
     {
       "categories": [
