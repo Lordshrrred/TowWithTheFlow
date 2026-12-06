@@ -1,15 +1,11 @@
 {
-  "pageviews": 2459,
-  "sessions": 2375,
+  "pageviews": 2458,
+  "sessions": 2370,
   "avgSessionDur": 43,
-  "bounceRate": 0.7852631578947369,
+  "bounceRate": 0.7869198312236287,
   "newUsers": 2190,
-  "returningUsers": 9,
+  "returningUsers": 7,
   "daily": [
-    {
-      "date": "20261105",
-      "pageviews": 98
-    },
     {
       "date": "20261106",
       "pageviews": 104
@@ -128,7 +124,11 @@
     },
     {
       "date": "20261205",
-      "pageviews": 18
+      "pageviews": 100
+    },
+    {
+      "date": "20261206",
+      "pageviews": 15
     }
   ],
   "topPages": [
@@ -136,34 +136,34 @@
       "rank": 1,
       "page": "/tools/tow-cost-estimator/",
       "title": "Tow Cost Estimator | Tow With The Flow",
-      "pageviews": 104,
-      "avgDur": 135,
-      "bounceRate": 27.7,
+      "pageviews": 107,
+      "avgDur": 144,
+      "bounceRate": 25.7,
       "sessions": 101
     },
     {
       "rank": 2,
       "page": "/power-steering-went-out-while-driving-is-it-safe-to-drive/",
       "title": "Power Steering Went Out While Driving: Is It Safe to Drive? | Tow With The Flow",
-      "pageviews": 52,
-      "avgDur": 80,
-      "bounceRate": 33.3,
-      "sessions": 48
+      "pageviews": 51,
+      "avgDur": 82,
+      "bounceRate": 31.9,
+      "sessions": 47
     },
     {
       "rank": 3,
       "page": "/how-long-can-you-drive-with-bad-alternator/",
       "title": "How Long Can You Drive with a Bad Alternator: The Honest Answer | Tow With The Flow",
-      "pageviews": 37,
-      "avgDur": 104,
-      "bounceRate": 50.0,
-      "sessions": 36
+      "pageviews": 36,
+      "avgDur": 106,
+      "bounceRate": 51.4,
+      "sessions": 35
     },
     {
       "rank": 4,
       "page": "/",
       "title": "Tow With The Flow | Real help when your car breaks down.",
-      "pageviews": 30,
+      "pageviews": 31,
       "avgDur": 14,
       "bounceRate": 50.0,
       "sessions": 30
@@ -172,19 +172,19 @@
       "rank": 5,
       "page": "/state-farm-roadside-assistance-vs-aaa-which-is-better/",
       "title": "State Farm Roadside Assistance vs AAA: Which Is Better? | Tow With The Flow",
-      "pageviews": 21,
-      "avgDur": 56,
-      "bounceRate": 39.1,
-      "sessions": 23
+      "pageviews": 20,
+      "avgDur": 57,
+      "bounceRate": 40.9,
+      "sessions": 22
     },
     {
       "rank": 6,
       "page": "/run-flat-tire-completely-flat-can-i-still-drive/",
       "title": "Run Flat Tire Completely Flat: Can I Still Drive? | Tow With The Flow",
-      "pageviews": 18,
-      "avgDur": 174,
-      "bounceRate": 55.0,
-      "sessions": 20
+      "pageviews": 17,
+      "avgDur": 183,
+      "bounceRate": 52.6,
+      "sessions": 19
     },
     {
       "rank": 7,
@@ -233,15 +233,24 @@
     },
     {
       "rank": 12,
-      "page": "/rental-car-broke-down-who-pays-towing-enterprise-hertz/",
-      "title": "Rental Car Broke Down: Who Pays for Towing at Enterprise, Hertz & Other Companies | Tow With The Flow",
+      "page": "/car-wont-shift-out-of-park-what-to-do",
+      "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
       "pageviews": 12,
-      "avgDur": 156,
-      "bounceRate": 33.3,
-      "sessions": 9
+      "avgDur": 0,
+      "bounceRate": 100.0,
+      "sessions": 12
     },
     {
       "rank": 13,
+      "page": "/car-radiator-leak-can-i-drive-to-mechanic/",
+      "title": "Car Radiator Leak: Can I Drive to the Mechanic? | Tow With The Flow",
+      "pageviews": 11,
+      "avgDur": 43,
+      "bounceRate": 36.4,
+      "sessions": 11
+    },
+    {
+      "rank": 14,
       "page": "/car-starts-then-dies-immediately-causes",
       "title": "Car Starts Then Dies Immediately: Causes and Fixes | Tow With The Flow",
       "pageviews": 11,
@@ -250,16 +259,16 @@
       "sessions": 11
     },
     {
-      "rank": 14,
-      "page": "/car-wont-shift-out-of-park-what-to-do",
-      "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
+      "rank": 15,
+      "page": "/car-wont-go-over-30-mph-limp-mode",
+      "title": "Car Won't Go Over 30 MPH Limp Mode: What's Happening and What to Do | Tow With The Flow",
       "pageviews": 11,
       "avgDur": 0,
       "bounceRate": 100.0,
       "sessions": 11
     },
     {
-      "rank": 15,
+      "rank": 16,
       "page": "/car-wont-start-after-running-out-of-gas-what-is-wrong/",
       "title": "Car Won't Start After Running Out of Gas: What's Actually Wrong | Tow With The Flow",
       "pageviews": 11,
@@ -268,7 +277,16 @@
       "sessions": 10
     },
     {
-      "rank": 16,
+      "rank": 17,
+      "page": "/car-wont-start-cold-morning-dead-battery-or-something-else/",
+      "title": "Car Won't Start Cold Morning: Dead Battery or Something Else? | Tow With The Flow",
+      "pageviews": 11,
+      "avgDur": 79,
+      "bounceRate": 20.0,
+      "sessions": 10
+    },
+    {
+      "rank": 18,
       "page": "/does-aaa-cover-towing-after-accident-or-only-breakdowns/",
       "title": "Does AAA Cover Towing After an Accident or Only Breakdowns: What You're Actually Covered For | Tow With The Flow",
       "pageviews": 11,
@@ -277,7 +295,7 @@
       "sessions": 11
     },
     {
-      "rank": 17,
+      "rank": 19,
       "page": "/does-tesla-roadside-assistance-cover-towing-cost",
       "title": "Does Tesla Roadside Assistance Cover Towing Cost? What You're Actually Covered For | Tow With The Flow",
       "pageviews": 11,
@@ -286,67 +304,49 @@
       "sessions": 11
     },
     {
-      "rank": 18,
-      "page": "/aaa-vs-roadside-assistance-through-insurance-which-is-better/",
-      "title": "AAA vs Roadside Assistance Through Insurance: Which Is Actually Better? | Tow With The Flow",
-      "pageviews": 10,
-      "avgDur": 222,
-      "bounceRate": 22.2,
-      "sessions": 9
-    },
-    {
-      "rank": 19,
-      "page": "/car-doors-wont-unlock-battery-dead-stranded-inside",
-      "title": "Car Doors Won't Unlock Battery Dead Stranded Inside: What to Do Right Now | Tow With The Flow",
-      "pageviews": 10,
-      "avgDur": 0,
-      "bounceRate": 100.0,
-      "sessions": 10
-    },
-    {
       "rank": 20,
-      "page": "/car-radiator-leak-can-i-drive-to-mechanic/",
-      "title": "Car Radiator Leak: Can I Drive to the Mechanic? | Tow With The Flow",
+      "page": "/car-door-wont-open-from-inside-broken-down-roadside/",
+      "title": "Car Door Won't Open From Inside When Broken Down Roadside: What to Do Right Now | Tow With The Flow",
       "pageviews": 10,
-      "avgDur": 47,
-      "bounceRate": 30.0,
+      "avgDur": 1,
+      "bounceRate": 100.0,
       "sessions": 10
     },
     {
       "rank": 21,
-      "page": "/car-wont-go-over-30-mph-limp-mode",
-      "title": "Car Won't Go Over 30 MPH Limp Mode: What's Happening and What to Do | Tow With The Flow",
+      "page": "/car-flooded-with-water-after-heavy-rain-tow-or-dry-out/",
+      "title": "Car Flooded with Water After Heavy Rain: Tow or Dry Out? | Tow With The Flow",
       "pageviews": 10,
-      "avgDur": 0,
-      "bounceRate": 100.0,
-      "sessions": 10
+      "avgDur": 380,
+      "bounceRate": 37.5,
+      "sessions": 8
     },
     {
       "rank": 22,
-      "page": "/car-wont-start-cold-morning-dead-battery-or-something-else/",
-      "title": "Car Won't Start Cold Morning: Dead Battery or Something Else? | Tow With The Flow",
+      "page": "/how-far-will-aaa-tow-your-car-for-free/",
+      "title": "How Far Will AAA Tow Your Car for Free: The Real Numbers by Membership Level | Tow With The Flow",
       "pageviews": 10,
-      "avgDur": 86,
-      "bounceRate": 22.2,
+      "avgDur": 171,
+      "bounceRate": 11.1,
       "sessions": 9
     },
     {
       "rank": 23,
-      "page": "/how-far-will-aaa-tow-your-car-for-free/",
-      "title": "How Far Will AAA Tow Your Car for Free: The Real Numbers by Membership Level | Tow With The Flow",
-      "pageviews": 10,
-      "avgDur": 170,
-      "bounceRate": 22.2,
-      "sessions": 9
-    },
-    {
-      "rank": 24,
       "page": "/how-long-can-a-car-sit-broken-down-on-roadside/",
       "title": "How Long Can a Car Sit Broken Down on the Roadside? | Tow With The Flow",
       "pageviews": 10,
       "avgDur": 41,
       "bounceRate": 50.0,
       "sessions": 10
+    },
+    {
+      "rank": 24,
+      "page": "/rental-car-broke-down-who-pays-towing-enterprise-hertz/",
+      "title": "Rental Car Broke Down: Who Pays for Towing at Enterprise, Hertz & Other Companies | Tow With The Flow",
+      "pageviews": 10,
+      "avgDur": 167,
+      "bounceRate": 37.5,
+      "sessions": 8
     },
     {
       "rank": 25,
@@ -359,15 +359,24 @@
     },
     {
       "rank": 26,
-      "page": "/car-flooded-with-water-after-heavy-rain-tow-or-dry-out/",
-      "title": "Car Flooded with Water After Heavy Rain: Tow or Dry Out? | Tow With The Flow",
+      "page": "/aaa-vs-roadside-assistance-through-insurance-which-is-better/",
+      "title": "AAA vs Roadside Assistance Through Insurance: Which Is Actually Better? | Tow With The Flow",
       "pageviews": 9,
-      "avgDur": 433,
-      "bounceRate": 28.6,
-      "sessions": 7
+      "avgDur": 174,
+      "bounceRate": 25.0,
+      "sessions": 8
     },
     {
       "rank": 27,
+      "page": "/car-door-wont-open-from-inside-emergency/",
+      "title": "Car Door Won't Open From Inside Emergency: What to Do Right Now | Tow With The Flow",
+      "pageviews": 9,
+      "avgDur": 1,
+      "bounceRate": 100.0,
+      "sessions": 9
+    },
+    {
+      "rank": 28,
       "page": "/car-serpentine-belt-snapped-can-i-drive/",
       "title": "Car Serpentine Belt Snapped: Can I Drive? | Tow With The Flow",
       "pageviews": 9,
@@ -376,43 +385,34 @@
       "sessions": 9
     },
     {
-      "rank": 28,
-      "page": "/car-wont-go-over-30-mph-limp-mode/",
-      "title": "Car Won't Go Over 30 MPH Limp Mode: What's Happening and What to Do | Tow With The Flow",
+      "rank": 29,
+      "page": "/car-wont-shift-out-of-park-what-to-do/",
+      "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
       "pageviews": 9,
-      "avgDur": 42,
-      "bounceRate": 33.3,
-      "sessions": 6
+      "avgDur": 111,
+      "bounceRate": 70.0,
+      "sessions": 10
     },
     {
-      "rank": 29,
+      "rank": 30,
       "page": "/geico-roadside-assistance-towing-reimbursement-limit/",
       "title": "GEICO Roadside Assistance Towing Reimbursement Limit: What You're Actually Covered For | Tow With The Flow",
       "pageviews": 9,
       "avgDur": 18,
       "bounceRate": 37.5,
       "sessions": 8
-    },
-    {
-      "rank": 30,
-      "page": "/ran-out-of-gas-on-highway-what-to-do/",
-      "title": "Ran Out of Gas on Highway: What to Do Right Now | Tow With The Flow",
-      "pageviews": 9,
-      "avgDur": 2,
-      "bounceRate": 88.9,
-      "sessions": 9
     }
   ],
   "trafficSources": [
     {
       "channel": "Direct",
-      "sessions": 1638,
-      "pct": 69.1
+      "sessions": 1647,
+      "pct": 69.6
     },
     {
       "channel": "Organic Search",
-      "sessions": 722,
-      "pct": 30.5
+      "sessions": 710,
+      "pct": 30.0
     },
     {
       "channel": "AI Assistant",
@@ -426,7 +426,7 @@
     },
     {
       "channel": "Referral",
-      "sessions": 3,
+      "sessions": 2,
       "pct": 0.1
     }
   ],
@@ -434,26 +434,26 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 1638,
-      "pct": 69.1
+      "sessions": 1647,
+      "pct": 69.6
     },
     {
       "source": "bing",
       "medium": "organic",
-      "sessions": 328,
-      "pct": 13.8
+      "sessions": 324,
+      "pct": 13.7
     },
     {
       "source": "duckduckgo",
       "medium": "organic",
-      "sessions": 215,
-      "pct": 9.1
+      "sessions": 212,
+      "pct": 9.0
     },
     {
       "source": "yahoo",
       "medium": "organic",
-      "sessions": 144,
-      "pct": 6.1
+      "sessions": 140,
+      "pct": 5.9
     },
     {
       "source": "ecosia.org",
@@ -510,19 +510,7 @@
       "pct": 0.0
     },
     {
-      "source": "consumeraffairs.com",
-      "medium": "referral",
-      "sessions": 1,
-      "pct": 0.0
-    },
-    {
       "source": "noai.duckduckgo.com",
-      "medium": "referral",
-      "sessions": 1,
-      "pct": 0.0
-    },
-    {
-      "source": "nz.search.yahoo.com",
       "medium": "referral",
       "sessions": 1,
       "pct": 0.0
@@ -531,30 +519,30 @@
   "topCountries": [
     {
       "country": "Singapore",
-      "sessions": 1051
+      "sessions": 1049
     },
     {
       "country": "United States",
-      "sessions": 961
+      "sessions": 951
     },
     {
       "country": "China",
-      "sessions": 218
+      "sessions": 229
     },
     {
       "country": "Canada",
-      "sessions": 31
+      "sessions": 29
     },
     {
       "country": "United Kingdom",
-      "sessions": 16
-    },
-    {
-      "country": "Finland",
-      "sessions": 15
+      "sessions": 17
     },
     {
       "country": "Brazil",
+      "sessions": 12
+    },
+    {
+      "country": "Finland",
       "sessions": 11
     },
     {
@@ -566,15 +554,19 @@
       "sessions": 3
     },
     {
+      "country": "Indonesia",
+      "sessions": 3
+    },
+    {
       "country": "Ireland",
       "sessions": 3
     },
     {
-      "country": "New Zealand",
+      "country": "Peru",
       "sessions": 3
     },
     {
-      "country": "Peru",
+      "country": "T\u00fcrkiye",
       "sessions": 3
     },
     {
@@ -598,10 +590,6 @@
       "sessions": 2
     },
     {
-      "country": "Indonesia",
-      "sessions": 2
-    },
-    {
       "country": "Iran",
       "sessions": 2
     },
@@ -613,75 +601,75 @@
   "topCities": [
     {
       "city": "(not set)",
-      "sessions": 793
+      "sessions": 739
     },
     {
       "city": "Singapore",
-      "sessions": 549
+      "sessions": 591
     },
     {
       "city": "Ashburn",
-      "sessions": 94
+      "sessions": 88
     },
     {
       "city": "San Jose",
-      "sessions": 77
+      "sessions": 78
     },
     {
       "city": "Boardman",
-      "sessions": 58
+      "sessions": 55
     },
     {
       "city": "Columbus",
       "sessions": 46
     },
     {
-      "city": "Chicago",
-      "sessions": 30
-    },
-    {
       "city": "Seattle",
-      "sessions": 30
+      "sessions": 29
     },
     {
-      "city": "Los Angeles",
+      "city": "Chicago",
+      "sessions": 28
+    },
+    {
+      "city": "",
       "sessions": 19
     },
     {
-      "city": "Miami",
+      "city": "Los Angeles",
       "sessions": 18
     }
   ],
   "devices": [
     {
       "device": "desktop",
-      "sessions": 1564
+      "sessions": 1557
     },
     {
       "device": "mobile",
-      "sessions": 791
+      "sessions": 796
     },
     {
       "device": "tablet",
-      "sessions": 15
+      "sessions": 14
     }
   ],
   "browsers": [
     {
       "browser": "Chrome",
-      "sessions": 1501
+      "sessions": 1513
     },
     {
       "browser": "Safari",
-      "sessions": 337
+      "sessions": 330
     },
     {
       "browser": "Edge",
-      "sessions": 254
+      "sessions": 253
     },
     {
       "browser": "Android Webview",
-      "sessions": 183
+      "sessions": 187
     },
     {
       "browser": "Firefox",
@@ -691,38 +679,34 @@
   "os": [
     {
       "os": "Windows",
-      "sessions": 1388
+      "sessions": 1393
     },
     {
       "os": "Android",
-      "sessions": 483
+      "sessions": 491
     },
     {
       "os": "iOS",
-      "sessions": 322
+      "sessions": 318
     },
     {
       "os": "Macintosh",
-      "sessions": 87
+      "sessions": 80
     },
     {
       "os": "Linux",
-      "sessions": 58
+      "sessions": 63
     }
   ],
   "ranges": {
     "30d": {
-      "pageviews": 2459,
-      "sessions": 2375,
+      "pageviews": 2458,
+      "sessions": 2370,
       "avgSessionDur": 43,
-      "bounceRate": 0.7852631578947369,
+      "bounceRate": 0.7869198312236287,
       "newUsers": 2190,
-      "returningUsers": 9,
+      "returningUsers": 7,
       "daily": [
-        {
-          "date": "20261105",
-          "pageviews": 98
-        },
         {
           "date": "20261106",
           "pageviews": 104
@@ -841,7 +825,11 @@
         },
         {
           "date": "20261205",
-          "pageviews": 18
+          "pageviews": 100
+        },
+        {
+          "date": "20261206",
+          "pageviews": 15
         }
       ],
       "topPages": [
@@ -849,34 +837,34 @@
           "rank": 1,
           "page": "/tools/tow-cost-estimator/",
           "title": "Tow Cost Estimator | Tow With The Flow",
-          "pageviews": 104,
-          "avgDur": 135,
-          "bounceRate": 27.7,
+          "pageviews": 107,
+          "avgDur": 144,
+          "bounceRate": 25.7,
           "sessions": 101
         },
         {
           "rank": 2,
           "page": "/power-steering-went-out-while-driving-is-it-safe-to-drive/",
           "title": "Power Steering Went Out While Driving: Is It Safe to Drive? | Tow With The Flow",
-          "pageviews": 52,
-          "avgDur": 80,
-          "bounceRate": 33.3,
-          "sessions": 48
+          "pageviews": 51,
+          "avgDur": 82,
+          "bounceRate": 31.9,
+          "sessions": 47
         },
         {
           "rank": 3,
           "page": "/how-long-can-you-drive-with-bad-alternator/",
           "title": "How Long Can You Drive with a Bad Alternator: The Honest Answer | Tow With The Flow",
-          "pageviews": 37,
-          "avgDur": 104,
-          "bounceRate": 50.0,
-          "sessions": 36
+          "pageviews": 36,
+          "avgDur": 106,
+          "bounceRate": 51.4,
+          "sessions": 35
         },
         {
           "rank": 4,
           "page": "/",
           "title": "Tow With The Flow | Real help when your car breaks down.",
-          "pageviews": 30,
+          "pageviews": 31,
           "avgDur": 14,
           "bounceRate": 50.0,
           "sessions": 30
@@ -885,19 +873,19 @@
           "rank": 5,
           "page": "/state-farm-roadside-assistance-vs-aaa-which-is-better/",
           "title": "State Farm Roadside Assistance vs AAA: Which Is Better? | Tow With The Flow",
-          "pageviews": 21,
-          "avgDur": 56,
-          "bounceRate": 39.1,
-          "sessions": 23
+          "pageviews": 20,
+          "avgDur": 57,
+          "bounceRate": 40.9,
+          "sessions": 22
         },
         {
           "rank": 6,
           "page": "/run-flat-tire-completely-flat-can-i-still-drive/",
           "title": "Run Flat Tire Completely Flat: Can I Still Drive? | Tow With The Flow",
-          "pageviews": 18,
-          "avgDur": 174,
-          "bounceRate": 55.0,
-          "sessions": 20
+          "pageviews": 17,
+          "avgDur": 183,
+          "bounceRate": 52.6,
+          "sessions": 19
         },
         {
           "rank": 7,
@@ -946,15 +934,24 @@
         },
         {
           "rank": 12,
-          "page": "/rental-car-broke-down-who-pays-towing-enterprise-hertz/",
-          "title": "Rental Car Broke Down: Who Pays for Towing at Enterprise, Hertz & Other Companies | Tow With The Flow",
+          "page": "/car-wont-shift-out-of-park-what-to-do",
+          "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
           "pageviews": 12,
-          "avgDur": 156,
-          "bounceRate": 33.3,
-          "sessions": 9
+          "avgDur": 0,
+          "bounceRate": 100.0,
+          "sessions": 12
         },
         {
           "rank": 13,
+          "page": "/car-radiator-leak-can-i-drive-to-mechanic/",
+          "title": "Car Radiator Leak: Can I Drive to the Mechanic? | Tow With The Flow",
+          "pageviews": 11,
+          "avgDur": 43,
+          "bounceRate": 36.4,
+          "sessions": 11
+        },
+        {
+          "rank": 14,
           "page": "/car-starts-then-dies-immediately-causes",
           "title": "Car Starts Then Dies Immediately: Causes and Fixes | Tow With The Flow",
           "pageviews": 11,
@@ -963,16 +960,16 @@
           "sessions": 11
         },
         {
-          "rank": 14,
-          "page": "/car-wont-shift-out-of-park-what-to-do",
-          "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
+          "rank": 15,
+          "page": "/car-wont-go-over-30-mph-limp-mode",
+          "title": "Car Won't Go Over 30 MPH Limp Mode: What's Happening and What to Do | Tow With The Flow",
           "pageviews": 11,
           "avgDur": 0,
           "bounceRate": 100.0,
           "sessions": 11
         },
         {
-          "rank": 15,
+          "rank": 16,
           "page": "/car-wont-start-after-running-out-of-gas-what-is-wrong/",
           "title": "Car Won't Start After Running Out of Gas: What's Actually Wrong | Tow With The Flow",
           "pageviews": 11,
@@ -981,7 +978,16 @@
           "sessions": 10
         },
         {
-          "rank": 16,
+          "rank": 17,
+          "page": "/car-wont-start-cold-morning-dead-battery-or-something-else/",
+          "title": "Car Won't Start Cold Morning: Dead Battery or Something Else? | Tow With The Flow",
+          "pageviews": 11,
+          "avgDur": 79,
+          "bounceRate": 20.0,
+          "sessions": 10
+        },
+        {
+          "rank": 18,
           "page": "/does-aaa-cover-towing-after-accident-or-only-breakdowns/",
           "title": "Does AAA Cover Towing After an Accident or Only Breakdowns: What You're Actually Covered For | Tow With The Flow",
           "pageviews": 11,
@@ -990,7 +996,7 @@
           "sessions": 11
         },
         {
-          "rank": 17,
+          "rank": 19,
           "page": "/does-tesla-roadside-assistance-cover-towing-cost",
           "title": "Does Tesla Roadside Assistance Cover Towing Cost? What You're Actually Covered For | Tow With The Flow",
           "pageviews": 11,
@@ -999,67 +1005,49 @@
           "sessions": 11
         },
         {
-          "rank": 18,
-          "page": "/aaa-vs-roadside-assistance-through-insurance-which-is-better/",
-          "title": "AAA vs Roadside Assistance Through Insurance: Which Is Actually Better? | Tow With The Flow",
-          "pageviews": 10,
-          "avgDur": 222,
-          "bounceRate": 22.2,
-          "sessions": 9
-        },
-        {
-          "rank": 19,
-          "page": "/car-doors-wont-unlock-battery-dead-stranded-inside",
-          "title": "Car Doors Won't Unlock Battery Dead Stranded Inside: What to Do Right Now | Tow With The Flow",
-          "pageviews": 10,
-          "avgDur": 0,
-          "bounceRate": 100.0,
-          "sessions": 10
-        },
-        {
           "rank": 20,
-          "page": "/car-radiator-leak-can-i-drive-to-mechanic/",
-          "title": "Car Radiator Leak: Can I Drive to the Mechanic? | Tow With The Flow",
+          "page": "/car-door-wont-open-from-inside-broken-down-roadside/",
+          "title": "Car Door Won't Open From Inside When Broken Down Roadside: What to Do Right Now | Tow With The Flow",
           "pageviews": 10,
-          "avgDur": 47,
-          "bounceRate": 30.0,
+          "avgDur": 1,
+          "bounceRate": 100.0,
           "sessions": 10
         },
         {
           "rank": 21,
-          "page": "/car-wont-go-over-30-mph-limp-mode",
-          "title": "Car Won't Go Over 30 MPH Limp Mode: What's Happening and What to Do | Tow With The Flow",
+          "page": "/car-flooded-with-water-after-heavy-rain-tow-or-dry-out/",
+          "title": "Car Flooded with Water After Heavy Rain: Tow or Dry Out? | Tow With The Flow",
           "pageviews": 10,
-          "avgDur": 0,
-          "bounceRate": 100.0,
-          "sessions": 10
+          "avgDur": 380,
+          "bounceRate": 37.5,
+          "sessions": 8
         },
         {
           "rank": 22,
-          "page": "/car-wont-start-cold-morning-dead-battery-or-something-else/",
-          "title": "Car Won't Start Cold Morning: Dead Battery or Something Else? | Tow With The Flow",
+          "page": "/how-far-will-aaa-tow-your-car-for-free/",
+          "title": "How Far Will AAA Tow Your Car for Free: The Real Numbers by Membership Level | Tow With The Flow",
           "pageviews": 10,
-          "avgDur": 86,
-          "bounceRate": 22.2,
+          "avgDur": 171,
+          "bounceRate": 11.1,
           "sessions": 9
         },
         {
           "rank": 23,
-          "page": "/how-far-will-aaa-tow-your-car-for-free/",
-          "title": "How Far Will AAA Tow Your Car for Free: The Real Numbers by Membership Level | Tow With The Flow",
-          "pageviews": 10,
-          "avgDur": 170,
-          "bounceRate": 22.2,
-          "sessions": 9
-        },
-        {
-          "rank": 24,
           "page": "/how-long-can-a-car-sit-broken-down-on-roadside/",
           "title": "How Long Can a Car Sit Broken Down on the Roadside? | Tow With The Flow",
           "pageviews": 10,
           "avgDur": 41,
           "bounceRate": 50.0,
           "sessions": 10
+        },
+        {
+          "rank": 24,
+          "page": "/rental-car-broke-down-who-pays-towing-enterprise-hertz/",
+          "title": "Rental Car Broke Down: Who Pays for Towing at Enterprise, Hertz & Other Companies | Tow With The Flow",
+          "pageviews": 10,
+          "avgDur": 167,
+          "bounceRate": 37.5,
+          "sessions": 8
         },
         {
           "rank": 25,
@@ -1072,15 +1060,24 @@
         },
         {
           "rank": 26,
-          "page": "/car-flooded-with-water-after-heavy-rain-tow-or-dry-out/",
-          "title": "Car Flooded with Water After Heavy Rain: Tow or Dry Out? | Tow With The Flow",
+          "page": "/aaa-vs-roadside-assistance-through-insurance-which-is-better/",
+          "title": "AAA vs Roadside Assistance Through Insurance: Which Is Actually Better? | Tow With The Flow",
           "pageviews": 9,
-          "avgDur": 433,
-          "bounceRate": 28.6,
-          "sessions": 7
+          "avgDur": 174,
+          "bounceRate": 25.0,
+          "sessions": 8
         },
         {
           "rank": 27,
+          "page": "/car-door-wont-open-from-inside-emergency/",
+          "title": "Car Door Won't Open From Inside Emergency: What to Do Right Now | Tow With The Flow",
+          "pageviews": 9,
+          "avgDur": 1,
+          "bounceRate": 100.0,
+          "sessions": 9
+        },
+        {
+          "rank": 28,
           "page": "/car-serpentine-belt-snapped-can-i-drive/",
           "title": "Car Serpentine Belt Snapped: Can I Drive? | Tow With The Flow",
           "pageviews": 9,
@@ -1089,43 +1086,34 @@
           "sessions": 9
         },
         {
-          "rank": 28,
-          "page": "/car-wont-go-over-30-mph-limp-mode/",
-          "title": "Car Won't Go Over 30 MPH Limp Mode: What's Happening and What to Do | Tow With The Flow",
+          "rank": 29,
+          "page": "/car-wont-shift-out-of-park-what-to-do/",
+          "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
           "pageviews": 9,
-          "avgDur": 42,
-          "bounceRate": 33.3,
-          "sessions": 6
+          "avgDur": 111,
+          "bounceRate": 70.0,
+          "sessions": 10
         },
         {
-          "rank": 29,
+          "rank": 30,
           "page": "/geico-roadside-assistance-towing-reimbursement-limit/",
           "title": "GEICO Roadside Assistance Towing Reimbursement Limit: What You're Actually Covered For | Tow With The Flow",
           "pageviews": 9,
           "avgDur": 18,
           "bounceRate": 37.5,
           "sessions": 8
-        },
-        {
-          "rank": 30,
-          "page": "/ran-out-of-gas-on-highway-what-to-do/",
-          "title": "Ran Out of Gas on Highway: What to Do Right Now | Tow With The Flow",
-          "pageviews": 9,
-          "avgDur": 2,
-          "bounceRate": 88.9,
-          "sessions": 9
         }
       ],
       "trafficSources": [
         {
           "channel": "Direct",
-          "sessions": 1638,
-          "pct": 69.1
+          "sessions": 1647,
+          "pct": 69.6
         },
         {
           "channel": "Organic Search",
-          "sessions": 722,
-          "pct": 30.5
+          "sessions": 710,
+          "pct": 30.0
         },
         {
           "channel": "AI Assistant",
@@ -1139,7 +1127,7 @@
         },
         {
           "channel": "Referral",
-          "sessions": 3,
+          "sessions": 2,
           "pct": 0.1
         }
       ],
@@ -1147,26 +1135,26 @@
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 1638,
-          "pct": 69.1
+          "sessions": 1647,
+          "pct": 69.6
         },
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 328,
-          "pct": 13.8
+          "sessions": 324,
+          "pct": 13.7
         },
         {
           "source": "duckduckgo",
           "medium": "organic",
-          "sessions": 215,
-          "pct": 9.1
+          "sessions": 212,
+          "pct": 9.0
         },
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 144,
-          "pct": 6.1
+          "sessions": 140,
+          "pct": 5.9
         },
         {
           "source": "ecosia.org",
@@ -1223,19 +1211,7 @@
           "pct": 0.0
         },
         {
-          "source": "consumeraffairs.com",
-          "medium": "referral",
-          "sessions": 1,
-          "pct": 0.0
-        },
-        {
           "source": "noai.duckduckgo.com",
-          "medium": "referral",
-          "sessions": 1,
-          "pct": 0.0
-        },
-        {
-          "source": "nz.search.yahoo.com",
           "medium": "referral",
           "sessions": 1,
           "pct": 0.0
@@ -1244,30 +1220,30 @@
       "topCountries": [
         {
           "country": "Singapore",
-          "sessions": 1051
+          "sessions": 1049
         },
         {
           "country": "United States",
-          "sessions": 961
+          "sessions": 951
         },
         {
           "country": "China",
-          "sessions": 218
+          "sessions": 229
         },
         {
           "country": "Canada",
-          "sessions": 31
+          "sessions": 29
         },
         {
           "country": "United Kingdom",
-          "sessions": 16
-        },
-        {
-          "country": "Finland",
-          "sessions": 15
+          "sessions": 17
         },
         {
           "country": "Brazil",
+          "sessions": 12
+        },
+        {
+          "country": "Finland",
           "sessions": 11
         },
         {
@@ -1279,15 +1255,19 @@
           "sessions": 3
         },
         {
+          "country": "Indonesia",
+          "sessions": 3
+        },
+        {
           "country": "Ireland",
           "sessions": 3
         },
         {
-          "country": "New Zealand",
+          "country": "Peru",
           "sessions": 3
         },
         {
-          "country": "Peru",
+          "country": "T\u00fcrkiye",
           "sessions": 3
         },
         {
@@ -1311,10 +1291,6 @@
           "sessions": 2
         },
         {
-          "country": "Indonesia",
-          "sessions": 2
-        },
-        {
           "country": "Iran",
           "sessions": 2
         },
@@ -1326,75 +1302,75 @@
       "topCities": [
         {
           "city": "(not set)",
-          "sessions": 793
+          "sessions": 739
         },
         {
           "city": "Singapore",
-          "sessions": 549
+          "sessions": 591
         },
         {
           "city": "Ashburn",
-          "sessions": 94
+          "sessions": 88
         },
         {
           "city": "San Jose",
-          "sessions": 77
+          "sessions": 78
         },
         {
           "city": "Boardman",
-          "sessions": 58
+          "sessions": 55
         },
         {
           "city": "Columbus",
           "sessions": 46
         },
         {
-          "city": "Chicago",
-          "sessions": 30
-        },
-        {
           "city": "Seattle",
-          "sessions": 30
+          "sessions": 29
         },
         {
-          "city": "Los Angeles",
+          "city": "Chicago",
+          "sessions": 28
+        },
+        {
+          "city": "",
           "sessions": 19
         },
         {
-          "city": "Miami",
+          "city": "Los Angeles",
           "sessions": 18
         }
       ],
       "devices": [
         {
           "device": "desktop",
-          "sessions": 1564
+          "sessions": 1557
         },
         {
           "device": "mobile",
-          "sessions": 791
+          "sessions": 796
         },
         {
           "device": "tablet",
-          "sessions": 15
+          "sessions": 14
         }
       ],
       "browsers": [
         {
           "browser": "Chrome",
-          "sessions": 1501
+          "sessions": 1513
         },
         {
           "browser": "Safari",
-          "sessions": 337
+          "sessions": 330
         },
         {
           "browser": "Edge",
-          "sessions": 254
+          "sessions": 253
         },
         {
           "browser": "Android Webview",
-          "sessions": 183
+          "sessions": 187
         },
         {
           "browser": "Firefox",
@@ -1404,38 +1380,34 @@
       "os": [
         {
           "os": "Windows",
-          "sessions": 1388
+          "sessions": 1393
         },
         {
           "os": "Android",
-          "sessions": 483
+          "sessions": 491
         },
         {
           "os": "iOS",
-          "sessions": 322
+          "sessions": 318
         },
         {
           "os": "Macintosh",
-          "sessions": 87
+          "sessions": 80
         },
         {
           "os": "Linux",
-          "sessions": 58
+          "sessions": 63
         }
       ]
     },
     "90d": {
-      "pageviews": 7655,
-      "sessions": 7616,
+      "pageviews": 7701,
+      "sessions": 7668,
       "avgSessionDur": 36,
-      "bounceRate": 0.8113182773109243,
-      "newUsers": 7045,
-      "returningUsers": 55,
+      "bounceRate": 0.8123369848721962,
+      "newUsers": 7090,
+      "returningUsers": 60,
       "daily": [
-        {
-          "date": "20260906",
-          "pageviews": 51
-        },
         {
           "date": "20260907",
           "pageviews": 60
@@ -1794,7 +1766,11 @@
         },
         {
           "date": "20261205",
-          "pageviews": 18
+          "pageviews": 100
+        },
+        {
+          "date": "20261206",
+          "pageviews": 15
         }
       ],
       "topPages": [
@@ -1811,10 +1787,10 @@
           "rank": 2,
           "page": "/tools/tow-cost-estimator/",
           "title": "Tow Cost Estimator | Tow With The Flow",
-          "pageviews": 122,
-          "avgDur": 132,
-          "bounceRate": 26.7,
-          "sessions": 120
+          "pageviews": 128,
+          "avgDur": 135,
+          "bounceRate": 25.8,
+          "sessions": 124
         },
         {
           "rank": 3,
@@ -1829,10 +1805,10 @@
           "rank": 4,
           "page": "/",
           "title": "Tow With The Flow | Real help when your car breaks down.",
-          "pageviews": 87,
-          "avgDur": 49,
-          "bounceRate": 50.6,
-          "sessions": 81
+          "pageviews": 86,
+          "avgDur": 50,
+          "bounceRate": 50.0,
+          "sessions": 80
         },
         {
           "rank": 5,
@@ -1847,19 +1823,19 @@
           "rank": 6,
           "page": "/run-flat-tire-completely-flat-can-i-still-drive/",
           "title": "Run Flat Tire Completely Flat: Can I Still Drive? | Tow With The Flow",
-          "pageviews": 61,
-          "avgDur": 106,
-          "bounceRate": 60.7,
-          "sessions": 61
+          "pageviews": 59,
+          "avgDur": 110,
+          "bounceRate": 59.3,
+          "sessions": 59
         },
         {
           "rank": 7,
           "page": "/rental-car-broke-down-who-pays-towing-enterprise-hertz/",
           "title": "Rental Car Broke Down: Who Pays for Towing at Enterprise, Hertz & Other Companies | Tow With The Flow",
-          "pageviews": 45,
-          "avgDur": 167,
-          "bounceRate": 43.2,
-          "sessions": 44
+          "pageviews": 44,
+          "avgDur": 170,
+          "bounceRate": 44.2,
+          "sessions": 43
         },
         {
           "rank": 8,
@@ -1874,19 +1850,19 @@
           "rank": 9,
           "page": "/car-door-wont-open-from-inside-emergency/",
           "title": "Car Door Won't Open From Inside Emergency: What to Do Right Now | Tow With The Flow",
-          "pageviews": 41,
+          "pageviews": 42,
           "avgDur": 4,
-          "bounceRate": 95.0,
-          "sessions": 40
+          "bounceRate": 95.1,
+          "sessions": 41
         },
         {
           "rank": 10,
           "page": "/car-wont-shift-out-of-park-what-to-do",
           "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
-          "pageviews": 40,
+          "pageviews": 41,
           "avgDur": 0,
           "bounceRate": 100.0,
-          "sessions": 40
+          "sessions": 41
         },
         {
           "rank": 11,
@@ -1910,10 +1886,10 @@
           "rank": 13,
           "page": "/costco-auto-insurance-roadside-assistance-towing-coverage/",
           "title": "Costco Auto Insurance Roadside Assistance: What Towing Coverage You Get | Tow With The Flow",
-          "pageviews": 36,
-          "avgDur": 84,
-          "bounceRate": 44.7,
-          "sessions": 38
+          "pageviews": 35,
+          "avgDur": 85,
+          "bounceRate": 45.9,
+          "sessions": 37
         },
         {
           "rank": 14,
@@ -1962,6 +1938,15 @@
         },
         {
           "rank": 19,
+          "page": "/car-door-wont-open-from-inside-broken-down-roadside/",
+          "title": "Car Door Won't Open From Inside When Broken Down Roadside: What to Do Right Now | Tow With The Flow",
+          "pageviews": 32,
+          "avgDur": 1,
+          "bounceRate": 100.0,
+          "sessions": 32
+        },
+        {
+          "rank": 20,
           "page": "/car-making-burning-smell-while-driving-should-i-stop/",
           "title": "Car Making Burning Smell While Driving: Should I Stop? | Tow With The Flow",
           "pageviews": 32,
@@ -1970,7 +1955,7 @@
           "sessions": 31
         },
         {
-          "rank": 20,
+          "rank": 21,
           "page": "/does-aaa-cover-towing-after-accident-or-only-breakdowns/",
           "title": "Does AAA Cover Towing After an Accident or Only Breakdowns: What You're Actually Covered For | Tow With The Flow",
           "pageviews": 32,
@@ -1979,31 +1964,22 @@
           "sessions": 31
         },
         {
-          "rank": 21,
-          "page": "/car-door-wont-open-from-inside-broken-down-roadside/",
-          "title": "Car Door Won't Open From Inside When Broken Down Roadside: What to Do Right Now | Tow With The Flow",
-          "pageviews": 30,
-          "avgDur": 1,
-          "bounceRate": 100.0,
-          "sessions": 30
-        },
-        {
           "rank": 22,
           "page": "/car-flooded-with-water-after-heavy-rain-tow-or-dry-out/",
           "title": "Car Flooded with Water After Heavy Rain: Tow or Dry Out? | Tow With The Flow",
-          "pageviews": 30,
-          "avgDur": 149,
-          "bounceRate": 44.8,
-          "sessions": 29
+          "pageviews": 31,
+          "avgDur": 144,
+          "bounceRate": 46.7,
+          "sessions": 30
         },
         {
           "rank": 23,
           "page": "/car-wont-go-over-30-mph-limp-mode",
           "title": "Car Won't Go Over 30 MPH Limp Mode: What's Happening and What to Do | Tow With The Flow",
-          "pageviews": 30,
+          "pageviews": 31,
           "avgDur": 0,
           "bounceRate": 100.0,
-          "sessions": 30
+          "sessions": 31
         },
         {
           "rank": 24,
@@ -2034,15 +2010,6 @@
         },
         {
           "rank": 27,
-          "page": "/car-starts-then-dies-immediately-causes/",
-          "title": "Car Starts Then Dies Immediately: Causes and Fixes | Tow With The Flow",
-          "pageviews": 29,
-          "avgDur": 42,
-          "bounceRate": 93.1,
-          "sessions": 29
-        },
-        {
-          "rank": 28,
           "page": "/rental-car-broke-down-who-pays-towing-enterprise-hertz",
           "title": "Rental Car Broke Down: Who Pays for Towing at Enterprise, Hertz & Other Companies | Tow With The Flow",
           "pageviews": 29,
@@ -2051,7 +2018,7 @@
           "sessions": 29
         },
         {
-          "rank": 29,
+          "rank": 28,
           "page": "/serpentine-belt-snapped-while-driving-emergency-steps/",
           "title": "Serpentine Belt Snapped While Driving: Emergency Steps to Take Right Now | Tow With The Flow",
           "pageviews": 29,
@@ -2060,25 +2027,34 @@
           "sessions": 29
         },
         {
-          "rank": 30,
+          "rank": 29,
           "page": "/car-doors-wont-unlock-battery-dead-stranded-inside",
           "title": "Car Doors Won't Unlock Battery Dead Stranded Inside: What to Do Right Now | Tow With The Flow",
           "pageviews": 28,
           "avgDur": 0,
           "bounceRate": 100.0,
           "sessions": 28
+        },
+        {
+          "rank": 30,
+          "page": "/car-starts-then-dies-immediately-causes/",
+          "title": "Car Starts Then Dies Immediately: Causes and Fixes | Tow With The Flow",
+          "pageviews": 28,
+          "avgDur": 44,
+          "bounceRate": 92.9,
+          "sessions": 28
         }
       ],
       "trafficSources": [
         {
           "channel": "Direct",
-          "sessions": 5314,
-          "pct": 71.0
+          "sessions": 5373,
+          "pct": 71.3
         },
         {
           "channel": "Organic Search",
-          "sessions": 2140,
-          "pct": 28.6
+          "sessions": 2135,
+          "pct": 28.3
         },
         {
           "channel": "Referral",
@@ -2092,7 +2068,7 @@
         },
         {
           "channel": "Unassigned",
-          "sessions": 4,
+          "sessions": 5,
           "pct": 0.1
         },
         {
@@ -2105,31 +2081,31 @@
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 5314,
-          "pct": 70.9
+          "sessions": 5373,
+          "pct": 71.2
         },
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 933,
-          "pct": 12.5
+          "sessions": 930,
+          "pct": 12.3
         },
         {
           "source": "duckduckgo",
           "medium": "organic",
-          "sessions": 669,
-          "pct": 8.9
+          "sessions": 667,
+          "pct": 8.8
         },
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 437,
+          "sessions": 436,
           "pct": 5.8
         },
         {
           "source": "ecosia.org",
           "medium": "organic",
-          "sessions": 63,
+          "sessions": 64,
           "pct": 0.8
         },
         {
@@ -2157,15 +2133,15 @@
           "pct": 0.1
         },
         {
-          "source": "kagi.com",
-          "medium": "referral",
+          "source": "(not set)",
+          "medium": "(not set)",
           "sessions": 5,
           "pct": 0.1
         },
         {
-          "source": "(not set)",
-          "medium": "(not set)",
-          "sessions": 4,
+          "source": "kagi.com",
+          "medium": "referral",
+          "sessions": 5,
           "pct": 0.1
         },
         {
@@ -2256,15 +2232,15 @@
       "topCountries": [
         {
           "country": "Singapore",
-          "sessions": 3382
+          "sessions": 3410
         },
         {
           "country": "United States",
-          "sessions": 2596
+          "sessions": 2603
         },
         {
           "country": "China",
-          "sessions": 1126
+          "sessions": 1132
         },
         {
           "country": "Canada",
@@ -2276,11 +2252,11 @@
         },
         {
           "country": "United Kingdom",
-          "sessions": 60
+          "sessions": 61
         },
         {
           "country": "Brazil",
-          "sessions": 25
+          "sessions": 26
         },
         {
           "country": "Australia",
@@ -2315,10 +2291,6 @@
           "sessions": 7
         },
         {
-          "country": "Colombia",
-          "sessions": 6
-        },
-        {
           "country": "Germany",
           "sessions": 6
         },
@@ -2327,7 +2299,11 @@
           "sessions": 6
         },
         {
-          "country": "Netherlands",
+          "country": "Colombia",
+          "sessions": 5
+        },
+        {
+          "country": "Indonesia",
           "sessions": 5
         },
         {
@@ -2338,19 +2314,19 @@
       "topCities": [
         {
           "city": "Singapore",
-          "sessions": 2775
+          "sessions": 2819
         },
         {
           "city": "(not set)",
-          "sessions": 1953
+          "sessions": 1941
         },
         {
           "city": "Ashburn",
-          "sessions": 202
+          "sessions": 205
         },
         {
           "city": "San Jose",
-          "sessions": 163
+          "sessions": 166
         },
         {
           "city": "Chicago",
@@ -2358,19 +2334,19 @@
         },
         {
           "city": "Boardman",
-          "sessions": 91
+          "sessions": 92
         },
         {
           "city": "Columbus",
           "sessions": 88
         },
         {
-          "city": "Los Angeles",
-          "sessions": 66
-        },
-        {
           "city": "Dallas",
           "sessions": 64
+        },
+        {
+          "city": "Los Angeles",
+          "sessions": 63
         },
         {
           "city": "Seattle",
@@ -2380,11 +2356,11 @@
       "devices": [
         {
           "device": "desktop",
-          "sessions": 4892
+          "sessions": 4922
         },
         {
           "device": "mobile",
-          "sessions": 2635
+          "sessions": 2649
         },
         {
           "device": "tablet",
@@ -2394,60 +2370,56 @@
       "browsers": [
         {
           "browser": "Chrome",
-          "sessions": 4433
+          "sessions": 4484
         },
         {
           "browser": "Android Webview",
-          "sessions": 1058
+          "sessions": 1059
         },
         {
           "browser": "Safari",
-          "sessions": 1022
+          "sessions": 1016
         },
         {
           "browser": "Edge",
-          "sessions": 719
+          "sessions": 720
         },
         {
           "browser": "Firefox",
-          "sessions": 120
+          "sessions": 119
         }
       ],
       "os": [
         {
           "os": "Windows",
-          "sessions": 4129
+          "sessions": 4175
         },
         {
           "os": "Android",
-          "sessions": 1742
+          "sessions": 1758
         },
         {
           "os": "iOS",
-          "sessions": 936
+          "sessions": 933
         },
         {
           "os": "Macintosh",
-          "sessions": 449
+          "sessions": 444
         },
         {
           "os": "Linux",
-          "sessions": 143
+          "sessions": 146
         }
       ]
     },
     "180d": {
-      "pageviews": 9685,
-      "sessions": 9664,
+      "pageviews": 9781,
+      "sessions": 9793,
       "avgSessionDur": 36,
-      "bounceRate": 0.8137417218543046,
-      "newUsers": 8966,
-      "returningUsers": 66,
+      "bounceRate": 0.8149698764423567,
+      "newUsers": 9056,
+      "returningUsers": 70,
       "daily": [
-        {
-          "date": "20260608",
-          "pageviews": 1
-        },
         {
           "date": "20260609",
           "pageviews": 2
@@ -3138,7 +3110,11 @@
         },
         {
           "date": "20261205",
-          "pageviews": 18
+          "pageviews": 100
+        },
+        {
+          "date": "20261206",
+          "pageviews": 15
         }
       ],
       "topPages": [
@@ -3153,21 +3129,21 @@
         },
         {
           "rank": 2,
-          "page": "/",
-          "title": "Tow With The Flow | Real help when your car breaks down.",
-          "pageviews": 124,
-          "avgDur": 49,
-          "bounceRate": 57.8,
-          "sessions": 116
+          "page": "/tools/tow-cost-estimator/",
+          "title": "Tow Cost Estimator | Tow With The Flow",
+          "pageviews": 128,
+          "avgDur": 135,
+          "bounceRate": 25.8,
+          "sessions": 124
         },
         {
           "rank": 3,
-          "page": "/tools/tow-cost-estimator/",
-          "title": "Tow Cost Estimator | Tow With The Flow",
-          "pageviews": 122,
-          "avgDur": 132,
-          "bounceRate": 26.7,
-          "sessions": 120
+          "page": "/",
+          "title": "Tow With The Flow | Real help when your car breaks down.",
+          "pageviews": 125,
+          "avgDur": 49,
+          "bounceRate": 58.1,
+          "sessions": 117
         },
         {
           "rank": 4,
@@ -3200,10 +3176,10 @@
           "rank": 7,
           "page": "/rental-car-broke-down-who-pays-towing-enterprise-hertz/",
           "title": "Rental Car Broke Down: Who Pays for Towing at Enterprise, Hertz & Other Companies | Tow With The Flow",
-          "pageviews": 67,
+          "pageviews": 66,
           "avgDur": 132,
-          "bounceRate": 42.6,
-          "sessions": 68
+          "bounceRate": 43.3,
+          "sessions": 67
         },
         {
           "rank": 8,
@@ -3227,28 +3203,28 @@
           "rank": 10,
           "page": "/car-door-wont-open-from-inside-emergency/",
           "title": "Car Door Won't Open From Inside Emergency: What to Do Right Now | Tow With The Flow",
-          "pageviews": 52,
+          "pageviews": 53,
           "avgDur": 4,
-          "bounceRate": 94.1,
-          "sessions": 51
+          "bounceRate": 94.2,
+          "sessions": 52
         },
         {
           "rank": 11,
+          "page": "/car-wont-shift-out-of-park-what-to-do",
+          "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
+          "pageviews": 50,
+          "avgDur": 0,
+          "bounceRate": 100.0,
+          "sessions": 50
+        },
+        {
+          "rank": 12,
           "page": "/progressive-insurance-towing-reimbursement-amount/",
           "title": "Progressive Insurance Towing Reimbursement Amount: What You'll Get Back | Tow With The Flow",
           "pageviews": 50,
           "avgDur": 191,
           "bounceRate": 50.0,
           "sessions": 50
-        },
-        {
-          "rank": 12,
-          "page": "/car-wont-shift-out-of-park-what-to-do",
-          "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
-          "pageviews": 49,
-          "avgDur": 0,
-          "bounceRate": 100.0,
-          "sessions": 49
         },
         {
           "rank": 13,
@@ -3297,21 +3273,21 @@
         },
         {
           "rank": 18,
+          "page": "/battery-dead-but-lights-turn-on",
+          "title": "Battery Dead But Lights Turn On, What's Going On? | Tow With The Flow",
+          "pageviews": 42,
+          "avgDur": 0,
+          "bounceRate": 97.6,
+          "sessions": 41
+        },
+        {
+          "rank": 19,
           "page": "/car-wont-start-after-getting-gas-what-to-do/",
           "title": "Car Won't Start After Getting Gas: Quick Fixes That Work | Tow With The Flow",
           "pageviews": 42,
           "avgDur": 1,
           "bounceRate": 100.0,
           "sessions": 42
-        },
-        {
-          "rank": 19,
-          "page": "/battery-dead-but-lights-turn-on",
-          "title": "Battery Dead But Lights Turn On, What's Going On? | Tow With The Flow",
-          "pageviews": 41,
-          "avgDur": 0,
-          "bounceRate": 97.5,
-          "sessions": 40
         },
         {
           "rank": 20,
@@ -3405,24 +3381,24 @@
         },
         {
           "rank": 30,
-          "page": "/ran-out-of-gas-on-highway-what-to-do/",
-          "title": "Ran Out of Gas on Highway: What to Do Right Now | Tow With The Flow",
+          "page": "/car-door-wont-open-from-inside-broken-down-roadside/",
+          "title": "Car Door Won't Open From Inside When Broken Down Roadside: What to Do Right Now | Tow With The Flow",
           "pageviews": 34,
-          "avgDur": 32,
-          "bounceRate": 65.7,
-          "sessions": 35
+          "avgDur": 1,
+          "bounceRate": 100.0,
+          "sessions": 34
         }
       ],
       "trafficSources": [
         {
           "channel": "Direct",
-          "sessions": 6774,
-          "pct": 71.5
+          "sessions": 6876,
+          "pct": 71.7
         },
         {
           "channel": "Organic Search",
-          "sessions": 2639,
-          "pct": 27.9
+          "sessions": 2653,
+          "pct": 27.7
         },
         {
           "channel": "AI Assistant",
@@ -3431,7 +3407,7 @@
         },
         {
           "channel": "Unassigned",
-          "sessions": 17,
+          "sessions": 18,
           "pct": 0.2
         },
         {
@@ -3449,31 +3425,31 @@
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 6774,
-          "pct": 71.5
+          "sessions": 6876,
+          "pct": 71.7
         },
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 1156,
-          "pct": 12.2
+          "sessions": 1161,
+          "pct": 12.1
         },
         {
           "source": "duckduckgo",
           "medium": "organic",
-          "sessions": 815,
-          "pct": 8.6
+          "sessions": 818,
+          "pct": 8.5
         },
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 531,
+          "sessions": 535,
           "pct": 5.6
         },
         {
           "source": "ecosia.org",
           "medium": "organic",
-          "sessions": 79,
+          "sessions": 80,
           "pct": 0.8
         },
         {
@@ -3497,7 +3473,7 @@
         {
           "source": "(not set)",
           "medium": "(not set)",
-          "sessions": 10,
+          "sessions": 11,
           "pct": 0.1
         },
         {
@@ -3600,15 +3576,15 @@
       "topCountries": [
         {
           "country": "Singapore",
-          "sessions": 4400
+          "sessions": 4463
         },
         {
           "country": "United States",
-          "sessions": 3265
+          "sessions": 3283
         },
         {
           "country": "China",
-          "sessions": 1415
+          "sessions": 1430
         },
         {
           "country": "Canada",
@@ -3620,11 +3596,11 @@
         },
         {
           "country": "United Kingdom",
-          "sessions": 65
+          "sessions": 66
         },
         {
           "country": "Brazil",
-          "sessions": 34
+          "sessions": 35
         },
         {
           "country": "Iran",
@@ -3667,22 +3643,22 @@
           "sessions": 10
         },
         {
+          "country": "Indonesia",
+          "sessions": 8
+        },
+        {
           "country": "Argentina",
           "sessions": 7
         },
         {
           "country": "Colombia",
           "sessions": 7
-        },
-        {
-          "country": "Indonesia",
-          "sessions": 7
         }
       ],
       "topCities": [
         {
           "city": "Singapore",
-          "sessions": 3812
+          "sessions": 3883
         },
         {
           "city": "(not set)",
@@ -3690,11 +3666,11 @@
         },
         {
           "city": "Ashburn",
-          "sessions": 217
+          "sessions": 220
         },
         {
           "city": "San Jose",
-          "sessions": 208
+          "sessions": 212
         },
         {
           "city": "Chicago",
@@ -3702,7 +3678,7 @@
         },
         {
           "city": "Boardman",
-          "sessions": 100
+          "sessions": 101
         },
         {
           "city": "Columbus",
@@ -3724,11 +3700,11 @@
       "devices": [
         {
           "device": "desktop",
-          "sessions": 6407
+          "sessions": 6490
         },
         {
           "device": "mobile",
-          "sessions": 3166
+          "sessions": 3194
         },
         {
           "device": "tablet",
@@ -3738,37 +3714,37 @@
       "browsers": [
         {
           "browser": "Chrome",
-          "sessions": 5743
+          "sessions": 5830
         },
         {
           "browser": "Android Webview",
-          "sessions": 1283
+          "sessions": 1291
         },
         {
           "browser": "Safari",
-          "sessions": 1226
+          "sessions": 1229
         },
         {
           "browser": "Edge",
-          "sessions": 909
+          "sessions": 915
         },
         {
           "browser": "Firefox",
-          "sessions": 153
+          "sessions": 154
         }
       ],
       "os": [
         {
           "os": "Windows",
-          "sessions": 5377
+          "sessions": 5450
         },
         {
           "os": "Android",
-          "sessions": 2064
+          "sessions": 2089
         },
         {
           "os": "iOS",
-          "sessions": 1126
+          "sessions": 1131
         },
         {
           "os": "Macintosh",
@@ -3776,17 +3752,17 @@
         },
         {
           "os": "Linux",
-          "sessions": 265
+          "sessions": 270
         }
       ]
     },
     "365d": {
-      "pageviews": 9706,
-      "sessions": 9679,
+      "pageviews": 9803,
+      "sessions": 9806,
       "avgSessionDur": 36,
-      "bounceRate": 0.8137204256638082,
-      "newUsers": 8981,
-      "returningUsers": 66,
+      "bounceRate": 0.8147052824801142,
+      "newUsers": 9072,
+      "returningUsers": 71,
       "daily": [
         {
           "date": "20260416",
@@ -4526,7 +4502,11 @@
         },
         {
           "date": "20261205",
-          "pageviews": 18
+          "pageviews": 100
+        },
+        {
+          "date": "20261206",
+          "pageviews": 15
         }
       ],
       "topPages": [
@@ -4543,19 +4523,19 @@
           "rank": 2,
           "page": "/",
           "title": "Tow With The Flow | Real help when your car breaks down.",
-          "pageviews": 136,
+          "pageviews": 137,
           "avgDur": 45,
-          "bounceRate": 60.6,
-          "sessions": 127
+          "bounceRate": 60.9,
+          "sessions": 128
         },
         {
           "rank": 3,
           "page": "/tools/tow-cost-estimator/",
           "title": "Tow Cost Estimator | Tow With The Flow",
-          "pageviews": 122,
-          "avgDur": 132,
-          "bounceRate": 26.7,
-          "sessions": 120
+          "pageviews": 128,
+          "avgDur": 135,
+          "bounceRate": 25.8,
+          "sessions": 124
         },
         {
           "rank": 4,
@@ -4615,28 +4595,28 @@
           "rank": 10,
           "page": "/car-door-wont-open-from-inside-emergency/",
           "title": "Car Door Won't Open From Inside Emergency: What to Do Right Now | Tow With The Flow",
-          "pageviews": 52,
+          "pageviews": 53,
           "avgDur": 4,
-          "bounceRate": 94.1,
-          "sessions": 51
+          "bounceRate": 94.2,
+          "sessions": 52
         },
         {
           "rank": 11,
+          "page": "/car-wont-shift-out-of-park-what-to-do",
+          "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
+          "pageviews": 50,
+          "avgDur": 0,
+          "bounceRate": 100.0,
+          "sessions": 50
+        },
+        {
+          "rank": 12,
           "page": "/progressive-insurance-towing-reimbursement-amount/",
           "title": "Progressive Insurance Towing Reimbursement Amount: What You'll Get Back | Tow With The Flow",
           "pageviews": 50,
           "avgDur": 191,
           "bounceRate": 50.0,
           "sessions": 50
-        },
-        {
-          "rank": 12,
-          "page": "/car-wont-shift-out-of-park-what-to-do",
-          "title": "Car Won't Shift Out of Park: What to Do Right Now | Tow With The Flow",
-          "pageviews": 49,
-          "avgDur": 0,
-          "bounceRate": 100.0,
-          "sessions": 49
         },
         {
           "rank": 13,
@@ -4685,21 +4665,21 @@
         },
         {
           "rank": 18,
+          "page": "/battery-dead-but-lights-turn-on",
+          "title": "Battery Dead But Lights Turn On, What's Going On? | Tow With The Flow",
+          "pageviews": 42,
+          "avgDur": 0,
+          "bounceRate": 97.6,
+          "sessions": 41
+        },
+        {
+          "rank": 19,
           "page": "/car-wont-start-after-getting-gas-what-to-do/",
           "title": "Car Won't Start After Getting Gas: Quick Fixes That Work | Tow With The Flow",
           "pageviews": 42,
           "avgDur": 1,
           "bounceRate": 100.0,
           "sessions": 42
-        },
-        {
-          "rank": 19,
-          "page": "/battery-dead-but-lights-turn-on",
-          "title": "Battery Dead But Lights Turn On, What's Going On? | Tow With The Flow",
-          "pageviews": 41,
-          "avgDur": 0,
-          "bounceRate": 97.5,
-          "sessions": 40
         },
         {
           "rank": 20,
@@ -4793,24 +4773,24 @@
         },
         {
           "rank": 30,
-          "page": "/ran-out-of-gas-on-highway-what-to-do/",
-          "title": "Ran Out of Gas on Highway: What to Do Right Now | Tow With The Flow",
+          "page": "/car-door-wont-open-from-inside-broken-down-roadside/",
+          "title": "Car Door Won't Open From Inside When Broken Down Roadside: What to Do Right Now | Tow With The Flow",
           "pageviews": 34,
-          "avgDur": 32,
-          "bounceRate": 65.7,
-          "sessions": 35
+          "avgDur": 1,
+          "bounceRate": 100.0,
+          "sessions": 34
         }
       ],
       "trafficSources": [
         {
           "channel": "Direct",
-          "sessions": 6792,
-          "pct": 71.6
+          "sessions": 6894,
+          "pct": 71.8
         },
         {
           "channel": "Organic Search",
-          "sessions": 2641,
-          "pct": 27.8
+          "sessions": 2656,
+          "pct": 27.6
         },
         {
           "channel": "AI Assistant",
@@ -4819,7 +4799,7 @@
         },
         {
           "channel": "Unassigned",
-          "sessions": 18,
+          "sessions": 19,
           "pct": 0.2
         },
         {
@@ -4837,31 +4817,31 @@
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 6792,
-          "pct": 71.6
+          "sessions": 6894,
+          "pct": 71.8
         },
         {
           "source": "bing",
           "medium": "organic",
-          "sessions": 1156,
-          "pct": 12.2
+          "sessions": 1161,
+          "pct": 12.1
         },
         {
           "source": "duckduckgo",
           "medium": "organic",
-          "sessions": 817,
-          "pct": 8.6
+          "sessions": 821,
+          "pct": 8.5
         },
         {
           "source": "yahoo",
           "medium": "organic",
-          "sessions": 531,
+          "sessions": 535,
           "pct": 5.6
         },
         {
           "source": "ecosia.org",
           "medium": "organic",
-          "sessions": 79,
+          "sessions": 80,
           "pct": 0.8
         },
         {
@@ -4885,7 +4865,7 @@
         {
           "source": "(not set)",
           "medium": "(not set)",
-          "sessions": 10,
+          "sessions": 11,
           "pct": 0.1
         },
         {
@@ -4988,15 +4968,15 @@
       "topCountries": [
         {
           "country": "Singapore",
-          "sessions": 4400
+          "sessions": 4463
         },
         {
           "country": "United States",
-          "sessions": 3270
+          "sessions": 3288
         },
         {
           "country": "China",
-          "sessions": 1415
+          "sessions": 1430
         },
         {
           "country": "Canada",
@@ -5008,11 +4988,11 @@
         },
         {
           "country": "United Kingdom",
-          "sessions": 67
+          "sessions": 68
         },
         {
           "country": "Brazil",
-          "sessions": 34
+          "sessions": 35
         },
         {
           "country": "Iran",
@@ -5055,22 +5035,22 @@
           "sessions": 10
         },
         {
+          "country": "Indonesia",
+          "sessions": 8
+        },
+        {
           "country": "Argentina",
           "sessions": 7
         },
         {
           "country": "Colombia",
           "sessions": 7
-        },
-        {
-          "country": "Indonesia",
-          "sessions": 7
         }
       ],
       "topCities": [
         {
           "city": "Singapore",
-          "sessions": 3812
+          "sessions": 3883
         },
         {
           "city": "(not set)",
@@ -5078,11 +5058,11 @@
         },
         {
           "city": "Ashburn",
-          "sessions": 217
+          "sessions": 220
         },
         {
           "city": "San Jose",
-          "sessions": 208
+          "sessions": 212
         },
         {
           "city": "Chicago",
@@ -5090,7 +5070,7 @@
         },
         {
           "city": "Boardman",
-          "sessions": 100
+          "sessions": 101
         },
         {
           "city": "Columbus",
@@ -5112,11 +5092,11 @@
       "devices": [
         {
           "device": "desktop",
-          "sessions": 6417
+          "sessions": 6500
         },
         {
           "device": "mobile",
-          "sessions": 3169
+          "sessions": 3199
         },
         {
           "device": "tablet",
@@ -5126,37 +5106,37 @@
       "browsers": [
         {
           "browser": "Chrome",
-          "sessions": 5754
+          "sessions": 5840
         },
         {
           "browser": "Android Webview",
-          "sessions": 1283
+          "sessions": 1291
         },
         {
           "browser": "Safari",
-          "sessions": 1229
+          "sessions": 1233
         },
         {
           "browser": "Edge",
-          "sessions": 909
+          "sessions": 915
         },
         {
           "browser": "Firefox",
-          "sessions": 153
+          "sessions": 154
         }
       ],
       "os": [
         {
           "os": "Windows",
-          "sessions": 5385
+          "sessions": 5457
         },
         {
           "os": "Android",
-          "sessions": 2067
+          "sessions": 2092
         },
         {
           "os": "iOS",
-          "sessions": 1128
+          "sessions": 1134
         },
         {
           "os": "Macintosh",
@@ -5164,10 +5144,10 @@
         },
         {
           "os": "Linux",
-          "sessions": 266
+          "sessions": 271
         }
       ]
     }
   },
-  "lastUpdated": "2026-12-05T15:39:22.898302+00:00"
+  "lastUpdated": "2026-12-06T15:41:14.265851+00:00"
 }
