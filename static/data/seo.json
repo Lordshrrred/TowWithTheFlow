@@ -1,29 +1,19 @@
 {
-  "generated_at": "2026-12-06T15:57:05.513978+00:00",
+  "generated_at": "2026-12-07T20:11:24.091522+00:00",
   "keywords": {
     "total": 1171,
-    "live": 910,
-    "pending": 261,
+    "live": 914,
+    "pending": 257,
     "local": {
-      "live": 299,
-      "pending": 28
+      "live": 301,
+      "pending": 26
     },
     "pain_point": {
-      "live": 611,
-      "pending": 233
+      "live": 613,
+      "pending": 231
     }
   },
   "next_targets": [
-    {
-      "keyword": "power steering failed while driving emergency",
-      "score": 8,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "car losing coolant steam from hood pull over",
-      "score": 8,
-      "type": "pain_point"
-    },
     {
       "keyword": "water in engine after driving through flood",
       "score": 8,
@@ -63,18 +53,28 @@
       "keyword": "tow truck refused to tow without payment first",
       "score": 8,
       "type": "pain_point"
+    },
+    {
+      "keyword": "car stuck in sand beach towing cost",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "car stalled at intersection pushing it to safety",
+      "score": 8,
+      "type": "pain_point"
     }
   ],
   "content_clusters": [
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 326
+      "count": 327
     },
     {
       "slug": "engine-mechanical",
       "label": "Engine & Mechanical Breakdown",
-      "count": 135
+      "count": 136
     },
     {
       "slug": "insurance-coverage",
@@ -94,7 +94,7 @@
     {
       "slug": "roadside-help",
       "label": "General Roadside Help",
-      "count": 46
+      "count": 47
     },
     {
       "slug": "tire-wheel",
@@ -107,14 +107,14 @@
       "count": 14
     },
     {
-      "slug": "towing-logistics",
-      "label": "Towing Logistics & Process",
+      "slug": "vehicle-safety",
+      "label": "Vehicle Safety",
       "count": 13
     },
     {
-      "slug": "vehicle-safety",
-      "label": "Vehicle Safety",
-      "count": 12
+      "slug": "towing-logistics",
+      "label": "Towing Logistics & Process",
+      "count": 13
     },
     {
       "slug": "winter-weather",
@@ -137,13 +137,13 @@
       "count": 2
     },
     {
-      "slug": "state-towing-laws",
-      "label": "State Towing Laws",
+      "slug": "trailer-rv-towing",
+      "label": "Trailer & RV Towing",
       "count": 1
     },
     {
-      "slug": "trailer-rv-towing",
-      "label": "Trailer & RV Towing",
+      "slug": "state-towing-laws",
+      "label": "State Towing Laws",
       "count": 1
     }
   ],
@@ -156,27 +156,27 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-06T12:04:33.580608+00:00",
+    "generated_at": "2026-12-07T13:08:38.641186+00:00",
     "platforms": {
       "blog": {
-        "checked": 693,
-        "verified": 693
+        "checked": 664,
+        "verified": 664
       },
       "dev": {
         "checked": 423,
         "verified": 423
       },
       "feeder": {
-        "checked": 882,
-        "verified": 882
+        "checked": 886,
+        "verified": 886
       },
       "tumblr": {
-        "checked": 879,
-        "verified": 879
+        "checked": 883,
+        "verified": 883
       },
       "wordpress": {
-        "checked": 887,
-        "verified": 887
+        "checked": 891,
+        "verified": 891
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-06T15:57:05.436673+00:00",
+    "generated_at": "2026-12-07T20:11:24.025031+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -203,30 +203,30 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 550,
+        "rows": 546,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 65,
-      "completion_rate": 0.9848484848484849,
-      "opens": 66,
+      "completes": 66,
+      "completion_rate": 0.9850746268656716,
+      "opens": 67,
       "top_events": [
         {
-          "count": 397,
+          "count": 413,
           "event": "estimate_generated"
         },
         {
-          "count": 239,
+          "count": 257,
           "event": "field_change"
         },
         {
-          "count": 66,
+          "count": 67,
           "event": "calculator_open"
         },
         {
-          "count": 65,
+          "count": 66,
           "event": "calculator_complete"
         }
       ]
@@ -237,23 +237,23 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-12-06T15:57:05.554663+00:00",
+    "generatedAt": "2026-12-07T20:11:24.111991+00:00",
     "keywordGeneration": {
-      "currentInventory": 261,
-      "liveKeywords": 910,
-      "estimatedDaysRemaining": 65.2,
+      "currentInventory": 257,
+      "liveKeywords": 914,
+      "estimatedDaysRemaining": 64.2,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "running",
-      "reason": "65.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
+      "reason": "64.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
     },
     "backlinks": {
-      "backlogPosts": 168,
-      "backlogUnits": 178,
-      "verificationGaps": 493,
+      "backlogPosts": 172,
+      "backlogUnits": 182,
+      "verificationGaps": 526,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-12-06T12:04:33.580608+00:00",
+      "generatedAt": "2026-12-07T13:08:38.641186+00:00",
       "source": "backlink_audit.json",
       "completedPerDay": 14.9,
       "newPostsPerDay": 4.0,
