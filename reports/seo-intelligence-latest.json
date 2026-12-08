@@ -72,7 +72,7 @@
     "current_gsc_rows": 5,
     "previous_gsc_rows": 2
   },
-  "generated_at": "2026-12-07T20:11:24.025031+00:00",
+  "generated_at": "2026-12-08T19:02:43.179051+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -80,12 +80,12 @@
   },
   "periods": {
     "current": [
-      "2026-11-09",
-      "2026-12-06"
+      "2026-11-10",
+      "2026-12-07"
     ],
     "previous": [
-      "2026-10-12",
-      "2026-11-08"
+      "2026-10-13",
+      "2026-11-09"
     ]
   },
   "request_counts": {
@@ -103,7 +103,7 @@
     {
       "cached": false,
       "message": "Fetched GA4 organic landing-page behavior.",
-      "rows": 546,
+      "rows": 548,
       "source": "ga4",
       "status": "ok"
     }
@@ -112,7 +112,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-07T20:11:24.025031+00:00",
+    "generated_at": "2026-12-08T19:02:43.179051+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -131,22 +131,22 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 546,
+        "rows": 548,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 66,
-      "completion_rate": 0.9850746268656716,
+      "completes": 65,
+      "completion_rate": 0.9701492537313433,
       "opens": 67,
       "top_events": [
         {
-          "count": 413,
+          "count": 420,
           "event": "estimate_generated"
         },
         {
-          "count": 257,
+          "count": 267,
           "event": "field_change"
         },
         {
@@ -154,7 +154,7 @@
           "event": "calculator_open"
         },
         {
-          "count": 66,
+          "count": 65,
           "event": "calculator_complete"
         }
       ]
@@ -165,16 +165,16 @@
     "winning_page_count": 0
   },
   "tool_engine": {
-    "completes": 66,
-    "completion_rate": 0.9850746268656716,
+    "completes": 65,
+    "completion_rate": 0.9701492537313433,
     "opens": 67,
     "top_events": [
       {
-        "count": 413,
+        "count": 420,
         "event": "estimate_generated"
       },
       {
-        "count": 257,
+        "count": 267,
         "event": "field_change"
       },
       {
@@ -182,7 +182,7 @@
         "event": "calculator_open"
       },
       {
-        "count": 66,
+        "count": 65,
         "event": "calculator_complete"
       }
     ]
