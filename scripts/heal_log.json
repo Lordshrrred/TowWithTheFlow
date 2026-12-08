@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-20T09:19:38.638726+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "Dev.to returns HTTP 401 for both configured API keys (DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key). The logs show the TWTF1 key was revoked or invalidated, and the health check indicates both accounts are failing, so the GitHub secrets need to be regenerated from the Dev.to account settings rather than patched in code.",
-        "instructions": "1. Log in to dev.to with the TWTF1 account (and TWTF2 if it is also failing) and go to Settings > Extensions > Generate New API Key.\n2. Generate a new key, then copy it immediately (it is shown only once).\n3. In the GitHub repository, go to Settings > Secrets and variables > Actions and update DevTO_TWTF1_API_Key with the new key. Repeat for DevTO_TWTF2_API_Key if that account is also returning 401.\n4. Optionally confirm locally with: curl -H 'api-key: <new key>' https://dev.to/api/articles/me/published\n5. Re-run the failed syndication for aaa-vs-allstate-roadside-assistance-which-is-better and does-usaa-cover-towing-and-roadside-assistance (or wait for the next scheduled run) and confirm the Dev.to health check reports healthy in scripts/platform_health.json.\n6. Note: the posts currently listed as FAIL on Dev.to will need manual republishing or a re-run once the key is restored, since the canonical_url path makes duplicates unlikely to be a problem.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-21T07:11:56.767382+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "Dev.to returns HTTP 401 for account TWTF1 (the DevTO_TWTF1_API_Key secret is invalid or revoked) and also for TWTF2 in the health check, so both Dev.to API keys are rejected. The code and logs show the key itself is being rejected by Dev.to, not a code bug, so the key must be regenerated from the Dev.to account settings and updated in GitHub secrets.",
         "instructions": "1. Log in to dev.to with the TWTF1 account and go to Settings > Extensions > DEV Community API Keys. 2. Generate a new API key (or confirm existing key is still active). 3. Repeat for the TWTF2 account if the health check failure for TWTF2 also needs fixing. 4. In the GitHub repository, go to Settings > Secrets and variables > Actions and update DevTO_TWTF1_API_Key with the new key value (and DevTO_TWTF2_API_Key if applicable). 5. Re-run the syndication workflow for car-losing-coolant-steam-from-hood-pull-over and car-broke-down-on-i-70-denver-what-to-do, or wait for the next scheduled run. 6. Confirm the next run logs a successful Dev.to POST, and re-run check_platform_health.py to verify both accounts report healthy.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-08T02:03:23.593054+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "The Dev.to API key for account TWTF2 (secret DevTO_TWTF2_API_Key) is being rejected with HTTP 401 'unauthorized', meaning the key is invalid, expired, or has been revoked on the Dev.to side. The health check also shows TWTF1 returning 401, so both configured Dev.to keys appear to be failing; no code defect is evident since the syndication and health-check code correctly handle and report the 401.",
+        "instructions": "1. Log in to dev.to with the account that owns TWTF2 (and separately TWTF1, since its health check also failed).\n2. Go to Settings > Extensions > DEV Community API Keys and generate a new API key (give it a descriptive name such as 'TWTF syndication').\n3. Copy the new key immediately (it is shown only once).\n4. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF2_API_Key with the new value (and DevTO_TWTF1_API_Key if that account is also affected).\n5. Optionally update the local .env file with the same values if running locally.\n6. Re-run the health check (check_platform_health.py) to confirm devto reports healthy.\n7. Re-run syndication for tow-truck-wont-come-roadside-assistance-what-to-do (or wait for the next scheduled run) so the Dev.to post is published.\n8. If the 401 persists with a freshly generated key, verify the account is not suspended or restricted on dev.to.",
         "status": "human_required"
       }
     }
