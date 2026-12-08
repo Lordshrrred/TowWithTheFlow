@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-21T08:11:59.951980+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "The Dev.to API key for account TWTF1 (and TWTF2) is being rejected with HTTP 401, meaning the keys stored in GitHub secrets are invalid or have been revoked. The health check confirms both DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key are failing; the code cannot fix an expired or revoked credential, so a human must regenerate the key on dev.to and update the secret.",
-        "instructions": "1. Log in to dev.to as the TWTF1 account (and separately TWTF2 if used).\n2. Go to Settings > Extensions > DEV Community API Keys and generate a new API key (revoke the old one if it appears compromised).\n3. In the GitHub repository, go to Settings > Secrets and variables > Actions.\n4. Update the secret DevTO_TWTF1_API_Key with the new TWTF1 key.\n5. Update the secret DevTO_TWTF2_API_Key with the new TWTF2 key if that account is in use.\n6. Re-run the failed syndication for can-you-negotiate-tow-truck-price and towing-a-car-with-all-wheel-drive-damage-risks, or wait for the next scheduled run, and confirm the Dev.to HTTP 401 errors are gone.\n7. Re-run check_platform_health.py to confirm devto reports healthy.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-21T09:12:31.121436+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "The Dev.to API key for account TWTF2 (GitHub secret DevTO_TWTF2_API_Key) is being rejected with HTTP 401, meaning it has been revoked, expired, or was mis-copied. Both TWTF1 and TWTF2 keys fail in the health check, and the syndication log confirms every Dev.to attempt is failing while other platforms succeed. The fix requires a human to generate a new Dev.to API key and update the GitHub secret; no code change or safely derivable value exists.",
         "instructions": "1. Log in to dev.to with the TWTF account that owns the TWTF2 key.\n2. Go to Settings > Extensions (https://dev.to/settings/extensions) and scroll to 'DEV Community API Keys'.\n3. Revoke the old key if it is still listed, then click 'Generate API Key' with a description such as 'TWTF syndication 2026-12'.\n4. Copy the new key immediately (it is shown only once).\n5. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret named DevTO_TWTF2_API_Key with the new value. Do not include quotes or 'export' prefixes.\n6. Optionally verify locally: curl -H 'api-key: <NEW_KEY>' https://dev.to/api/articles/me/published should return HTTP 200.\n7. Re-run the Dev.to syndication for the two posts that failed: tow-truck-wont-come-roadside-assistance-what-to-do and towing-cost-houston-texas-no-insurance.\n8. Repeat steps 1-5 for DevTO_TWTF1_API_Key if the TWTF1 account is also to remain active, since its health check currently fails as well.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-08T04:03:59.863740+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "The Dev.to API keys for both accounts (TWTF1 and TWTF2) are returning HTTP 401 Unauthorized, meaning the stored secrets are invalid or have been revoked. Since the keys themselves cannot be regenerated or verified from this system, the GitHub secrets must be rotated manually by the account owner.",
+        "instructions": "1. Log in to dev.to with the TWTF1 account and go to Settings > Extensions > DEV Community API Keys. Generate a new API key with a descriptive name (e.g. 'TWTF Syndication').\n2. Log in to dev.to with the TWTF2 account and repeat step 1 to generate a new key.\n3. In the GitHub repository, go to Settings > Secrets and variables > Actions.\n4. Update the secret 'DevTO_TWTF1_API_Key' with the new TWTF1 key value.\n5. Update the secret 'DevTO_TWTF2_API_Key' with the new TWTF2 key value.\n6. Re-run the failed Dev.to syndication jobs (towing-cost-houston-texas-no-insurance and tow-company-charged-more-than-quoted-on-phone) or wait for the next scheduled run.\n7. Confirm the next health check reports devto as healthy by checking scripts/platform_health.json.\n8. Note: once rotated, the existing 'unhealthy' status and the 12-hour alert suppression will clear on the next successful check.",
         "status": "human_required"
       }
     }
