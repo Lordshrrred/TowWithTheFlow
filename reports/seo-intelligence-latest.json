@@ -70,9 +70,9 @@
   },
   "comparison": {
     "current_gsc_rows": 5,
-    "previous_gsc_rows": 2
+    "previous_gsc_rows": 1
   },
-  "generated_at": "2026-12-08T19:02:43.179051+00:00",
+  "generated_at": "2026-12-09T21:41:45.744713+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -80,12 +80,12 @@
   },
   "periods": {
     "current": [
-      "2026-11-10",
-      "2026-12-07"
+      "2026-11-11",
+      "2026-12-08"
     ],
     "previous": [
-      "2026-10-13",
-      "2026-11-09"
+      "2026-10-14",
+      "2026-11-10"
     ]
   },
   "request_counts": {
@@ -96,7 +96,7 @@
     {
       "cached": false,
       "message": "Fetched Search Console query/page data.",
-      "rows": 7,
+      "rows": 6,
       "source": "search_console",
       "status": "ok"
     },
@@ -112,7 +112,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-08T19:02:43.179051+00:00",
+    "generated_at": "2026-12-09T21:41:45.744713+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -124,7 +124,7 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 7,
+        "rows": 6,
         "source": "search_console",
         "status": "ok"
       },
@@ -142,11 +142,11 @@
       "opens": 67,
       "top_events": [
         {
-          "count": 420,
+          "count": 422,
           "event": "estimate_generated"
         },
         {
-          "count": 267,
+          "count": 268,
           "event": "field_change"
         },
         {
@@ -170,11 +170,11 @@
     "opens": 67,
     "top_events": [
       {
-        "count": 420,
+        "count": 422,
         "event": "estimate_generated"
       },
       {
-        "count": 267,
+        "count": 268,
         "event": "field_change"
       },
       {

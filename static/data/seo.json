@@ -1,29 +1,19 @@
 {
-  "generated_at": "2026-12-08T19:02:43.250304+00:00",
+  "generated_at": "2026-12-09T21:41:45.813156+00:00",
   "keywords": {
     "total": 1208,
-    "live": 918,
-    "pending": 290,
+    "live": 922,
+    "pending": 286,
     "local": {
-      "live": 303,
-      "pending": 31
+      "live": 305,
+      "pending": 29
     },
     "pain_point": {
-      "live": 615,
-      "pending": 259
+      "live": 617,
+      "pending": 257
     }
   },
   "next_targets": [
-    {
-      "keyword": "towing cost for rollover accident",
-      "score": 9,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "car engine overheated on highway what to do now",
-      "score": 9,
-      "type": "pain_point"
-    },
     {
       "keyword": "tire blowout on interstate what to do",
       "score": 9,
@@ -63,18 +53,28 @@
       "keyword": "impound tow vs private tow cost difference",
       "score": 8,
       "type": "pain_point"
+    },
+    {
+      "keyword": "tow truck refused to tow without payment first",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "car stuck in sand beach towing cost",
+      "score": 8,
+      "type": "pain_point"
     }
   ],
   "content_clusters": [
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 329
+      "count": 332
     },
     {
       "slug": "engine-mechanical",
       "label": "Engine & Mechanical Breakdown",
-      "count": 136
+      "count": 137
     },
     {
       "slug": "insurance-coverage",
@@ -107,13 +107,13 @@
       "count": 14
     },
     {
-      "slug": "towing-logistics",
-      "label": "Towing Logistics & Process",
+      "slug": "vehicle-safety",
+      "label": "Vehicle Safety",
       "count": 13
     },
     {
-      "slug": "vehicle-safety",
-      "label": "Vehicle Safety",
+      "slug": "towing-logistics",
+      "label": "Towing Logistics & Process",
       "count": 13
     },
     {
@@ -137,13 +137,13 @@
       "count": 2
     },
     {
-      "slug": "state-towing-laws",
-      "label": "State Towing Laws",
+      "slug": "trailer-rv-towing",
+      "label": "Trailer & RV Towing",
       "count": 1
     },
     {
-      "slug": "trailer-rv-towing",
-      "label": "Trailer & RV Towing",
+      "slug": "state-towing-laws",
+      "label": "State Towing Laws",
       "count": 1
     }
   ],
@@ -156,27 +156,27 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-08T14:15:49.146412+00:00",
+    "generated_at": "2026-12-09T16:28:34.481521+00:00",
     "platforms": {
       "blog": {
-        "checked": 664,
-        "verified": 664
+        "checked": 704,
+        "verified": 704
       },
       "dev": {
         "checked": 423,
         "verified": 423
       },
       "feeder": {
-        "checked": 890,
-        "verified": 890
+        "checked": 894,
+        "verified": 894
       },
       "tumblr": {
-        "checked": 887,
-        "verified": 887
+        "checked": 891,
+        "verified": 891
       },
       "wordpress": {
-        "checked": 895,
-        "verified": 895
+        "checked": 899,
+        "verified": 899
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-08T19:02:43.179051+00:00",
+    "generated_at": "2026-12-09T21:41:45.744713+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -196,7 +196,7 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 7,
+        "rows": 6,
         "source": "search_console",
         "status": "ok"
       },
@@ -214,11 +214,11 @@
       "opens": 67,
       "top_events": [
         {
-          "count": 420,
+          "count": 422,
           "event": "estimate_generated"
         },
         {
-          "count": 267,
+          "count": 268,
           "event": "field_change"
         },
         {
@@ -237,30 +237,30 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-12-08T19:02:43.280529+00:00",
+    "generatedAt": "2026-12-09T21:41:45.834224+00:00",
     "keywordGeneration": {
-      "currentInventory": 290,
-      "liveKeywords": 918,
-      "estimatedDaysRemaining": 72.5,
+      "currentInventory": 286,
+      "liveKeywords": 922,
+      "estimatedDaysRemaining": 71.5,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "running",
-      "reason": "72.5 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
+      "reason": "71.5 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
     },
     "backlinks": {
-      "backlogPosts": 176,
-      "backlogUnits": 186,
-      "verificationGaps": 530,
+      "backlogPosts": 180,
+      "backlogUnits": 190,
+      "verificationGaps": 494,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-12-08T14:15:49.146412+00:00",
+      "generatedAt": "2026-12-09T16:28:34.481521+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 14.9,
+      "completedPerDay": 14.6,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 20.0,
-      "netBacklinkUnitsPerDay": 5.1,
+      "netBacklinkUnitsPerDay": 5.4,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 5.1 platform links/day at the current rate."
+      "reason": "Backlog is growing by 5.4 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
