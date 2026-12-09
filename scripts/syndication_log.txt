@@ -30292,3 +30292,33 @@
 [2026-12-08 17:57:32] === SYNDICATE DONE: car-engine-overheated-on-highway-what-to-do-now | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-08 17:57:32] SYNCED | car-engine-overheated-on-highway-what-to-do-now marked in synced-posts.txt
 [2026-12-08 17:57:32] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-08 18:58:49] === SYNDICATE START: towing-cost-boston-massachusetts-winter ===
+[2026-12-08 18:58:49] PREFLIGHT | title: Towing Cost in Boston, Massachusetts in Winter: What You'll Pay
+[2026-12-08 18:58:49] PREFLIGHT | date: 2026-12-08
+[2026-12-08 18:58:49] PREFLIGHT | timestamp: 2026-12-08 18:58:49
+[2026-12-08 18:58:49] PREFLIGHT | DEVTO:   configured (account=TWTF1)
+[2026-12-08 18:58:49] PREFLIGHT | TUMBLR:  configured
+[2026-12-08 18:58:49] PREFLIGHT | BLOGGER: configured
+[2026-12-08 18:58:49] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-08 18:58:49] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-08 18:58:49] DEVTO | towing-cost-boston-massachusetts-winter | START
+[2026-12-08 18:58:49] DEVTO | towing-cost-boston-massachusetts-winter | account=TWTF1
+[2026-12-08 18:58:49] DEVTO | towing-cost-boston-massachusetts-winter | FAIL | HTTP 401: account TWTF1 key is invalid or revoked — rotate GitHub secret DevTO_TWTF1_API_Key
+[2026-12-08 18:58:49] --- waiting 60s before next platform ---
+[2026-12-08 18:59:49] TUMBLR | towing-cost-boston-massachusetts-winter | START
+[2026-12-08 18:59:50] TUMBLR | towing-cost-boston-massachusetts-winter | SUCCESS | https://towwiththeflow.tumblr.com/post/835486052456267776
+[2026-12-08 18:59:50] --- waiting 60s before next platform ---
+[2026-12-08 19:00:50] BLOGGER | towing-cost-boston-massachusetts-winter | START
+[2026-12-08 19:00:50] BLOGGER | towing-cost-boston-massachusetts-winter | step 1/3: refreshing access token
+[2026-12-08 19:00:50] BLOGGER | towing-cost-boston-massachusetts-winter | step 2/3: converting markdown to HTML
+[2026-12-08 19:00:50] BLOGGER | towing-cost-boston-massachusetts-winter | step 3/3: posting to blog 1959471973457654666
+[2026-12-08 19:00:51] BLOGGER | towing-cost-boston-massachusetts-winter | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/towing-cost-in-boston-massachusetts-in.html
+[2026-12-08 19:00:51] --- waiting 60s before next platform ---
+[2026-12-08 19:01:51] WORDPRESS | towing-cost-boston-massachusetts-winter | START
+[2026-12-08 19:01:59] WORDPRESS | towing-cost-boston-massachusetts-winter | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/08/towing-cost-boston-massachusetts-winter/
+[2026-12-08 19:01:59] --- waiting 60s before next platform ---
+[2026-12-08 19:02:59] FEEDER | towing-cost-boston-massachusetts-winter | START
+[2026-12-08 19:03:00] FEEDER | towing-cost-boston-massachusetts-winter | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/towing-cost-boston-massachusetts-winter-help/
+[2026-12-08 19:03:00] === SYNDICATE DONE: towing-cost-boston-massachusetts-winter | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-08 19:03:00] SYNCED | towing-cost-boston-massachusetts-winter marked in synced-posts.txt
+[2026-12-08 19:03:00] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
