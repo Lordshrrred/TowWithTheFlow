@@ -72,7 +72,7 @@
     "current_gsc_rows": 5,
     "previous_gsc_rows": 1
   },
-  "generated_at": "2026-12-09T21:41:45.744713+00:00",
+  "generated_at": "2026-12-10T23:30:38.262898+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -80,12 +80,12 @@
   },
   "periods": {
     "current": [
-      "2026-11-11",
-      "2026-12-08"
+      "2026-11-12",
+      "2026-12-09"
     ],
     "previous": [
-      "2026-10-14",
-      "2026-11-10"
+      "2026-10-15",
+      "2026-11-11"
     ]
   },
   "request_counts": {
@@ -103,7 +103,7 @@
     {
       "cached": false,
       "message": "Fetched GA4 organic landing-page behavior.",
-      "rows": 548,
+      "rows": 554,
       "source": "ga4",
       "status": "ok"
     }
@@ -112,7 +112,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-09T21:41:45.744713+00:00",
+    "generated_at": "2026-12-10T23:30:38.262898+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -131,7 +131,7 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 548,
+        "rows": 554,
         "source": "ga4",
         "status": "ok"
       }
@@ -142,11 +142,11 @@
       "opens": 67,
       "top_events": [
         {
-          "count": 422,
+          "count": 421,
           "event": "estimate_generated"
         },
         {
-          "count": 268,
+          "count": 266,
           "event": "field_change"
         },
         {
@@ -170,11 +170,11 @@
     "opens": 67,
     "top_events": [
       {
-        "count": 422,
+        "count": 421,
         "event": "estimate_generated"
       },
       {
-        "count": 268,
+        "count": 266,
         "event": "field_change"
       },
       {

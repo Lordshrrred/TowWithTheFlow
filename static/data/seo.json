@@ -1,34 +1,19 @@
 {
-  "generated_at": "2026-12-09T22:53:16.014042+00:00",
+  "generated_at": "2026-12-10T23:30:38.330756+00:00",
   "keywords": {
     "total": 1243,
-    "live": 922,
-    "pending": 321,
+    "live": 926,
+    "pending": 317,
     "local": {
-      "live": 305,
-      "pending": 47
+      "live": 307,
+      "pending": 45
     },
     "pain_point": {
-      "live": 617,
-      "pending": 274
+      "live": 619,
+      "pending": 272
     }
   },
   "next_targets": [
-    {
-      "keyword": "tire blowout on interstate what to do",
-      "score": 9,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "tow truck cost denver colorado sunday night",
-      "score": 9,
-      "type": "local"
-    },
-    {
-      "keyword": "car battery died in parking lot who pays for jump start",
-      "score": 9,
-      "type": "pain_point"
-    },
     {
       "keyword": "car stuck in snow on the side of the road what to do",
       "score": 9,
@@ -63,13 +48,28 @@
       "keyword": "towing limit roadside assistance policy how many miles",
       "score": 8,
       "type": "pain_point"
+    },
+    {
+      "keyword": "impound tow vs private tow cost difference",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "tow truck refused to tow without payment first",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "car stuck in sand beach towing cost",
+      "score": 8,
+      "type": "pain_point"
     }
   ],
   "content_clusters": [
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 332
+      "count": 334
     },
     {
       "slug": "engine-mechanical",
@@ -99,7 +99,7 @@
     {
       "slug": "tire-wheel",
       "label": "Tire & Wheel Issues",
-      "count": 40
+      "count": 41
     },
     {
       "slug": "accident-liability",
@@ -129,7 +129,7 @@
     {
       "slug": "consumer-rights",
       "label": "Consumer Rights",
-      "count": 4
+      "count": 5
     },
     {
       "slug": "emergency-checklists",
@@ -156,27 +156,27 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-09T16:28:34.481521+00:00",
+    "generated_at": "2026-12-10T18:00:38.356262+00:00",
     "platforms": {
       "blog": {
-        "checked": 704,
-        "verified": 704
+        "checked": 702,
+        "verified": 702
       },
       "dev": {
         "checked": 423,
         "verified": 423
       },
       "feeder": {
-        "checked": 894,
-        "verified": 894
+        "checked": 898,
+        "verified": 898
       },
       "tumblr": {
-        "checked": 891,
-        "verified": 891
+        "checked": 895,
+        "verified": 895
       },
       "wordpress": {
-        "checked": 899,
-        "verified": 899
+        "checked": 903,
+        "verified": 903
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-09T21:41:45.744713+00:00",
+    "generated_at": "2026-12-10T23:30:38.262898+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -203,7 +203,7 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 548,
+        "rows": 554,
         "source": "ga4",
         "status": "ok"
       }
@@ -214,11 +214,11 @@
       "opens": 67,
       "top_events": [
         {
-          "count": 422,
+          "count": 421,
           "event": "estimate_generated"
         },
         {
-          "count": 268,
+          "count": 266,
           "event": "field_change"
         },
         {
@@ -237,30 +237,30 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-12-09T22:53:16.044184+00:00",
+    "generatedAt": "2026-12-10T23:30:38.360666+00:00",
     "keywordGeneration": {
-      "currentInventory": 321,
-      "liveKeywords": 922,
-      "estimatedDaysRemaining": 80.2,
+      "currentInventory": 317,
+      "liveKeywords": 926,
+      "estimatedDaysRemaining": 79.2,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "running",
-      "reason": "80.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
+      "reason": "79.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: running."
     },
     "backlinks": {
-      "backlogPosts": 180,
-      "backlogUnits": 190,
-      "verificationGaps": 494,
+      "backlogPosts": 184,
+      "backlogUnits": 194,
+      "verificationGaps": 500,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-12-09T16:28:34.481521+00:00",
+      "generatedAt": "2026-12-10T18:00:38.356262+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 14.3,
+      "completedPerDay": 14.0,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 20.0,
-      "netBacklinkUnitsPerDay": 5.7,
+      "netBacklinkUnitsPerDay": 6.0,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 5.7 platform links/day at the current rate."
+      "reason": "Backlog is growing by 6.0 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,

@@ -1,11 +1,11 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-12-09T21:41:45.744713+00:00
+Generated: 2026-12-10T23:30:38.262898+00:00
 
 ## 1. Data Connection/Freshness
 
 - **search_console**: ok. Fetched Search Console query/page data. Rows: 6.
-- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 548.
+- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 554.
 - **Normal-run API requests**: Search Console 2; GA4 2; paid LLM/web-search/rank-check 0.
 
 ## 2. Top Organic Landing Pages
@@ -59,8 +59,8 @@ No evidence-ranked actions yet — Search Console and GA4 are connected, but cur
 - Calculator opens: 67 · Completions: 65 · Completion rate: 97.0%
 | Event | Count |
 | --- | --- |
-| estimate_generated | 422 |
-| field_change | 268 |
+| estimate_generated | 421 |
+| field_change | 266 |
 | calculator_open | 67 |
 | calculator_complete | 65 |
 
