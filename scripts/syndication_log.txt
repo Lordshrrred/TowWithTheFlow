@@ -30361,3 +30361,33 @@
 [2026-12-09 15:53:15] KEYWORD_RESEARCH:   [7] tow truck cost detroit michigan car accident impound
 [2026-12-09 15:53:15] KEYWORD_RESEARCH:   [7] towing cost portland oregon car in ditch
 [2026-12-09 15:53:15] KEYWORD_RESEARCH:   [7] towing cost austin texas motorcycle or scooter breakdown
+[2026-12-09 18:01:31] === SYNDICATE START: tire-blowout-on-interstate-what-to-do ===
+[2026-12-09 18:01:31] PREFLIGHT | title: Tire Blowout on Interstate: What to Do Right Now
+[2026-12-09 18:01:31] PREFLIGHT | date: 2026-12-09
+[2026-12-09 18:01:31] PREFLIGHT | timestamp: 2026-12-09 18:01:31
+[2026-12-09 18:01:31] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-12-09 18:01:31] PREFLIGHT | TUMBLR:  configured
+[2026-12-09 18:01:31] PREFLIGHT | BLOGGER: configured
+[2026-12-09 18:01:31] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-09 18:01:31] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-09 18:01:31] DEVTO | tire-blowout-on-interstate-what-to-do | START
+[2026-12-09 18:01:31] DEVTO | tire-blowout-on-interstate-what-to-do | account=TWTF2
+[2026-12-09 18:01:31] DEVTO | tire-blowout-on-interstate-what-to-do | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-12-09 18:01:31] --- waiting 60s before next platform ---
+[2026-12-09 18:02:31] TUMBLR | tire-blowout-on-interstate-what-to-do | START
+[2026-12-09 18:02:32] TUMBLR | tire-blowout-on-interstate-what-to-do | SUCCESS | https://towwiththeflow.tumblr.com/post/835573044519075840
+[2026-12-09 18:02:32] --- waiting 60s before next platform ---
+[2026-12-09 18:03:32] BLOGGER | tire-blowout-on-interstate-what-to-do | START
+[2026-12-09 18:03:32] BLOGGER | tire-blowout-on-interstate-what-to-do | step 1/3: refreshing access token
+[2026-12-09 18:03:33] BLOGGER | tire-blowout-on-interstate-what-to-do | step 2/3: converting markdown to HTML
+[2026-12-09 18:03:33] BLOGGER | tire-blowout-on-interstate-what-to-do | step 3/3: posting to blog 1959471973457654666
+[2026-12-09 18:03:33] BLOGGER | tire-blowout-on-interstate-what-to-do | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/tire-blowout-on-interstate-what-to-do.html
+[2026-12-09 18:03:33] --- waiting 60s before next platform ---
+[2026-12-09 18:04:33] WORDPRESS | tire-blowout-on-interstate-what-to-do | START
+[2026-12-09 18:04:35] WORDPRESS | tire-blowout-on-interstate-what-to-do | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/09/tire-blowout-on-interstate-what-to-do/
+[2026-12-09 18:04:35] --- waiting 60s before next platform ---
+[2026-12-09 18:05:35] FEEDER | tire-blowout-on-interstate-what-to-do | START
+[2026-12-09 18:05:37] FEEDER | tire-blowout-on-interstate-what-to-do | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/tire-blowout-on-interstate-what-to-do-help/
+[2026-12-09 18:05:37] === SYNDICATE DONE: tire-blowout-on-interstate-what-to-do | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-09 18:05:37] SYNCED | tire-blowout-on-interstate-what-to-do marked in synced-posts.txt
+[2026-12-09 18:05:37] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
