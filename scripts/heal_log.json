@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-23T08:42:44.129324+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "The Dev.to API key for account TWTF1 (secret DevTO_TWTF1_API_Key) is being rejected with HTTP 401, meaning the key is invalid, revoked, or expired. Both the syndication run and the health check fail for TWTF1 while TWTF2 is also returning 401 in the failure report, so the Dev.to credentials need to be regenerated on the Dev.to account settings page and updated in GitHub secrets. Tumblr, Blogger, WordPress, and Feeder are succeeding, so the problem is isolated to Dev.to credentials.",
-        "instructions": "1. Log in to dev.to as the TWTF1 account (and TWTF2 if its key is also invalid).\n2. Go to Settings > Extensions > DEV Community API Keys and generate a new API key for each account.\n3. In the GitHub repository, go to Settings > Secrets and variables > Actions.\n4. Update secret DevTO_TWTF1_API_Key with the new TWTF1 key.\n5. If TWTF2 also fails, update DevTO_TWTF2_API_Key with the new TWTF2 key.\n6. Re-run the failed syndication for does-geico-roadside-assistance-cover-towing-after-accident and does-liability-only-insurance-cover-towing, or wait for the next scheduled run.\n7. Confirm the next platform health check reports Dev.to as healthy.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-23T09:43:09.926978+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "The Dev.to API key for account TWTF2 (secret DevTO_TWTF2_API_Key) is being rejected with HTTP 401 as invalid or revoked, and the TWTF1 key also returns 401 in the health check. Both keys must be regenerated in the Dev.to account settings; a valid replacement key cannot be derived from the logs or code.",
         "instructions": "1. Log in to dev.to with the TWTF1 account and go to Settings > Account > DEV Community API Keys. Generate a new key and copy it.\n2. Repeat for the TWTF2 account.\n3. In the GitHub repository, go to Settings > Secrets and variables > Actions. Update DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key with the new keys (update any local .env copies too).\n4. Re-run the health check (scripts/check_platform_health.py) to confirm the devto check reports healthy.\n5. Re-run the failed syndication for tire-blowout-on-interstate-what-to-do and tow-truck-cost-denver-colorado-sunday-night on Dev.to, or accept that these two posts were skipped on Dev.to since other platforms succeeded.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-10T05:07:23.508453+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "Dev.to returns HTTP 401 for both API keys (DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key) and the syndication log explicitly states account TWTF2's key is invalid or revoked. The Dev.to API key was revoked or expired, and the rotated secret has not been updated in GitHub Actions. The health check confirms both keys are failing, so this is not a single-account issue.",
+        "instructions": "1. Log in to dev.to with the TWTF account owner's credentials (TWTF2 at minimum, and check TWTF1).\n2. Go to Settings > Extensions > DEV Community API Keys and generate a new API key with a descriptive name (e.g. TWTF-syndication-2026-12).\n3. Copy the new key immediately (it is only shown once).\n4. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF2_API_Key with the new key value.\n5. If TWTF1 is also failing, repeat steps 2-3 for that account and update DevTO_TWTF1_API_Key.\n6. Re-run the failed Dev.to syndication for tow-truck-cost-denver-colorado-sunday-night and tire-blowout-on-interstate-what-to-do, or wait for the next scheduled run.\n7. Verify the next health check reports devto as healthy. Do not paste the API key into logs, issues, or chat.",
         "status": "human_required"
       }
     }
