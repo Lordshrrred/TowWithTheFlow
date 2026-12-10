@@ -30391,3 +30391,33 @@
 [2026-12-09 18:05:37] === SYNDICATE DONE: tire-blowout-on-interstate-what-to-do | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-09 18:05:37] SYNCED | tire-blowout-on-interstate-what-to-do marked in synced-posts.txt
 [2026-12-09 18:05:37] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-09 20:26:46] === SYNDICATE START: tow-truck-cost-denver-colorado-sunday-night ===
+[2026-12-09 20:26:46] PREFLIGHT | title: Tow Truck Cost Denver Colorado Sunday Night: What You'll Pay
+[2026-12-09 20:26:46] PREFLIGHT | date: 2026-12-09
+[2026-12-09 20:26:46] PREFLIGHT | timestamp: 2026-12-09 20:26:46
+[2026-12-09 20:26:46] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-12-09 20:26:46] PREFLIGHT | TUMBLR:  configured
+[2026-12-09 20:26:46] PREFLIGHT | BLOGGER: configured
+[2026-12-09 20:26:46] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-09 20:26:46] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-09 20:26:46] DEVTO | tow-truck-cost-denver-colorado-sunday-night | START
+[2026-12-09 20:26:46] DEVTO | tow-truck-cost-denver-colorado-sunday-night | account=TWTF2
+[2026-12-09 20:26:46] DEVTO | tow-truck-cost-denver-colorado-sunday-night | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-12-09 20:26:46] --- waiting 60s before next platform ---
+[2026-12-09 20:27:46] TUMBLR | tow-truck-cost-denver-colorado-sunday-night | START
+[2026-12-09 20:27:47] TUMBLR | tow-truck-cost-denver-colorado-sunday-night | SUCCESS | https://towwiththeflow.tumblr.com/post/835582182621839360
+[2026-12-09 20:27:47] --- waiting 60s before next platform ---
+[2026-12-09 20:28:47] BLOGGER | tow-truck-cost-denver-colorado-sunday-night | START
+[2026-12-09 20:28:47] BLOGGER | tow-truck-cost-denver-colorado-sunday-night | step 1/3: refreshing access token
+[2026-12-09 20:28:47] BLOGGER | tow-truck-cost-denver-colorado-sunday-night | step 2/3: converting markdown to HTML
+[2026-12-09 20:28:47] BLOGGER | tow-truck-cost-denver-colorado-sunday-night | step 3/3: posting to blog 1959471973457654666
+[2026-12-09 20:28:48] BLOGGER | tow-truck-cost-denver-colorado-sunday-night | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/tow-truck-cost-denver-colorado-sunday.html
+[2026-12-09 20:28:48] --- waiting 60s before next platform ---
+[2026-12-09 20:29:48] WORDPRESS | tow-truck-cost-denver-colorado-sunday-night | START
+[2026-12-09 20:29:49] WORDPRESS | tow-truck-cost-denver-colorado-sunday-night | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/09/tow-truck-cost-denver-colorado-sunday-night/
+[2026-12-09 20:29:49] --- waiting 60s before next platform ---
+[2026-12-09 20:30:49] FEEDER | tow-truck-cost-denver-colorado-sunday-night | START
+[2026-12-09 20:30:50] FEEDER | tow-truck-cost-denver-colorado-sunday-night | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/tow-truck-cost-denver-colorado-sunday-night-tips/
+[2026-12-09 20:30:50] === SYNDICATE DONE: tow-truck-cost-denver-colorado-sunday-night | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-09 20:30:50] SYNCED | tow-truck-cost-denver-colorado-sunday-night marked in synced-posts.txt
+[2026-12-09 20:30:50] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
