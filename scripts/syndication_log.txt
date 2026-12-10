@@ -30421,3 +30421,33 @@
 [2026-12-09 20:30:50] === SYNDICATE DONE: tow-truck-cost-denver-colorado-sunday-night | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-09 20:30:50] SYNCED | tow-truck-cost-denver-colorado-sunday-night marked in synced-posts.txt
 [2026-12-09 20:30:50] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-09 22:09:15] === SYNDICATE START: car-battery-died-in-parking-lot-who-pays-for-jump-start ===
+[2026-12-09 22:09:15] PREFLIGHT | title: Car Battery Died in Parking Lot: Who Pays for the Jump Start?
+[2026-12-09 22:09:15] PREFLIGHT | date: 2026-12-09
+[2026-12-09 22:09:15] PREFLIGHT | timestamp: 2026-12-09 22:09:15
+[2026-12-09 22:09:15] PREFLIGHT | DEVTO:   configured (account=TWTF1)
+[2026-12-09 22:09:15] PREFLIGHT | TUMBLR:  configured
+[2026-12-09 22:09:15] PREFLIGHT | BLOGGER: configured
+[2026-12-09 22:09:15] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-09 22:09:15] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-09 22:09:15] DEVTO | car-battery-died-in-parking-lot-who-pays-for-jump-start | START
+[2026-12-09 22:09:15] DEVTO | car-battery-died-in-parking-lot-who-pays-for-jump-start | account=TWTF1
+[2026-12-09 22:09:16] DEVTO | car-battery-died-in-parking-lot-who-pays-for-jump-start | FAIL | HTTP 401: account TWTF1 key is invalid or revoked — rotate GitHub secret DevTO_TWTF1_API_Key
+[2026-12-09 22:09:16] --- waiting 60s before next platform ---
+[2026-12-09 22:10:16] TUMBLR | car-battery-died-in-parking-lot-who-pays-for-jump-start | START
+[2026-12-09 22:10:16] TUMBLR | car-battery-died-in-parking-lot-who-pays-for-jump-start | SUCCESS | https://towwiththeflow.tumblr.com/post/835588630659694592
+[2026-12-09 22:10:16] --- waiting 60s before next platform ---
+[2026-12-09 22:11:16] BLOGGER | car-battery-died-in-parking-lot-who-pays-for-jump-start | START
+[2026-12-09 22:11:16] BLOGGER | car-battery-died-in-parking-lot-who-pays-for-jump-start | step 1/3: refreshing access token
+[2026-12-09 22:11:16] BLOGGER | car-battery-died-in-parking-lot-who-pays-for-jump-start | step 2/3: converting markdown to HTML
+[2026-12-09 22:11:16] BLOGGER | car-battery-died-in-parking-lot-who-pays-for-jump-start | step 3/3: posting to blog 1959471973457654666
+[2026-12-09 22:11:17] BLOGGER | car-battery-died-in-parking-lot-who-pays-for-jump-start | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/car-battery-died-in-parking-lot-who.html
+[2026-12-09 22:11:17] --- waiting 60s before next platform ---
+[2026-12-09 22:12:17] WORDPRESS | car-battery-died-in-parking-lot-who-pays-for-jump-start | START
+[2026-12-09 22:12:24] WORDPRESS | car-battery-died-in-parking-lot-who-pays-for-jump-start | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/09/car-battery-died-in-parking-lot-who-pays-for-jump-start/
+[2026-12-09 22:12:24] --- waiting 60s before next platform ---
+[2026-12-09 22:13:24] FEEDER | car-battery-died-in-parking-lot-who-pays-for-jump-start | START
+[2026-12-09 22:13:26] FEEDER | car-battery-died-in-parking-lot-who-pays-for-jump-start | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/car-battery-died-in-parking-lot-who-pays-for-jump-start-help/
+[2026-12-09 22:13:26] === SYNDICATE DONE: car-battery-died-in-parking-lot-who-pays-for-jump-start | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-09 22:13:26] SYNCED | car-battery-died-in-parking-lot-who-pays-for-jump-start marked in synced-posts.txt
+[2026-12-09 22:13:26] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
