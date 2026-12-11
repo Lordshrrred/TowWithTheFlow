@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-23T09:43:09.926978+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "The Dev.to API key for account TWTF1 (secret DevTO_TWTF1_API_Key) is being rejected with HTTP 401 as invalid or revoked, and both the syndication run and the health check fail on it. The TWTF2 key is also returning 401 in the failure report, so both configured Dev.to keys appear to be invalid, and the code cannot be the cause since it is correctly sending the api-key header.",
-        "instructions": "1. Log in to dev.to as the TWTF1 account and go to Settings > Extensions > Generate New API Key. Copy the new key.\n2. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key with the new key.\n3. Repeat steps 1-2 for the TWTF2 account, updating secret DevTO_TWTF2_API_Key, since its key is also returning 401.\n4. Confirm the keys are not truncated or wrapped in quotes when pasted; the env_clean helper strips quotes, but verify the value.\n5. Re-run the Dev.to health check (check_platform_health.py) or trigger a syndication run for one post to verify HTTP 200/201 before resuming automated syndication.\n6. If the accounts have been locked or the API access revoked by Dev.to, contact Dev.to support or check the account's email for a notice.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-24T09:56:59.298029+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "Dev.to returns HTTP 401 for both API keys (DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key) and the syndication log explicitly states account TWTF2's key is invalid or revoked. The Dev.to API key was revoked or expired, and the rotated secret has not been updated in GitHub Actions. The health check confirms both keys are failing, so this is not a single-account issue.",
         "instructions": "1. Log in to dev.to with the TWTF account owner's credentials (TWTF2 at minimum, and check TWTF1).\n2. Go to Settings > Extensions > DEV Community API Keys and generate a new API key with a descriptive name (e.g. TWTF-syndication-2026-12).\n3. Copy the new key immediately (it is only shown once).\n4. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF2_API_Key with the new key value.\n5. If TWTF1 is also failing, repeat steps 2-3 for that account and update DevTO_TWTF1_API_Key.\n6. Re-run the failed Dev.to syndication for tow-truck-cost-denver-colorado-sunday-night and tire-blowout-on-interstate-what-to-do, or wait for the next scheduled run.\n7. Verify the next health check reports devto as healthy. Do not paste the API key into logs, issues, or chat.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-11T15:10:28.831624+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "Dev.to is rejecting both TWTF1 and TWTF2 API keys with HTTP 401 (unauthorized). The logs show the syndication code selected account TWTF1 and the key is invalid or revoked, which means the GitHub secret DevTO_TWTF1_API_Key (and likely DevTO_TWTF2_API_Key) must be rotated; this cannot be fixed from code or from values visible in the logs.",
+        "instructions": "1. Log in to dev.to with the TWTF1 account (and separately the TWTF2 account if used).\n2. Go to Settings > Extensions > DEV Community API Keys and generate a new API key.\n3. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions.\n4. Update the secret DevTO_TWTF1_API_Key with the new key value (and DevTO_TWTF2_API_Key if that account is also failing).\n5. Re-run the syndication workflow for the failed Dev.to posts, or wait for the next scheduled run.\n6. Confirm the next run logs 'DEVTO | ... | SUCCESS' and that scripts/platform_health.json reports devto as healthy.\n7. Optionally revoke the old keys on dev.to to avoid confusion.",
         "status": "human_required"
       }
     }
