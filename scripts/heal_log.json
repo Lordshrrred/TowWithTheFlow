@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-24T22:28:51.832419+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "Dev.to returns HTTP 401 for both configured accounts (TWTF1 and TWTF2), meaning the API keys stored in the GitHub secrets DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key are invalid or have been revoked. The code and logs confirm the keys are being sent, but Dev.to rejects them, so the keys themselves must be regenerated; no code or config value can be derived from the visible data.",
-        "instructions": "1. Log in to dev.to with the TWTF1 account, go to Settings > Account > DEV Community API Keys, and generate a new API key.\n2. In GitHub, open the TWTF_Feeder (or relevant) repository > Settings > Secrets and variables > Actions, and update the secret DevTO_TWTF1_API_Key with the new key.\n3. Repeat steps 1-2 for the TWTF2 account, updating the secret DevTO_TWTF2_API_Key.\n4. Optionally verify locally by running: curl -H \"api-key: <NEW_KEY>\" https://dev.to/api/articles/me/published (expect HTTP 200).\n5. Re-run the failed syndication for slugs car-stranded-in-desert-heat-what-to-do and does-state-farm-roadside-assistance-have-mileage-limits, or wait for the next scheduled run.\n6. Re-run scripts/check_platform_health.py to confirm the devto check reports healthy.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-24T23:28:56.487242+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "Dev.to returns HTTP 401 for both DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key; the log explicitly states the TWTF1 key is invalid or revoked. The key cannot be validated or regenerated from inside the codebase, so the GitHub secret must be rotated by a human (the health check's own 401 message and the log already confirm this).",
         "instructions": "1. Log in to dev.to with the account associated with TWTF1 (and TWTF2 if it is also failing).\n2. Go to Settings > Extensions > DEV Community API Keys (https://dev.to/settings/extensions).\n3. Generate a new API key with a descriptive name (e.g., 'TWTF1 syndication').\n4. Copy the new key immediately (it is shown only once).\n5. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key with the new value.\n6. Repeat steps 1-5 for DevTO_TWTF2_API_Key if its health check also reports 401.\n7. Re-run the health check (check_platform_health.py) to confirm Dev.to reports healthy.\n8. Optional: re-trigger syndication for the failed posts (water-in-engine-after-driving-through-flood and towing-cost-denver-colorado-flatbed-2) on Dev.to.\n\nSeparately, note from the log that the Claude variation for towing-cost-denver-colorado-flatbed-2 hit max_tokens (output truncated at 1800 tokens) and fell back to the original body. This is not the cause of the Dev.to failure but may be worth raising the max_tokens limit or splitting long posts in a future change.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-11T17:11:49.334753+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "Dev.to API returns HTTP 401 for both configured keys (TWTF1 and TWTF2); the log shows account TWTF1's key is invalid or revoked. No value can be derived from the visible data, so the secret must be regenerated and rotated in GitHub by a human.",
+        "instructions": "1. Log in to dev.to as the TWTF1 account (and TWTF2 if it is also failing).\n2. Go to Settings > Extensions > DEV Community API Keys and generate a new API key (name it e.g. 'TWTF syndication').\n3. Copy the new key once it is displayed.\n4. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions.\n5. Update the secret named DevTO_TWTF1_API_Key with the new value (and DevTO_TWTF2_API_Key if TWTF2 is also invalid).\n6. Re-run the Dev.to syndication for towing-cost-denver-colorado-flatbed-2 (and water-in-engine-after-driving-through-flood, which failed the same way) or wait for the next scheduled run.\n7. Re-run scripts/check_platform_health.py to confirm the devto check reports healthy.",
         "status": "human_required"
       }
     }
