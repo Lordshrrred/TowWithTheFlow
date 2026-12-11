@@ -38,9 +38,9 @@
     {
       "backlinks": 5,
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "path": "/car-died-while-driving-what-now/",
-      "position": 64.33333333333333,
+      "position": 64.75,
       "syndications": 5
     },
     {
@@ -54,10 +54,18 @@
     {
       "backlinks": 4,
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "path": "/what-to-do-if-your-car-breaks-down-at-night/",
-      "position": 88.66666666666667,
+      "position": 84.75,
       "syndications": 5
+    },
+    {
+      "backlinks": 4,
+      "clicks": 0,
+      "impressions": 2,
+      "path": "/battery-dead-but-lights-turn-on/",
+      "position": 59.0,
+      "syndications": 4
     }
   ],
   "cannibalization": [],
@@ -69,10 +77,10 @@
     "weak_engagement": []
   },
   "comparison": {
-    "current_gsc_rows": 5,
+    "current_gsc_rows": 8,
     "previous_gsc_rows": 1
   },
-  "generated_at": "2026-12-10T23:30:38.262898+00:00",
+  "generated_at": "2026-12-11T23:54:52.169345+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -80,12 +88,12 @@
   },
   "periods": {
     "current": [
-      "2026-11-12",
-      "2026-12-09"
+      "2026-11-13",
+      "2026-12-10"
     ],
     "previous": [
-      "2026-10-15",
-      "2026-11-11"
+      "2026-10-16",
+      "2026-11-12"
     ]
   },
   "request_counts": {
@@ -96,14 +104,14 @@
     {
       "cached": false,
       "message": "Fetched Search Console query/page data.",
-      "rows": 6,
+      "rows": 9,
       "source": "search_console",
       "status": "ok"
     },
     {
       "cached": false,
       "message": "Fetched GA4 organic landing-page behavior.",
-      "rows": 554,
+      "rows": 556,
       "source": "ga4",
       "status": "ok"
     }
@@ -112,7 +120,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-10T23:30:38.262898+00:00",
+    "generated_at": "2026-12-11T23:54:52.169345+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -124,65 +132,65 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 6,
+        "rows": 9,
         "source": "search_console",
         "status": "ok"
       },
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 554,
+        "rows": 556,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 65,
-      "completion_rate": 0.9701492537313433,
-      "opens": 67,
+      "completes": 62,
+      "completion_rate": 0.96875,
+      "opens": 64,
       "top_events": [
         {
-          "count": 421,
+          "count": 409,
           "event": "estimate_generated"
         },
         {
-          "count": 266,
+          "count": 258,
           "event": "field_change"
         },
         {
-          "count": 67,
+          "count": 64,
           "event": "calculator_open"
         },
         {
-          "count": 65,
+          "count": 62,
           "event": "calculator_complete"
         }
       ]
     },
     "top_actions": [],
-    "top_landing_page_count": 3,
-    "top_query_count": 5,
+    "top_landing_page_count": 4,
+    "top_query_count": 8,
     "winning_page_count": 0
   },
   "tool_engine": {
-    "completes": 65,
-    "completion_rate": 0.9701492537313433,
-    "opens": 67,
+    "completes": 62,
+    "completion_rate": 0.96875,
+    "opens": 64,
     "top_events": [
       {
-        "count": 421,
+        "count": 409,
         "event": "estimate_generated"
       },
       {
-        "count": 266,
+        "count": 258,
         "event": "field_change"
       },
       {
-        "count": 67,
+        "count": 64,
         "event": "calculator_open"
       },
       {
-        "count": 65,
+        "count": 62,
         "event": "calculator_complete"
       }
     ]
@@ -196,18 +204,23 @@
       "clicks": 0,
       "ctr": 0.0,
       "id": "/what-to-do-if-your-car-breaks-down-at-night/",
-      "impressions": 3,
-      "position": 88.66666666666667,
+      "impressions": 4,
+      "position": 84.75,
       "queries": {
+        "car broke down at night": 1,
         "car broke down on the road at night": 3
       },
       "top_queries": [
         [
           "car broke down on the road at night",
           3
+        ],
+        [
+          "car broke down at night",
+          1
         ]
       ],
-      "weighted_position": 266.0
+      "weighted_position": 339.0
     },
     {
       "categories": [
@@ -216,10 +229,11 @@
       "clicks": 0,
       "ctr": 0.0,
       "id": "/car-died-while-driving-what-now/",
-      "impressions": 3,
-      "position": 64.33333333333333,
+      "impressions": 4,
+      "position": 64.75,
       "queries": {
         "car died": 2,
+        "car dying": 1,
         "engine died": 1
       },
       "top_queries": [
@@ -228,11 +242,35 @@
           2
         ],
         [
+          "car dying",
+          1
+        ],
+        [
           "engine died",
           1
         ]
       ],
-      "weighted_position": 193.0
+      "weighted_position": 259.0
+    },
+    {
+      "categories": [
+        "general roadside"
+      ],
+      "clicks": 0,
+      "ctr": 0.0,
+      "id": "/battery-dead-but-lights-turn-on/",
+      "impressions": 2,
+      "position": 59.0,
+      "queries": {
+        "battery dead but lights come on": 2
+      },
+      "top_queries": [
+        [
+          "battery dead but lights come on",
+          2
+        ]
+      ],
+      "weighted_position": 118.0
     },
     {
       "categories": [
@@ -287,6 +325,26 @@
       ],
       "clicks": 0,
       "ctr": 0.0,
+      "id": "battery dead but lights come on",
+      "impressions": 2,
+      "position": 59.0,
+      "queries": {
+        "battery dead but lights come on": 2
+      },
+      "top_queries": [
+        [
+          "battery dead but lights come on",
+          2
+        ]
+      ],
+      "weighted_position": 118.0
+    },
+    {
+      "categories": [
+        "general roadside"
+      ],
+      "clicks": 0,
+      "ctr": 0.0,
       "id": "car died",
       "impressions": 2,
       "position": 58.5,
@@ -300,6 +358,46 @@
         ]
       ],
       "weighted_position": 117.0
+    },
+    {
+      "categories": [
+        "general roadside"
+      ],
+      "clicks": 0,
+      "ctr": 0.0,
+      "id": "car broke down at night",
+      "impressions": 1,
+      "position": 73.0,
+      "queries": {
+        "car broke down at night": 1
+      },
+      "top_queries": [
+        [
+          "car broke down at night",
+          1
+        ]
+      ],
+      "weighted_position": 73.0
+    },
+    {
+      "categories": [
+        "general roadside"
+      ],
+      "clicks": 0,
+      "ctr": 0.0,
+      "id": "car dying",
+      "impressions": 1,
+      "position": 66.0,
+      "queries": {
+        "car dying": 1
+      },
+      "top_queries": [
+        [
+          "car dying",
+          1
+        ]
+      ],
+      "weighted_position": 66.0
     },
     {
       "categories": [
