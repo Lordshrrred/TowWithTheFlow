@@ -1,11 +1,11 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-12-11T23:54:52.169345+00:00
+Generated: 2026-12-12T22:42:51.131051+00:00
 
 ## 1. Data Connection/Freshness
 
 - **search_console**: ok. Fetched Search Console query/page data. Rows: 9.
-- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 556.
+- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 552.
 - **Normal-run API requests**: Search Console 2; GA4 2; paid LLM/web-search/rank-check 0.
 
 ## 2. Top Organic Landing Pages
@@ -61,13 +61,13 @@ No Search Console asset-pattern evidence yet. Backlog order remains the fallback
 No evidence-ranked actions yet — Search Console and GA4 are connected, but current traffic/impressions haven't crossed the action thresholds. Expected for a newly verified property or low current volume; rerun as more data accumulates.
 
 ## 13. Tool Engine Usage
-- Calculator opens: 64 · Completions: 62 · Completion rate: 96.9%
+- Calculator opens: 63 · Completions: 61 · Completion rate: 96.8%
 | Event | Count |
 | --- | --- |
-| estimate_generated | 409 |
-| field_change | 258 |
-| calculator_open | 64 |
-| calculator_complete | 62 |
+| estimate_generated | 406 |
+| field_change | 257 |
+| calculator_open | 63 |
+| calculator_complete | 61 |
 
 ## 14. Data Limitations
 
