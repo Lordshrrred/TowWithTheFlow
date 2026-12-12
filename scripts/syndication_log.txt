@@ -30748,3 +30748,33 @@
 [2026-12-12 00:14:35] VARIATION | Blogger | Claude error: Incomplete Claude response: max_tokens — using original body
 [2026-12-12 00:14:35] BLOGGER | houston-car-flooded-street-towing-cost | step 3/3: posting to blog 1959471973457654666
 [2026-12-12 00:14:36] BLOGGER | houston-car-flooded-street-towing-cost | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/houston-car-flooded-street-towing-cost.html
+[2026-12-12 01:18:34] === SYNDICATE START: houston-car-flooded-street-towing-cost ===
+[2026-12-12 01:18:34] PREFLIGHT | title: Houston Car Flooded Street Towing Cost: What You'll Pay and What to Do First
+[2026-12-12 01:18:34] PREFLIGHT | date: 2026-12-11
+[2026-12-12 01:18:34] PREFLIGHT | timestamp: 2026-12-12 01:18:34
+[2026-12-12 01:18:34] PREFLIGHT | DEVTO:   configured (account=TWTF1)
+[2026-12-12 01:18:34] PREFLIGHT | TUMBLR:  configured
+[2026-12-12 01:18:34] PREFLIGHT | BLOGGER: configured
+[2026-12-12 01:18:34] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-12 01:18:34] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-12 01:18:34] DEVTO | houston-car-flooded-street-towing-cost | START
+[2026-12-12 01:18:34] DEVTO | houston-car-flooded-street-towing-cost | account=TWTF1
+[2026-12-12 01:18:34] DEVTO | houston-car-flooded-street-towing-cost | FAIL | HTTP 401: account TWTF1 key is invalid or revoked — rotate GitHub secret DevTO_TWTF1_API_Key
+[2026-12-12 01:18:34] --- waiting 60s before next platform ---
+[2026-12-12 01:19:34] TUMBLR | houston-car-flooded-street-towing-cost | START
+[2026-12-12 01:19:35] TUMBLR | houston-car-flooded-street-towing-cost | SUCCESS | https://towwiththeflow.tumblr.com/post/835781735294910464
+[2026-12-12 01:19:35] --- waiting 60s before next platform ---
+[2026-12-12 01:20:35] BLOGGER | houston-car-flooded-street-towing-cost | START
+[2026-12-12 01:20:35] BLOGGER | houston-car-flooded-street-towing-cost | step 1/3: refreshing access token
+[2026-12-12 01:20:35] BLOGGER | houston-car-flooded-street-towing-cost | step 2/3: converting markdown to HTML
+[2026-12-12 01:20:35] BLOGGER | houston-car-flooded-street-towing-cost | step 3/3: posting to blog 1959471973457654666
+[2026-12-12 01:20:36] BLOGGER | houston-car-flooded-street-towing-cost | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/houston-car-flooded-street-towing-cost_01336555798.html
+[2026-12-12 01:20:36] --- waiting 60s before next platform ---
+[2026-12-12 01:21:36] WORDPRESS | houston-car-flooded-street-towing-cost | START
+[2026-12-12 01:21:43] WORDPRESS | houston-car-flooded-street-towing-cost | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/12/houston-car-flooded-street-towing-cost-2/
+[2026-12-12 01:21:43] --- waiting 60s before next platform ---
+[2026-12-12 01:22:43] FEEDER | houston-car-flooded-street-towing-cost | START
+[2026-12-12 01:22:45] FEEDER | houston-car-flooded-street-towing-cost | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/houston-car-flooded-street-towing-cost-help/
+[2026-12-12 01:22:45] === SYNDICATE DONE: houston-car-flooded-street-towing-cost | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-12 01:22:45] SYNCED | houston-car-flooded-street-towing-cost marked in synced-posts.txt
+[2026-12-12 01:22:45] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
