@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-24T23:28:56.487242+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "Dev.to returns HTTP 401 for account TWTF2 (and the health check shows TWTF1/TWTF2 both failing), meaning the API key stored in the GitHub secret DevTO_TWTF2_API_Key is invalid or was revoked. The Dev.to key cannot be regenerated or verified from within this system, so the secret must be rotated manually by the account owner.",
-        "instructions": "1. Log in to dev.to with the TWTF2 account (the account that owns the blog posts).\n2. Go to Settings > Extensions (https://dev.to/settings/extensions) and scroll to 'DEV Community API Keys'.\n3. Revoke the old key if it still appears, then click 'Generate API Key', give it a description such as 'TWTF syndication', and copy the new key.\n4. In the GitHub repository for this project, open Settings > Secrets and variables > Actions and update the secret named exactly DevTO_TWTF2_API_Key with the new key value.\n5. If the TWTF1 account is also in use, repeat steps 1-4 for DevTO_TWTF1_API_Key while logged into that account.\n6. Re-run the syndication workflow for car-broke-down-in-toll-lane-what-to-do and does-state-farm-roadside-assistance-have-mileage-limits to backfill Dev.to, or let the next scheduled run pick them up, and confirm the health check (check_platform_health.py) reports devto as healthy.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-25T08:38:47.707578+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "Dev.to API returns HTTP 401 for both configured keys (TWTF1 and TWTF2); the log shows account TWTF1's key is invalid or revoked. No value can be derived from the visible data, so the secret must be regenerated and rotated in GitHub by a human.",
         "instructions": "1. Log in to dev.to as the TWTF1 account (and TWTF2 if it is also failing).\n2. Go to Settings > Extensions > DEV Community API Keys and generate a new API key (name it e.g. 'TWTF syndication').\n3. Copy the new key once it is displayed.\n4. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions.\n5. Update the secret named DevTO_TWTF1_API_Key with the new value (and DevTO_TWTF2_API_Key if TWTF2 is also invalid).\n6. Re-run the Dev.to syndication for towing-cost-denver-colorado-flatbed-2 (and water-in-engine-after-driving-through-flood, which failed the same way) or wait for the next scheduled run.\n7. Re-run scripts/check_platform_health.py to confirm the devto check reports healthy.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-12T09:37:16.358179+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "The Dev.to API returned HTTP 401 for both configured accounts (TWTF1 and TWTF2). The syndication log explicitly reports that the TWTF1 key is invalid or revoked, and the health check reports the same 401 for both keys, meaning the keys stored in GitHub secrets (DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key) are no longer valid. This is a credential problem that cannot be resolved from code, and new key values cannot be derived from the available data.",
+        "instructions": "1. Log in to dev.to with the TWTF1 account and go to Settings > Extensions (https://dev.to/settings/extensions).\n2. Under 'DEV Community API Keys', generate a new API key (name it e.g. 'TWTF syndication').\n3. Repeat for the TWTF2 account if it is also needed (the health check shows it failing too).\n4. In the GitHub repository settings, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key with the new TWTF1 key.\n5. Update DevTO_TWTF2_API_Key with the new TWTF2 key, if that account is in use.\n6. Confirm that the account key matches the intended account, since the API key is tied to the account that generated it.\n7. Re-run the health check (check_platform_health.py) or trigger the next syndication run to verify that Dev.to returns HTTP 200/201 instead of 401.\n8. Optionally, the variation-generation log showing 'max_tokens' truncation for Blogger/Claude is unrelated to this failure but may need separate attention (increase max_tokens for long articles).",
         "status": "human_required"
       }
     }
