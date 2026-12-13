@@ -30808,3 +30808,33 @@
 [2026-12-12 19:14:48] === SYNDICATE DONE: does-car-insurance-pay-for-tow-after-accident | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-12 19:14:48] SYNCED | does-car-insurance-pay-for-tow-after-accident marked in synced-posts.txt
 [2026-12-12 19:14:48] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-12 21:46:25] === SYNDICATE START: phoenix-car-overheated-desert-towing-cost ===
+[2026-12-12 21:46:25] PREFLIGHT | title: Phoenix Car Overheated in the Desert: Towing Cost and What to Do
+[2026-12-12 21:46:25] PREFLIGHT | date: 2026-12-12
+[2026-12-12 21:46:25] PREFLIGHT | timestamp: 2026-12-12 21:46:25
+[2026-12-12 21:46:25] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-12-12 21:46:25] PREFLIGHT | TUMBLR:  configured
+[2026-12-12 21:46:25] PREFLIGHT | BLOGGER: configured
+[2026-12-12 21:46:25] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-12 21:46:25] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-12 21:46:25] DEVTO | phoenix-car-overheated-desert-towing-cost | START
+[2026-12-12 21:46:25] DEVTO | phoenix-car-overheated-desert-towing-cost | account=TWTF2
+[2026-12-12 21:46:25] DEVTO | phoenix-car-overheated-desert-towing-cost | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-12-12 21:46:25] --- waiting 60s before next platform ---
+[2026-12-12 21:47:25] TUMBLR | phoenix-car-overheated-desert-towing-cost | START
+[2026-12-12 21:47:26] TUMBLR | phoenix-car-overheated-desert-towing-cost | SUCCESS | https://towwiththeflow.tumblr.com/post/835858984529444864
+[2026-12-12 21:47:26] --- waiting 60s before next platform ---
+[2026-12-12 21:48:26] BLOGGER | phoenix-car-overheated-desert-towing-cost | START
+[2026-12-12 21:48:26] BLOGGER | phoenix-car-overheated-desert-towing-cost | step 1/3: refreshing access token
+[2026-12-12 21:48:26] BLOGGER | phoenix-car-overheated-desert-towing-cost | step 2/3: converting markdown to HTML
+[2026-12-12 21:48:26] BLOGGER | phoenix-car-overheated-desert-towing-cost | step 3/3: posting to blog 1959471973457654666
+[2026-12-12 21:48:26] BLOGGER | phoenix-car-overheated-desert-towing-cost | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/phoenix-car-overheated-in-desert-towing.html
+[2026-12-12 21:48:26] --- waiting 60s before next platform ---
+[2026-12-12 21:49:26] WORDPRESS | phoenix-car-overheated-desert-towing-cost | START
+[2026-12-12 21:49:34] WORDPRESS | phoenix-car-overheated-desert-towing-cost | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/12/phoenix-car-overheated-desert-towing-cost/
+[2026-12-12 21:49:34] --- waiting 60s before next platform ---
+[2026-12-12 21:50:34] FEEDER | phoenix-car-overheated-desert-towing-cost | START
+[2026-12-12 21:50:35] FEEDER | phoenix-car-overheated-desert-towing-cost | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/phoenix-car-overheated-desert-towing-cost-tips/
+[2026-12-12 21:50:35] === SYNDICATE DONE: phoenix-car-overheated-desert-towing-cost | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-12 21:50:35] SYNCED | phoenix-car-overheated-desert-towing-cost marked in synced-posts.txt
+[2026-12-12 21:50:35] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
