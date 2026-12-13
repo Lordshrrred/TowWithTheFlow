@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-26T08:22:32.844685+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "Dev.to returns HTTP 401 for account TWTF1 (and the health check shows TWTF2 also failing with 401), meaning the API keys stored in GitHub secrets DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key are invalid or revoked. The syndication code itself is correct; the credentials must be regenerated in the Dev.to account settings and updated as GitHub secrets. Since I cannot see or generate valid Dev.to keys, a human must rotate them.",
-        "instructions": "1. Log into Dev.to as the TWTF1 account and go to Settings > Extensions > DEV Community API Keys.\n2. Generate a new API key (description e.g. 'TWTF syndication automation') and copy it.\n3. In the GitHub repository, go to Settings > Secrets and variables > Actions and update secret DevTO_TWTF1_API_Key with the new key.\n4. Repeat steps 1-3 for the TWTF2 account, updating secret DevTO_TWTF2_API_Key.\n5. Revoke the old keys in Dev.to settings if they are still listed.\n6. Re-run the health check (check_platform_health.py) or trigger the syndication workflow for one post to confirm HTTP 200/201 responses from dev.to/api/articles/me/published.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-26T09:23:09.385136+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "Dev.to returns HTTP 401 for both TWTF1 and TWTF2 API keys, which indicates the stored GitHub secrets (DevTO_TWTF1_API_Key / DevTO_TWTF2_API_Key) are invalid, revoked, or expired. The health check confirms this across both accounts, so the code is functioning correctly and the credentials themselves need rotation.",
         "instructions": "1. Log in to dev.to with the TWTF1 account and go to Settings > Account > DEV Community API Keys.\n2. Generate a new API key (name it e.g. 'TWTF syndication') and copy it.\n3. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key with the new key.\n4. Repeat steps 1-3 for the TWTF2 account, updating DevTO_TWTF2_API_Key.\n5. If either account has been suspended or the key is still rejected after regeneration, verify the account is in good standing on dev.to.\n6. Re-run the platform health check (check_platform_health.py) to confirm Dev.to reports healthy, then re-trigger syndication for the failed posts (houston-car-flooded-street-towing-cost and does-car-insurance-pay-for-tow-after-accident) if desired.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-13T05:29:58.378458+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "Dev.to returns HTTP 401 for account TWTF2 (and the health check shows TWTF1 also failing with unauthorized), meaning the DevTO_TWTF2_API_Key GitHub secret is invalid or revoked. The key cannot be repaired from code or from the error response, so it must be regenerated in the Dev.to account settings and re-stored as the GitHub secret.",
+        "instructions": "1. Log in to dev.to with the TWTF2 account (the account that owns the 'Tow With The Flow' syndication).\n2. Go to Settings > Extensions (https://dev.to/settings/extensions) and scroll to 'DEV Community API Keys'.\n3. Revoke the existing key labeled for this blog (if still listed) and click 'Generate API Key' with a description such as 'TWTF syndication'.\n4. Copy the new key immediately (it is shown only once).\n5. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret named exactly DevTO_TWTF2_API_Key with the new value.\n6. If the TWTF1 account is also in use, repeat steps 1-5 for it and update DevTO_TWTF1_API_Key; the health check reports TWTF1 as unauthorized too.\n7. Re-run the health check workflow (check_platform_health.py) and confirm the devto check reports 'healthy'.\n8. Re-run the syndication for the failed posts (does-car-insurance-pay-for-tow-after-accident and phoenix-car-overheated-desert-towing-cost) or let the next scheduled run pick them up, and verify Dev.to publication succeeds.\n9. Note: the Dev.to entries in synced-posts.txt were recorded as partial successes; after the key is fixed, consider whether those two slugs should be republished to Dev.to specifically.",
         "status": "human_required"
       }
     }
