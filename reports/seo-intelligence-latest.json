@@ -39,8 +39,8 @@
       "backlinks": 5,
       "clicks": 0,
       "impressions": 4,
-      "path": "/car-died-while-driving-what-now/",
-      "position": 64.75,
+      "path": "/what-to-do-if-your-car-breaks-down-at-night/",
+      "position": 84.75,
       "syndications": 5
     },
     {
@@ -55,8 +55,8 @@
       "backlinks": 4,
       "clicks": 0,
       "impressions": 4,
-      "path": "/what-to-do-if-your-car-breaks-down-at-night/",
-      "position": 84.75,
+      "path": "/car-died-while-driving-what-now/",
+      "position": 64.75,
       "syndications": 5
     },
     {
@@ -80,7 +80,7 @@
     "current_gsc_rows": 8,
     "previous_gsc_rows": 1
   },
-  "generated_at": "2026-12-12T22:42:51.131051+00:00",
+  "generated_at": "2026-12-13T22:14:08.559527+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -88,12 +88,12 @@
   },
   "periods": {
     "current": [
-      "2026-11-14",
-      "2026-12-11"
+      "2026-11-15",
+      "2026-12-12"
     ],
     "previous": [
-      "2026-10-17",
-      "2026-11-13"
+      "2026-10-18",
+      "2026-11-14"
     ]
   },
   "request_counts": {
@@ -111,7 +111,7 @@
     {
       "cached": false,
       "message": "Fetched GA4 organic landing-page behavior.",
-      "rows": 552,
+      "rows": 542,
       "source": "ga4",
       "status": "ok"
     }
@@ -120,7 +120,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-12T22:42:51.131051+00:00",
+    "generated_at": "2026-12-13T22:14:08.559527+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -139,30 +139,30 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 552,
+        "rows": 542,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 61,
-      "completion_rate": 0.9682539682539683,
-      "opens": 63,
+      "completes": 58,
+      "completion_rate": 0.9666666666666667,
+      "opens": 60,
       "top_events": [
         {
-          "count": 406,
+          "count": 391,
           "event": "estimate_generated"
         },
         {
-          "count": 257,
+          "count": 250,
           "event": "field_change"
         },
         {
-          "count": 63,
+          "count": 60,
           "event": "calculator_open"
         },
         {
-          "count": 61,
+          "count": 58,
           "event": "calculator_complete"
         }
       ]
@@ -173,24 +173,24 @@
     "winning_page_count": 0
   },
   "tool_engine": {
-    "completes": 61,
-    "completion_rate": 0.9682539682539683,
-    "opens": 63,
+    "completes": 58,
+    "completion_rate": 0.9666666666666667,
+    "opens": 60,
     "top_events": [
       {
-        "count": 406,
+        "count": 391,
         "event": "estimate_generated"
       },
       {
-        "count": 257,
+        "count": 250,
         "event": "field_change"
       },
       {
-        "count": 63,
+        "count": 60,
         "event": "calculator_open"
       },
       {
-        "count": 61,
+        "count": 58,
         "event": "calculator_complete"
       }
     ]
