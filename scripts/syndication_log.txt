@@ -30868,3 +30868,33 @@
 [2026-12-12 22:44:44] === SYNDICATE DONE: does-state-farm-roadside-assistance-include-towing | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-12 22:44:44] SYNCED | does-state-farm-roadside-assistance-include-towing marked in synced-posts.txt
 [2026-12-12 22:44:44] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-12 23:31:52] === SYNDICATE START: chicago-pothole-flat-tire-roadside-service-cost ===
+[2026-12-12 23:31:52] PREFLIGHT | title: Chicago Pothole Flat Tire Roadside Service Cost: What You'll Pay
+[2026-12-12 23:31:52] PREFLIGHT | date: 2026-12-12
+[2026-12-12 23:31:52] PREFLIGHT | timestamp: 2026-12-12 23:31:52
+[2026-12-12 23:31:52] PREFLIGHT | DEVTO:   configured (account=TWTF1)
+[2026-12-12 23:31:52] PREFLIGHT | TUMBLR:  configured
+[2026-12-12 23:31:52] PREFLIGHT | BLOGGER: configured
+[2026-12-12 23:31:52] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-12 23:31:52] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-12 23:31:52] DEVTO | chicago-pothole-flat-tire-roadside-service-cost | START
+[2026-12-12 23:31:52] DEVTO | chicago-pothole-flat-tire-roadside-service-cost | account=TWTF1
+[2026-12-12 23:31:52] DEVTO | chicago-pothole-flat-tire-roadside-service-cost | FAIL | HTTP 401: account TWTF1 key is invalid or revoked — rotate GitHub secret DevTO_TWTF1_API_Key
+[2026-12-12 23:31:52] --- waiting 60s before next platform ---
+[2026-12-12 23:32:52] TUMBLR | chicago-pothole-flat-tire-roadside-service-cost | START
+[2026-12-12 23:32:53] TUMBLR | chicago-pothole-flat-tire-roadside-service-cost | SUCCESS | https://towwiththeflow.tumblr.com/post/835865619217989632
+[2026-12-12 23:32:53] --- waiting 60s before next platform ---
+[2026-12-12 23:33:53] BLOGGER | chicago-pothole-flat-tire-roadside-service-cost | START
+[2026-12-12 23:33:53] BLOGGER | chicago-pothole-flat-tire-roadside-service-cost | step 1/3: refreshing access token
+[2026-12-12 23:33:53] BLOGGER | chicago-pothole-flat-tire-roadside-service-cost | step 2/3: converting markdown to HTML
+[2026-12-12 23:33:53] BLOGGER | chicago-pothole-flat-tire-roadside-service-cost | step 3/3: posting to blog 1959471973457654666
+[2026-12-12 23:33:54] BLOGGER | chicago-pothole-flat-tire-roadside-service-cost | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/chicago-pothole-flat-tire-roadside.html
+[2026-12-12 23:33:54] --- waiting 60s before next platform ---
+[2026-12-12 23:34:54] WORDPRESS | chicago-pothole-flat-tire-roadside-service-cost | START
+[2026-12-12 23:35:01] WORDPRESS | chicago-pothole-flat-tire-roadside-service-cost | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/12/chicago-pothole-flat-tire-roadside-service-cost/
+[2026-12-12 23:35:01] --- waiting 60s before next platform ---
+[2026-12-12 23:36:01] FEEDER | chicago-pothole-flat-tire-roadside-service-cost | START
+[2026-12-12 23:36:02] FEEDER | chicago-pothole-flat-tire-roadside-service-cost | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/chicago-pothole-flat-tire-roadside-service-cost-help/
+[2026-12-12 23:36:02] === SYNDICATE DONE: chicago-pothole-flat-tire-roadside-service-cost | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-12 23:36:02] SYNCED | chicago-pothole-flat-tire-roadside-service-cost marked in synced-posts.txt
+[2026-12-12 23:36:02] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
