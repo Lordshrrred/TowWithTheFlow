@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T14:36:07.716542+00:00",
+  "checked_at": "2026-12-14T14:37:14.348347+00:00",
   "checks": {
     "blogger": {
       "detail": "TowingandFlowingRoadsideDenver",
@@ -16,10 +16,10 @@
       "status": "healthy"
     },
     "wordpress": {
-      "detail": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
-      "status": "unhealthy"
+      "detail": "{\"client_id\":\"137511\",\"user_id\":\"279481686\",\"blog_id\":\"254081218\",\"scope\":\"posts media\"}",
+      "status": "healthy"
     }
   },
   "last_alert_at": "",
-  "unhealthy_count": 2
+  "unhealthy_count": 1
 }
