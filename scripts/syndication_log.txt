@@ -30928,3 +30928,33 @@
 [2026-12-13 19:10:13] === SYNDICATE DONE: towing-limit-roadside-assistance-policy-how-many-miles | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-13 19:10:13] SYNCED | towing-limit-roadside-assistance-policy-how-many-miles marked in synced-posts.txt
 [2026-12-13 19:10:13] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-13 20:54:45] === SYNDICATE START: new-york-city-car-towed-from-street-how-much-to-get-back ===
+[2026-12-13 20:54:45] PREFLIGHT | title: NYC Car Towed From Street: How Much to Get It Back
+[2026-12-13 20:54:45] PREFLIGHT | date: 2026-12-13
+[2026-12-13 20:54:45] PREFLIGHT | timestamp: 2026-12-13 20:54:45
+[2026-12-13 20:54:45] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-12-13 20:54:45] PREFLIGHT | TUMBLR:  configured
+[2026-12-13 20:54:45] PREFLIGHT | BLOGGER: configured
+[2026-12-13 20:54:45] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-13 20:54:45] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-13 20:54:45] DEVTO | new-york-city-car-towed-from-street-how-much-to-get-back | START
+[2026-12-13 20:54:45] DEVTO | new-york-city-car-towed-from-street-how-much-to-get-back | account=TWTF2
+[2026-12-13 20:54:45] DEVTO | new-york-city-car-towed-from-street-how-much-to-get-back | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-12-13 20:54:45] --- waiting 60s before next platform ---
+[2026-12-13 20:55:45] TUMBLR | new-york-city-car-towed-from-street-how-much-to-get-back | START
+[2026-12-13 20:55:46] TUMBLR | new-york-city-car-towed-from-street-how-much-to-get-back | SUCCESS | https://towwiththeflow.tumblr.com/post/835946330839990272
+[2026-12-13 20:55:46] --- waiting 60s before next platform ---
+[2026-12-13 20:56:46] BLOGGER | new-york-city-car-towed-from-street-how-much-to-get-back | START
+[2026-12-13 20:56:46] BLOGGER | new-york-city-car-towed-from-street-how-much-to-get-back | step 1/3: refreshing access token
+[2026-12-13 20:56:46] BLOGGER | new-york-city-car-towed-from-street-how-much-to-get-back | step 2/3: converting markdown to HTML
+[2026-12-13 20:56:46] BLOGGER | new-york-city-car-towed-from-street-how-much-to-get-back | step 3/3: posting to blog 1959471973457654666
+[2026-12-13 20:56:47] BLOGGER | new-york-city-car-towed-from-street-how-much-to-get-back | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/nyc-car-towed-from-street-how-much-to.html
+[2026-12-13 20:56:47] --- waiting 60s before next platform ---
+[2026-12-13 20:57:47] WORDPRESS | new-york-city-car-towed-from-street-how-much-to-get-back | START
+[2026-12-13 20:57:56] WORDPRESS | new-york-city-car-towed-from-street-how-much-to-get-back | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/13/new-york-city-car-towed-from-street-how-much-to-get-back/
+[2026-12-13 20:57:56] --- waiting 60s before next platform ---
+[2026-12-13 20:58:56] FEEDER | new-york-city-car-towed-from-street-how-much-to-get-back | START
+[2026-12-13 20:58:58] FEEDER | new-york-city-car-towed-from-street-how-much-to-get-back | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/new-york-city-car-towed-from-street-how-much-to-get-back-guide/
+[2026-12-13 20:58:58] === SYNDICATE DONE: new-york-city-car-towed-from-street-how-much-to-get-back | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-13 20:58:58] SYNCED | new-york-city-car-towed-from-street-how-much-to-get-back marked in synced-posts.txt
+[2026-12-13 20:58:58] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
