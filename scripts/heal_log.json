@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-11-28T07:52:38.420785+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "Dev.to returns HTTP 401 for account TWTF1 (and TWTF2 in the health check), meaning the API keys stored in the GitHub secrets DevTO_TWTF1_API_Key / DevTO_TWTF2_API_Key are invalid or revoked. The syndication code and health check are functioning correctly; the credential itself must be regenerated on Dev.to and re-saved as a secret.",
-        "instructions": "1. Log in to dev.to with the TWTF1 account (and separately the TWTF2 account if it is also in use).\n2. Go to Settings > Extensions > DEV Community API Keys.\n3. Revoke the existing key(s) and generate a new API key, giving it a descriptive name such as 'TWTF syndication'.\n4. Copy the new key immediately (it is shown only once).\n5. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions.\n6. Update secret DevTO_TWTF1_API_Key with the new TWTF1 key, and DevTO_TWTF2_API_Key with the TWTF2 key if applicable.\n7. Re-run the syndication workflow for the failed posts (does-allstate-cover-towing-after-breakdown-insurance and does-car-warranty-cover-towing-cost-breakdown) or re-run check_platform_health.py to confirm the Dev.to check reports healthy.\n8. Confirm that the account being used matches the intended Dev.to account, since the two keys belong to separate accounts.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-11-28T08:53:16.889258+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "Dev.to returns HTTP 401 for both API keys (DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key), meaning the keys are invalid or revoked. The syndication log explicitly identifies TWTF1 as the failing account, and the health check fails for both accounts, indicating the stored secrets themselves are no longer valid. The new key value cannot be derived from the available information, so the secrets must be regenerated in the Dev.to account settings and updated in GitHub.",
         "instructions": "1. Log in to dev.to with the TWTF1 account and go to Settings > Account > DEV Community API Keys (https://dev.to/settings/extensions).\n2. Generate a new API key with a descriptive name (e.g. 'TWTF syndication').\n3. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key with the new key.\n4. Repeat steps 1-3 for the TWTF2 account, updating DevTO_TWTF2_API_Key.\n5. Re-run the failed Dev.to syndication for smoke-coming-from-under-hood-while-driving and towing-cost-chicago-illinois-after-hours, or re-run check_platform_health.py to confirm both keys return healthy.\n6. If the accounts were deleted or suspended, restore access or create replacement accounts before updating secrets.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-15T14:58:43.492648+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "The Dev.to API key for account TWTF1 (GitHub secret DevTO_TWTF1_API_Key) is being rejected with HTTP 401 as invalid or revoked, and the TWTF2 key check also returned 401 in the health check. Both Dev.to credentials need to be regenerated, since no code change can fix an expired or revoked key.",
+        "instructions": "1. Log in to dev.to with the TWTF1 account and go to Settings > Extensions > DEV Community API Keys. 2. Revoke the old key if still listed, then generate a new API key with a descriptive name (e.g. 'TWTF syndication'). 3. Copy the new key. 4. In the GitHub repository, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key with the new value. 5. Repeat steps 1-4 for the TWTF2 account, updating the secret DevTO_TWTF2_API_Key. 6. Re-run the health check (check_platform_health.py) to confirm devto reports 'healthy'. 7. Re-run the syndication workflow for towing-cost-chicago-illinois-after-hours and smoke-coming-from-under-hood-while-driving to backfill the missed Dev.to posts (ensure the slugs are not already marked as synced for Dev.to, or add a manual retry entry).",
         "status": "human_required"
       }
     }
