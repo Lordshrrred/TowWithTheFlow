@@ -80,7 +80,7 @@
     "current_gsc_rows": 8,
     "previous_gsc_rows": 1
   },
-  "generated_at": "2026-12-16T02:38:32.962388+00:00",
+  "generated_at": "2026-12-16T17:33:59.421302+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -97,20 +97,20 @@
     ]
   },
   "request_counts": {
-    "ga4": 2,
-    "gsc": 2
+    "ga4": 0,
+    "gsc": 0
   },
   "statuses": [
     {
-      "cached": false,
-      "message": "Fetched Search Console query/page data.",
+      "cached": true,
+      "message": "Loaded Search Console data from private cache.",
       "rows": 9,
       "source": "search_console",
       "status": "ok"
     },
     {
-      "cached": false,
-      "message": "Fetched GA4 organic landing-page behavior.",
+      "cached": true,
+      "message": "Loaded GA4 organic landing-page data from private cache.",
       "rows": 548,
       "source": "ga4",
       "status": "ok"
@@ -120,25 +120,25 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-16T02:38:32.962388+00:00",
+    "generated_at": "2026-12-16T17:33:59.421302+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
     "request_counts": {
-      "ga4": 2,
-      "gsc": 2
+      "ga4": 0,
+      "gsc": 0
     },
     "statuses": [
       {
-        "cached": false,
-        "message": "Fetched Search Console query/page data.",
+        "cached": true,
+        "message": "Loaded Search Console data from private cache.",
         "rows": 9,
         "source": "search_console",
         "status": "ok"
       },
       {
-        "cached": false,
-        "message": "Fetched GA4 organic landing-page behavior.",
+        "cached": true,
+        "message": "Loaded GA4 organic landing-page data from private cache.",
         "rows": 548,
         "source": "ga4",
         "status": "ok"

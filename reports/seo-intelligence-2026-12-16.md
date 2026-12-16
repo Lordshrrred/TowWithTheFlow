@@ -1,12 +1,12 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-12-16T02:38:32.962388+00:00
+Generated: 2026-12-16T17:33:59.421302+00:00
 
 ## 1. Data Connection/Freshness
 
-- **search_console**: ok. Fetched Search Console query/page data. Rows: 9.
-- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 548.
-- **Normal-run API requests**: Search Console 2; GA4 2; paid LLM/web-search/rank-check 0.
+- **search_console**: ok from private cache. Loaded Search Console data from private cache. Rows: 9.
+- **ga4**: ok from private cache. Loaded GA4 organic landing-page data from private cache. Rows: 548.
+- **Normal-run API requests**: Search Console 0; GA4 0; paid LLM/web-search/rank-check 0.
 
 ## 2. Top Organic Landing Pages
 | Page | Clicks | Impressions | CTR | Avg position |
