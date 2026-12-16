@@ -31279,3 +31279,33 @@
 [2026-12-16 00:10:54] VARIATION | Blogger | Claude error: Incomplete Claude response: max_tokens — using original body
 [2026-12-16 00:10:54] BLOGGER | tow-truck-cost-seattle-washington-steep-hill | step 3/3: posting to blog 1959471973457654666
 [2026-12-16 00:10:55] BLOGGER | tow-truck-cost-seattle-washington-steep-hill | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/tow-truck-cost-in-seattle-washington-on.html
+[2026-12-16 00:44:15] === SYNDICATE START: tow-truck-cost-seattle-washington-steep-hill ===
+[2026-12-16 00:44:15] PREFLIGHT | title: Tow Truck Cost in Seattle, Washington on a Steep Hill: What You'll Pay
+[2026-12-16 00:44:15] PREFLIGHT | date: 2026-12-15
+[2026-12-16 00:44:15] PREFLIGHT | timestamp: 2026-12-16 00:44:15
+[2026-12-16 00:44:15] PREFLIGHT | DEVTO:   configured (account=TWTF1)
+[2026-12-16 00:44:15] PREFLIGHT | TUMBLR:  configured
+[2026-12-16 00:44:15] PREFLIGHT | BLOGGER: configured
+[2026-12-16 00:44:15] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-16 00:44:15] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-16 00:44:15] DEVTO | tow-truck-cost-seattle-washington-steep-hill | START
+[2026-12-16 00:44:15] DEVTO | tow-truck-cost-seattle-washington-steep-hill | account=TWTF1
+[2026-12-16 00:44:15] DEVTO | tow-truck-cost-seattle-washington-steep-hill | FAIL | HTTP 401: account TWTF1 key is invalid or revoked — rotate GitHub secret DevTO_TWTF1_API_Key
+[2026-12-16 00:44:15] --- waiting 60s before next platform ---
+[2026-12-16 00:45:15] TUMBLR | tow-truck-cost-seattle-washington-steep-hill | START
+[2026-12-16 00:45:16] TUMBLR | tow-truck-cost-seattle-washington-steep-hill | SUCCESS | https://towwiththeflow.tumblr.com/post/836141964111101952
+[2026-12-16 00:45:16] --- waiting 60s before next platform ---
+[2026-12-16 00:46:16] BLOGGER | tow-truck-cost-seattle-washington-steep-hill | START
+[2026-12-16 00:46:16] BLOGGER | tow-truck-cost-seattle-washington-steep-hill | step 1/3: refreshing access token
+[2026-12-16 00:46:16] BLOGGER | tow-truck-cost-seattle-washington-steep-hill | step 2/3: converting markdown to HTML
+[2026-12-16 00:46:16] BLOGGER | tow-truck-cost-seattle-washington-steep-hill | step 3/3: posting to blog 1959471973457654666
+[2026-12-16 00:46:17] BLOGGER | tow-truck-cost-seattle-washington-steep-hill | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/tow-truck-cost-in-seattle-washington-on_01423625187.html
+[2026-12-16 00:46:17] --- waiting 60s before next platform ---
+[2026-12-16 00:47:17] WORDPRESS | tow-truck-cost-seattle-washington-steep-hill | START
+[2026-12-16 00:47:27] WORDPRESS | tow-truck-cost-seattle-washington-steep-hill | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/16/tow-truck-cost-seattle-washington-steep-hill/
+[2026-12-16 00:47:27] --- waiting 60s before next platform ---
+[2026-12-16 00:48:27] FEEDER | tow-truck-cost-seattle-washington-steep-hill | START
+[2026-12-16 00:48:29] FEEDER | tow-truck-cost-seattle-washington-steep-hill | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/tow-truck-cost-seattle-washington-steep-hill-help/
+[2026-12-16 00:48:29] === SYNDICATE DONE: tow-truck-cost-seattle-washington-steep-hill | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-16 00:48:29] SYNCED | tow-truck-cost-seattle-washington-steep-hill marked in synced-posts.txt
+[2026-12-16 00:48:29] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
