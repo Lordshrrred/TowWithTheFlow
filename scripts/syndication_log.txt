@@ -31310,3 +31310,33 @@
 [2026-12-16 00:48:29] SYNCED | tow-truck-cost-seattle-washington-steep-hill marked in synced-posts.txt
 [2026-12-16 00:48:29] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
 [2026-12-16 11:30:23] KEYWORD_RESEARCH: Adaptive keyword generation skipped: 365 pending keywords, 91.2 publishing days remaining. 91.2 publishing days of inventory remain, above the 90 day pause threshold.
+[2026-12-16 12:59:51] === SYNDICATE START: car-stalled-at-intersection-pushing-it-to-safety ===
+[2026-12-16 12:59:51] PREFLIGHT | title: Car Stalled at Intersection: How to Push It to Safety
+[2026-12-16 12:59:51] PREFLIGHT | date: 2026-12-16
+[2026-12-16 12:59:51] PREFLIGHT | timestamp: 2026-12-16 12:59:51
+[2026-12-16 12:59:51] PREFLIGHT | DEVTO:   configured (account=TWTF2)
+[2026-12-16 12:59:51] PREFLIGHT | TUMBLR:  configured
+[2026-12-16 12:59:51] PREFLIGHT | BLOGGER: configured
+[2026-12-16 12:59:51] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-16 12:59:51] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-16 12:59:51] DEVTO | car-stalled-at-intersection-pushing-it-to-safety | START
+[2026-12-16 12:59:51] DEVTO | car-stalled-at-intersection-pushing-it-to-safety | account=TWTF2
+[2026-12-16 12:59:51] DEVTO | car-stalled-at-intersection-pushing-it-to-safety | FAIL | HTTP 401: account TWTF2 key is invalid or revoked — rotate GitHub secret DevTO_TWTF2_API_Key
+[2026-12-16 12:59:51] --- waiting 60s before next platform ---
+[2026-12-16 13:00:51] TUMBLR | car-stalled-at-intersection-pushing-it-to-safety | START
+[2026-12-16 13:00:52] TUMBLR | car-stalled-at-intersection-pushing-it-to-safety | SUCCESS | https://towwiththeflow.tumblr.com/post/836188243621019648
+[2026-12-16 13:00:52] --- waiting 60s before next platform ---
+[2026-12-16 13:01:52] BLOGGER | car-stalled-at-intersection-pushing-it-to-safety | START
+[2026-12-16 13:01:52] BLOGGER | car-stalled-at-intersection-pushing-it-to-safety | step 1/3: refreshing access token
+[2026-12-16 13:01:52] BLOGGER | car-stalled-at-intersection-pushing-it-to-safety | step 2/3: converting markdown to HTML
+[2026-12-16 13:01:52] BLOGGER | car-stalled-at-intersection-pushing-it-to-safety | step 3/3: posting to blog 1959471973457654666
+[2026-12-16 13:01:53] BLOGGER | car-stalled-at-intersection-pushing-it-to-safety | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/car-stalled-at-intersection-how-to-push.html
+[2026-12-16 13:01:53] --- waiting 60s before next platform ---
+[2026-12-16 13:02:53] WORDPRESS | car-stalled-at-intersection-pushing-it-to-safety | START
+[2026-12-16 13:03:02] WORDPRESS | car-stalled-at-intersection-pushing-it-to-safety | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/16/car-stalled-at-intersection-pushing-it-to-safety/
+[2026-12-16 13:03:02] --- waiting 60s before next platform ---
+[2026-12-16 13:04:02] FEEDER | car-stalled-at-intersection-pushing-it-to-safety | START
+[2026-12-16 13:04:04] FEEDER | car-stalled-at-intersection-pushing-it-to-safety | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/car-stalled-at-intersection-pushing-it-to-safety-tips/
+[2026-12-16 13:04:04] === SYNDICATE DONE: car-stalled-at-intersection-pushing-it-to-safety | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-16 13:04:04] SYNCED | car-stalled-at-intersection-pushing-it-to-safety marked in synced-posts.txt
+[2026-12-16 13:04:04] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
