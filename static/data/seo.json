@@ -1,29 +1,19 @@
 {
-  "generated_at": "2026-12-15T04:11:53.179988+00:00",
+  "generated_at": "2026-12-16T02:38:33.042528+00:00",
   "keywords": {
     "total": 1314,
-    "live": 941,
-    "pending": 373,
+    "live": 945,
+    "pending": 369,
     "local": {
-      "live": 314,
-      "pending": 47
+      "live": 316,
+      "pending": 45
     },
     "pain_point": {
-      "live": 627,
-      "pending": 326
+      "live": 629,
+      "pending": 324
     }
   },
   "next_targets": [
-    {
-      "keyword": "car making grinding noise when braking can i drive",
-      "score": 9,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "smoke coming from under hood while driving",
-      "score": 9,
-      "type": "pain_point"
-    },
     {
       "keyword": "tow truck refused to tow without payment first",
       "score": 8,
@@ -63,18 +53,28 @@
       "keyword": "tow company charged extra fee when i arrived",
       "score": 8,
       "type": "pain_point"
+    },
+    {
+      "keyword": "rental car breakdown who pays for towing",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "does allstate roadside assistance cover towing limit",
+      "score": 8,
+      "type": "pain_point"
     }
   ],
   "content_clusters": [
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 341
+      "count": 343
     },
     {
       "slug": "engine-mechanical",
       "label": "Engine & Mechanical Breakdown",
-      "count": 138
+      "count": 140
     },
     {
       "slug": "insurance-coverage",
@@ -156,7 +156,7 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-14T18:59:53.436315+00:00",
+    "generated_at": "2026-12-15T22:57:35.463165+00:00",
     "platforms": {
       "blog": {
         "checked": 859,
@@ -167,16 +167,16 @@
         "verified": 424
       },
       "feeder": {
-        "checked": 913,
-        "verified": 913
+        "checked": 917,
+        "verified": 917
       },
       "tumblr": {
-        "checked": 910,
-        "verified": 910
+        "checked": 914,
+        "verified": 914
       },
       "wordpress": {
-        "checked": 915,
-        "verified": 915
+        "checked": 919,
+        "verified": 919
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-15T02:39:58.350274+00:00",
+    "generated_at": "2026-12-16T02:38:32.962388+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -203,30 +203,30 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 538,
+        "rows": 548,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 57,
-      "completion_rate": 0.9661016949152542,
-      "opens": 59,
+      "completes": 60,
+      "completion_rate": 0.967741935483871,
+      "opens": 62,
       "top_events": [
         {
-          "count": 345,
+          "count": 360,
           "event": "estimate_generated"
         },
         {
-          "count": 216,
+          "count": 223,
           "event": "field_change"
         },
         {
-          "count": 59,
+          "count": 62,
           "event": "calculator_open"
         },
         {
-          "count": 57,
+          "count": 60,
           "event": "calculator_complete"
         }
       ]
@@ -237,30 +237,30 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-12-15T04:11:53.210351+00:00",
+    "generatedAt": "2026-12-16T02:38:33.069946+00:00",
     "keywordGeneration": {
-      "currentInventory": 373,
-      "liveKeywords": 941,
-      "estimatedDaysRemaining": 93.2,
+      "currentInventory": 369,
+      "liveKeywords": 945,
+      "estimatedDaysRemaining": 92.2,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "paused",
-      "reason": "93.2 publishing days of inventory remain, above the 90 day pause threshold."
+      "reason": "92.2 publishing days of inventory remain, above the 90 day pause threshold."
     },
     "backlinks": {
-      "backlogPosts": 199,
-      "backlogUnits": 212,
-      "verificationGaps": 357,
+      "backlogPosts": 203,
+      "backlogUnits": 216,
+      "verificationGaps": 361,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-12-14T18:59:53.436315+00:00",
+      "generatedAt": "2026-12-15T22:57:35.463165+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 14.0,
+      "completedPerDay": 14.6,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 20.0,
-      "netBacklinkUnitsPerDay": 6.0,
+      "netBacklinkUnitsPerDay": 5.4,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 6.0 platform links/day at the current rate."
+      "reason": "Backlog is growing by 5.4 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
