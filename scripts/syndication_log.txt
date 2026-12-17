@@ -31489,3 +31489,32 @@
 [2026-12-17 11:03:41] === SYNDICATE DONE: towing-cost-chicago-illinois-no-insurance | 4/5 succeeded | 5 attempted | 1 failed ===
 [2026-12-17 11:03:41] SYNCED | towing-cost-chicago-illinois-no-insurance marked in synced-posts.txt
 [2026-12-17 11:03:41] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
+[2026-12-17 12:11:25] === SYNDICATE START: car-battery-died-in-parking-garage-how-to-jump-start ===
+[2026-12-17 12:11:25] PREFLIGHT | title: Car Battery Died in Parking Garage: How to Jump Start It Safely
+[2026-12-17 12:11:25] PREFLIGHT | date: 2026-12-16
+[2026-12-17 12:11:25] PREFLIGHT | timestamp: 2026-12-17 12:11:25
+[2026-12-17 12:11:25] PREFLIGHT | DEVTO:   configured (account=TWTF1)
+[2026-12-17 12:11:25] PREFLIGHT | TUMBLR:  configured
+[2026-12-17 12:11:25] PREFLIGHT | BLOGGER: configured
+[2026-12-17 12:11:25] PREFLIGHT | WORDPRESS: configured via direct WordPress.com API
+[2026-12-17 12:11:25] PREFLIGHT | FEEDER:  configured (source=FEEDER_TRIGGER_TOKEN, dedicated token)
+[2026-12-17 12:11:25] DEVTO | car-battery-died-in-parking-garage-how-to-jump-start | START
+[2026-12-17 12:11:25] DEVTO | car-battery-died-in-parking-garage-how-to-jump-start | account=TWTF1
+[2026-12-17 12:11:25] DEVTO | car-battery-died-in-parking-garage-how-to-jump-start | FAIL | HTTP 401: account TWTF1 key is invalid or revoked — rotate GitHub secret DevTO_TWTF1_API_Key
+[2026-12-17 12:11:25] --- waiting 60s before next platform ---
+[2026-12-17 12:12:25] TUMBLR | car-battery-died-in-parking-garage-how-to-jump-start | START
+[2026-12-17 12:12:26] TUMBLR | car-battery-died-in-parking-garage-how-to-jump-start | SUCCESS | https://towwiththeflow.tumblr.com/post/836275793808277504
+[2026-12-17 12:12:26] --- waiting 60s before next platform ---
+[2026-12-17 12:13:26] BLOGGER | car-battery-died-in-parking-garage-how-to-jump-start | START
+[2026-12-17 12:13:26] BLOGGER | car-battery-died-in-parking-garage-how-to-jump-start | step 1/3: refreshing access token
+[2026-12-17 12:13:26] BLOGGER | car-battery-died-in-parking-garage-how-to-jump-start | step 2/3: converting markdown to HTML
+[2026-12-17 12:13:26] BLOGGER | car-battery-died-in-parking-garage-how-to-jump-start | step 3/3: posting to blog 1959471973457654666
+[2026-12-17 12:13:27] BLOGGER | car-battery-died-in-parking-garage-how-to-jump-start | SUCCESS | https://towingandflowingroadsidedenver.blogspot.com/2026/12/car-battery-died-in-parking-garage-how_0540654567.html
+[2026-12-17 12:13:27] --- waiting 60s before next platform ---
+[2026-12-17 12:14:27] WORDPRESS | car-battery-died-in-parking-garage-how-to-jump-start | START
+[2026-12-17 12:14:28] WORDPRESS | car-battery-died-in-parking-garage-how-to-jump-start | SUCCESS | https://towwiththeflowyo.wordpress.com/2026/12/17/car-battery-died-in-parking-garage-how-to-jump-start-2/
+[2026-12-17 12:14:28] --- waiting 60s before next platform ---
+[2026-12-17 12:15:28] FEEDER | car-battery-died-in-parking-garage-how-to-jump-start | START
+[2026-12-17 12:15:29] FEEDER | car-battery-died-in-parking-garage-how-to-jump-start | SUCCESS | https://lordshrrred.github.io/TWTF_Feeder/car-battery-died-in-parking-garage-how-to-jump-start-guide/
+[2026-12-17 12:15:29] === SYNDICATE DONE: car-battery-died-in-parking-garage-how-to-jump-start | 4/5 succeeded | 5 attempted | 1 failed ===
+[2026-12-17 12:15:29] VARIATION SUMMARY | generated=0 reused=0 skipped=0 failed=0 fallback_original=5
