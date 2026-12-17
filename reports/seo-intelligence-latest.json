@@ -80,7 +80,7 @@
     "current_gsc_rows": 8,
     "previous_gsc_rows": 1
   },
-  "generated_at": "2026-12-16T17:33:59.421302+00:00",
+  "generated_at": "2026-12-17T13:44:53.950113+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -88,30 +88,30 @@
   },
   "periods": {
     "current": [
-      "2026-11-18",
-      "2026-12-15"
+      "2026-11-19",
+      "2026-12-16"
     ],
     "previous": [
-      "2026-10-21",
-      "2026-11-17"
+      "2026-10-22",
+      "2026-11-18"
     ]
   },
   "request_counts": {
-    "ga4": 0,
-    "gsc": 0
+    "ga4": 2,
+    "gsc": 2
   },
   "statuses": [
     {
-      "cached": true,
-      "message": "Loaded Search Console data from private cache.",
+      "cached": false,
+      "message": "Fetched Search Console query/page data.",
       "rows": 9,
       "source": "search_console",
       "status": "ok"
     },
     {
-      "cached": true,
-      "message": "Loaded GA4 organic landing-page data from private cache.",
-      "rows": 548,
+      "cached": false,
+      "message": "Fetched GA4 organic landing-page behavior.",
+      "rows": 554,
       "source": "ga4",
       "status": "ok"
     }
@@ -120,49 +120,49 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-16T17:33:59.421302+00:00",
+    "generated_at": "2026-12-17T13:44:53.950113+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
     "request_counts": {
-      "ga4": 0,
-      "gsc": 0
+      "ga4": 2,
+      "gsc": 2
     },
     "statuses": [
       {
-        "cached": true,
-        "message": "Loaded Search Console data from private cache.",
+        "cached": false,
+        "message": "Fetched Search Console query/page data.",
         "rows": 9,
         "source": "search_console",
         "status": "ok"
       },
       {
-        "cached": true,
-        "message": "Loaded GA4 organic landing-page data from private cache.",
-        "rows": 548,
+        "cached": false,
+        "message": "Fetched GA4 organic landing-page behavior.",
+        "rows": 554,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 60,
-      "completion_rate": 0.967741935483871,
-      "opens": 62,
+      "completes": 56,
+      "completion_rate": 0.9655172413793104,
+      "opens": 58,
       "top_events": [
         {
-          "count": 360,
+          "count": 336,
           "event": "estimate_generated"
         },
         {
-          "count": 223,
+          "count": 204,
           "event": "field_change"
         },
         {
-          "count": 62,
+          "count": 58,
           "event": "calculator_open"
         },
         {
-          "count": 60,
+          "count": 56,
           "event": "calculator_complete"
         }
       ]
@@ -173,24 +173,24 @@
     "winning_page_count": 0
   },
   "tool_engine": {
-    "completes": 60,
-    "completion_rate": 0.967741935483871,
-    "opens": 62,
+    "completes": 56,
+    "completion_rate": 0.9655172413793104,
+    "opens": 58,
     "top_events": [
       {
-        "count": 360,
+        "count": 336,
         "event": "estimate_generated"
       },
       {
-        "count": 223,
+        "count": 204,
         "event": "field_change"
       },
       {
-        "count": 62,
+        "count": 58,
         "event": "calculator_open"
       },
       {
-        "count": 60,
+        "count": 56,
         "event": "calculator_complete"
       }
     ]

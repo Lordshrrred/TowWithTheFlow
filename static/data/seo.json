@@ -1,29 +1,19 @@
 {
-  "generated_at": "2026-12-16T18:30:23.764858+00:00",
+  "generated_at": "2026-12-17T13:44:54.031578+00:00",
   "keywords": {
     "total": 1314,
-    "live": 949,
-    "pending": 365,
+    "live": 953,
+    "pending": 361,
     "local": {
-      "live": 317,
-      "pending": 44
+      "live": 319,
+      "pending": 42
     },
     "pain_point": {
-      "live": 632,
-      "pending": 321
+      "live": 634,
+      "pending": 319
     }
   },
   "next_targets": [
-    {
-      "keyword": "car stalled at intersection pushing it to safety",
-      "score": 8,
-      "type": "pain_point"
-    },
-    {
-      "keyword": "car battery died in parking garage how to jump start",
-      "score": 8,
-      "type": "pain_point"
-    },
     {
       "keyword": "car overheating in traffic what to do right now",
       "score": 8,
@@ -63,18 +53,28 @@
       "keyword": "car battery dies in parking garage what to do",
       "score": 8,
       "type": "pain_point"
+    },
+    {
+      "keyword": "tow truck refused to take my car what now",
+      "score": 8,
+      "type": "pain_point"
+    },
+    {
+      "keyword": "does insurance pay for tow after accident not at fault",
+      "score": 8,
+      "type": "pain_point"
     }
   ],
   "content_clusters": [
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 345
+      "count": 347
     },
     {
       "slug": "engine-mechanical",
       "label": "Engine & Mechanical Breakdown",
-      "count": 140
+      "count": 141
     },
     {
       "slug": "insurance-coverage",
@@ -84,7 +84,7 @@
     {
       "slug": "battery-starting",
       "label": "Battery & Starting Problems",
-      "count": 78
+      "count": 79
     },
     {
       "slug": "highway-safety",
@@ -156,27 +156,27 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-16T14:14:53.569169+00:00",
+    "generated_at": "2026-12-17T09:41:36.980991+00:00",
     "platforms": {
       "blog": {
-        "checked": 873,
-        "verified": 873
+        "checked": 890,
+        "verified": 890
       },
       "dev": {
         "checked": 424,
         "verified": 424
       },
       "feeder": {
-        "checked": 921,
-        "verified": 921
+        "checked": 925,
+        "verified": 925
       },
       "tumblr": {
-        "checked": 918,
-        "verified": 918
+        "checked": 922,
+        "verified": 922
       },
       "wordpress": {
-        "checked": 923,
-        "verified": 923
+        "checked": 927,
+        "verified": 927
       }
     }
   },
@@ -184,49 +184,49 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-16T17:33:59.421302+00:00",
+    "generated_at": "2026-12-17T13:44:53.950113+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
     "request_counts": {
-      "ga4": 0,
-      "gsc": 0
+      "ga4": 2,
+      "gsc": 2
     },
     "statuses": [
       {
-        "cached": true,
-        "message": "Loaded Search Console data from private cache.",
+        "cached": false,
+        "message": "Fetched Search Console query/page data.",
         "rows": 9,
         "source": "search_console",
         "status": "ok"
       },
       {
-        "cached": true,
-        "message": "Loaded GA4 organic landing-page data from private cache.",
-        "rows": 548,
+        "cached": false,
+        "message": "Fetched GA4 organic landing-page behavior.",
+        "rows": 554,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 60,
-      "completion_rate": 0.967741935483871,
-      "opens": 62,
+      "completes": 56,
+      "completion_rate": 0.9655172413793104,
+      "opens": 58,
       "top_events": [
         {
-          "count": 360,
+          "count": 336,
           "event": "estimate_generated"
         },
         {
-          "count": 223,
+          "count": 204,
           "event": "field_change"
         },
         {
-          "count": 62,
+          "count": 58,
           "event": "calculator_open"
         },
         {
-          "count": 60,
+          "count": 56,
           "event": "calculator_complete"
         }
       ]
@@ -237,30 +237,30 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-12-16T18:30:23.806618+00:00",
+    "generatedAt": "2026-12-17T13:44:54.073843+00:00",
     "keywordGeneration": {
-      "currentInventory": 365,
-      "liveKeywords": 949,
-      "estimatedDaysRemaining": 91.2,
+      "currentInventory": 361,
+      "liveKeywords": 953,
+      "estimatedDaysRemaining": 90.2,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "paused",
-      "reason": "91.2 publishing days of inventory remain, above the 90 day pause threshold."
+      "reason": "90.2 publishing days of inventory remain, above the 90 day pause threshold."
     },
     "backlinks": {
-      "backlogPosts": 207,
-      "backlogUnits": 220,
-      "verificationGaps": 351,
+      "backlogPosts": 211,
+      "backlogUnits": 224,
+      "verificationGaps": 338,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-12-16T14:14:53.569169+00:00",
+      "generatedAt": "2026-12-17T09:41:36.980991+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 14.6,
+      "completedPerDay": 15.4,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 20.0,
-      "netBacklinkUnitsPerDay": 5.4,
+      "netBacklinkUnitsPerDay": 4.6,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 5.4 platform links/day at the current rate."
+      "reason": "Backlog is growing by 4.6 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
