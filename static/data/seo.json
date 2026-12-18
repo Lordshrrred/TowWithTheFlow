@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T13:44:54.031578+00:00",
+  "generated_at": "2026-12-18T13:20:58.038877+00:00",
   "keywords": {
     "total": 1314,
-    "live": 953,
-    "pending": 361,
+    "live": 955,
+    "pending": 359,
     "local": {
-      "live": 319,
-      "pending": 42
+      "live": 321,
+      "pending": 40
     },
     "pain_point": {
       "live": 634,
@@ -69,7 +69,7 @@
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 347
+      "count": 349
     },
     {
       "slug": "engine-mechanical",
@@ -137,13 +137,13 @@
       "count": 2
     },
     {
-      "slug": "state-towing-laws",
-      "label": "State Towing Laws",
+      "slug": "trailer-rv-towing",
+      "label": "Trailer & RV Towing",
       "count": 1
     },
     {
-      "slug": "trailer-rv-towing",
-      "label": "Trailer & RV Towing",
+      "slug": "state-towing-laws",
+      "label": "State Towing Laws",
       "count": 1
     }
   ],
@@ -156,27 +156,27 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-17T09:41:36.980991+00:00",
+    "generated_at": "2026-12-18T09:29:23.112545+00:00",
     "platforms": {
       "blog": {
-        "checked": 890,
-        "verified": 890
+        "checked": 901,
+        "verified": 901
       },
       "dev": {
         "checked": 424,
         "verified": 424
       },
       "feeder": {
-        "checked": 925,
-        "verified": 925
-      },
-      "tumblr": {
-        "checked": 922,
-        "verified": 922
-      },
-      "wordpress": {
         "checked": 927,
         "verified": 927
+      },
+      "tumblr": {
+        "checked": 924,
+        "verified": 924
+      },
+      "wordpress": {
+        "checked": 929,
+        "verified": 929
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-17T13:44:53.950113+00:00",
+    "generated_at": "2026-12-18T13:20:57.968468+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -196,71 +196,71 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 9,
+        "rows": 10,
         "source": "search_console",
         "status": "ok"
       },
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 554,
+        "rows": 556,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 56,
-      "completion_rate": 0.9655172413793104,
-      "opens": 58,
+      "completes": 59,
+      "completion_rate": 0.9672131147540983,
+      "opens": 61,
       "top_events": [
         {
-          "count": 336,
+          "count": 356,
           "event": "estimate_generated"
         },
         {
-          "count": 204,
+          "count": 212,
           "event": "field_change"
         },
         {
-          "count": 58,
+          "count": 61,
           "event": "calculator_open"
         },
         {
-          "count": 56,
+          "count": 59,
           "event": "calculator_complete"
         }
       ]
     },
     "top_actions": [],
     "top_landing_page_count": 4,
-    "top_query_count": 8,
+    "top_query_count": 9,
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-12-17T13:44:54.073843+00:00",
+    "generatedAt": "2026-12-18T13:20:58.070090+00:00",
     "keywordGeneration": {
-      "currentInventory": 361,
-      "liveKeywords": 953,
-      "estimatedDaysRemaining": 90.2,
+      "currentInventory": 359,
+      "liveKeywords": 955,
+      "estimatedDaysRemaining": 89.8,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "paused",
-      "reason": "90.2 publishing days of inventory remain, above the 90 day pause threshold."
+      "reason": "89.8 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
     },
     "backlinks": {
-      "backlogPosts": 211,
-      "backlogUnits": 224,
-      "verificationGaps": 338,
+      "backlogPosts": 213,
+      "backlogUnits": 226,
+      "verificationGaps": 329,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-12-17T09:41:36.980991+00:00",
+      "generatedAt": "2026-12-18T09:29:23.112545+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 15.4,
+      "completedPerDay": 15.1,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 20.0,
-      "netBacklinkUnitsPerDay": 4.6,
+      "netBacklinkUnitsPerDay": 4.9,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 4.6 platform links/day at the current rate."
+      "reason": "Backlog is growing by 4.9 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
