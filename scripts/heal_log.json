@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-12-01T02:09:47.197054+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "The Dev.to API key for account TWTF2 (secret DevTO_TWTF2_API_Key) is being rejected with HTTP 401 as invalid or revoked; the health check's TWTF1 key is also returning 401, so both configured Dev.to keys appear unauthorized. The code cannot repair an expired or revoked credential, so the keys must be regenerated in Dev.to account settings and updated in GitHub secrets.",
-        "instructions": "1. Log in to dev.to with each affected account (TWTF1 and TWTF2).\n2. Go to Settings > Extensions > DEV Community API Keys.\n3. Revoke the existing key(s) if listed and generate a new API key for each account.\n4. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions.\n5. Update DevTO_TWTF2_API_Key with the new TWTF2 key, and DevTO_TWTF1_API_Key with the new TWTF1 key.\n6. Re-run the failed syndication for car-battery-dead-in-parking-lot-what-to-do (or wait for the next scheduled run) and re-run check_platform_health.py to confirm the devto check reports healthy.\n7. Confirm the password-reset/alert email from the health check is cleared by a successful run.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-12-01T03:10:01.792719+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "Dev.to returns HTTP 401 for account TWTF1 (and the health check shows TWTF1/TWTF2 both failing), meaning the API key stored in the GitHub secret DevTO_TWTF1_API_Key is invalid or has been revoked. The other platforms succeed, so this is isolated to the Dev.to credential, not the syndication code.",
         "instructions": "1. Log in to dev.to with the TWTF1 account (the account that owns the blog).\n2. Go to Settings > Extensions > DEV Community API Keys (https://dev.to/settings/extensions).\n3. Revoke the existing key if still listed, then generate a new API key with a descriptive name (e.g., 'TWTF syndication').\n4. Copy the new key value.\n5. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions.\n6. Update (or create) the secret named exactly DevTO_TWTF1_API_Key with the new key value.\n7. Optionally verify TWTF2 as well: if DevTO_TWTF2_API_Key is also invalid, repeat steps 1-6 for that account and secret name.\n8. Re-run the failed syndication for car-battery-died-in-parking-garage-how-to-jump-start and towing-cost-nashville-tennessee-flatbed (or wait for the next scheduled run) and confirm the DEVTO line shows SUCCESS in the log.\n9. Confirm the health check (check_platform_health.py) reports devto as healthy.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-18T06:27:47.822928+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "Dev.to returns HTTP 401 for account TWTF1 (and TWTF2 in the health check), meaning the API keys stored in the DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key GitHub secrets are invalid or have been revoked. The key values cannot be regenerated or verified from within this automated system, so the credentials must be rotated manually.",
+        "instructions": "1. Log in to dev.to as the TWTF1 account (and separately the TWTF2 account if used). 2. Go to Settings > Extensions (https://dev.to/settings/extensions) and under 'DEV Community API Keys' generate a new API key for each account. 3. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions. 4. Update the secret DevTO_TWTF1_API_Key with the new TWTF1 key value. 5. Update the secret DevTO_TWTF2_API_Key with the new TWTF2 key value (if that account is active). 6. Re-run the failed Dev.to syndication for slugs car-battery-died-in-parking-garage-how-to-jump-start and towing-cost-nashville-tennessee-flatbed, or wait for the next scheduled run. 7. Confirm the health check script (check_platform_health.py) reports devto as healthy.",
         "status": "human_required"
       }
     }
