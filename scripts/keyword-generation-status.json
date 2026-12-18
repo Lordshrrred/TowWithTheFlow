@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-16T18:30:23.473372+00:00",
+  "generatedAt": "2026-12-18T14:29:17.971222+00:00",
   "keywordGeneration": {
-    "currentInventory": 365,
-    "liveKeywords": 949,
-    "estimatedDaysRemaining": 91.2,
+    "currentInventory": 359,
+    "liveKeywords": 955,
+    "estimatedDaysRemaining": 89.8,
     "publishingCadencePerDay": 4.0,
     "pauseThresholdDays": 90.0,
     "resumeThresholdDays": 45.0,
     "status": "paused",
-    "reason": "91.2 publishing days of inventory remain, above the 90 day pause threshold."
+    "reason": "89.8 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
   },
   "backlinks": {
-    "backlogPosts": 207,
-    "backlogUnits": 220,
-    "verificationGaps": 351,
+    "backlogPosts": 213,
+    "backlogUnits": 226,
+    "verificationGaps": 329,
     "requiredPlatformsPerPost": 5,
-    "generatedAt": "2026-12-16T14:14:53.569169+00:00",
+    "generatedAt": "2026-12-18T09:29:23.112545+00:00",
     "source": "backlink_audit.json",
-    "completedPerDay": 14.6,
+    "completedPerDay": 15.1,
     "newPostsPerDay": 4.0,
     "newBacklinkUnitsPerDay": 20.0,
-    "netBacklinkUnitsPerDay": 5.4,
+    "netBacklinkUnitsPerDay": 4.9,
     "estimatedCatchUpDays": null,
-    "reason": "Backlog is growing by 5.4 platform links/day at the current rate."
+    "reason": "Backlog is growing by 4.9 platform links/day at the current rate."
   },
   "curatedExpansion": {
     "supported": true,
