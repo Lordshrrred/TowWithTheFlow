@@ -1,6 +1,6 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-12-18T13:20:57.968468+00:00
+Generated: 2026-12-19T12:45:15.323504+00:00
 
 ## 1. Data Connection/Freshness
 
@@ -62,13 +62,13 @@ No Search Console asset-pattern evidence yet. Backlog order remains the fallback
 No evidence-ranked actions yet — Search Console and GA4 are connected, but current traffic/impressions haven't crossed the action thresholds. Expected for a newly verified property or low current volume; rerun as more data accumulates.
 
 ## 13. Tool Engine Usage
-- Calculator opens: 61 · Completions: 59 · Completion rate: 96.7%
+- Calculator opens: 58 · Completions: 56 · Completion rate: 96.6%
 | Event | Count |
 | --- | --- |
-| estimate_generated | 356 |
-| field_change | 212 |
-| calculator_open | 61 |
-| calculator_complete | 59 |
+| estimate_generated | 331 |
+| field_change | 198 |
+| calculator_open | 58 |
+| calculator_complete | 56 |
 
 ## 14. Data Limitations
 

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T14:29:18.200995+00:00",
+  "generated_at": "2026-12-19T12:45:15.389254+00:00",
   "keywords": {
     "total": 1314,
-    "live": 955,
-    "pending": 359,
+    "live": 957,
+    "pending": 357,
     "local": {
-      "live": 321,
-      "pending": 40
+      "live": 323,
+      "pending": 38
     },
     "pain_point": {
       "live": 634,
@@ -69,7 +69,7 @@
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 349
+      "count": 351
     },
     {
       "slug": "engine-mechanical",
@@ -156,27 +156,27 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-18T09:29:23.112545+00:00",
+    "generated_at": "2026-12-19T09:05:22.570944+00:00",
     "platforms": {
       "blog": {
-        "checked": 901,
-        "verified": 901
+        "checked": 887,
+        "verified": 887
       },
       "dev": {
         "checked": 424,
         "verified": 424
       },
       "feeder": {
-        "checked": 927,
-        "verified": 927
-      },
-      "tumblr": {
-        "checked": 924,
-        "verified": 924
-      },
-      "wordpress": {
         "checked": 929,
         "verified": 929
+      },
+      "tumblr": {
+        "checked": 926,
+        "verified": 926
+      },
+      "wordpress": {
+        "checked": 931,
+        "verified": 931
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-18T13:20:57.968468+00:00",
+    "generated_at": "2026-12-19T12:45:15.323504+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -209,24 +209,24 @@
       }
     ],
     "tool_engine": {
-      "completes": 59,
-      "completion_rate": 0.9672131147540983,
-      "opens": 61,
+      "completes": 56,
+      "completion_rate": 0.9655172413793104,
+      "opens": 58,
       "top_events": [
         {
-          "count": 356,
+          "count": 331,
           "event": "estimate_generated"
         },
         {
-          "count": 212,
+          "count": 198,
           "event": "field_change"
         },
         {
-          "count": 61,
+          "count": 58,
           "event": "calculator_open"
         },
         {
-          "count": 59,
+          "count": 56,
           "event": "calculator_complete"
         }
       ]
@@ -237,30 +237,30 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-12-18T14:29:18.222627+00:00",
+    "generatedAt": "2026-12-19T12:45:15.412285+00:00",
     "keywordGeneration": {
-      "currentInventory": 359,
-      "liveKeywords": 955,
-      "estimatedDaysRemaining": 89.8,
+      "currentInventory": 357,
+      "liveKeywords": 957,
+      "estimatedDaysRemaining": 89.2,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "paused",
-      "reason": "89.8 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
+      "reason": "89.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
     },
     "backlinks": {
-      "backlogPosts": 213,
-      "backlogUnits": 226,
-      "verificationGaps": 329,
+      "backlogPosts": 215,
+      "backlogUnits": 228,
+      "verificationGaps": 345,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-12-18T09:29:23.112545+00:00",
+      "generatedAt": "2026-12-19T09:05:22.570944+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 15.1,
+      "completedPerDay": 14.6,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 20.0,
-      "netBacklinkUnitsPerDay": 4.9,
+      "netBacklinkUnitsPerDay": 5.4,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 4.9 platform links/day at the current rate."
+      "reason": "Backlog is growing by 5.4 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,

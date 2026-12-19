@@ -80,7 +80,7 @@
     "current_gsc_rows": 9,
     "previous_gsc_rows": 1
   },
-  "generated_at": "2026-12-18T13:20:57.968468+00:00",
+  "generated_at": "2026-12-19T12:45:15.323504+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -88,12 +88,12 @@
   },
   "periods": {
     "current": [
-      "2026-11-20",
-      "2026-12-17"
+      "2026-11-21",
+      "2026-12-18"
     ],
     "previous": [
-      "2026-10-23",
-      "2026-11-19"
+      "2026-10-24",
+      "2026-11-20"
     ]
   },
   "request_counts": {
@@ -120,7 +120,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-18T13:20:57.968468+00:00",
+    "generated_at": "2026-12-19T12:45:15.323504+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -145,24 +145,24 @@
       }
     ],
     "tool_engine": {
-      "completes": 59,
-      "completion_rate": 0.9672131147540983,
-      "opens": 61,
+      "completes": 56,
+      "completion_rate": 0.9655172413793104,
+      "opens": 58,
       "top_events": [
         {
-          "count": 356,
+          "count": 331,
           "event": "estimate_generated"
         },
         {
-          "count": 212,
+          "count": 198,
           "event": "field_change"
         },
         {
-          "count": 61,
+          "count": 58,
           "event": "calculator_open"
         },
         {
-          "count": 59,
+          "count": 56,
           "event": "calculator_complete"
         }
       ]
@@ -173,24 +173,24 @@
     "winning_page_count": 0
   },
   "tool_engine": {
-    "completes": 59,
-    "completion_rate": 0.9672131147540983,
-    "opens": 61,
+    "completes": 56,
+    "completion_rate": 0.9655172413793104,
+    "opens": 58,
     "top_events": [
       {
-        "count": 356,
+        "count": 331,
         "event": "estimate_generated"
       },
       {
-        "count": 212,
+        "count": 198,
         "event": "field_change"
       },
       {
-        "count": 61,
+        "count": 58,
         "event": "calculator_open"
       },
       {
-        "count": 59,
+        "count": 56,
         "event": "calculator_complete"
       }
     ]
