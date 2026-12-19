@@ -1,18 +1,5 @@
 [
   {
-    "healed_at": "2026-12-01T04:10:39.976718+00:00",
-    "results": {
-      "devto": {
-        "tier": 2,
-        "action": "human_required",
-        "confidence": "high",
-        "diagnosis": "Dev.to API key for account TWTF2 (and TWTF1 in the health check) is returning HTTP 401 unauthorized, meaning the key stored in the GitHub secret DevTO_TWTF2_API_Key is invalid or has been revoked. The key cannot be regenerated or verified from within this system, so it must be rotated manually in the Dev.to account settings and the new value stored in the GitHub secret.",
-        "instructions": "1. Log in to Dev.to as the TWTF2 account (earthlingoflight@gmail.com or the account owning key TWTF2).\n2. Go to Settings > Extensions > DEV Community API Keys.\n3. Revoke the existing key labeled for TWTF2 if still listed, then generate a new API key.\n4. Copy the new key value.\n5. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions.\n6. Update the secret named DevTO_TWTF2_API_Key with the new key value.\n7. If account TWTF1 also fails in the health check, repeat steps 1-6 for the TWTF1 key and secret DevTO_TWTF1_API_Key.\n8. Re-run the syndication workflow for car-battery-dead-in-parking-lot-what-to-do and tow-truck-cost-denver-colorado (or wait for the next scheduled run) to confirm Dev.to posts succeed.",
-        "status": "human_required"
-      }
-    }
-  },
-  {
     "healed_at": "2026-12-02T02:37:12.941049+00:00",
     "results": {
       "devto": {
@@ -645,6 +632,19 @@
         "confidence": "high",
         "diagnosis": "Dev.to returns HTTP 401 for both TWTF1 and TWTF2 API keys, indicating the keys stored in GitHub secrets are invalid or revoked. The syndication log shows TWTF1 specifically failing, and the health check confirms the Dev.to keys are being rejected at the API level, so this is a credential problem rather than a code defect.",
         "instructions": "1. Log in to dev.to with the account associated with TWTF1 and go to Settings > Extensions > DEV Community API Keys.\n2. Generate a new API key (name it e.g. 'TWTF1 syndication').\n3. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions, and update the secret DevTO_TWTF1_API_Key with the new key value.\n4. Repeat steps 1-3 for the TWTF2 account using the secret DevTO_TWTF2_API_Key (the health check shows TWTF2 also returns 401, so it likely needs rotation too).\n5. Re-run the failed syndication for towing-cost-nashville-tennessee-flatbed and car-battery-died-in-parking-garage-how-to-jump-start, or wait for the next scheduled run.\n6. Confirm the next run of check_platform_health.py reports devto as healthy.",
+        "status": "human_required"
+      }
+    }
+  },
+  {
+    "healed_at": "2026-12-19T05:16:28.201448+00:00",
+    "results": {
+      "devto": {
+        "tier": 2,
+        "action": "human_required",
+        "confidence": "high",
+        "diagnosis": "Dev.to account TWTF1 returns HTTP 401 (unauthorized), meaning the DevTO_TWTF1_API_Key GitHub secret is invalid or has been revoked. The health check also shows TWTF2 failing with 401, so both Dev.to API keys are likely expired or revoked, and the syndication logs show the TWTF1 key was the one actually attempted.",
+        "instructions": "1. Log in to dev.to with the TWTF1 account and go to Settings > Extensions > DEV Community API Keys.\n2. Generate a new API key (name it e.g. 'TWTF syndication') and copy it.\n3. In the GitHub repository for this project, go to Settings > Secrets and variables > Actions and update the secret DevTO_TWTF1_API_Key with the new value.\n4. Repeat steps 1-3 for the TWTF2 account, updating the secret DevTO_TWTF2_API_Key.\n5. Re-run the failed syndication for car-battery-died-in-parking-garage-how-to-jump-start and tow-truck-cost-los-angeles-california-no-insurance (or wait for the next scheduled run) to confirm Dev.to posts succeed.\n6. Re-run check_platform_health.py to confirm the devto check reports healthy.\n7. If the account itself was suspended or the password changed, sign in to dev.to first to verify account status before generating a new key.",
         "status": "human_required"
       }
     }
