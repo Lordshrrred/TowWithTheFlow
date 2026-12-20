@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T12:51:21.218142+00:00",
+  "generated_at": "2026-12-20T23:02:04.766601+00:00",
   "keywords": {
     "total": 1314,
-    "live": 959,
-    "pending": 355,
+    "live": 961,
+    "pending": 353,
     "local": {
-      "live": 325,
-      "pending": 36
+      "live": 327,
+      "pending": 34
     },
     "pain_point": {
       "live": 634,
@@ -69,7 +69,7 @@
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 353
+      "count": 355
     },
     {
       "slug": "engine-mechanical",
@@ -183,19 +183,19 @@
   "intelligence": {
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
-    "declining_page_count": 0,
-    "generated_at": "2026-12-20T12:51:21.135912+00:00",
+    "declining_page_count": 8,
+    "generated_at": "2026-12-20T23:02:04.682303+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
     "request_counts": {
       "ga4": 2,
-      "gsc": 2
+      "gsc": 0
     },
     "statuses": [
       {
-        "cached": false,
-        "message": "Fetched Search Console query/page data.",
+        "cached": true,
+        "message": "Loaded Search Console data from private cache.",
         "rows": 10,
         "source": "search_console",
         "status": "ok"
@@ -231,36 +231,42 @@
         }
       ]
     },
-    "top_actions": [],
+    "top_actions": [
+      {
+        "next_action": "Add contextual links to the closest authority asset or cluster page.",
+        "reason": "88 organic sessions with 70.5% engagement.",
+        "title": "Use engagement winner as an internal-link hub: /tools/tow-cost-estimator/"
+      }
+    ],
     "top_landing_page_count": 4,
     "top_query_count": 9,
-    "winning_page_count": 0
+    "winning_page_count": 20
   },
   "strategy": {
-    "generatedAt": "2026-12-20T12:51:21.245955+00:00",
+    "generatedAt": "2026-12-20T23:02:04.789186+00:00",
     "keywordGeneration": {
-      "currentInventory": 355,
-      "liveKeywords": 959,
-      "estimatedDaysRemaining": 88.8,
+      "currentInventory": 353,
+      "liveKeywords": 961,
+      "estimatedDaysRemaining": 88.2,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "paused",
-      "reason": "88.8 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
+      "reason": "88.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
     },
     "backlinks": {
-      "backlogPosts": 217,
-      "backlogUnits": 230,
-      "verificationGaps": 52,
-      "requiredPlatformsPerPost": 5,
+      "backlogPosts": 12,
+      "backlogUnits": 19,
+      "verificationGaps": 1,
+      "requiredPlatformsPerPost": 4,
       "generatedAt": "2026-12-20T10:34:33.965186+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 14.0,
+      "completedPerDay": 13.4,
       "newPostsPerDay": 4.0,
-      "newBacklinkUnitsPerDay": 20.0,
-      "netBacklinkUnitsPerDay": 6.0,
+      "newBacklinkUnitsPerDay": 16.0,
+      "netBacklinkUnitsPerDay": 2.6,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 6.0 platform links/day at the current rate."
+      "reason": "Backlog is growing by 2.6 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
