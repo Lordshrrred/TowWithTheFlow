@@ -44,14 +44,6 @@
       "syndications": 5
     },
     {
-      "backlinks": 5,
-      "clicks": 0,
-      "impressions": 2,
-      "path": "/car-wont-start-clicking-noise-what-to-do/",
-      "position": 88.5,
-      "syndications": 4
-    },
-    {
       "backlinks": 4,
       "clicks": 0,
       "impressions": 5,
@@ -65,6 +57,14 @@
       "impressions": 2,
       "path": "/battery-dead-but-lights-turn-on/",
       "position": 59.0,
+      "syndications": 4
+    },
+    {
+      "backlinks": 4,
+      "clicks": 0,
+      "impressions": 2,
+      "path": "/car-wont-start-clicking-noise-what-to-do/",
+      "position": 88.5,
       "syndications": 4
     }
   ],
@@ -80,7 +80,7 @@
     "current_gsc_rows": 9,
     "previous_gsc_rows": 1
   },
-  "generated_at": "2026-12-19T12:45:15.323504+00:00",
+  "generated_at": "2026-12-20T12:51:21.135912+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -88,12 +88,12 @@
   },
   "periods": {
     "current": [
-      "2026-11-21",
-      "2026-12-18"
+      "2026-11-22",
+      "2026-12-19"
     ],
     "previous": [
-      "2026-10-24",
-      "2026-11-20"
+      "2026-10-25",
+      "2026-11-21"
     ]
   },
   "request_counts": {
@@ -111,7 +111,7 @@
     {
       "cached": false,
       "message": "Fetched GA4 organic landing-page behavior.",
-      "rows": 556,
+      "rows": 554,
       "source": "ga4",
       "status": "ok"
     }
@@ -120,7 +120,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-19T12:45:15.323504+00:00",
+    "generated_at": "2026-12-20T12:51:21.135912+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -139,30 +139,30 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 556,
+        "rows": 554,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 56,
-      "completion_rate": 0.9655172413793104,
-      "opens": 58,
+      "completes": 55,
+      "completion_rate": 0.9649122807017544,
+      "opens": 57,
       "top_events": [
         {
-          "count": 331,
+          "count": 326,
           "event": "estimate_generated"
         },
         {
-          "count": 198,
+          "count": 195,
           "event": "field_change"
         },
         {
-          "count": 58,
+          "count": 57,
           "event": "calculator_open"
         },
         {
-          "count": 56,
+          "count": 55,
           "event": "calculator_complete"
         }
       ]
@@ -173,24 +173,24 @@
     "winning_page_count": 0
   },
   "tool_engine": {
-    "completes": 56,
-    "completion_rate": 0.9655172413793104,
-    "opens": 58,
+    "completes": 55,
+    "completion_rate": 0.9649122807017544,
+    "opens": 57,
     "top_events": [
       {
-        "count": 331,
+        "count": 326,
         "event": "estimate_generated"
       },
       {
-        "count": 198,
+        "count": 195,
         "event": "field_change"
       },
       {
-        "count": 58,
+        "count": 57,
         "event": "calculator_open"
       },
       {
-        "count": 56,
+        "count": 55,
         "event": "calculator_complete"
       }
     ]

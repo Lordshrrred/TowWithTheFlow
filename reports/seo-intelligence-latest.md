@@ -1,11 +1,11 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-12-19T12:45:15.323504+00:00
+Generated: 2026-12-20T12:51:21.135912+00:00
 
 ## 1. Data Connection/Freshness
 
 - **search_console**: ok. Fetched Search Console query/page data. Rows: 10.
-- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 556.
+- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 554.
 - **Normal-run API requests**: Search Console 2; GA4 2; paid LLM/web-search/rank-check 0.
 
 ## 2. Top Organic Landing Pages
@@ -51,9 +51,9 @@ No city/local opportunities found with current thresholds.
 | Page | Backlinks | Syndications | Impressions | Clicks |
 | --- | --- | --- | --- | --- |
 | /what-to-do-if-your-car-breaks-down-at-night/ | 5 | 5 | 4 | 0 |
-| /car-wont-start-clicking-noise-what-to-do/ | 5 | 4 | 2 | 0 |
 | /car-died-while-driving-what-now/ | 4 | 5 | 5 | 0 |
 | /battery-dead-but-lights-turn-on/ | 4 | 4 | 2 | 0 |
+| /car-wont-start-clicking-noise-what-to-do/ | 4 | 4 | 2 | 0 |
 
 ## 11. Recommended Authority Assets
 No Search Console asset-pattern evidence yet. Backlog order remains the fallback.
@@ -62,13 +62,13 @@ No Search Console asset-pattern evidence yet. Backlog order remains the fallback
 No evidence-ranked actions yet — Search Console and GA4 are connected, but current traffic/impressions haven't crossed the action thresholds. Expected for a newly verified property or low current volume; rerun as more data accumulates.
 
 ## 13. Tool Engine Usage
-- Calculator opens: 58 · Completions: 56 · Completion rate: 96.6%
+- Calculator opens: 57 · Completions: 55 · Completion rate: 96.5%
 | Event | Count |
 | --- | --- |
-| estimate_generated | 331 |
-| field_change | 198 |
-| calculator_open | 58 |
-| calculator_complete | 56 |
+| estimate_generated | 326 |
+| field_change | 195 |
+| calculator_open | 57 |
+| calculator_complete | 55 |
 
 ## 14. Data Limitations
 

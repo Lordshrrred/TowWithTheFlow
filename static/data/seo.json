@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T12:45:15.389254+00:00",
+  "generated_at": "2026-12-20T12:51:21.218142+00:00",
   "keywords": {
     "total": 1314,
-    "live": 957,
-    "pending": 357,
+    "live": 959,
+    "pending": 355,
     "local": {
-      "live": 323,
-      "pending": 38
+      "live": 325,
+      "pending": 36
     },
     "pain_point": {
       "live": 634,
@@ -69,7 +69,7 @@
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 351
+      "count": 353
     },
     {
       "slug": "engine-mechanical",
@@ -156,27 +156,27 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-19T09:05:22.570944+00:00",
+    "generated_at": "2026-12-20T10:34:33.965186+00:00",
     "platforms": {
       "blog": {
-        "checked": 887,
-        "verified": 887
+        "checked": 932,
+        "verified": 932
       },
       "dev": {
-        "checked": 424,
-        "verified": 424
+        "checked": 674,
+        "verified": 674
       },
       "feeder": {
-        "checked": 929,
-        "verified": 929
-      },
-      "tumblr": {
-        "checked": 926,
-        "verified": 926
-      },
-      "wordpress": {
         "checked": 931,
         "verified": 931
+      },
+      "tumblr": {
+        "checked": 928,
+        "verified": 928
+      },
+      "wordpress": {
+        "checked": 933,
+        "verified": 933
       }
     }
   },
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 0,
-    "generated_at": "2026-12-19T12:45:15.323504+00:00",
+    "generated_at": "2026-12-20T12:51:21.135912+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -203,30 +203,30 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 556,
+        "rows": 554,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 56,
-      "completion_rate": 0.9655172413793104,
-      "opens": 58,
+      "completes": 55,
+      "completion_rate": 0.9649122807017544,
+      "opens": 57,
       "top_events": [
         {
-          "count": 331,
+          "count": 326,
           "event": "estimate_generated"
         },
         {
-          "count": 198,
+          "count": 195,
           "event": "field_change"
         },
         {
-          "count": 58,
+          "count": 57,
           "event": "calculator_open"
         },
         {
-          "count": 56,
+          "count": 55,
           "event": "calculator_complete"
         }
       ]
@@ -237,30 +237,30 @@
     "winning_page_count": 0
   },
   "strategy": {
-    "generatedAt": "2026-12-19T12:45:15.412285+00:00",
+    "generatedAt": "2026-12-20T12:51:21.245955+00:00",
     "keywordGeneration": {
-      "currentInventory": 357,
-      "liveKeywords": 957,
-      "estimatedDaysRemaining": 89.2,
+      "currentInventory": 355,
+      "liveKeywords": 959,
+      "estimatedDaysRemaining": 88.8,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "paused",
-      "reason": "89.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
+      "reason": "88.8 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
     },
     "backlinks": {
-      "backlogPosts": 215,
-      "backlogUnits": 228,
-      "verificationGaps": 345,
+      "backlogPosts": 217,
+      "backlogUnits": 230,
+      "verificationGaps": 52,
       "requiredPlatformsPerPost": 5,
-      "generatedAt": "2026-12-19T09:05:22.570944+00:00",
+      "generatedAt": "2026-12-20T10:34:33.965186+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 14.6,
+      "completedPerDay": 14.0,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 20.0,
-      "netBacklinkUnitsPerDay": 5.4,
+      "netBacklinkUnitsPerDay": 6.0,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 5.4 platform links/day at the current rate."
+      "reason": "Backlog is growing by 6.0 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
