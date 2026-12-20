@@ -26,7 +26,7 @@ on:
       platforms:
         description: 'Comma-separated platform allowlist'
         required: false
-        default: 'blogger,wordpress,tumblr,devto,feeder'
+        default: 'blogger,wordpress,tumblr,feeder'
         type: string
 
 permissions:
@@ -70,16 +70,13 @@ jobs:
           WORDPRESS_USERNAME: ${{ secrets.WORDPRESS_USERNAME }}
           WORDPRESS_OAUTH2_TOKEN: ${{ secrets.WORDPRESS_OAUTH2_TOKEN }}
           WORDPRESS_BLOG: ${{ secrets.WORDPRESS_BLOG }}
-          DevTO_TWTF1_API_Key: ${{ secrets.DEVTO_TWTF1_API_KEY }}
-          DevTO_TWTF2_API_Key: ${{ secrets.DEVTO_TWTF2_API_KEY }}
-          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
           FEEDER_TRIGGER_TOKEN: ${{ secrets.FEEDER_TRIGGER_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           MODE="${{ github.event.inputs.mode || 'live' }}"
           MAX_POSTS="${{ github.event.inputs.max_posts || '2' }}"
           MAX_GENERATIONS="${{ github.event.inputs.max_generations || '1' }}"
-          PLATFORMS="${{ github.event.inputs.platforms || 'blogger,wordpress,tumblr,devto,feeder' }}"
+          PLATFORMS="${{ github.event.inputs.platforms || 'blogger,wordpress,tumblr,feeder' }}"
           if [ "$MODE" = "dry-run" ]; then
             python scripts/syndicate_tools.py --dry-run --max-posts "$MAX_POSTS" --max-generations "$MAX_GENERATIONS" --platforms "$PLATFORMS"
           elif [ "$MODE" = "verify-only" ]; then

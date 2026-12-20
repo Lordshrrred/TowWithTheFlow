@@ -93,40 +93,6 @@ def should_alert(state: dict, now: datetime, unhealthy_count: int) -> bool:
     return now - last_dt >= timedelta(hours=12)
 
 
-def check_devto() -> dict:
-    keys = [
-        ("TWTF1", env_clean("DevTO_TWTF1_API_Key")),
-        ("TWTF2", env_clean("DevTO_TWTF2_API_Key")),
-    ]
-    configured = [(label, key) for label, key in keys if key]
-    if not configured:
-        legacy_key = env_clean("DEVTO_API_KEY")
-        if not legacy_key:
-            return {"status": "missing", "detail": "DevTO_TWTF1_API_Key and DevTO_TWTF2_API_Key missing"}
-        configured = [("legacy", legacy_key)]
-
-    failures = []
-    for label, key in configured:
-        last_exc = None
-        for attempt in range(2):
-            try:
-                r = requests.get("https://dev.to/api/articles/me/published", headers={"api-key": key}, timeout=30)
-                if r.ok:
-                    last_exc = None
-                    break
-                last_exc = f"{label}: HTTP {r.status_code}: {r.text[:120]}"
-                break  # non-timeout HTTP errors don't benefit from retry
-            except requests.exceptions.Timeout:
-                last_exc = f"{label}: Read timed out (attempt {attempt + 1})"
-            except Exception as e:
-                last_exc = f"{label}: {e}"
-                break
-        if last_exc:
-            failures.append(last_exc)
-
-    if failures:
-        return {"status": "unhealthy", "detail": "; ".join(failures)}
-    return {"status": "healthy", "detail": ", ".join(label for label, _ in configured)}
 
 
 def check_tumblr() -> dict:
@@ -225,7 +191,6 @@ def main() -> int:
     gmail_address = env_clean("GMAIL_ADDRESS")
     gmail_app_password = env_clean("GMAIL_APP_PASSWORD")
     checks = {
-        "devto": check_devto(),
         "tumblr": check_tumblr(),
         "blogger": check_blogger(),
         "wordpress": check_wordpress(),

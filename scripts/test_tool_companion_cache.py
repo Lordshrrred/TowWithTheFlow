@@ -56,7 +56,8 @@ class CacheHarness(unittest.TestCase):
         self.assertTrue(st.uses_companion_article("blogger"))
         self.assertTrue(st.uses_companion_article("wordpress"))
         self.assertEqual(st.platform_format("tumblr"), "deterministic_teaser")
-        self.assertEqual(st.platform_format("devto"), "deterministic_teaser")
+        self.assertNotIn("devto", st.PLATFORMS)
+        self.assertNotIn("devto", st.POSTERS)
         self.assertEqual(st.platform_format("feeder"), "canonical_source_copy")
 
     def test_cache_key_is_stable_and_source_hash_invalidates(self):

@@ -351,7 +351,6 @@
             <tr>
               <th>Post</th>
               <th>Date</th>
-              <th class="plat-h">DEV<button class="test-btn" onclick="testPlatform('dev',this)">test</button></th>
               <th class="plat-h">TUMBLR<button class="test-btn" onclick="testPlatform('tumblr',this)">test</button></th>
               <th class="plat-h">BLOG<button class="test-btn" onclick="testPlatform('blog',this)">test</button></th>
               <th class="plat-h">WORDPRESS<button class="test-btn" onclick="testPlatform('wordpress',this)">test</button></th>
@@ -493,9 +492,9 @@ const GITHUB_RAW   = "https://raw.githubusercontent.com";
 const GITHUB_API   = "https://api.github.com";
 const FEEDER_SUFFIXES = ["-tips","-advice","-help","-guide"];
 
-const ACTIVE_PLATS   = ["dev","tumblr","blog","wordpress","feeder"];
-const PLAT_LABEL     = {dev:"DEV",tumblr:"TUMBLR",blog:"BLOG",wordpress:"WORDPRESS",feeder:"FEEDER"};
-const LOG_PLAT_MAP   = {DEVTO:"dev",TUMBLR:"tumblr",BLOGGER:"blog",WORDPRESS:"wordpress",FEEDER:"feeder"};
+const ACTIVE_PLATS   = ["tumblr","blog","wordpress","feeder"];
+const PLAT_LABEL     = {tumblr:"TUMBLR",blog:"BLOG",wordpress:"WORDPRESS",feeder:"FEEDER"};
+const LOG_PLAT_MAP   = {TUMBLR:"tumblr",BLOGGER:"blog",WORDPRESS:"wordpress",FEEDER:"feeder"};
 const TWTF_BASE      = "https://towwiththeflow.com";
 
 // ── Stars ─────────────────────────────────────────────────────────────────────
@@ -647,7 +646,7 @@ const TOOL_SYND_ALL_TOOLS = [
   "engine-overheating-assistant","fuel-decision-assistant","winch-recovery-guide",
   "storage-fee-calculator",
 ];
-const TOOL_SYND_PLATFORMS = ["blogger","wordpress","tumblr","devto","feeder"];
+const TOOL_SYND_PLATFORMS = ["blogger","wordpress","tumblr","feeder"];
 
 function renderToolSyndication(state){
   const pairs = state?.pairs || {};
@@ -771,7 +770,6 @@ function renderStats({logMap,allSlugs,syncedSet,feederFiles,feederSet,wpSyncedSe
     if (p==="blog") return bloggerSyncedSet.size > 0 || (auditSummary.blog?.verified || 0) > 0;
     if (p==="wordpress") return wpSyncedSet.size > 0 || (auditSummary.wordpress?.verified || 0) > 0 || (wpSummary.verified || 0) > 0;
     if (p==="feeder") return feederFiles.length > 0 || (auditSummary.feeder?.verified || 0) > 0;
-    if (p==="dev") return (auditSummary.dev?.verified || 0) > 0;
     if (p==="tumblr") return (auditSummary.tumblr?.verified || 0) > 0;
     return false;
   });
@@ -791,7 +789,6 @@ function renderDripRates(){
   const el=document.getElementById("drip-rates");
   if(!el) return;
   const rates=[
-    {label:"DEV.TO",  rate:"up to 3/day",    color:"var(--amber)"},
     {label:"TUMBLR",  rate:"up to 3/day",    color:"var(--amber)"},
     {label:"BLOGGER", rate:"up to 5/day",    color:"var(--amber)"},
     {label:"WORDPRESS", rate:"up to 4/day server-side", color:"var(--amber)"},
@@ -967,7 +964,7 @@ function renderBottom({allSlugs,syncedSet,wpSyncedSet,bloggerSyncedSet,kwLines,f
 // Checks each platform's syndicated page for a link back to towwiththeflow.com
 // Runs async after initial paint, updates cells individually as results arrive.
 
-const BL_CACHE = {}; // slug -> { dev, tumblr, blog, wordpress, feeder }
+const BL_CACHE = {}; // slug -> { tumblr, blog, wordpress, feeder }
 let BLOGGER_FEED_CACHE = null;
 
 async function runBacklinkChecks(logMap, feederSet){
@@ -1001,11 +998,6 @@ async function checkSlugBacklinks(slug, platData, feederSet){
   const results={...(BL_CACHE[slug]||{})};
   const backendResults = await checkSlugBacklinksBackend(slug, platData, feederSet, results);
   Object.assign(results, backendResults);
-
-  // DEV.to — use public API: GET /api/articles/{username}/{devslug}
-  if((!results.dev || results.dev.verified===null) && platData.dev?.status==="success"&&platData.dev?.url){
-    results.dev = await checkDevto(slug, platData.dev.url);
-  }
 
   // Feeder — read via GitHub Raw
   if((!results.feeder || results.feeder.verified===null) && (feederSet?.has(slug)||platData.feeder?.status==="success")){
@@ -1153,26 +1145,6 @@ async function checkPublicPageForBacklink(url, expectedSlug){
   }catch{
     return{verified:null,anchor:"",reason:"error"};
   }
-}
-
-async function checkDevto(slug, url){
-  try{
-    // Extract username/slug from URL: https://dev.to/{user}/{slug}
-    const parts=url.replace("https://dev.to/","").split("/");
-    if(parts.length<2) return{verified:false,anchor:""};
-    const apiUrl=`https://dev.to/api/articles/${parts[0]}/${parts[1]}`;
-    const r=await fetch(apiUrl); if(!r.ok) return{verified:false,anchor:""};
-    const d=await r.json();
-    // Check canonical_url (the real SEO backlink) + body_html for any mention
-    const canon=(d.canonical_url||"").toLowerCase();
-    const body=d.body_html||"";
-    const expected1=`https://towwiththeflow.com/${slug.toLowerCase()}/`;
-    const expected2=`https://towwiththeflow.com/${slug.toLowerCase()}`;
-    const canonOk=canon===expected1||canon===expected2;
-    const bodyOk=body.toLowerCase().includes(expected1)||body.toLowerCase().includes(expected2);
-    const anchorM=body.match(/href="(https?:\/\/towwiththeflow\.com[^"]*)"[^>]*>([^<]+)</);
-    return{verified:canonOk||bodyOk, canonical:canonOk, anchor:anchorM?anchorM[2]:"", url};
-  }catch{ return{verified:false,anchor:"",error:true}; }
 }
 
 async function checkFeeder(slug){
@@ -1336,7 +1308,7 @@ function updateBacklinkCell(slug, results, platData){
 
 function updateBacklinkHealthCard(logMap, feederSet){
   // Compute per-platform backlink %
-  const perPlat={dev:{v:0,t:0},tumblr:{v:0,t:0},blog:{v:0,t:0},wordpress:{v:0,t:0},feeder:{v:0,t:0}};
+  const perPlat={tumblr:{v:0,t:0},blog:{v:0,t:0},wordpress:{v:0,t:0},feeder:{v:0,t:0}};
   let totalVerified=0, totalChecked=0;
   for(const[slug,cache]of Object.entries(BL_CACHE)){
     const platData=logMap[slug]||{};
@@ -1379,7 +1351,6 @@ function updateBacklinkHealthCard(logMap, feederSet){
 
 // ── Platform Tests ────────────────────────────────────────────────────────────
 const PLAT_TESTS={
-  dev:    async()=>{ const r=await fetch("https://dev.to/api/articles?username=towwiththeflowyoo&per_page=1"); return{ok:r.ok,msg:r.ok?"Connected ✓":"Failed"}; },
   tumblr: async()=>({ok:null,msg:"Tumblr requires OAuth — cannot test from browser. Check syndication_log.txt for real results."}),
   blog:   async()=>{ if(!BLOGGER_KEY||BLOGGER_KEY==="__BLOGGER_API_KEY__")return{ok:false,msg:"No API key"}; const r=await fetch(`https://www.googleapis.com/blogger/v3/blogs/${BLOGGER_ID}/posts?key=${BLOGGER_KEY}&maxResults=1`); return{ok:r.ok,msg:r.ok?"Connected ✓":"Failed"}; },
   wordpress: async()=>({ok:null,msg:"WordPress runs through the server-side syndication job. Check syndication_log.txt for live results."}),

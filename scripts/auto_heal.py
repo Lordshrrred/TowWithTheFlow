@@ -221,7 +221,7 @@ def ask_claude(platform: str, error_detail: str) -> dict | None:
     syndi_snippet = syndicate_snippet(platform)
     recent_log = log_tail(50)
 
-    prompt = f"""You are the automated self-healing system for "Tow With The Flow", a Denver towing blog with multi-platform syndication (Dev.to, Tumblr, Blogger, WordPress, Feeder).
+    prompt = f"""You are the automated self-healing system for "Tow With The Flow", a Denver towing blog with multi-platform syndication (Tumblr, Blogger, WordPress, Feeder).
 
 FAILED PLATFORM: {platform.upper()}
 ERROR: {error_detail}

@@ -15,6 +15,11 @@ Normal runs use:
 Normal runs do not call Claude, web search, paid competitive-research APIs, or rank-checking
 vendors.
 
+GA4 named date windows are decoded from response dimension headers. Never
+assume dateRange comes before the landing page; older caches support either
+ordering. Search Console page labels use the aggregated page id. Dev.to is
+retired and excluded from current distribution counts and backlink targets.
+
 ## Command
 
 ```bash

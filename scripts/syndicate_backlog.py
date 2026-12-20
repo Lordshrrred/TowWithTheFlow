@@ -3,7 +3,7 @@
 Tow With The Flow — Backlog Syndication
 Runs at 2:30pm UTC daily (Job 5 in daily-post.yml).
 Picks the oldest post NOT in synced-posts.txt AND NOT generated today,
-then delegates to syndicate_post.run_syndication() for full 5-platform syndication.
+then delegates to syndicate_post.run_syndication() for full 4-platform syndication.
 Posts generated today are handled by their own syndication jobs (10:30am / 12:30pm).
 """
 
@@ -202,7 +202,7 @@ def send_completion_email(total: int):
     body = (
         "Hey Matt,\n\n"
         "All posts on Tow With The Flow have been fully syndicated\n"
-        "across Dev.to, Tumblr, Blogger, WordPress, and Feeder.\n\n"
+        "across Tumblr, Blogger, WordPress, and Feeder.\n\n"
         f"Total posts synced: {total}\n\n"
         "The daily automation is now running on its own.\n"
         "New posts will continue to syndicate automatically.\n\n"
@@ -326,7 +326,7 @@ def main():
     post_date, slug = backlog[0]
     log(f"Syndicating backlog: {slug}  (post date={post_date})")
 
-    # Delegate to the full 5-platform engine in syndicate_post.py.
+    # Delegate to the full 4-platform engine in syndicate_post.py.
     # Enforces: backlink check, 60s waits between attempted platforms,
     # failure alerts, and marks synced-posts.txt on success.
     try:

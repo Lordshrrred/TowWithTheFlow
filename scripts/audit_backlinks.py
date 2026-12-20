@@ -20,7 +20,7 @@ FEEDER_REPO = "TWTF_Feeder"
 RAW_BASE = f"https://raw.githubusercontent.com/{FEEDER_OWNER}/{FEEDER_REPO}/main/content/posts"
 TWTF_BASE = "https://towwiththeflow.com"
 
-PLAT_KEYS = {"DEVTO": "dev", "TUMBLR": "tumblr", "BLOGGER": "blog", "WORDPRESS": "wordpress", "FEEDER": "feeder"}
+PLAT_KEYS = {"TUMBLR": "tumblr", "BLOGGER": "blog", "WORDPRESS": "wordpress", "FEEDER": "feeder"}
 TUMBLR_BLOG = "towwiththeflow"
 FEEDER_SUFFIXES = ["-tips", "-advice", "-help", "-guide"]
 BLOGGER_BASE = "https://towingandflowingroadsidedenver.blogspot.com"
@@ -72,13 +72,13 @@ def normalize_tumblr_url(url: str, slug: str) -> str:
 def parse_successes(text: str) -> tuple[dict[str, dict[str, dict]], dict[str, dict[str, list[dict]]]]:
     """
     Return latest success entry per slug/platform:
-      {slug: {dev|tumblr|blog|feeder: {timestamp, url, detail}}}
+      {slug: {tumblr|blog|feeder: {timestamp, url, detail}}}
     """
     out: dict[str, dict[str, dict]] = {}
     history: dict[str, dict[str, list[dict]]] = {}
     rx = re.compile(
         r"^\[(?P<ts>\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\] "
-        r"(?P<plat>DEVTO|TUMBLR|BLOGGER|WORDPRESS|FEEDER) \| "
+        r"(?P<plat>TUMBLR|BLOGGER|WORDPRESS|FEEDER) \| "
         r"(?P<slug>[\w-]+) \| SUCCESS \| (?P<detail>.*)$"
     )
     for line in text.splitlines():
@@ -104,29 +104,6 @@ def parse_successes(text: str) -> tuple[dict[str, dict[str, dict]], dict[str, di
     return out, history
 
 
-def verify_dev(slug: str, url: str, sess: requests.Session) -> dict:
-    try:
-        if not url:
-            return {"verified": None, "reason": "no_url", "url": ""}
-        path = urlparse(url).path.strip("/")
-        parts = [p for p in path.split("/") if p]
-        if len(parts) < 2:
-            return {"verified": None, "reason": "bad_url", "url": url}
-        api = f"https://dev.to/api/articles/{parts[0]}/{parts[1]}"
-        r = sess.get(api, timeout=20)
-        if not r.ok:
-            # A rate limit is an audit observation failure, not proof that a
-            # backlink disappeared. Do not send it to a repair queue.
-            verified = None if r.status_code in (408, 425, 429) or r.status_code >= 500 else False
-            return {"verified": verified, "reason": f"http_{r.status_code}", "url": url}
-        d = r.json()
-        canon = (d.get("canonical_url") or "").lower()
-        body = (d.get("body_html") or "").lower()
-        exp_a, exp_b = expected_urls(slug)
-        ok = canon in (exp_a, exp_b) or (exp_a in body) or (exp_b in body)
-        return {"verified": bool(ok), "reason": "ok" if ok else "slug_mismatch", "url": url}
-    except Exception as e:
-        return {"verified": None, "reason": f"error:{type(e).__name__}", "url": url}
 
 
 def verify_html_slug(slug: str, url: str, sess: requests.Session) -> dict:
@@ -233,25 +210,6 @@ def recover_blogger(slug: str, sess: requests.Session) -> dict | None:
     return None
 
 
-def recover_dev(slug: str, sess: requests.Session) -> dict | None:
-    """Discover live Dev.to article by canonical URL/backlink when no success URL is logged."""
-    try:
-        exp_a, exp_b = expected_urls(slug)
-        r = sess.get("https://dev.to/api/articles?username=towwiththeflowyoo&per_page=100", timeout=20)
-        if not r.ok:
-            return None
-        for art in r.json() or []:
-            canon = (art.get("canonical_url") or "").lower().strip()
-            if canon not in (exp_a, exp_b):
-                continue
-            url = art.get("url") or ""
-            chk = verify_dev(slug, url, sess)
-            if chk.get("verified") is True:
-                chk["recovered_live"] = True
-                return chk
-    except Exception:
-        return None
-    return None
 
 
 def recover_tumblr(slug: str, sess: requests.Session) -> dict | None:
@@ -362,8 +320,6 @@ def main() -> None:
     for slug, plats in ordered:
         row: dict[str, dict] = {}
         # Existing success entries
-        if "dev" in plats:
-            row["dev"] = verify_dev(slug, plats["dev"]["url"], sess)
         if "tumblr" in plats:
             row["tumblr"] = verify_html_slug(slug, plats["tumblr"]["url"], sess)
         if "blog" in plats:
@@ -389,10 +345,6 @@ def main() -> None:
             older = first_verified_from_history(slug, "blog", history, verify_html_slug, sess)
             if older:
                 row["blog"] = older
-        if row.get("dev", {}).get("verified") is False:
-            older = first_verified_from_history(slug, "dev", history, verify_dev, sess)
-            if older:
-                row["dev"] = older
         if row.get("wordpress", {}).get("verified") is False:
             older = first_verified_from_history(slug, "wordpress", history, verify_html_slug, sess)
             if older:
@@ -403,10 +355,6 @@ def main() -> None:
                 row["feeder"] = older
 
         # Recovery for blogger when no success URL logged
-        if "dev" not in row:
-            rec = recover_dev(slug, sess)
-            if rec:
-                row["dev"] = rec
         if "tumblr" not in row:
             rec = recover_tumblr(slug, sess)
             if rec:
@@ -435,7 +383,7 @@ def main() -> None:
 
         slugs_out[slug] = row
 
-    summary = {p: {"verified": 0, "checked": 0} for p in ["dev", "tumblr", "blog", "wordpress", "feeder"]}
+    summary = {p: {"verified": 0, "checked": 0} for p in ["tumblr", "blog", "wordpress", "feeder"]}
     for _, row in slugs_out.items():
         for p, d in row.items():
             if d.get("verified") is None:

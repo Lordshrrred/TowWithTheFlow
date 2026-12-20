@@ -216,7 +216,6 @@ jobs:
 
       - name: Syndicate general post
         env:
-          DevTO_TWTF2_API_Key: ${{ secrets.DevTO_TWTF2_API_Key }}
           TUMBLR_CONSUMER_KEY: ${{ secrets.TUMBLR_CONSUMER_KEY }}
           TUMBLR_CONSUMER_SECRET: ${{ secrets.TUMBLR_CONSUMER_SECRET }}
           TUMBLR_TOKEN: ${{ secrets.TUMBLR_TOKEN }}
@@ -281,7 +280,6 @@ jobs:
 
       - name: Syndicate local post
         env:
-          DevTO_TWTF2_API_Key: ${{ secrets.DevTO_TWTF2_API_Key }}
           TUMBLR_CONSUMER_KEY: ${{ secrets.TUMBLR_CONSUMER_KEY }}
           TUMBLR_CONSUMER_SECRET: ${{ secrets.TUMBLR_CONSUMER_SECRET }}
           TUMBLR_TOKEN: ${{ secrets.TUMBLR_TOKEN }}
@@ -346,7 +344,6 @@ jobs:
 
       - name: Syndicate post 3 (TWTF1)
         env:
-          DevTO_TWTF1_API_Key: ${{ secrets.DevTO_TWTF1_API_Key }}
           TUMBLR_CONSUMER_KEY: ${{ secrets.TUMBLR_CONSUMER_KEY }}
           TUMBLR_CONSUMER_SECRET: ${{ secrets.TUMBLR_CONSUMER_SECRET }}
           TUMBLR_TOKEN: ${{ secrets.TUMBLR_TOKEN }}
@@ -405,7 +402,6 @@ jobs:
 
       - name: Syndicate WordPress backlog post (oldest missing WordPress)
         env:
-          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
           TUMBLR_CONSUMER_KEY: ${{ secrets.TUMBLR_CONSUMER_KEY }}
           TUMBLR_CONSUMER_SECRET: ${{ secrets.TUMBLR_CONSUMER_SECRET }}
           TUMBLR_TOKEN: ${{ secrets.TUMBLR_TOKEN }}
@@ -640,7 +636,6 @@ jobs:
 
       - name: Syndicate post 4 (TWTF1)
         env:
-          DevTO_TWTF1_API_Key: ${{ secrets.DevTO_TWTF1_API_Key }}
           TUMBLR_CONSUMER_KEY: ${{ secrets.TUMBLR_CONSUMER_KEY }}
           TUMBLR_CONSUMER_SECRET: ${{ secrets.TUMBLR_CONSUMER_SECRET }}
           TUMBLR_TOKEN: ${{ secrets.TUMBLR_TOKEN }}

@@ -244,9 +244,8 @@ def run_ga4_report(property_id: str, token: str, metrics: list[str]) -> dict[str
             {"name": "current", "startDate": ranges["current"][0], "endDate": ranges["current"][1]},
             {"name": "previous", "startDate": ranges["previous"][0], "endDate": ranges["previous"][1]},
         ],
-        # "dateRange" is implicit whenever multiple named dateRanges are requested —
-        # the API auto-populates it as the first dimensionValue in each row and
-        # rejects the request if it's also listed here explicitly.
+        # GA4 adds dateRange implicitly. Read response headers rather than
+        # assuming its position relative to the requested landing-page dimension.
         "dimensions": [{"name": "landingPagePlusQueryString"}],
         "metrics": [{"name": name} for name in metrics],
         "dimensionFilter": {
@@ -280,7 +279,7 @@ def fetch_ga4(force_refresh: bool, max_age_hours: int) -> tuple[dict[str, Any], 
         "screenPageViews",
         "keyEvents",
     ]
-    cache_path = cache_key("ga4", {"property_id": property_id, "ranges": seo_date_ranges(), "metrics": metrics})
+    cache_path = cache_key("ga4", {"property_id": property_id, "ranges": seo_date_ranges(), "metrics": metrics, "dimensions_version": 2})
     if not force_refresh:
         cached = load_cached(cache_path, max_age_hours)
         if cached is not None:
@@ -310,6 +309,7 @@ def fetch_ga4(force_refresh: bool, max_age_hours: int) -> tuple[dict[str, Any], 
         "metrics": metrics,
         "ranges": seo_date_ranges(),
         "rows": data.get("rows") or [],
+        "dimensionHeaders": data.get("dimensionHeaders") or [],
         "calculator_events": calculator_events,
     }
     write_json(cache_path, payload)
@@ -404,13 +404,22 @@ def aggregate_gsc(rows: list[dict[str, Any]], key: str) -> dict[str, dict[str, A
 
 def normalize_ga_rows(payload: dict[str, Any]) -> dict[str, dict[str, Any]]:
     metric_names = payload.get("metrics") or []
+    headers = [header.get("name") for header in payload.get("dimensionHeaders", [])]
     by_path: dict[str, dict[str, Any]] = {}
     for row in payload.get("rows") or []:
         dims = [d.get("value", "") for d in row.get("dimensionValues", [])]
         mets = [m.get("value", "0") for m in row.get("metricValues", [])]
         if len(dims) < 2:
             continue
-        period, landing = dims[0], dims[1]
+        if "dateRange" in headers and "landingPagePlusQueryString" in headers:
+            period = dims[headers.index("dateRange")]
+            landing = dims[headers.index("landingPagePlusQueryString")]
+        else:
+            # Retain old private caches in either observed API ordering.
+            period = next((value for value in dims if value in ("current", "previous")), "")
+            landing = next((value for value in dims if value not in ("current", "previous")), "")
+        if period not in ("current", "previous") or not landing:
+            continue
         path = path_from_url(landing)
         entry = by_path.setdefault(path, {"path": path, "current": {}, "previous": {}})
         period_key = "current" if period == "current" else "previous"
@@ -432,7 +441,7 @@ def load_backlink_counts() -> dict[str, int]:
         for slug, platforms in (data.get("slugs") or {}).items():
             if not isinstance(platforms, dict):
                 continue
-            counts[slug] = counts.get(slug, 0) + sum(1 for p in platforms.values() if isinstance(p, dict) and p.get("verified"))
+            counts[slug] = counts.get(slug, 0) + sum(1 for name, p in platforms.items() if name != "dev" and isinstance(p, dict) and p.get("verified"))
     return counts
 
 
@@ -447,7 +456,7 @@ def load_syndication_counts() -> dict[str, int]:
         if not m:
             continue
         platform, slug = m.group(1), m.group(2)
-        if platform in {"DEVTO", "TUMBLR", "BLOGGER", "WORDPRESS", "FEEDER"}:
+        if platform in {"TUMBLR", "BLOGGER", "WORDPRESS", "FEEDER"}:
             counts[slug] = counts.get(slug, 0) + 1
     return counts
 
@@ -676,7 +685,7 @@ def build_markdown(payload: dict[str, Any]) -> str:
     lines.append("")
 
     lines.append("## 2. Top Organic Landing Pages")
-    lines += render_table(payload["top_landing_pages"][:10], [("Page", "path"), ("Clicks", "clicks"), ("Impressions", "impressions"), ("CTR", "ctr"), ("Avg position", "position")], "No Search Console landing-page data available.")
+    lines += render_table(payload["top_landing_pages"][:10], [("Page", "id"), ("Clicks", "clicks"), ("Impressions", "impressions"), ("CTR", "ctr"), ("Avg position", "position")], "No Search Console landing-page data available.")
 
     lines.append("## 3. Top Real Queries")
     lines += render_table(payload["top_queries"][:15], [("Query", "id"), ("Clicks", "clicks"), ("Impressions", "impressions"), ("CTR", "ctr"), ("Avg position", "position")], "No Search Console query data available.")

@@ -17,6 +17,10 @@
 
 ## Backlink safety plan
 
+- Dev.to is permanently retired by Matt (2026-12-20). It has no publishing,
+  retry, monitoring, audit, or repair path. Historical evidence stays in logs;
+  it never creates an active backlog target or credential warning.
+
 - Daily: audit the newest 40 syndicated articles and 40 WordPress pages.
 - Weekly: run a complete, paced inventory audit. Blogger requests are limited to one per second to avoid rate limits.
 - Treat rate limits and temporary server errors as unknown, never as missing backlinks. Repair only confirmed missing or wrong links.

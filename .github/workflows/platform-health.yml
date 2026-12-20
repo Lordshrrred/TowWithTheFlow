@@ -30,9 +30,6 @@ jobs:
         id: health
         continue-on-error: true
         env:
-          DevTO_TWTF1_API_Key: ${{ secrets.DevTO_TWTF1_API_Key }}
-          DevTO_TWTF2_API_Key: ${{ secrets.DevTO_TWTF2_API_Key }}
-          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
           TUMBLR_CONSUMER_KEY: ${{ secrets.TUMBLR_CONSUMER_KEY }}
           TUMBLR_CONSUMER_SECRET: ${{ secrets.TUMBLR_CONSUMER_SECRET }}
           TUMBLR_TOKEN: ${{ secrets.TUMBLR_TOKEN }}
@@ -95,9 +92,6 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GH_PAT: ${{ secrets.GH_PAT }}
           GH_REPO: ${{ github.repository }}
-          DevTO_TWTF1_API_Key: ${{ secrets.DevTO_TWTF1_API_Key }}
-          DevTO_TWTF2_API_Key: ${{ secrets.DevTO_TWTF2_API_Key }}
-          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
           TUMBLR_CONSUMER_KEY: ${{ secrets.TUMBLR_CONSUMER_KEY }}
           TUMBLR_CONSUMER_SECRET: ${{ secrets.TUMBLR_CONSUMER_SECRET }}
           TUMBLR_TOKEN: ${{ secrets.TUMBLR_TOKEN }}

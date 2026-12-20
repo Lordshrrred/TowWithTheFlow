@@ -24,7 +24,7 @@ class BacklinkEvidenceTests(unittest.TestCase):
                 result = status.backlink_inventory()
         self.assertEqual(result["backlogPosts"], 1)
         self.assertEqual(result["backlogUnits"], 2)
-        self.assertEqual(result["verificationGaps"], 2)
+        self.assertEqual(result["verificationGaps"], 1)
 
     def test_incomplete_inventory_cannot_claim_completion(self):
         for inventory in ({"backlogUnits": None}, {"backlogUnits": 0, "verificationGaps": 7}):

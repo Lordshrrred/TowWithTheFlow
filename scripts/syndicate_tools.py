@@ -9,7 +9,7 @@ articles, cached permanently before publication so retries never cause
 duplicate Claude spend.
 
 Reuses the proven auth/posting primitives from syndicate_post.py
-(Blogger OAuth, WordPress OAuth, Tumblr OAuth1, Dev.to API key, Feeder
+(Blogger OAuth, WordPress OAuth, Tumblr OAuth1, Feeder
 GitHub Contents API) rather than re-implementing them, but never calls
 that module's Claude-based per-platform content variation — tool
 teasers are 100% template-driven.
@@ -17,7 +17,7 @@ teasers are 100% template-driven.
 Usage:
   python scripts/syndicate_tools.py --dry-run
   python scripts/syndicate_tools.py --live --max-posts 3
-  python scripts/syndicate_tools.py --live --max-posts 1 --platforms tumblr,devto
+  python scripts/syndicate_tools.py --live --max-posts 1 --platforms tumblr,feeder
   python scripts/syndicate_tools.py --verify-only
 """
 
@@ -53,7 +53,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import syndicate_post as sp  # noqa: E402  (reuse auth + HTML helpers only)
 from claude_utils import make_client, create_message, message_text  # noqa: E402
 
-PLATFORMS = ["blogger", "wordpress", "tumblr", "devto", "feeder"]
+PLATFORMS = ["blogger", "wordpress", "tumblr", "feeder"]
 
 RUN_STATS = {
     "companion_generated": 0,
@@ -80,7 +80,6 @@ def load_platform_policy() -> dict[str, dict[str, Any]]:
         "blogger": {"format": "companion_article", "backlink_type": "followed_backlink"},
         "wordpress": {"format": "companion_article", "backlink_type": "followed_backlink"},
         "tumblr": {"format": "deterministic_teaser", "backlink_type": "nofollow_distribution"},
-        "devto": {"format": "deterministic_teaser", "backlink_type": "nofollow_distribution"},
         "feeder": {"format": "canonical_source_copy", "backlink_type": "canonical_source_copy"},
     }
 
@@ -631,39 +630,6 @@ def post_tumblr(tool: dict[str, Any], teaser: dict[str, Any]) -> tuple[bool, str
         return False, str(e)
 
 
-def post_devto(tool: dict[str, Any], teaser: dict[str, Any]) -> tuple[bool, str]:
-    if not sp.DEVTO_ENABLED:
-        return False, "SKIP: Dev.to disabled (DEVTO_ENABLED=false)"
-    if not sp.DEVTO_API_KEY:
-        return False, "SKIP: no Dev.to API key in environment"
-
-    body_md = (
-        f"{teaser['opener']}\n\n"
-        f"{teaser['body']}\n\n"
-        f"**[{cta_label(teaser)}]({tool['canonical_url']})**\n\n"
-        f"*An interactive Roadside Tool from Tow With The Flow.*"
-    )
-    devto_tags = [re.sub(r"[^a-z0-9]", "", t.lower()) for t in teaser["tags"]][:4]
-    devto_tags = [t for t in devto_tags if t] or ["roadside"]
-    try:
-        r = requests.post(
-            "https://dev.to/api/articles",
-            headers={"api-key": sp.DEVTO_API_KEY, "Content-Type": "application/json"},
-            json={"article": {
-                "title": tool["title"],
-                "body_markdown": body_md,
-                "published": True,
-                "tags": devto_tags,
-                "canonical_url": tool["canonical_url"],
-                "description": tool.get("description", ""),
-            }},
-            timeout=30,
-        )
-        if r.status_code in (200, 201):
-            return True, r.json().get("url", tool["canonical_url"])
-        return False, f"HTTP {r.status_code}: {r.text[:300]}"
-    except Exception as e:
-        return False, str(e)
 
 
 def post_feeder(tool: dict[str, Any], teaser: dict[str, Any]) -> tuple[bool, str]:
@@ -709,7 +675,6 @@ POSTERS = {
     "blogger": post_blogger,
     "wordpress": post_wordpress,
     "tumblr": post_tumblr,
-    "devto": post_devto,
     "feeder": post_feeder,
 }
 

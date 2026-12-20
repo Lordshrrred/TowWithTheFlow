@@ -15,7 +15,7 @@ STATUS_FILE = SCRIPTS_DIR / "keyword-generation-status.json"
 BACKLINK_AUDIT_FILE = SCRIPTS_DIR / "backlink_audit.json"
 LOG_FILE = SCRIPTS_DIR / "syndication_log.txt"
 
-REQUIRED_BACKLINK_PLATFORMS = ["dev", "tumblr", "blog", "wordpress", "feeder"]
+REQUIRED_BACKLINK_PLATFORMS = ["tumblr", "blog", "wordpress", "feeder"]
 
 
 def parse_keyword_line(line: str) -> tuple[str, int | None, bool] | None:
@@ -154,7 +154,7 @@ def recent_backlink_completions(days: int = 14) -> float:
     cutoff = datetime.now() - timedelta(days=days)
     rx = re.compile(
         r"^\[(?P<ts>\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\]\s+"
-        r"(?P<platform>DEVTO|TUMBLR|BLOGGER|WORDPRESS|FEEDER)\s+\|\s+"
+        r"(?P<platform>TUMBLR|BLOGGER|WORDPRESS|FEEDER)\s+\|\s+"
         r"(?P<slug>[\w-]+)\s+\|\s+SUCCESS"
     )
     seen: set[tuple[str, str]] = set()
