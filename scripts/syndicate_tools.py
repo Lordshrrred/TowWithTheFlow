@@ -744,6 +744,8 @@ def run(
             if entry.get("status") != "success" or entry.get("backlink_verified"):
                 continue
             slug, platform = key.split("::")
+            if platform not in PLATFORMS:
+                continue
             tool = next((t for t in tools if t["slug"] == slug), None)
             if not tool or "url" not in entry:
                 continue

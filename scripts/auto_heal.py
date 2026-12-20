@@ -540,7 +540,8 @@ def check_cooldown() -> tuple[bool, str]:
 def main() -> int:
     state = load_health()
     checks = state.get("checks", {})
-    unhealthy = {k: v for k, v in checks.items() if v.get("status") == "unhealthy"}
+    unhealthy = {k: v for k, v in checks.items()
+                 if k.lower() not in {"dev", "devto", "dev.to"} and v.get("status") == "unhealthy"}
 
     if not unhealthy:
         print("[HEAL] No unhealthy platforms in state — nothing to do.")
