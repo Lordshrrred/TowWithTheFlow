@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:02:04.766601+00:00",
+  "generated_at": "2026-12-21T16:11:29.293023+00:00",
   "keywords": {
     "total": 1314,
     "live": 961,
@@ -183,50 +183,50 @@
   "intelligence": {
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
-    "declining_page_count": 8,
-    "generated_at": "2026-12-20T23:02:04.682303+00:00",
+    "declining_page_count": 11,
+    "generated_at": "2026-12-21T16:11:29.210637+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
     "request_counts": {
       "ga4": 2,
-      "gsc": 0
+      "gsc": 2
     },
     "statuses": [
       {
-        "cached": true,
-        "message": "Loaded Search Console data from private cache.",
-        "rows": 10,
+        "cached": false,
+        "message": "Fetched Search Console query/page data.",
+        "rows": 11,
         "source": "search_console",
         "status": "ok"
       },
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 554,
+        "rows": 548,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 55,
-      "completion_rate": 0.9649122807017544,
-      "opens": 57,
+      "completes": 54,
+      "completion_rate": 0.9642857142857143,
+      "opens": 56,
       "top_events": [
         {
-          "count": 326,
+          "count": 319,
           "event": "estimate_generated"
         },
         {
-          "count": 195,
+          "count": 188,
           "event": "field_change"
         },
         {
-          "count": 57,
+          "count": 56,
           "event": "calculator_open"
         },
         {
-          "count": 55,
+          "count": 54,
           "event": "calculator_complete"
         }
       ]
@@ -234,7 +234,7 @@
     "top_actions": [
       {
         "next_action": "Add contextual links to the closest authority asset or cluster page.",
-        "reason": "88 organic sessions with 70.5% engagement.",
+        "reason": "88 organic sessions with 69.3% engagement.",
         "title": "Use engagement winner as an internal-link hub: /tools/tow-cost-estimator/"
       }
     ],
@@ -243,7 +243,7 @@
     "winning_page_count": 20
   },
   "strategy": {
-    "generatedAt": "2026-12-20T23:02:04.789186+00:00",
+    "generatedAt": "2026-12-21T16:11:29.337198+00:00",
     "keywordGeneration": {
       "currentInventory": 353,
       "liveKeywords": 961,
