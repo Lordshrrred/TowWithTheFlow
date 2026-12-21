@@ -1,13 +1,9 @@
 {
-  "checked_at": "2026-12-20T21:38:32.485269+00:00",
+  "checked_at": "2026-12-21T05:43:33.688701+00:00",
   "checks": {
     "blogger": {
       "detail": "TowingandFlowingRoadsideDenver",
       "status": "healthy"
-    },
-    "devto": {
-      "detail": "TWTF1: HTTP 401: {\"error\":\"unauthorized\",\"status\":401}; TWTF2: HTTP 401: {\"error\":\"unauthorized\",\"status\":401}",
-      "status": "unhealthy"
     },
     "feeder": {
       "status": "healthy"
@@ -21,5 +17,5 @@
     }
   },
   "last_alert_at": "",
-  "unhealthy_count": 1
+  "unhealthy_count": 0
 }
