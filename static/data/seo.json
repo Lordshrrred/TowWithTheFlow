@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T17:22:23.048588+00:00",
+  "generated_at": "2026-12-22T14:37:01.266898+00:00",
   "keywords": {
     "total": 1314,
-    "live": 961,
-    "pending": 353,
+    "live": 963,
+    "pending": 351,
     "local": {
-      "live": 327,
-      "pending": 34
+      "live": 329,
+      "pending": 32
     },
     "pain_point": {
       "live": 634,
@@ -69,7 +69,7 @@
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 355
+      "count": 357
     },
     {
       "slug": "engine-mechanical",
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 11,
-    "generated_at": "2026-12-21T16:11:29.210637+00:00",
+    "generated_at": "2026-12-22T14:37:01.178863+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -196,37 +196,37 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 11,
+        "rows": 12,
         "source": "search_console",
         "status": "ok"
       },
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 548,
+        "rows": 554,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 54,
-      "completion_rate": 0.9642857142857143,
-      "opens": 56,
+      "completes": 51,
+      "completion_rate": 0.9622641509433962,
+      "opens": 53,
       "top_events": [
         {
-          "count": 319,
+          "count": 306,
           "event": "estimate_generated"
         },
         {
-          "count": 188,
+          "count": 178,
           "event": "field_change"
         },
         {
-          "count": 56,
+          "count": 53,
           "event": "calculator_open"
         },
         {
-          "count": 54,
+          "count": 51,
           "event": "calculator_complete"
         }
       ]
@@ -234,25 +234,25 @@
     "top_actions": [
       {
         "next_action": "Add contextual links to the closest authority asset or cluster page.",
-        "reason": "88 organic sessions with 69.3% engagement.",
+        "reason": "82 organic sessions with 69.5% engagement.",
         "title": "Use engagement winner as an internal-link hub: /tools/tow-cost-estimator/"
       }
     ],
     "top_landing_page_count": 4,
-    "top_query_count": 9,
+    "top_query_count": 10,
     "winning_page_count": 20
   },
   "strategy": {
-    "generatedAt": "2026-12-21T17:22:23.090534+00:00",
+    "generatedAt": "2026-12-22T14:37:01.311428+00:00",
     "keywordGeneration": {
-      "currentInventory": 353,
-      "liveKeywords": 961,
-      "estimatedDaysRemaining": 88.2,
+      "currentInventory": 351,
+      "liveKeywords": 963,
+      "estimatedDaysRemaining": 87.8,
       "publishingCadencePerDay": 4.0,
       "pauseThresholdDays": 90.0,
       "resumeThresholdDays": 45.0,
       "status": "paused",
-      "reason": "88.2 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
+      "reason": "87.8 publishing days of inventory remain between the 45 day resume and 90 day pause thresholds; holding previous state: paused."
     },
     "backlinks": {
       "backlogPosts": 12,
@@ -261,12 +261,12 @@
       "requiredPlatformsPerPost": 4,
       "generatedAt": "2026-12-20T10:34:33.965186+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 13.4,
+      "completedPerDay": 12.9,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 16.0,
-      "netBacklinkUnitsPerDay": 2.6,
+      "netBacklinkUnitsPerDay": 3.1,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 2.6 platform links/day at the current rate."
+      "reason": "Backlog is growing by 3.1 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
