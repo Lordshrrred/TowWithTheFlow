@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:20:38.808509+00:00",
+  "generated_at": "2026-12-25T14:16:31.458178+00:00",
   "keywords": {
     "total": 1314,
     "live": 965,
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 13,
-    "generated_at": "2026-12-24T14:20:38.733507+00:00",
+    "generated_at": "2026-12-25T14:16:31.369252+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -196,37 +196,37 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 12,
+        "rows": 13,
         "source": "search_console",
         "status": "ok"
       },
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 558,
+        "rows": 554,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 43,
-      "completion_rate": 0.9555555555555556,
-      "opens": 45,
+      "completes": 41,
+      "completion_rate": 0.9534883720930233,
+      "opens": 43,
       "top_events": [
         {
-          "count": 263,
+          "count": 256,
           "event": "estimate_generated"
         },
         {
-          "count": 152,
+          "count": 148,
           "event": "field_change"
         },
         {
-          "count": 45,
+          "count": 43,
           "event": "calculator_open"
         },
         {
-          "count": 43,
+          "count": 41,
           "event": "calculator_complete"
         }
       ]
@@ -234,7 +234,7 @@
     "top_actions": [
       {
         "next_action": "Add contextual links to the closest authority asset or cluster page.",
-        "reason": "72 organic sessions with 66.7% engagement.",
+        "reason": "70 organic sessions with 65.7% engagement.",
         "title": "Use engagement winner as an internal-link hub: /tools/tow-cost-estimator/"
       }
     ],
@@ -243,7 +243,7 @@
     "winning_page_count": 20
   },
   "strategy": {
-    "generatedAt": "2026-12-24T14:20:38.832206+00:00",
+    "generatedAt": "2026-12-25T14:16:31.497812+00:00",
     "keywordGeneration": {
       "currentInventory": 349,
       "liveKeywords": 965,
@@ -261,12 +261,12 @@
       "requiredPlatformsPerPost": 4,
       "generatedAt": "2026-12-20T10:34:33.965186+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 11.4,
+      "completedPerDay": 10.3,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 16.0,
-      "netBacklinkUnitsPerDay": 4.6,
+      "netBacklinkUnitsPerDay": 5.7,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 4.6 platform links/day at the current rate."
+      "reason": "Backlog is growing by 5.7 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
