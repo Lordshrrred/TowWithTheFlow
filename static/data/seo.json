@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:18:46.063603+00:00",
+  "generated_at": "2026-12-26T13:42:11.798170+00:00",
   "keywords": {
     "total": 1314,
     "live": 965,
@@ -184,7 +184,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 13,
-    "generated_at": "2026-12-25T14:16:31.369252+00:00",
+    "generated_at": "2026-12-26T13:42:11.726453+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -203,7 +203,7 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 554,
+        "rows": 552,
         "source": "ga4",
         "status": "ok"
       }
@@ -243,7 +243,7 @@
     "winning_page_count": 20
   },
   "strategy": {
-    "generatedAt": "2026-12-25T15:18:46.105594+00:00",
+    "generatedAt": "2026-12-26T13:42:11.821832+00:00",
     "keywordGeneration": {
       "currentInventory": 349,
       "liveKeywords": 965,
@@ -261,12 +261,12 @@
       "requiredPlatformsPerPost": 4,
       "generatedAt": "2026-12-20T10:34:33.965186+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 10.3,
+      "completedPerDay": 9.1,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 16.0,
-      "netBacklinkUnitsPerDay": 5.7,
+      "netBacklinkUnitsPerDay": 6.9,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 5.7 platform links/day at the current rate."
+      "reason": "Backlog is growing by 6.9 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,

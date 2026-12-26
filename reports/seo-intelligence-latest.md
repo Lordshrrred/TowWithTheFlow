@@ -1,11 +1,11 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-12-25T14:16:31.369252+00:00
+Generated: 2026-12-26T13:42:11.726453+00:00
 
 ## 1. Data Connection/Freshness
 
 - **search_console**: ok. Fetched Search Console query/page data. Rows: 13.
-- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 554.
+- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 552.
 - **Normal-run API requests**: Search Console 2; GA4 2; paid LLM/web-search/rank-check 0.
 
 ## 2. Top Organic Landing Pages
@@ -39,22 +39,22 @@ None found with current thresholds.
 | Page | Sessions | Engagement rate | Avg seconds | Views |
 | --- | --- | --- | --- | --- |
 | /tools/tow-cost-estimator/ | 70 | 65.7% | 145.9 | 76 |
-| /car-doors-wont-unlock-battery-dead-stranded-inside/ | 31 | 71.0% | 84.5 | 35 |
-| /run-flat-tire-completely-flat-can-i-still-drive/ | 20 | 70.0% | 250.4 | 21 |
-| /power-steering-went-out-while-driving-is-it-safe-to-drive/ | 18 | 72.2% | 248.1 | 24 |
+| /car-doors-wont-unlock-battery-dead-stranded-inside/ | 32 | 71.9% | 84.1 | 36 |
+| /run-flat-tire-completely-flat-can-i-still-drive/ | 21 | 66.7% | 238.5 | 22 |
+| /power-steering-went-out-while-driving-is-it-safe-to-drive/ | 17 | 70.6% | 239.5 | 21 |
 | /how-long-can-you-drive-with-bad-alternator/ | 12 | 75.0% | 137.1 | 13 |
-| /car-wont-start-after-rain-flooded-engine-what-to-do/ | 12 | 66.7% | 78.7 | 12 |
 | /locked-keys-in-car-with-engine-running-what-to-do/ | 11 | 72.7% | 94.9 | 12 |
 | /state-farm-roadside-assistance-vs-aaa-which-is-better/ | 10 | 90.0% | 50.5 | 10 |
 | /flat-tire-no-spare-no-roadside-assistance-options/ | 9 | 66.7% | 22.1 | 9 |
 | /progressive-insurance-towing-reimbursement-amount/ | 8 | 75.0% | 329.3 | 16 |
+| /car-serpentine-belt-snapped-can-i-drive/ | 7 | 57.1% | 215.7 | 7 |
 
 ## 7. Weak-Engagement Pages
 | Page | Sessions | Engagement rate | Avg seconds |
 | --- | --- | --- | --- |
 | /(not set)/ | 23 | 0.0% | 0.0 |
-| /car-making-burning-smell-while-driving-should-i-stop/ | 8 | 25.0% | 239.6 |
-| /usaa-roadside-assistance-towing-coverage-limits/ | 6 | 16.7% | 22.3 |
+| /car-making-burning-smell-while-driving-should-i-stop/ | 7 | 28.6% | 273.2 |
+| /usaa-roadside-assistance-towing-coverage-limits/ | 5 | 20.0% | 26.8 |
 | /car-stuck-in-snow-tow-truck-vs-roadside-assistance/ | 4 | 25.0% | 15.8 |
 | /car-wont-shift-out-of-park-what-to-do/ | 4 | 25.0% | 10.9 |
 | /how-long-can-a-car-sit-broken-down-on-roadside/ | 4 | 25.0% | 140.5 |

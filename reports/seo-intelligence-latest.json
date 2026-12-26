@@ -81,25 +81,25 @@
         "views": 76
       },
       {
-        "averageSessionDuration": 84.50598174193549,
-        "engagementRate": 0.7096774193548387,
+        "averageSessionDuration": 84.12792184375,
+        "engagementRate": 0.71875,
         "path": "/car-doors-wont-unlock-battery-dead-stranded-inside/",
-        "sessions": 31,
-        "views": 35
+        "sessions": 32,
+        "views": 36
       },
       {
-        "averageSessionDuration": 250.44065665000002,
-        "engagementRate": 0.7,
+        "averageSessionDuration": 238.51491109523812,
+        "engagementRate": 0.6666666666666666,
         "path": "/run-flat-tire-completely-flat-can-i-still-drive/",
-        "sessions": 20,
-        "views": 21
+        "sessions": 21,
+        "views": 22
       },
       {
-        "averageSessionDuration": 248.13993233333335,
-        "engagementRate": 0.7222222222222222,
+        "averageSessionDuration": 239.52573917647058,
+        "engagementRate": 0.7058823529411765,
         "path": "/power-steering-went-out-while-driving-is-it-safe-to-drive/",
-        "sessions": 18,
-        "views": 24
+        "sessions": 17,
+        "views": 21
       },
       {
         "averageSessionDuration": 137.06860166666667,
@@ -107,13 +107,6 @@
         "path": "/how-long-can-you-drive-with-bad-alternator/",
         "sessions": 12,
         "views": 13
-      },
-      {
-        "averageSessionDuration": 78.74342533333333,
-        "engagementRate": 0.6666666666666666,
-        "path": "/car-wont-start-after-rain-flooded-engine-what-to-do/",
-        "sessions": 12,
-        "views": 12
       },
       {
         "averageSessionDuration": 94.86187236363638,
@@ -144,25 +137,11 @@
         "views": 16
       },
       {
-        "averageSessionDuration": 197.147860625,
-        "engagementRate": 0.625,
+        "averageSessionDuration": 215.739801,
+        "engagementRate": 0.5714285714285714,
         "path": "/car-serpentine-belt-snapped-can-i-drive/",
-        "sessions": 8,
-        "views": 8
-      },
-      {
-        "averageSessionDuration": 239.613129125,
-        "engagementRate": 0.25,
-        "path": "/car-making-burning-smell-while-driving-should-i-stop/",
-        "sessions": 8,
-        "views": 9
-      },
-      {
-        "averageSessionDuration": 147.17172614285715,
-        "engagementRate": 0.8571428571428571,
-        "path": "/progressive-insurance-towing-coverage-how-much-will-they-pay/",
         "sessions": 7,
-        "views": 9
+        "views": 7
       },
       {
         "averageSessionDuration": 117.2480047142857,
@@ -170,6 +149,20 @@
         "path": "/how-long-can-you-wait-for-aaa-tow-truck/",
         "sessions": 7,
         "views": 7
+      },
+      {
+        "averageSessionDuration": 273.20405714285715,
+        "engagementRate": 0.2857142857142857,
+        "path": "/car-making-burning-smell-while-driving-should-i-stop/",
+        "sessions": 7,
+        "views": 8
+      },
+      {
+        "averageSessionDuration": 161.10638716666668,
+        "engagementRate": 0.8333333333333334,
+        "path": "/progressive-insurance-towing-coverage-how-much-will-they-pay/",
+        "sessions": 6,
+        "views": 8
       },
       {
         "averageSessionDuration": 40.57331733333333,
@@ -212,6 +205,13 @@
         "path": "/car-stuck-in-mud-how-to-get-out-or-call-tow/",
         "sessions": 4,
         "views": 5
+      },
+      {
+        "averageSessionDuration": 149.5480285,
+        "engagementRate": 1.0,
+        "path": "/does-aaa-cover-towing-for-someone-else-driving-my-car/",
+        "sessions": 4,
+        "views": 4
       }
     ],
     "near_page_one": [],
@@ -224,18 +224,18 @@
         "views": 0
       },
       {
-        "averageSessionDuration": 239.613129125,
-        "engagementRate": 0.25,
+        "averageSessionDuration": 273.20405714285715,
+        "engagementRate": 0.2857142857142857,
         "path": "/car-making-burning-smell-while-driving-should-i-stop/",
-        "sessions": 8,
-        "views": 9
+        "sessions": 7,
+        "views": 8
       },
       {
-        "averageSessionDuration": 22.31809133333333,
-        "engagementRate": 0.16666666666666666,
+        "averageSessionDuration": 26.7817096,
+        "engagementRate": 0.2,
         "path": "/usaa-roadside-assistance-towing-coverage-limits/",
-        "sessions": 6,
-        "views": 6
+        "sessions": 5,
+        "views": 5
       },
       {
         "averageSessionDuration": 15.8060285,
@@ -313,7 +313,7 @@
     "current_gsc_rows": 9,
     "previous_gsc_rows": 4
   },
-  "generated_at": "2026-12-25T14:16:31.369252+00:00",
+  "generated_at": "2026-12-26T13:42:11.726453+00:00",
   "intent_map": {
     "generatedAt": "2026-07-10T17:36:01.700206+00:00",
     "metadataFlagCount": 118,
@@ -321,12 +321,12 @@
   },
   "periods": {
     "current": [
-      "2026-11-27",
-      "2026-12-24"
+      "2026-11-28",
+      "2026-12-25"
     ],
     "previous": [
-      "2026-10-30",
-      "2026-11-26"
+      "2026-10-31",
+      "2026-11-27"
     ]
   },
   "request_counts": {
@@ -344,7 +344,7 @@
     {
       "cached": false,
       "message": "Fetched GA4 organic landing-page behavior.",
-      "rows": 554,
+      "rows": 552,
       "source": "ga4",
       "status": "ok"
     }
@@ -353,7 +353,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 13,
-    "generated_at": "2026-12-25T14:16:31.369252+00:00",
+    "generated_at": "2026-12-26T13:42:11.726453+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -372,7 +372,7 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 554,
+        "rows": 552,
         "source": "ga4",
         "status": "ok"
       }
