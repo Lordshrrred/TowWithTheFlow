@@ -81,6 +81,7 @@ g["countries"] = ga(["country"], ["sessions", "engagedSessions"], limit=40)
 g["cities"] = ga(["city"], ["sessions", "engagedSessions"], limit=25)
 g["hosts"] = ga(["hostName"], ["sessions", "engagedSessions"])
 g["browsers"] = ga(["browser", "operatingSystem", "country"], ["sessions", "engagedSessions"], limit=60)
+g["countriesMonthly"] = ga(["yearMonth", "country"], ["sessions", "engagedSessions"], limit=10000)
 g["newReturning"] = ga(["newVsReturning"], ["sessions", "totalUsers"])
 g["landing"] = ga(["landingPage"], BEHAVE, limit=2500)
 g["landing28"] = {k: ga(["landingPage"], BEHAVE, [span(28, b)], limit=2500) for k, b in (("current", 0), ("previous", 28))}
@@ -140,7 +141,8 @@ def inspect(u):
     r = d.get("inspectionResult", {}).get("indexStatusResult", {})
     return {"url": u, **{k: r.get(k) for k in ("verdict", "coverageState", "lastCrawlTime", "googleCanonical", "userCanonical", "robotsTxtState", "indexingState", "pageFetchState")}}
 
-urls = seen["urls"][:limit]
+# Real pages first: tag listings must not use up the inspection allowance.
+urls = sorted(seen["urls"], key=lambda u: "/tags/" in u)[:limit]
 if urls:
     first = inspect(urls[0])
     if "error" in first:
