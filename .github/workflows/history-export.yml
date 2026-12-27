@@ -1,0 +1,33 @@
+name: Private History Export
+
+# Manual only. Read-only Google queries; the result is encrypted before upload because this repo is public.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install google-auth requests
+      - name: Export and encrypt
+        env:
+          GA_CREDENTIALS_JSON: ${{ secrets.GA_CREDENTIALS_JSON }}
+          GA_PROPERTY_ID: ${{ secrets.GA_PROPERTY_ID }}
+          SEARCH_CONSOLE_SITE_URL: ${{ secrets.SEARCH_CONSOLE_SITE_URL }}
+          GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
+          SITE_BASE: https://towwiththeflow.com
+        run: python scripts/private_history_export.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: history
+          path: history.cms
+          retention-days: 3
