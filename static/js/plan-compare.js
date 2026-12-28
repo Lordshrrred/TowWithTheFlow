@@ -3,6 +3,13 @@
   "use strict";
   var BASE = 75, PER_MILE = 4.5;
 
+  // Keep absurd entries from printing absurd totals.
+  function clean(raw, max) {
+    if (raw === "" || raw === null || isNaN(Number(raw))) return null;
+    return Math.min(max, Math.max(0, Number(raw)));
+  }
+  var MAX = { tows: 12, miles: 500, member: 5000, memberMiles: 1000, insurance: 5000, insuranceMiles: 1000 };
+
   function costs(v) {
     var list = [{ name: "Paying per tow", cost: v.tows * (BASE + PER_MILE * v.miles) }];
     [["Membership", v.member, v.memberMiles], ["Insurance add-on", v.insurance, v.insuranceMiles]].forEach(function (p) {
@@ -13,16 +20,18 @@
     return list;
   }
 
-  if (typeof module !== "undefined") { module.exports = costs; return; }
+  if (typeof module !== "undefined") { costs.clean = clean; module.exports = costs; return; }
 
   var root = document.querySelector("[data-plan-compare]");
   if (!root) return;
-  var sent = false;
+  var timer = null;
 
   function render(byVisitor) {
-    var v = {};
+    var v = {}, capped = false;
     root.querySelectorAll("[data-in]").forEach(function (el) {
-      v[el.getAttribute("data-in")] = el.value === "" ? null : Math.max(0, Number(el.value) || 0);
+      var id = el.getAttribute("data-in");
+      v[id] = clean(el.value, MAX[id]);
+      if (v[id] !== null && v[id] !== Number(el.value)) capped = true;
     });
     v.tows = v.tows || 0;
     v.miles = v.miles || 0;
@@ -34,16 +43,29 @@
       li.textContent = item.name + ": $" + Math.round(item.cost).toLocaleString("en-US");
       out.appendChild(li);
     });
-    root.querySelector("[data-verdict]").textContent = list.length === 1
+    var verdict = list.length === 1
       ? "Add a membership or insurance price to compare."
-      : list[0].name + " costs least at this number of tows.";
-    if (byVisitor && !sent && list.length > 1 && typeof window.gtag === "function") {
-      sent = true;
-      window.gtag("event", "plan_compare_complete", { tool_id: "roadside-plan-calculator" });
-    }
+      : Math.round(list[0].cost) === Math.round(list[1].cost)
+        ? list[0].name + " and " + list[1].name.toLowerCase() + " cost about the same here."
+        : list[0].name + " costs least on these numbers.";
+    var unknown = [["member", "memberMiles", "membership"], ["insurance", "insuranceMiles", "add-on"]]
+      .filter(function (p) { return v[p[0]] !== null && v[p[1]] === null; })
+      .map(function (p) { return p[2]; });
+    if (unknown.length) verdict += " Included miles are blank for the " + unknown.join(" and ") + ", so every mile is treated as covered. Check that before relying on it.";
+    if (capped) verdict += " Some entries were outside what this tool covers and were capped.";
+    root.querySelector("[data-verdict]").textContent = verdict;
+
+    if (!byVisitor || !window.twtf) return;
+    var id = "roadside-plan-calculator";
+    window.twtf.once("tool_start", id);
+    clearTimeout(timer);
+    if (list.length > 1) timer = setTimeout(function () {
+      window.twtf.once("tool_result", id);
+      window.twtf.once("tool_complete", id);
+      window.twtf.once("plan_compare_complete", id);
+    }, 2000);
   }
 
-  root.addEventListener("change", function () { render(true); });
-  root.addEventListener("input", function () { render(false); });
+  root.addEventListener("input", function () { render(true); });
   render(false);
 })();

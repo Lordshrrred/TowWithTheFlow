@@ -8,8 +8,9 @@
 .tool-panel__header p{color:var(--text-soft,#bfd0e6);margin-bottom:1.5rem}
 
 /* Fields */
-.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem 1.3rem;margin-bottom:1.6rem}
-.calc-field{display:flex;flex-direction:column;gap:.4rem}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:1.1rem 1.3rem;margin-bottom:1.6rem}
+.calc-field{display:flex;flex-direction:column;gap:.4rem;min-width:0}
+.calc-field input[type="number"],.calc-field select{width:100%;max-width:100%;box-sizing:border-box}
 .calc-field__label{font-weight:700;font-size:.92rem;color:var(--text,#e7eef8)}
 .calc-field__help{font-size:.78rem;color:var(--text-dim,#9fb0c7);line-height:1.4}
 .calc-field input[type="number"],

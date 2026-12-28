@@ -235,6 +235,7 @@
 </script>
 {{ end }}
 
+<script src="{{ "js/measure.js" | absURL }}" defer></script>
 {{ if in (slice "calculator" "decision-tool") .Params.assetType }}
 <script src="{{ "js/tool-engine.js" | absURL }}" defer></script>
 {{ end }}

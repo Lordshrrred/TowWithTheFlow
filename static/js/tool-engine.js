@@ -48,6 +48,24 @@
     }
   }
 
+  function track(name, id) {
+    if (window.twtf) window.twtf.once(name, id);
+  }
+
+  // Say so when a typed number is outside what the estimate covers, rather than capping it silently.
+  function renderLimits(root) {
+    var note = root.querySelector("[data-limit-note]");
+    if (!note) return;
+    var notes = [];
+    root.querySelectorAll('input[type="number"][data-field]').forEach(function (el) {
+      var label = el.closest("label").querySelector(".calc-field__label").textContent;
+      var min = Number(el.min), max = Number(el.max), v = Number(el.value);
+      if (el.value === "" || v < min) notes.push(label + ": using " + min + ".");
+      else if (v > max) notes.push(label + ": this estimate only covers up to " + max + ". Ask a tow company for a quote beyond that.");
+    });
+    note.textContent = notes.join(" ");
+  }
+
   function clamp(value, min, max) {
     if (typeof min === "number") value = Math.max(min, value);
     if (typeof max === "number") value = Math.min(max, value);
@@ -73,7 +91,7 @@
   // ============================================================================
 
   var CONFIDENCE_COPY = {
-    high: { emoji: "🟢", label: "High confidence", text: "This estimate is based on common pricing and should be fairly accurate." },
+    high: { emoji: "🟢", label: "High confidence", text: "Few things here tend to move the price. It is still a planning estimate from typical figures, not a quote." },
     moderate: { emoji: "🟡", label: "Moderate confidence", text: "Pricing varies depending on a few conditions here — ask the questions below before agreeing to anything." },
     low: { emoji: "🔴", label: "Lower confidence", text: "Your situation has several variables that affect price. Expect a wider range, and read the checklist before agreeing to anything." }
   };
@@ -343,19 +361,20 @@
     var out = root.querySelector("[data-quote-verdict]");
     if (!input || !out) return;
     var quote = Number(input.value);
+    if (input.value !== "" && !(quote > 0)) { out.textContent = "Enter a dollar amount above zero."; return; }
     if (!(quote > 0)) { out.textContent = ""; return; }
     var money = fmtMoney(quote, config.currency);
     out.textContent = quote > result.high
-      ? money + " is above this planning range. Ask for an itemized breakdown: hook-up, miles, after-hours and storage."
+      ? money + " is above the planning range for the answers on this page. Ask for an itemized breakdown: hook-up, miles, after-hours and storage."
       : quote < result.low
-        ? money + " is below this planning range. Confirm it includes hook-up, every mile and any after-hours fee."
-        : money + " is inside this planning range. Still confirm what it includes.";
+        ? money + " is below the planning range for the answers on this page. Confirm it includes hook-up, every mile and any after-hours fee."
+        : money + " is inside the planning range for the answers on this page. Still confirm what it includes. A range is not a guaranteed price.";
   }
 
   function initCalculator(root, config) {
     var toolId = config.id || root.getAttribute("data-tool-engine") || "tool";
     var openFired = false;
-    var completeFired = false;
+    var touched = {};
     var settleTimer = null;
     var lastSent = "";
     var resultEl = root.querySelector(".calc-result");
@@ -372,6 +391,7 @@
       renderFactors(root, calculatorFactorItems(config, values));
       renderStateNote(root, config, values);
       renderQuoteCheck(root, config, result);
+      renderLimits(root);
       if (config.phone_script) {
         var lines = (config.phone_script.lines || []).map(function (line) {
           return resolveCalculatorTokens(line, config, values);
@@ -384,30 +404,25 @@
     function fireOpen() {
       if (openFired) return;
       openFired = true;
-      gaEvent("calculator_open", { tool_id: toolId });
+      track("tool_start", toolId);
     }
 
     function handleUserUpdate() {
       computeAndRender();
       pulse(resultEl);
-      // Count an estimate once the visitor stops changing things, not on every keystroke.
+      // A result counts once the visitor stops changing things. It counts as completed
+      // only when they changed at least two answers, so one stray tap is not a completion.
       clearTimeout(settleTimer);
       settleTimer = setTimeout(function () {
-        var snapshot = JSON.stringify(readValues(root));
-        if (snapshot === lastSent) return;
-        lastSent = snapshot;
-        gaEvent("estimate_generated", { tool_id: toolId });
-        if (!completeFired) {
-          completeFired = true;
-          gaEvent("calculator_complete", { tool_id: toolId });
-        }
+        track("tool_result", toolId);
+        if (Object.keys(touched).length >= 2) track("tool_complete", toolId);
       }, 2000);
     }
 
     root.querySelectorAll("[data-field]").forEach(function (el) {
-      el.addEventListener("focus", fireOpen, { once: true });
       el.addEventListener("input", function () {
         fireOpen();
+        touched[el.getAttribute("data-field")] = true;
         handleUserUpdate();
       });
       el.addEventListener("change", function () {
@@ -417,12 +432,15 @@
 
     var quoteInput = root.querySelector("[data-quote]");
     if (quoteInput) {
-      var quoteSent = false;
-      quoteInput.addEventListener("input", computeAndRender);
+      quoteInput.addEventListener("input", function () {
+        fireOpen();
+        computeAndRender();
+      });
       quoteInput.addEventListener("change", function () {
-        if (quoteSent || !(Number(quoteInput.value) > 0)) return;
-        quoteSent = true;
-        gaEvent("quote_checked", { tool_id: toolId });
+        if (!(Number(quoteInput.value) > 0)) return;
+        track("quote_checked", toolId);
+        track("tool_result", toolId);
+        track("tool_complete", toolId);
       });
     }
 
@@ -458,8 +476,7 @@
     function fireOpen() {
       if (openFired) return;
       openFired = true;
-      gaEvent("tool_open", { tool_id: toolId });
-      gaEvent("decision_started", { tool_id: toolId });
+      track("tool_start", toolId);
     }
 
     function renderQuestion(questionId) {
@@ -533,7 +550,8 @@
       var planTitle = root.querySelector(".roadside-plan__title");
       if (planTitle) planTitle.focus();
 
-      gaEvent("decision_completed", { tool_id: toolId, result_type: result.result_type });
+      track("tool_result", toolId);
+      track("tool_complete", toolId);
     }
 
     function goBack() {

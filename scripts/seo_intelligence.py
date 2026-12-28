@@ -208,7 +208,7 @@ def fetch_search_console(force_refresh: bool, max_age_hours: int) -> tuple[dict[
     return payload, ApiStatus("search_console", "ok", message, False, row_count)
 
 
-TOOL_ENGINE_EVENTS = ["calculator_open", "field_change", "estimate_generated", "calculator_complete", "related_article_click"]
+TOOL_ENGINE_EVENTS = ["tool_view", "tool_start", "field_change", "tool_result", "tool_complete", "quote_checked", "plan_compare_complete", "next_step_click", "related_article_click"]
 
 
 def fetch_calculator_events(property_id: str, token: str) -> dict[str, int]:
@@ -768,8 +768,8 @@ def build_markdown(payload: dict[str, Any]) -> str:
 def tool_engine_summary(calculator_events: dict[str, int]) -> dict[str, Any]:
     """Compact Tool Engine usage for the dashboard: opens, completion rate, top events.
     Not tool-specific — every future calculator reports through the same event names."""
-    opens = calculator_events.get("calculator_open", 0)
-    completes = calculator_events.get("calculator_complete", 0)
+    opens = calculator_events.get("tool_start", 0)
+    completes = calculator_events.get("tool_complete", 0)
     top_events = sorted(calculator_events.items(), key=lambda kv: kv[1], reverse=True)
     return {
         "opens": opens,
