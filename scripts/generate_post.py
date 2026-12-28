@@ -26,6 +26,7 @@ from claude_utils import make_client, create_message, message_text
 from consolidate_articles import identity as article_identity, field as article_field, repeated_body
 from clusters import assign_cluster
 from assign_clusters import set_cluster_field
+import source_first
 
 # Load .env from repo root
 ROOT = Path(__file__).parent.parent
@@ -56,7 +57,7 @@ POSTS_DIR.mkdir(parents=True, exist_ok=True)
 
 SYSTEM_PROMPT = """You are writing a page for towwiththeflow.com, a car breakdown and roadside emergency help site. Write in the voice of a knowledgeable mechanic who is direct and wastes no words.
 
-TARGET LENGTH: 700-1100 words total (body only, not counting frontmatter). Be thorough but tight. Every sentence must earn its place. No filler, no padding, no AI-sounding transitions, no conclusions that just restate what you said.
+TARGET LENGTH: 450-900 words total (body only, not counting frontmatter), only as long as the sources support. Every sentence must earn its place. No filler, no padding, no AI-sounding transitions, no conclusions that just restate what you said.
 
 STRUCTURE:
 1. Quick Answer block: 50-80 words inside a markdown blockquote starting with **Quick Answer:**
@@ -66,7 +67,7 @@ STRUCTURE:
    - Cover the same ground the old fixed sections did (immediate steps, cost, safety) but let the specific keyword drive the actual questions. Not every post needs a cost question or a safety question. Use judgment: ask what this reader would actually ask next.
 3. DIRECT-ANSWER-FIRST (REQUIRED, every section): The first 1-2 sentences under EVERY H2 must directly answer that section's question in plain language, before any steps, list, or table. A reader skimming just the first sentence of each section should get the real answer, not a setup sentence.
    - Bad: "There are several factors that affect towing cost in Denver. Let's look at them:" (this is a setup sentence, not an answer)
-   - Good: "A local tow in Denver runs $75 to $150 for the first few miles. Here's the full breakdown:"
+   - Good: "Yes, move the car off the road first if it can roll safely."
 4. Common Questions: exactly 5 Q&A pairs, formatted EXACTLY like this (this exact format is required, it gets parsed programmatically):
 
 ## Common Questions
@@ -81,8 +82,8 @@ A: [answer]
 
 Pick questions a reader would actually type into Google right after this one, not generic filler questions. Answers must be genuinely useful on their own, not just a teaser pointing back into the article.
 
-SPECIFIC DETAIL (REQUIRED):
-Every post must include at least one concrete, real, verifiable detail, not generic filler. For local posts: a real highway name/number, a real neighborhood, a real interchange, or similarly specific local detail (e.g. "I-25 near the Colorado Boulevard exit," "the foothills west of C-470"). For general posts: a real part name, a real symptom, a real brand/model detail, or a similarly specific mechanical detail. Never fabricate a statistic, survey result, or percentage that you cannot ground in something real, if you're not sure a number is true, describe the situation instead of inventing a number.
+ACCURACY (REQUIRED):
+The SOURCES in the user message are the only basis for facts. Specific detail must come from them. Never fabricate a statistic, price, survey result or percentage.
 
 NEVER invent a phone number, direct dial extension, street address, or named contact for any third party (tow company, government agency, dispatch line, hospital, etc.), even if it sounds plausible. You cannot verify these are current or correct, and a wrong number in roadside-emergency content is actively dangerous. It is fine to reference well-known, genuinely universal services by name only (911, 511 for state road conditions, AAA, a state DOT's traffic app by name) without a specific phone number attached. Do not state or imply a specific agency's dispatch number.
 
@@ -401,6 +402,8 @@ def load_keywords() -> list[tuple[int, str, int | None, bool]]:
         if not stripped:
             continue
         is_done = stripped.startswith('# DONE')
+        if stripped.startswith('#') and not is_done:
+            continue  # held for review, or a comment
         raw = stripped.replace('# DONE', '').strip() if is_done else stripped
         keyword, score = _parse_keyword_line(raw)
         result.append((i, keyword, score, is_done))
@@ -421,8 +424,8 @@ def mark_done(keyword: str):
     KEYWORDS_FILE.write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 
-def generate_post(keyword: str, post_index: list[tuple[str, str]] | None = None, city: str | None = None) -> str:
-    """Call Claude API and return Hugo markdown content"""
+def generate_post(keyword: str, post_index: list[tuple[str, str]] | None = None, sources: list[dict] | None = None, city: str | None = None) -> str:
+    """Call Claude API and return Hugo markdown content, followed by its evidence list"""
     if not ANTHROPIC_API_KEY:
         print("ERROR: ANTHROPIC_API_KEY not set", file=sys.stderr)
         sys.exit(1)
@@ -459,17 +462,14 @@ def generate_post(keyword: str, post_index: list[tuple[str, str]] | None = None,
         f"Make it genuinely useful for someone searching this exact phrase in a stressful moment."
         f"{city_note}"
         f"{index_section}"
+        f"{source_first.writer_instructions(sources or [])}"
     )
 
     message = create_message(
         client,
         model="claude-sonnet-5-5",
-        max_tokens=3200,
-        system=[{
-            "type": "text",
-            "text": SYSTEM_PROMPT,
-            "cache_control": {"type": "ephemeral"},
-        }],
+        max_tokens=4200,
+        system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": user_message}]
     )
 
@@ -564,53 +564,77 @@ def extract_city(text: str) -> str | None:
     return None
 
 
-def pick_keyword(post_type: str) -> tuple[str, int | None]:
-    """Pick highest-scored keyword matching post_type ('general' or 'local').
-    Falls back to unscored keywords if no scored ones exist.
-    Runs keyword_research.py first if no pending keywords at all."""
-    keywords = load_keywords()
-    pending = [(i, kw, score) for i, kw, score, done in keywords if not done]
+STOPWORDS = set("a an the and or to of in on for your my is it how what why when do does can i with car vehicle after before if should will not be are near me guide right now you".split())
 
-    if not pending:
-        print("No pending keywords. Running keyword_research.py first...")
-        import subprocess
-        result = subprocess.run(
-            [sys.executable, str(Path(__file__).parent / "keyword_research.py")],
-            capture_output=False
-        )
-        if result.returncode != 0:
-            print("ERROR: keyword_research.py failed", file=sys.stderr)
-            sys.exit(1)
-        keywords = load_keywords()
-        pending = [(i, kw, score) for i, kw, score, done in keywords if not done]
-        if not pending:
-            print("Still no pending keywords after research.", file=sys.stderr)
-            sys.exit(1)
 
-    # Filter by type
-    if post_type == "local":
-        typed = [(i, kw, s) for i, kw, s in pending if is_local(kw)]
-        type_label = "local/city"
-    else:
-        typed = [(i, kw, s) for i, kw, s in pending if not is_local(kw)]
-        type_label = "general"
+# Questions no page in data/sources.json can answer: prices, and what a named company covers.
+NEEDS_OWN_SOURCE = re.compile(r"\b(cost|costs|price|prices|rate|rates|fee|fees|how much|progressive|geico|allstate|state farm|liberty mutual|usaa|nationwide|farmers|aaa|limit|limits)\b", re.IGNORECASE)
 
-    if not typed:
-        print(f"No pending {type_label} keywords found. Falling back to any pending keyword.")
-        typed = pending
 
-    # Sort scored ones by score desc; unscored go to end
-    scored = [(i, kw, s) for i, kw, s in typed if s is not None]
-    unscored = [(i, kw, s) for i, kw, s in typed if s is None]
-    scored.sort(key=lambda x: x[2], reverse=True)
-    ordered = scored + unscored
+def overlapping_title(keyword: str, post_index: list[tuple[str, str]]) -> str | None:
+    """An existing article that already answers this search, if any."""
+    words = lambda t: {w for w in re.findall(r"[a-z]+", t.lower()) if w not in STOPWORDS}
+    wanted = words(keyword)
+    for slug, title in post_index:
+        if wanted and len(wanted & words(title)) / len(wanted) >= 0.75:
+            return slug
+    return None
 
-    _idx, keyword, score = ordered[0]
-    if score is not None:
-        print(f"Selected {type_label} keyword (score [{score}]): {keyword}")
-    else:
-        print(f"Selected {type_label} keyword (unscored): {keyword}")
-    return keyword, score
+
+def pick_keyword(post_index: list[tuple[str, str]]) -> tuple[str | None, list[dict], str]:
+    """Best pending keyword that is new ground and has retrievable sources. Otherwise the reason to skip."""
+    pending = [(kw, score) for _, kw, score, done in load_keywords() if not done]
+    pending.sort(key=lambda x: x[1] or 0, reverse=True)
+    local = overlap = unsourced = 0
+    for keyword, _score in pending:
+        if is_local(keyword) or extract_city(keyword):
+            local += 1  # no verified local information exists to write from
+        elif overlapping_title(keyword, post_index):
+            overlap += 1
+        elif NEEDS_OWN_SOURCE.search(keyword):
+            unsourced += 1
+        else:
+            sources = source_first.retrieve(source_first.matching_sources(keyword))
+            if sources:
+                return keyword, sources, ""
+            unsourced += 1
+    return None, [], f"no worthwhile topic: {local} local without verified data, {overlap} already covered, {unsourced} without a retrievable source"
+
+
+def log_slot(outcome: str) -> None:
+    with open(Path(__file__).parent / "publishing_log.txt", "a", encoding="utf-8") as f:
+        f.write(f"{date.today().isoformat()} | {outcome}\n")
+    print(outcome)
+
+
+def hold_keyword(keyword: str) -> None:
+    """Set a keyword aside so a rejected draft is not paid for again tomorrow."""
+    lines = KEYWORDS_FILE.read_text(encoding="utf-8").splitlines()
+    for i, line in enumerate(lines):
+        if not line.strip().startswith("#") and _parse_keyword_line(line)[0].lower() == keyword.lower():
+            lines[i] = f"# HELD {line.strip()}"
+            break
+    KEYWORDS_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def queue_for_review(keyword: str, draft: str, reasons: list[str], sources: list[dict]) -> None:
+    """Private queue: the workflow encrypts this folder before it leaves the runner. Never committed."""
+    folder = ROOT / "review_queue"
+    folder.mkdir(exist_ok=True)
+    (folder / f"{date.today().isoformat()}-{slugify(keyword)[:60]}.json").write_text(json.dumps({
+        "keyword": keyword, "date": date.today().isoformat(), "reasons": reasons, "draft": draft,
+        "sources": [{"url": s["url"], "retrieved": s["retrieved"]} for s in sources],
+    }, indent=1), encoding="utf-8")
+
+
+def published_today() -> int:
+    today = date.today().isoformat()
+    return sum(1 for f in POSTS_DIR.glob("*.md")
+               if re.search(rf"^date:\s*[\"']?{today}", f.read_text(encoding="utf-8"), re.MULTILINE))
+
+
+def daily_limit() -> int:
+    return int(json.loads((ROOT / "data" / "publishing.json").read_text(encoding="utf-8"))["max_new_articles_per_day"])
 
 
 def ensure_backlink(content: str, slug: str) -> str:
@@ -698,15 +722,40 @@ def main():
     args = parser.parse_args()
     post_type = args.type
 
-    keyword, score = pick_keyword(post_type)
-    city = extract_city(keyword)
-    if city:
-        print(f"Detected city: {city}")
+    slug_name = args.slug_file or ("last_local_slug.txt" if post_type == "local" else "last_general_slug.txt")
+    slug_file = Path(__file__).parent / slug_name
+
+    def skip(reason: str) -> None:
+        slug_file.write_text("", encoding="utf-8")  # nothing for syndication to repeat
+        log_slot(f"skipped | {reason}")
+
+    if published_today() >= daily_limit():
+        return skip(f"daily limit of {daily_limit()} already reached")
 
     post_index = load_post_index()
     print(f"Loaded {len(post_index)} existing posts for internal linking")
+    keyword, sources, reason = pick_keyword(post_index)
+    if not keyword:
+        return skip(reason)
+    print(f"Selected keyword: {keyword} | sources: {', '.join(s['url'] for s in sources)}")
+    city = None
 
-    content = generate_post(keyword, post_index, city=city)
+    reply = generate_post(keyword, post_index, sources)
+    if reply.lstrip().startswith("INSUFFICIENT SOURCES"):
+        hold_keyword(keyword)
+        return skip(f"sources do not cover: {keyword}")
+    content, evidence = source_first.split_evidence(reply)
+    found = source_first.problems(content, evidence, sources)
+    if not found:
+        review = create_message(
+            make_client(ANTHROPIC_API_KEY), model="claude-haiku-5-5", max_tokens=1500, system=source_first.REVIEW_PROMPT,
+            messages=[{"role": "user", "content": f"ARTICLE\n{content}\n{source_first.writer_instructions(sources).split('SOURCE ', 1)[1]}"}],
+        )
+        found = source_first.parse_review(message_text(review))
+    if found:
+        queue_for_review(keyword, content, found, sources)
+        hold_keyword(keyword)
+        return skip(f"held for review ({len(found)} problem(s)): {keyword}")
     generated_title = article_identity(article_field(content, "title"))
     repeated = next((slug for slug, title in post_index if article_identity(title) == generated_title), None)
     if repeated:
@@ -747,6 +796,10 @@ def main():
             flags=re.MULTILINE,
         )
 
+    # Keep the evidence trail with the article.
+    listed = "\n".join(f'  - url: "{s["url"]}"\n    retrieved: "{s["retrieved"]}"' for s in sources)
+    content = re.sub(r'^(clusters:\s*.+)$', lambda m: f"{m.group(1)}\nsources:\n{listed}", content, count=1, flags=re.MULTILINE)
+
     # Add images from Pexels
     content = add_images_to_post(content, slug)
 
@@ -770,17 +823,13 @@ def main():
     print(f"Saved: {filename}")
 
     # Record slug for the syndication job that follows
-    if args.slug_file:
-        slug_file = Path(__file__).parent / args.slug_file
-    else:
-        slug_key = "last_local_slug.txt" if post_type == "local" else "last_general_slug.txt"
-        slug_file = Path(__file__).parent / slug_key
     slug_file.write_text(slug, encoding='utf-8')
     # Also update legacy file so any existing tooling still works
     (Path(__file__).parent / "last_generated_slug.txt").write_text(slug, encoding='utf-8')
     print(f"Slug written to {slug_file.name}")
 
     mark_done(keyword)
+    log_slot(f"published | {slug} | sources: {' '.join(s['url'] for s in sources)}")
 
 
 if __name__ == "__main__":

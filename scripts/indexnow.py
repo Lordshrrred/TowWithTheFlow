@@ -17,6 +17,6 @@ if not urls:
     sys.exit(0)
 body = {"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/{KEY}.txt", "urlList": urls[:10000]}
 req = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(body).encode(),
-                             headers={"Content-Type": "application/json; charset=utf-8"})
+                             headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": "towwiththeflow-indexnow"})
 with urllib.request.urlopen(req, timeout=60) as r:
     print(f"IndexNow accepted {len(urls)} URL(s): HTTP {r.status}")

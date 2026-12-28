@@ -95,13 +95,22 @@ File: `.github/workflows/daily-post.yml`
 
 | Job | Cron (UTC) | What it does |
 |-----|-----------|-------------|
-| `generate-general` | 09:00 | Generate general post via Claude |
-| `generate-local` | 09:30 | Generate local/city post |
-| `syndicate-new-1` | 10:30 | Syndicate general post (TWTF2 for Dev.to) |
-| `syndicate-new-2` | 12:30 | Syndicate local post (TWTF2 for Dev.to) |
-| `syndicate-backlog` | 14:30 | Syndicate 1 oldest backlog post (TWTF1 for Dev.to) |
-| `syndicate-wordpress-backlog` | 14:35 | WordPress-specific backlog |
-| `syndicate-blogger-backlog` | 14:40 | Blogger-specific backlog |
+| `generate-general` | 09:00 | Write at most one new article, only from retrievable sources |
+| `syndicate-new-1` | 10:30 | Share it and tell IndexNow |
+| `syndicate-wordpress-backlog` | 14:35 | Share one older article |
+| `syndicate-blogger-backlog` | 14:40 | Share one older article |
+
+## Publishing rules (Matt, 2026-12-27)
+
+- Ceiling is `data/publishing.json` (1 a day). A slot with no worthwhile topic is skipped and logged in
+  `scripts/publishing_log.txt`; never fill it for its own sake and never add a second generation path.
+- Source first: `data/sources.json` + `scripts/source_first.py`. A draft with an unsupported claim is held, and
+  arrives encrypted as the workflow's `review-queue` artifact (this repo is public, so it is never committed).
+- No location or price articles without verified local or price data. Price and named-company topics are skipped
+  until a source for them is added.
+- Work in this order: technical search problems, wrong or outdated content, articles with real engagement,
+  internal links, overlapping articles, the tools, and only then a new article for an unanswered question.
+- Hugo is pinned to the version in `vercel.json`. "latest" silently stopped all publishing after 2026-12-22.
 
 ---
 
