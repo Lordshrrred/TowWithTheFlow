@@ -13,6 +13,17 @@
   },
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.towwiththeflow.com"
+        }
+      ],
+      "destination": "https://towwiththeflow.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/engine-seized-while-driving-need-immediate-tow",
       "destination": "/engine-seized-while-driving-need-emergency-tow/",
       "permanent": true

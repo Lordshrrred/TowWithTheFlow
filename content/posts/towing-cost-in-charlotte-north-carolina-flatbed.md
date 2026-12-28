@@ -32,7 +32,7 @@ Most Charlotte operators price flatbeds in three pieces:
 - **Mileage:** a per-mile rate after the first few miles, commonly a few dollars to $7 or more per mile
 - **Add-ons:** after-hours surcharge, winching, storage, or a gate fee at a lot
 
-A breakdown at Charlotte Douglas Airport towed to a shop in South End is a short haul. A dead SUV on I-485 near Ballantyne hauled to a dealer in Concord is a long one, and the per-mile charge dominates the bill. For the mileage math in detail, see [towing cost in Charlotte North Carolina per mile](/towing-cost-in-charlotte-north-carolina-per-mile/).
+A breakdown at Charlotte Douglas Airport towed to a shop in South End is a short haul. A dead SUV on I-485 near Ballantyne hauled to a dealer in Concord is a long one, and the per-mile charge dominates the bill. For the mileage math in detail, see [towing cost in Charlotte North Carolina per mile](/towing-cost-charlotte-north-carolina-per-mile/).
 
 ## Do I Actually Need a Flatbed or Will a Regular Tow Truck Work?
 

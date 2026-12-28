@@ -35,7 +35,7 @@ Extras that raise the bill:
 - **Highway pickup:** recovery on a busy interstate can cost more than a surface-street tow.
 - **Winching:** if you're in a ditch or off the shoulder, expect an added recovery charge.
 
-For a fuller breakdown of rates, read [towing cost in Memphis, Tennessee](/towing-cost-in-memphis-tennessee/).
+For a fuller breakdown of rates, read [towing cost in Memphis, Tennessee](/towing-cost-memphis-tennessee/).
 
 ## Who Do I Call First If I Have No Insurance or Roadside Plan?
 

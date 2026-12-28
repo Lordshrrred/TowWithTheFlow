@@ -34,7 +34,7 @@ Flatbeds cost more than wheel-lift or hook-and-chain trucks because they carry t
 
 Yes, expect to pay $25 to $50 more for a highway pickup. Companies on Houston's major corridors, I-45 South near the Texas Medical Center, I-10 East past Beltway 8, or the 610 Loop near the Westheimer interchange, charge a highway premium because their driver has to navigate high-speed traffic and operate under TxDOT's incident-response protocols.
 
-Some operators also charge a secondary safety fee for flares or arrow boards if they have to set up behind your car. If TxDOT dispatches a courtesy patrol truck first, that's free, but they won't tow you far. For a real tow off the freeway, you need a private company, and the highway surcharge is standard. See [tow truck cost for a Houston highway breakdown](/tow-truck-highway-breakdown/) for the full picture on freeway-specific pricing.
+Some operators also charge a secondary safety fee for flares or arrow boards if they have to set up behind your car. If TxDOT dispatches a courtesy patrol truck first, that's free, but they won't tow you far. For a real tow off the freeway, you need a private company, and the highway surcharge is standard. See [tow truck cost for a Houston highway breakdown](/tow-truck-cost-houston-highway-breakdown/) for the full picture on freeway-specific pricing.
 
 ## What Actually Drives the Price Up Beyond the Base Rate?
 

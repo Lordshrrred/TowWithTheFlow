@@ -16,7 +16,7 @@ faq:
   - q: "Who pays if my passenger is injured when my car breaks down?"
     a: "Liability coverage from the platform may apply depending on the trip phase and what happened. A breakdown alone usually isn't a claim, but an accident during one is. Report it in the app and contact your own insurer."
   - q: "What if I'm stuck on the highway and can't afford a tow right now?"
-    a: "Call 911 if you're in a dangerous spot, since police can help secure the scene. Your state's DOT may run a free highway service patrol on major roads, so check your state DOT's traffic app by name. Otherwise, [how long you can wait for a tow truck on the highway](/how-long-can-you-wait-for-tow-truck-on-highway/) and your payment options are worth reading while you wait."
+    a: "Call 911 if you're in a dangerous spot, since police can help secure the scene. Your state's DOT may run a free highway service patrol on major roads, so check your state DOT's traffic app by name. Otherwise, [how long you can wait for a tow truck on the highway](/how-long-can-you-wait-for-a-tow-truck-on-highway/) and your payment options are worth reading while you wait."
 ---
 
 > **Quick Answer:** Neither Uber nor Lyft includes standard roadside assistance for drivers. Their insurance covers certain accidents and liability while you're on a trip, but it does not pay for tows, jump-starts, flat tires, or lockouts. Some programs offer driver discounts or paid add-ons through partners. If you're stuck now, get safe first, then use your personal insurance, a membership like AAA, or a local tow company.
@@ -97,7 +97,7 @@ A: It depends on the plan. Some personal policies exclude vehicles used for comm
 A: Liability coverage from the platform may apply depending on the trip phase and what happened. A breakdown alone usually isn't a claim, but an accident during one is. Report it in the app and contact your own insurer.
 
 **Q: What if I'm stuck on the highway and can't afford a tow right now?**
-A: Call 911 if you're in a dangerous spot, since police can help secure the scene. Your state's DOT may run a free highway service patrol on major roads, so check your state DOT's traffic app by name. Otherwise, [how long you can wait for a tow truck on the highway](/how-long-can-you-wait-for-tow-truck-on-highway/) and your payment options are worth reading while you wait.
+A: Call 911 if you're in a dangerous spot, since police can help secure the scene. Your state's DOT may run a free highway service patrol on major roads, so check your state DOT's traffic app by name. Otherwise, [how long you can wait for a tow truck on the highway](/how-long-can-you-wait-for-a-tow-truck-on-highway/) and your payment options are worth reading while you wait.
 
 ---
 
