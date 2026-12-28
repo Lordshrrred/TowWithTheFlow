@@ -75,6 +75,9 @@ g["windows"] = {f"{n}d": {"current": ga([], CORE, [span(n)]), "previous": ga([],
 g["channelsMonthly"] = ga(["yearMonth", "sessionDefaultChannelGroup"], ["sessions", "engagedSessions", "totalUsers"])
 g["sources"] = ga(["sessionSource", "sessionMedium"], ["sessions", "engagedSessions", "totalUsers"])
 g["sources28"] = ga(["sessionSource", "sessionMedium"], ["sessions", "engagedSessions", "totalUsers"], [span(28)])
+g["sources1"] = ga(["sessionSource", "sessionMedium"], ["sessions", "engagedSessions", "totalUsers"], [span(1)])
+g["events7"] = ga(["eventName"], ["eventCount", "sessions", "totalUsers"], [span(7)])
+g["events90"] = ga(["eventName"], ["eventCount", "sessions", "totalUsers"], [span(90)])
 g["channels28"] = {k: ga(["sessionDefaultChannelGroup"], ["sessions", "engagedSessions"], [span(28, b)]) for k, b in (("current", 0), ("previous", 28))}
 g["devices"] = ga(["deviceCategory"], ["sessions", "engagedSessions"])
 g["countries"] = ga(["country"], ["sessions", "engagedSessions"], limit=40)
@@ -135,20 +138,21 @@ sitemap(os.environ["SITE_BASE"].rstrip("/") + "/sitemap.xml", seen)
 out["sitemap"] = seen
 limit = int(os.environ.get("INSPECT_LIMIT", "1500"))
 def inspect(u):
-    d = call("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", {"inspectionUrl": u, "siteUrl": SITE}, tries=2)
+    d = call("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", {"inspectionUrl": u, "siteUrl": SITE}, tries=4)
     if "error" in d:
         return {"url": u, "error": d["error"], "detail": d.get("detail", "")[:120]}
     r = d.get("inspectionResult", {}).get("indexStatusResult", {})
     return {"url": u, **{k: r.get(k) for k in ("verdict", "coverageState", "lastCrawlTime", "googleCanonical", "userCanonical", "robotsTxtState", "indexingState", "pageFetchState")}}
 
-# Real pages first: tag listings must not use up the inspection allowance.
-urls = sorted(seen["urls"], key=lambda u: "/tags/" in u)[:limit]
+# A fixed, evenly spread sample of real pages, so the indexed share can be compared from day to day.
+pages = sorted(u for u in seen["urls"] if "/tags/" not in u)
+urls = pages if len(pages) <= limit else [pages[i * len(pages) // limit] for i in range(limit)]
 if urls:
     first = inspect(urls[0])
     if "error" in first:
         out["inspect"] = [first]
     else:
-        with ThreadPoolExecutor(8) as pool:
+        with ThreadPoolExecutor(4) as pool:
             out["inspect"] = [first, *pool.map(inspect, urls[1:])]
 
 plain = ROOT / "_history.json"
