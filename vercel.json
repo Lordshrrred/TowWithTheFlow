@@ -13,14 +13,14 @@
   },
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.towwiththeflow.com"
         }
       ],
-      "destination": "https://towwiththeflow.com/:path*",
+      "destination": "https://towwiththeflow.com/$1",
       "permanent": true
     },
     {
