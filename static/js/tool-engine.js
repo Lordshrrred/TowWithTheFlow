@@ -337,10 +337,27 @@
     note.hidden = false;
   }
 
+  // "I was quoted $X": the question people actually arrive with.
+  function renderQuoteCheck(root, config, result) {
+    var input = root.querySelector("[data-quote]");
+    var out = root.querySelector("[data-quote-verdict]");
+    if (!input || !out) return;
+    var quote = Number(input.value);
+    if (!(quote > 0)) { out.textContent = ""; return; }
+    var money = fmtMoney(quote, config.currency);
+    out.textContent = quote > result.high
+      ? money + " is above this planning range. Ask for an itemized breakdown: hook-up, miles, after-hours and storage."
+      : quote < result.low
+        ? money + " is below this planning range. Confirm it includes hook-up, every mile and any after-hours fee."
+        : money + " is inside this planning range. Still confirm what it includes.";
+  }
+
   function initCalculator(root, config) {
     var toolId = config.id || root.getAttribute("data-tool-engine") || "tool";
     var openFired = false;
     var completeFired = false;
+    var settleTimer = null;
+    var lastSent = "";
     var resultEl = root.querySelector(".calc-result");
 
     function computeAndRender() {
@@ -354,6 +371,7 @@
       renderConfidence(root, computeConfidence(config, values));
       renderFactors(root, calculatorFactorItems(config, values));
       renderStateNote(root, config, values);
+      renderQuoteCheck(root, config, result);
       if (config.phone_script) {
         var lines = (config.phone_script.lines || []).map(function (line) {
           return resolveCalculatorTokens(line, config, values);
@@ -372,11 +390,18 @@
     function handleUserUpdate() {
       computeAndRender();
       pulse(resultEl);
-      gaEvent("estimate_generated", { tool_id: toolId });
-      if (!completeFired) {
-        completeFired = true;
-        gaEvent("calculator_complete", { tool_id: toolId });
-      }
+      // Count an estimate once the visitor stops changing things, not on every keystroke.
+      clearTimeout(settleTimer);
+      settleTimer = setTimeout(function () {
+        var snapshot = JSON.stringify(readValues(root));
+        if (snapshot === lastSent) return;
+        lastSent = snapshot;
+        gaEvent("estimate_generated", { tool_id: toolId });
+        if (!completeFired) {
+          completeFired = true;
+          gaEvent("calculator_complete", { tool_id: toolId });
+        }
+      }, 2000);
     }
 
     root.querySelectorAll("[data-field]").forEach(function (el) {
@@ -389,6 +414,17 @@
         gaEvent("field_change", { tool_id: toolId, field_id: el.getAttribute("data-field") });
       });
     });
+
+    var quoteInput = root.querySelector("[data-quote]");
+    if (quoteInput) {
+      var quoteSent = false;
+      quoteInput.addEventListener("input", computeAndRender);
+      quoteInput.addEventListener("change", function () {
+        if (quoteSent || !(Number(quoteInput.value) > 0)) return;
+        quoteSent = true;
+        gaEvent("quote_checked", { tool_id: toolId });
+      });
+    }
 
     // Render the default estimate immediately (no blank state, no wait) —
     // but don't count a page load as "the user opened/completed" the tool.

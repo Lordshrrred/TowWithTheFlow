@@ -1,6 +1,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="{{ .Params.robots | default "index,follow,max-image-preview:large" }}">
+<meta name="robots" content="{{ .Params.robots | default (cond (eq .Section "tags") "noindex,follow" "index,follow,max-image-preview:large") }}">
 <meta name="author" content="{{ .Site.Params.author }}">
 <meta name="theme-color" content="#09111f">
 
@@ -220,7 +220,7 @@
 {{ end }}
 {{ end }}
 
-{{ if in (slice "calculator" "decision-tool") .Params.assetType }}
+{{ if in (slice "calculator" "decision-tool" "comparison") .Params.assetType }}
 <link rel="stylesheet" href="{{ "css/tools.css" | absURL }}">
 {{ end }}
 

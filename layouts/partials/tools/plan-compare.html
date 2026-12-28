@@ -1,0 +1,21 @@
+<div class="tool-panel" data-plan-compare>
+  <div class="tool-panel__header">
+    <h2>Compare three ways to pay</h2>
+    <p>Change any number. Nothing is submitted anywhere.</p>
+  </div>
+  <div class="calc-grid">
+    <label class="calc-field"><span class="calc-field__label">Tows you expect in a year</span><input type="number" data-in="tows" min="0" max="12" step="0.5" value="1"></label>
+    <label class="calc-field"><span class="calc-field__label">Typical tow distance (miles)</span><input type="number" data-in="miles" min="1" max="300" value="15"></label>
+    <label class="calc-field"><span class="calc-field__label">Membership price per year ($)</span><input type="number" data-in="member" min="0" placeholder="Your offer"></label>
+    <label class="calc-field"><span class="calc-field__label">Miles the membership includes per tow</span><input type="number" data-in="memberMiles" min="0" placeholder="From the plan"></label>
+    <label class="calc-field"><span class="calc-field__label">Insurance add-on per year ($)</span><input type="number" data-in="insurance" min="0" placeholder="Your offer"></label>
+    <label class="calc-field"><span class="calc-field__label">Miles the add-on includes per tow</span><input type="number" data-in="insuranceMiles" min="0" placeholder="From the policy"></label>
+  </div>
+  <div class="calc-result">
+    <div class="calc-result__label">Estimated cost for a year</div>
+    <ul class="calc-result__breakdown" data-out aria-live="polite"></ul>
+    <p data-verdict></p>
+    <p><small>Paying per tow assumes a $75 hook-up fee plus $4.50 a mile, the same planning figures as the <a href="{{ "tools/tow-cost-estimator/" | absURL }}">tow cost estimator</a>. Real prices vary.</small></p>
+  </div>
+</div>
+<script src="{{ "js/plan-compare.js" | absURL }}" defer></script>

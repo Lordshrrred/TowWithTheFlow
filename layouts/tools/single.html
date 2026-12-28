@@ -12,6 +12,8 @@
       {{ partial "tools/calculator.html" . }}
       {{ else if eq .Params.assetType "decision-tool" }}
       {{ partial "tools/decision-tool.html" . }}
+      {{ else if eq .Params.assetType "comparison" }}
+      {{ partial "tools/plan-compare.html" . }}
       {{ end }}
       {{ .Content }}
       {{ partial "authority-related.html" . }}

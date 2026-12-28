@@ -83,6 +83,14 @@
     <h2 class="roadside-plan__title" tabindex="-1">{{ $cfg.action_plan_heading | default "Your Roadside Action Plan" }}</h2>
     <p class="roadside-plan__status">Updated instantly as you change answers.</p>
 
+    {{ if $cfg.quote_check }}
+    <label class="calc-field">
+      <span class="calc-field__label">Already have a quote? Enter it (optional)</span>
+      <input type="number" data-quote min="0" inputmode="decimal" placeholder="Dollars">
+    </label>
+    <p data-quote-verdict role="status"></p>
+    {{ end }}
+
     <div class="calc-result" data-plan-section>
       <div class="calc-confidence" data-result-confidence></div>
       <div class="calc-result__label">Expected range</div>

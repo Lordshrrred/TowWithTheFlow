@@ -23,6 +23,13 @@
     <div class="post-body">
       {{ .Content }}
 
+      {{ $topics := .Params.clusters | default slice }}
+      {{ if in $topics "insurance-coverage" }}
+      <p class="related-guides__more"><strong>Paying for roadside help?</strong> <a href="/tools/roadside-plan-calculator/" data-next-step="plan">Compare a plan against paying per tow</a></p>
+      {{ else if in $topics "towing-cost" }}
+      <p class="related-guides__more"><strong>Got a quote?</strong> <a href="/tools/tow-cost-estimator/" data-next-step="estimate">Check it against the tow cost estimator</a></p>
+      {{ end }}
+
       <!-- Related Guides — prefer same-cluster posts (curated topic grouping)
            over Hugo's generic tag-based .Related, which is noisy given ~500
            freeform tags. Falls back to .Related only to fill remaining slots
