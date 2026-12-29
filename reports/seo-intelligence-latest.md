@@ -1,17 +1,17 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-12-28T17:14:01.549217+00:00
+Generated: 2026-12-29T15:26:20.325253+00:00
 
 ## 1. Data Connection/Freshness
 
-- **search_console**: ok. Fetched Search Console query/page data. Rows: 13.
-- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 552.
+- **search_console**: ok. Fetched Search Console query/page data. Rows: 12.
+- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 558.
 - **Normal-run API requests**: Search Console 2; GA4 2; paid LLM/web-search/rank-check 0.
 
 ## 2. Top Organic Landing Pages
 | Page | Clicks | Impressions | CTR | Avg position |
 | --- | --- | --- | --- | --- |
-| /car-died-while-driving-what-now/ | 0 | 4 | 0.0% | 79.2 |
+| /car-died-while-driving-what-now/ | 0 | 3 | 0.0% | 82.7 |
 | /what-to-do-if-your-car-breaks-down-at-night/ | 0 | 3 | 0.0% | 76.3 |
 | /car-wont-start-clicking-noise-what-to-do/ | 0 | 3 | 0.0% | 87.7 |
 | /battery-dead-but-lights-turn-on/ | 0 | 2 | 0.0% | 59.0 |
@@ -23,7 +23,6 @@ Generated: 2026-12-28T17:14:01.549217+00:00
 | battery dead but lights come on | 0 | 2 | 0.0% | 59.0 |
 | car broke down on the road at night | 0 | 2 | 0.0% | 78.0 |
 | car broke down at night | 0 | 1 | 0.0% | 73.0 |
-| car died | 0 | 1 | 0.0% | 69.0 |
 | car dying | 0 | 1 | 0.0% | 66.0 |
 | car starting problems clicking noise | 0 | 1 | 0.0% | 92.0 |
 | clicking noise and car wont start | 0 | 1 | 0.0% | 86.0 |
@@ -38,30 +37,30 @@ None found with current thresholds.
 ## 6. Engagement Winners
 | Page | Sessions | Engagement rate | Avg seconds | Views |
 | --- | --- | --- | --- | --- |
-| /tools/tow-cost-estimator/ | 62 | 66.1% | 159.2 | 67 |
-| /car-doors-wont-unlock-battery-dead-stranded-inside/ | 33 | 75.8% | 82.8 | 37 |
+| /tools/tow-cost-estimator/ | 59 | 66.1% | 165.6 | 64 |
+| /car-doors-wont-unlock-battery-dead-stranded-inside/ | 34 | 73.5% | 80.4 | 38 |
 | /run-flat-tire-completely-flat-can-i-still-drive/ | 22 | 72.7% | 309.0 | 23 |
-| /power-steering-went-out-while-driving-is-it-safe-to-drive/ | 19 | 78.9% | 232.6 | 23 |
-| /locked-keys-in-car-with-engine-running-what-to-do/ | 11 | 72.7% | 94.9 | 12 |
-| /how-long-can-you-drive-with-bad-alternator/ | 9 | 88.9% | 180.4 | 10 |
-| /state-farm-roadside-assistance-vs-aaa-which-is-better/ | 9 | 88.9% | 54.5 | 9 |
+| /power-steering-went-out-while-driving-is-it-safe-to-drive/ | 20 | 80.0% | 266.1 | 25 |
+| /locked-keys-in-car-with-engine-running-what-to-do/ | 10 | 80.0% | 104.3 | 11 |
 | /flat-tire-no-spare-no-roadside-assistance-options/ | 9 | 66.7% | 22.1 | 9 |
+| /how-long-can-you-drive-with-bad-alternator/ | 8 | 87.5% | 224.6 | 9 |
 | /how-long-can-you-wait-for-aaa-tow-truck/ | 8 | 62.5% | 117.2 | 8 |
 | /progressive-insurance-towing-coverage-how-much-will-they-pay/ | 7 | 85.7% | 156.4 | 9 |
+| /progressive-insurance-towing-reimbursement-amount/ | 6 | 83.3% | 403.9 | 13 |
 
 ## 7. Weak-Engagement Pages
 | Page | Sessions | Engagement rate | Avg seconds |
 | --- | --- | --- | --- |
 | /(not set)/ | 22 | 0.0% | 0.0 |
+| /car-wont-shift-out-of-park-what-to-do/ | 6 | 16.7% | 7.3 |
 | /usaa-roadside-assistance-towing-coverage-limits/ | 5 | 20.0% | 26.8 |
 | /car-stuck-in-snow-tow-truck-vs-roadside-assistance/ | 4 | 25.0% | 15.8 |
-| /car-wont-shift-out-of-park-what-to-do/ | 4 | 25.0% | 10.9 |
 | /does-aaa-cover-towing-for-flat-tire/ | 4 | 25.0% | 119.3 |
 | /how-long-can-a-car-sit-broken-down-on-roadside/ | 4 | 25.0% | 140.5 |
+| /car-wont-go-over-30-mph-limp-mode/ | 3 | 0.0% | 0.0 |
+| /car-battery-dead-in-extreme-cold-how-to-handle/ | 3 | 0.0% | 0.0 |
 | /car-wont-shift-gears-manual-transmission-towing/ | 3 | 0.0% | 1.0 |
-| /car-wont-go-over-30-mph-limp-mode/ | 3 | 33.3% | 8.6 |
 | /car-stuck-in-snow-ditch-who-to-call/ | 3 | 33.3% | 32.6 |
-| /car-wont-start-after-rain-electrical-problem/ | 3 | 33.3% | 8.7 |
 
 ## 8. Cannibalization Evidence
 No Search Console-confirmed cannibalization found. Keep using the intent-map as a review queue, not an automatic merge list.
@@ -72,7 +71,7 @@ No city/local opportunities found with current thresholds.
 ## 10. Backlink-Supported Pages
 | Page | Backlinks | Syndications | Impressions | Clicks |
 | --- | --- | --- | --- | --- |
-| /car-died-while-driving-what-now/ | 3 | 4 | 4 | 0 |
+| /car-died-while-driving-what-now/ | 3 | 4 | 3 | 0 |
 | /what-to-do-if-your-car-breaks-down-at-night/ | 3 | 4 | 3 | 0 |
 | /car-wont-start-clicking-noise-what-to-do/ | 3 | 3 | 3 | 0 |
 | /battery-dead-but-lights-turn-on/ | 2 | 2 | 2 | 0 |
@@ -81,13 +80,13 @@ No city/local opportunities found with current thresholds.
 No Search Console asset-pattern evidence yet. Backlog order remains the fallback.
 
 ## 12. Top Five Actions
-1. **Use engagement winner as an internal-link hub: /tools/tow-cost-estimator/** — 62 organic sessions with 66.1% engagement. Next: Add contextual links to the closest authority asset or cluster page.
+1. **Use engagement winner as an internal-link hub: /tools/tow-cost-estimator/** — 59 organic sessions with 66.1% engagement. Next: Add contextual links to the closest authority asset or cluster page.
 
 ## 13. Tool Engine Usage
 - Calculator opens: 0 · Completions: 0 · Completion rate: n/a (no opens yet)
 | Event | Count |
 | --- | --- |
-| field_change | 115 |
+| field_change | 110 |
 
 ## 14. Data Limitations
 
