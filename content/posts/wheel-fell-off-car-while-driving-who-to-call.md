@@ -44,10 +44,10 @@ Do not attempt to reattach the wheel yourself on the roadside. Even if you can f
 
 For more on how long it is safe to leave a disabled vehicle in place while you wait, read [how long you can leave a broken-down car on the highway](/how-long-can-you-leave-broken-down-car-on-highway/).
 
-## Why Did My Wheel Fall Off and What 
+## Why Did My Wheel Fall Off and What Damage Am I Looking At?
+
 ![mechanic car repair](/images/wheel-fell-off-car-while-driving-who-to-call/mid.jpg)
 *Photo: Pexels*
-Damage Am I Looking At?
 
 Wheels fall off for a handful of reasons: lug nuts that were never properly torqued after a tire rotation or wheel installation, a worn or failed wheel bearing that allowed the hub to separate, or a broken axle that allowed the wheel assembly to come free. The most common cause after a recent tire service is undertorqued lug nuts. The correct torque for most passenger cars is between 80 and 120 foot-pounds, and it should be checked with a torque wrench, not just an impact gun.
 

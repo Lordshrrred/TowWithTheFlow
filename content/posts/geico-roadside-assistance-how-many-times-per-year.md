@@ -51,10 +51,10 @@ What I can tell you is the mechanical truth. If you're calling roadside four tim
 
 ## What If I've Hit My Limit or Don't Have the Add-On?
 
-If you're out of cov
+If you're out of coverage, you pay the tow company directly, and prices vary a lot by city and time of day. A local tow often lands in the low-to-mid hundreds depending on distance and truck type. Rates in a big metro run higher than in a small town.
+
 ![roadside assistance car](/images/geico-roadside-assistance-how-many-times-per-year/mid.jpg)
 *Photo: Pexels*
-erage, you pay the tow company directly, and prices vary a lot by city and time of day. A local tow often lands in the low-to-mid hundreds depending on distance and truck type. Rates in a big metro run higher than in a small town.
 
 Ask three things before you agree to anything: the hookup fee, the per-mile rate, and whether the price is flat or open-ended. Get it in a text if you can. For a city-specific picture, see [How Much Does a Tow Truck Cost in Houston Texas at Night](/how-much-does-a-tow-truck-cost-in-houston-texas-at-night/) or [Towing Cost in Denver Colorado Without Insurance](/towing-cost-in-denver-colorado-without-insurance/) for a sense of how much location and timing move the number.
 

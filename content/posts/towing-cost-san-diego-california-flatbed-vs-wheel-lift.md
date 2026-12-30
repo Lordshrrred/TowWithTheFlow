@@ -41,10 +41,10 @@ For a deeper look at whether your specific situation requires a flatbed, see [ho
 
 ## Are San Diego Towing Rates Regulated, or Can Companies Charge Whatever They Want?
 
-California does not set a statewide maximum towing rate, so companies set their own prices. The California Public Utilities Commission licenses tow operators, but pricing is market-driven. San Diego County does have a Tow Operator Program through the Sheriff's Department that sets rates for police-initiated tows. As of recent published schedules, those rates cap a basic tow at roughly $184 and a flatbed at roughly $240 for the first mile-based service window. Private calls made directly by the vehicle owner are not subje
+California does not set a statewide maximum towing rate, so companies set their own prices. The California Public Utilities Commission licenses tow operators, but pricing is market-driven. San Diego County does have a Tow Operator Program through the Sheriff's Department that sets rates for police-initiated tows. As of recent published schedules, those rates cap a basic tow at roughly $184 and a flatbed at roughly $240 for the first mile-based service window. Private calls made directly by the vehicle owner are not subject to those caps.
+
 ![tow truck loading car](/images/towing-cost-san-diego-california-flatbed-vs-wheel-lift/mid.jpg)
 *Photo: Pexels*
-ct to those caps.
 
 That gap matters. If a police officer calls a tow after an accident on I-5 near the Palomar Street exit in Chula Vista, you're under the regulated rate. If you called the tow company yourself, you're negotiating on the open market.
 

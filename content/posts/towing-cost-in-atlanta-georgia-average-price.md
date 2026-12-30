@@ -52,10 +52,10 @@ Three things spike your bill past the typical range: when you break down, where 
 
 ## Do I Have Insurance Coverage for This?
 
-Check your policy before you pay out of pocket. Many drivers have roadside assistance coverage they have never used. Standard comprehensive auto policies from carriers like State Farm and Progressive often include a towing benefit, though coverage limits vary widely. Some cap reimbursement at $50 or $75, which covers part of an Atlanta tow but rarely a
+Check your policy before you pay out of pocket. Many drivers have roadside assistance coverage they have never used. Standard comprehensive auto policies from carriers like State Farm and Progressive often include a towing benefit, though coverage limits vary widely. Some cap reimbursement at $50 or $75, which covers part of an Atlanta tow but rarely all of it.
+
 ![tow truck loading car](/images/towing-cost-in-atlanta-georgia-average-price/mid.jpg)
 *Photo: Pexels*
-ll of it.
 
 If you are uninsured or your policy does not include roadside, you are paying the full amount directly to the driver. For what that looks like in Atlanta, [Towing Cost Atlanta Georgia No Insurance](/towing-cost-atlanta-georgia-no-insurance/) covers the real out-of-pocket numbers.
 

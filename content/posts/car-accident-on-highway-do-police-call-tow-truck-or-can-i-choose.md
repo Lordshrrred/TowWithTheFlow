@@ -42,10 +42,10 @@ Rotation tow rates are sometimes regulated by the city or county, but they can s
 
 ## Is It a Scam If a Tow Truck Shows Up Before I Called Anyone?
 
-Sometimes. Predatory towing operators, sometimes called "bandit towers," monitor police scanners and show up at accident scenes unin
+Sometimes. Predatory towing operators, sometimes called "bandit towers," monitor police scanners and show up at accident scenes uninvited. They pressure stressed drivers into signing authorization forms immediately, then charge inflated rates. If a tow truck arrives and you did not call them and the police did not direct them to you, you are not obligated to use them.
+
 ![tow truck loading car](/images/car-accident-on-highway-do-police-call-tow-truck-or-can-i-choose/mid.jpg)
 *Photo: Pexels*
-vited. They pressure stressed drivers into signing authorization forms immediately, then charge inflated rates. If a tow truck arrives and you did not call them and the police did not direct them to you, you are not obligated to use them.
 
 Do not sign anything from an unsolicited tow operator. Ask the responding officer if they dispatched that truck. If the answer is no, the driver has no legal standing to tow your vehicle. This practice is illegal in several states but it still happens. For a full breakdown of how this works, see [Tow Truck Showed Up at Your Accident Without Being Called: What's Actually Happening](/car-accident-tow-truck-showed-up-without-being-called-scam/).
 

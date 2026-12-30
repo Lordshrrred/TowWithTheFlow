@@ -54,10 +54,10 @@ Specific detail that matters here: if your car is hung up on a curb or berm with
 
 ## Can I Tell by Looking Whether I Need a Flatbed?
 
-Most of the time, yes. Walk around the car and check these th
+Most of the time, yes. Walk around the car and check these things before you call:
+
 ![tow truck loading car](/images/how-do-i-know-if-my-car-needs-a-flatbed-tow/mid.jpg)
 *Photo: Pexels*
-ings before you call:
 
 1. **Do all four wheels spin freely when you push the car?** If any wheel drags, locks, or grinds, you need a flatbed.
 2. **Is there fluid pooling under the engine or transmission?** A severe transmission leak can mean internal damage that makes towing on two wheels risky.

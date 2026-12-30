@@ -49,10 +49,10 @@ Your best move is to split the trip or change the destination so the covered por
 
 ## Does the 100-Mile Limit Reset or Use Up My Annual Calls?
 
-The 100 miles applies to each service call, not to the whole year, but your plan a
+The 100 miles applies to each service call, not to the whole year, but your plan also has a cap on the number of calls. Plus typically allows a set number of roadside calls per membership year, commonly four, though your club's terms control that.
+
 ![tow truck loading car](/images/does-aaa-plus-cover-towing-more-than-100-miles/mid.jpg)
 *Photo: Pexels*
-lso has a cap on the number of calls. Plus typically allows a set number of roadside calls per membership year, commonly four, though your club's terms control that.
 
 The distinction matters. A single 90-mile tow uses one call and no overage. Two separate 60-mile tows use two calls. Mileage does not carry over or accumulate across calls. For the yearly picture, read [AAA towing coverage limits per year](/aaa-towing-coverage-limit-miles-per-year/).
 

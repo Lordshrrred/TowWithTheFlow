@@ -48,10 +48,10 @@ State highway patrol or DOT can also help. In most states, dialing 511 connects 
 
 Once help is confirmed, stay in the car with your seatbelt on if you're on a busy freeway. Exit through the passenger-side door if you need to get out.
 
-If you're also dealing with uncertainty about wait times, [How Long Does It Take for a Tow Truck to Arrive](/how-long-does-it-take-for-a-tow-t
+If you're also dealing with uncertainty about wait times, [How Long Does It Take for a Tow Truck to Arrive](/how-long-does-it-take-for-a-tow-truck-to-arrive/) gives realistic numbers based on location and time of day.
+
 ![hazard lights car road](/images/tire-blew-out-on-highway-what-to-do-next/mid.jpg)
 *Photo: Pexels*
-ruck-to-arrive/) gives realistic numbers based on location and time of day.
 
 ## What Causes a Tire to Blow Out at Highway Speed?
 

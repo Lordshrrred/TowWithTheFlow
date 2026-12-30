@@ -50,10 +50,10 @@ Do this on the phone:
 
 Never accept a tow from an unsolicited truck that pulls up on the freeway shoulder. Houston's freeways have drivers who patrol for stranded cars and quote prices only after your car is hooked. Call for your own tow. If you're on a freeway and unsure who to call, [here's who to call when your car breaks down on a Houston freeway](/car-broke-down-on-houston-freeway-who-to-call/).
 
-## Are There Cheap
+## Are There Cheaper Options If I Can't Afford a Tow?
+
 ![tow truck loading car](/images/tow-truck-cost-in-houston-texas-no-insurance/mid.jpg)
 *Photo: Pexels*
-er Options If I Can't Afford a Tow?
 
 Yes, but only if the problem is fixable on the spot. Many "breakdowns" are a dead battery, a flat, or an empty tank, and a service call costs a fraction of a tow.
 

@@ -64,10 +64,10 @@ If your keys are locked inside, tell them up front. If you ever end up locked ou
 
 ## Can I Dispute a Parking Lot Tow in Denver?
 
-Yes, you can dispute it, but pay first so you can get your car out, then fight the charge afterward. Storage fees keep growing while you argue, so do not leave the 
+Yes, you can dispute it, but pay first so you can get your car out, then fight the charge afterward. Storage fees keep growing while you argue, so do not leave the car sitting.
+
 ![tow truck loading car](/images/car-towed-from-parking-lot-cost-denver/mid.jpg)
 *Photo: Pexels*
-car sitting.
 
 Before you leave the yard, protect yourself:
 

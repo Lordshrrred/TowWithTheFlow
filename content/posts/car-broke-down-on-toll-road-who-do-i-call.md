@@ -49,10 +49,10 @@ Many toll roads send a patrol vehicle that will put out flares, block a lane, ju
 
 Ask the dispatcher two things before you agree to anything: who is towing, and what will it cost. Get the answer before the truck hooks up. That one question prevents most billing disputes.
 
-If you don't have a plan, towing prices swing hard depending on the region. Our guides on [how long 
+If you don't have a plan, towing prices swing hard depending on the region. Our guides on [how long it takes a tow truck to arrive on the highway](/how-long-does-it-take-for-a-tow-truck-to-arrive-on-highway/) and [weekend emergency towing costs](/how-much-does-emergency-towing-cost-on-weekends/) cover what to expect.
+
 ![mechanic car repair](/images/car-broke-down-on-toll-road-who-do-i-call/mid.jpg)
 *Photo: Pexels*
-it takes a tow truck to arrive on the highway](/how-long-does-it-take-for-a-tow-truck-to-arrive-on-highway/) and [weekend emergency towing costs](/how-much-does-emergency-towing-cost-on-weekends/) cover what to expect.
 
 ## Should I Call My Roadside Assistance or Insurance Instead?
 

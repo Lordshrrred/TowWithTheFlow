@@ -50,10 +50,10 @@ Call your roadside provider first: AAA, your insurer's roadside add-on, or a ser
 
 With no coverage, a mobile battery service or independent tow operator will come jump or replace the battery on the spot. Costs vary by area and time of day, so ask for the full price before they roll, including any trip charge. For more on who to call and what to ask, see [car battery dead in a parking lot: who can help](/car-battery-dead-in-parking-lot-who-can-help/).
 
-Tip: if you're in a store lot, ask customer service or security. Many st
+Tip: if you're in a store lot, ask customer service or security. Many stores keep a jump pack at the desk.
+
 ![mechanic checking car battery](/images/car-battery-dead-in-parking-lot-what-to-do/mid.jpg)
 *Photo: Pexels*
-ores keep a jump pack at the desk.
 
 ## What Should I Do After the Car Starts?
 

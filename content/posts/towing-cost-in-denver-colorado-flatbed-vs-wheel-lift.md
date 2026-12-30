@@ -47,10 +47,10 @@ Wheel lift is fine for a standard front-wheel-drive or rear-wheel-drive car that
 
 **Mountain corridor premium:** A breakdown on I-70 west of the Eisenhower Tunnel or on US-285 near Conifer can add $50 to $150 on top of normal mileage because the driver is coming from the Front Range and heading back empty. See the full breakdown on [towing cost in Denver Colorado mountains](/towing-cost-denver-colorado-mountains/) if your breakdown is in the foothills or high country.
 
-If you are just going from breakdown to the nearest shop in the Denver metro, the [towing cost in Denver to repair shop distance fees](/towing-cost-in-denver-to-repair-shop-distance-fees/) article has mileage
+If you are just going from breakdown to the nearest shop in the Denver metro, the [towing cost in Denver to repair shop distance fees](/towing-cost-in-denver-to-repair-shop-distance-fees/) article has mileage-based estimates for common routes.
+
 ![tow truck loading car](/images/towing-cost-in-denver-colorado-flatbed-vs-wheel-lift/mid.jpg)
 *Photo: Pexels*
--based estimates for common routes.
 
 ---
 

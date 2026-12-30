@@ -46,10 +46,10 @@ If you have AAA, USAA, or coverage through State Farm or GEICO, your roadside pl
 
 A local tow up to 5 miles runs roughly $75 to $125. From a highway exit to a transmission shop across town, expect $100 to $175. If you broke down far from a metro area and need a long haul, costs rise significantly. A 50-mile interstate tow commonly runs $200 to $350, and 100 miles can reach $400 to $600 depending on the state and time of day.
 
-After the tow, the repair bill is the bigger number. A transmission rebuild on a domestic sedan runs $1,500 to $3,50
+After the tow, the repair bill is the bigger number. A transmission rebuild on a domestic sedan runs $1,500 to $3,500. A full replacement can reach $4,000 to $5,000 on a newer vehicle. Getting a second quote matters here. [How much does a tow truck cost without insurance](/how-much-does-a-tow-truck-cost-without-insurance/) breaks down pricing by mileage band if you need to budget the tow itself first.
+
 ![tow truck loading car](/images/car-transmission-slipping-highway-speed-tow-needed/mid.jpg)
 *Photo: Pexels*
-0. A full replacement can reach $4,000 to $5,000 on a newer vehicle. Getting a second quote matters here. [How much does a tow truck cost without insurance](/how-much-does-a-tow-truck-cost-without-insurance/) breaks down pricing by mileage band if you need to budget the tow itself first.
 
 ## What Should I Tell the Mechanic When I Get There?
 

@@ -57,10 +57,10 @@ Get everyone out of the car and away from the traffic side, every time. Standing
 
 Put distance between yourself and the car. At least 50 feet in front of or behind the vehicle, on the far side of a guardrail if one is present. Keep your phone with you.
 
-L
+Leave your hazard lights running. If you have road flares or reflective triangles, place them 100 to 200 feet behind the car in the travel lane shoulder to give approaching drivers warning distance. If it is dark, a flashlight or phone torch pointed toward traffic adds visibility.
+
 ![hazard lights car road](/images/tire-blew-out-at-highway-speed-car-pulling-hard-what-to-do/mid.jpg)
 *Photo: Pexels*
-eave your hazard lights running. If you have road flares or reflective triangles, place them 100 to 200 feet behind the car in the travel lane shoulder to give approaching drivers warning distance. If it is dark, a flashlight or phone torch pointed toward traffic adds visibility.
 
 Do not stand at the rear of your vehicle. That corner is the most likely impact point if someone drifts onto the shoulder. For more on safe highway shoulder behavior, see [How to Stay Safe Broken Down on Highway at Night](/how-to-stay-safe-broken-down-on-highway-at-night/).
 

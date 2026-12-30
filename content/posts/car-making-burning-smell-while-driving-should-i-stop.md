@@ -49,10 +49,10 @@ If there is no visible smoke, you can carefully pop the hood after a minute or t
 3. Any obvious melted plastic, a frayed wire, or a hose sitting against the exhaust.
 4. Brake rotors and calipers if you smell burnt rubber near the wheels.
 
-Do not restart the car until you know what caused the smell. If you cannot identify it clearly, call a tow. Driving on an unknown burning smell is how a
+Do not restart the car until you know what caused the smell. If you cannot identify it clearly, call a tow. Driving on an unknown burning smell is how a minor repair turns into a totaled engine or a vehicle fire. If your car was already showing signs of overheating, check out [car smoking under hood on side of road](/car-smoking-under-hood-on-side-of-road-what-to-do/) before you make any decisions about driving it.
+
 ![mechanic car repair](/images/car-making-burning-smell-while-driving-should-i-stop/mid.jpg)
 *Photo: Pexels*
- minor repair turns into a totaled engine or a vehicle fire. If your car was already showing signs of overheating, check out [car smoking under hood on side of road](/car-smoking-under-hood-on-side-of-road-what-to-do/) before you make any decisions about driving it.
 
 ## Is It Safe to Drive Even a Short Distance to a Shop?
 

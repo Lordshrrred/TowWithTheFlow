@@ -53,10 +53,10 @@ Police sometimes call a rotation tow company to clear a wrecked car off a highwa
 
 The mistake that costs people money: letting the car sit at the tow yard. Storage fees stack daily, and your insurer may not cover charges that pile up from delay. Call your claims adjuster the same day and get the car moved to your chosen shop.
 
-If it's a 2 a.m. crash on the interstate, our guide on [what to do when your car breaks down on an interstate at night](/car-broke-down
+If it's a 2 a.m. crash on the interstate, our guide on [what to do when your car breaks down on an interstate at night](/car-broke-down-on-interstate-at-night-what-to-do/) covers staying safe while you wait.
+
 ![tow truck loading car](/images/does-my-car-insurance-cover-towing-if-i-cause-the-accident/mid.jpg)
 *Photo: Pexels*
--on-interstate-at-night-what-to-do/) covers staying safe while you wait.
 
 ## What Will the Tow Cost Me Out of Pocket If I'm Not Covered?
 

@@ -42,10 +42,10 @@ Other possibilities: a failed fuel pump (engine cranks but won't fire), a snappe
 
 You have four realistic options depending on what coverage you carry.
 
-**Roadside assistance through your insurance:** GEICO, State Farm, USAA, and most major carriers offer roadside add-ons that cover towing. If you have this, call the number on your insurance card first. Response times vary but typically run 30 to 90 minutes. Check [whether your GEICO policy covers towing after a breakdown](/does-geico-cover-towing-after-breakdown/) before you assume you are covere
+**Roadside assistance through your insurance:** GEICO, State Farm, USAA, and most major carriers offer roadside add-ons that cover towing. If you have this, call the number on your insurance card first. Response times vary but typically run 30 to 90 minutes. Check [whether your GEICO policy covers towing after a breakdown](/does-geico-cover-towing-after-breakdown/) before you assume you are covered.
+
 ![tow truck loading car](/images/car-died-in-drive-thru-towing-options/mid.jpg)
 *Photo: Pexels*
-d.
 
 **AAA or similar membership:** AAA members get free towing up to a set mileage limit depending on membership tier. Classic members get 5 miles free, Plus members get 100 miles. If you are a member, call AAA first.
 

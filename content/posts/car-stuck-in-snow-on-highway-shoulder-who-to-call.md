@@ -34,7 +34,7 @@ Call 911 first if anyone is hurt, the car is exposed to traffic, or you feel uns
 
 Turn on your hazard lights before you dial. Tell the dispatcher your highway, direction of travel, and the nearest mile marker or exit. A tow truck can't find "somewhere on the highway."
 
-A stuck car on a shoulder is not always an emergency. A car in a blizzard, with a driver who is cold or confused, is. Pick the call that matches what is actually happening.
+A stuck car on a shoulder is not always an emergency. A car in a blizzard, with a driver who is cold or confused, is. Pick the call that matches what is actually happening. If you are stuck somewhere away from traffic and want to try getting out yourself, see [how to get a car unstuck from snow](/car-stuck-in-snow-on-the-side-of-the-road-what-to-do/).
 
 ## Should I Stay in My Car or Get Out and Walk?
 
@@ -55,10 +55,10 @@ Don't dig your car out in a panic. Ready.gov says to avoid overexertion when sho
 Know the warning signs:
 
 - **Hypothermia:** shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech or drowsiness. Ready.gov says a body temperature below 95 degrees is an emergency. Call 911.
-- **Frostbite:** numbnes
+- **Frostbite:** numbness, white or grayish-yellow skin, firm or waxy skin. Ready.gov says to soak it in warm water or use body heat, and not to massage it or use a heating pad.
+
 ![hazard lights car road](/images/car-stuck-in-snow-on-highway-shoulder-who-to-call/mid.jpg)
 *Photo: Pexels*
-s, white or grayish-yellow skin, firm or waxy skin. Ready.gov says to soak it in warm water or use body heat, and not to massage it or use a heating pad.
 
 Wrap up in blankets, including your head and neck. Keep the cabin dry and keep moving your fingers and toes inside the car.
 

@@ -42,10 +42,10 @@ If you have zero cell signal, your phone may still connect an emergency 911 call
 
 A jump start will get you moving again if the battery simply discharged and the alternator is healthy enough to recharge it while you drive. If the battery is physically failed, swollen, or cracked, a jump may not hold at all, or it will die again within a few miles.
 
-The more important question is why the battery died. If your alternator failed, you have been running purely on battery reserve since the problem started. In that case, you might get 20 to 30 minutes of driving from a jump start before everything shuts down again. Watch for warning signs: a battery warning light on the dash, dimming headlights, or the radio cutting out. These point to an alternator problem, not just a dead battery, and a tow is the right call.
+The more important question is why the battery died. If your alternator failed, you have been running purely on battery reserve since the problem started. In that case, you might get 20 to 30 minutes of driving from a jump start before everything shuts down again. Watch for warning signs: a battery warning light on the dash, dimming headlights, or the radio cutting out. These point to an alternator problem, not just a dead battery, and a tow is the right call. Read more about what happens when your [alternator fails while driving](/alternator-failed-while-driving-what-happens-next/).
+
 ![mechanic checking car battery](/images/battery-dead-on-highway-how-to-get-help-fast/mid.jpg)
 *Photo: Pexels*
- Read more about what happens when your [alternator fails while driving](/alternator-failed-while-driving-what-happens-next/).
 
 If a roadside technician jumps you and the battery warning light stays on after the engine starts, do not try to drive home. You need a tow.
 

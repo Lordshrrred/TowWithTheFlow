@@ -46,10 +46,10 @@ Do a quick visual scan once the hood is cool enough to open. Look for coolant dr
 
 ## Do I Need a Tow, or Can I Drive After It Cools Down?
 
-If the car cooled down, you added coolant, and the temperature stays in the normal range for
+If the car cooled down, you added coolant, and the temperature stays in the normal range for the first mile, you may be okay to drive slowly to a shop. Keep the heater on, watch the gauge constantly, and have a destination in mind before you move.
+
 ![mechanic engine coolant](/images/car-overheating-in-denver-summer-traffic-what-to-do/mid.jpg)
 *Photo: Pexels*
- the first mile, you may be okay to drive slowly to a shop. Keep the heater on, watch the gauge constantly, and have a destination in mind before you move.
 
 If the gauge climbs again within a mile, pull over again immediately and call a tow. At that point you are risking a repair bill in the thousands. For help figuring out who to call and what it will cost to get the car to a shop, check [Car Overheating in Denver Summer: Do I Need a Tow?](/car-overheating-in-denver-summer-do-i-need-a-tow/) and [Towing Cost in Denver Colorado to Mechanic Shop Miles Away](/towing-cost-in-denver-colorado-to-mechanic-shop-miles-away/).
 

@@ -58,10 +58,10 @@ Say these exact words: "What's the total, out the door, to tow to [destination]?
 
 Get the quote in writing, even if it's a text message. If the number changes when the truck arrives, you have proof.
 
-Be careful about unsolicited help. On the Strip and around the casinos, drivers sometimes show up unrequested. Only use a tow you called or one dispatched by your insurer or roadside plan. 
+Be careful about unsolicited help. On the Strip and around the casinos, drivers sometimes show up unrequested. Only use a tow you called or one dispatched by your insurer or roadside plan. If you're stuck near the Strip and don't know who to call, start with our guide on [who to call when your car breaks down on the Las Vegas Strip](/car-broke-down-on-las-vegas-strip-who-to-call/).
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-las-vegas-nevada/mid.jpg)
 *Photo: Pexels*
-If you're stuck near the Strip and don't know who to call, start with our guide on [who to call when your car breaks down on the Las Vegas Strip](/car-broke-down-on-las-vegas-strip-who-to-call/).
 
 ## Can I Get a Cheaper Tow in Las Vegas?
 

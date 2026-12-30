@@ -51,10 +51,10 @@ Here's the order that protects your wallet:
 4. If they tell you to arrange your own tow, ask for authorization in writing (text or email) and the maximum they'll reimburse.
 5. Photograph the dash warning lights, odometer, and the car's condition before it's hooked up.
 
-Tip most people miss: if the company says "use any tow service and submit the receipt,"
+Tip most people miss: if the company says "use any tow service and submit the receipt," get the approval and the dollar cap before the truck arrives. Reimbursement without prior approval gets denied often.
+
 ![tow truck loading car](/images/does-rental-car-insurance-cover-towing-cost/mid.jpg)
 *Photo: Pexels*
- get the approval and the dollar cap before the truck arrives. Reimbursement without prior approval gets denied often.
 
 ## Can My Own Car Insurance or Credit Card Cover the Tow?
 

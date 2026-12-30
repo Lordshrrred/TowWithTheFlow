@@ -52,12 +52,12 @@ Ask for the total price in writing or by text before the driver touches your car
 
 1. **Total cost to your exact destination,** not just the base rate.
 2. **Whether the truck is a flatbed** if your car is AWD or has transmission problems.
-3. **Any extra fees:** after-hours, winching, gate fees, fu
-![tow truck loading car](/images/how-much-does-towing-cost-in-denver/mid.jpg)
-*Photo: Pexels*
-el surcharge.
+3. **Any extra fees:** after-hours, winching, gate fees, fuel surcharge.
 4. **Payment method.** Some independent operators want cash or a card on the spot.
 5. **Where the car is going.** Get the shop address confirmed so it does not end up at the driver's storage yard, which can add daily storage charges.
+
+![tow truck loading car](/images/how-much-does-towing-cost-in-denver/mid.jpg)
+*Photo: Pexels*
 
 If a driver pulls up uninvited at a breakdown scene, do not accept the tow. On I-25 and I-70, predatory operators sometimes monitor police scanners and show up before the help you called. You are never obligated to use them.
 

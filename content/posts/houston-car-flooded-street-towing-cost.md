@@ -53,10 +53,10 @@ Houston underpasses are the classic trap. The low points under I-45, US-59/I-69,
 
 No. Even if it seems to run, a car that took on water needs to be inspected before you drive it. Water can sit in the intake, the oil, the transmission, and the wiring harnesses, and damage shows up days later as corrosion and electrical failure.
 
-If
+If the water stayed below the bottom of the doors, you may be fine after a mechanic checks the fluids. If it reached the dash or the seats, assume the car is a likely total loss and let your insurer decide. Pull the oil dipstick: milky, tan oil means water got in. Don't crank it to find out. Our guide on [water in the engine after driving through a flood](/water-in-engine-after-driving-through-flood/) explains the signs and why you should leave it off.
+
 ![tow truck loading car](/images/houston-car-flooded-street-towing-cost/mid.jpg)
 *Photo: Pexels*
- the water stayed below the bottom of the doors, you may be fine after a mechanic checks the fluids. If it reached the dash or the seats, assume the car is a likely total loss and let your insurer decide. Pull the oil dipstick: milky, tan oil means water got in. Don't crank it to find out. Our guide on [water in the engine after driving through a flood](/water-in-engine-after-driving-through-flood/) explains the signs and why you should leave it off.
 
 ## Does Insurance Cover Towing and Flood Damage in Houston?
 

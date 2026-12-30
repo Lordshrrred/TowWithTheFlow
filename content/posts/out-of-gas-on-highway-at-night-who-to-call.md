@@ -53,10 +53,10 @@ If you have a flashlight, reflective triangles, or flares, set them out only if 
 
 ## How Much Does Emergency Fuel Delivery Cost?
 
-Roadside fuel delivery usually runs a flat service fee plus the cost of the fuel, and night, weekend, and remote-highway calls often cost more. Expect the fee to land somewhere in the range of a short tow, and alway
+Roadside fuel delivery usually runs a flat service fee plus the cost of the fuel, and night, weekend, and remote-highway calls often cost more. Expect the fee to land somewhere in the range of a short tow, and always ask for the total price before the driver is dispatched. Most services bring only a few gallons, which is enough to reach a station.
+
 ![hazard lights car road](/images/out-of-gas-on-highway-at-night-who-to-call/mid.jpg)
 *Photo: Pexels*
-s ask for the total price before the driver is dispatched. Most services bring only a few gallons, which is enough to reach a station.
 
 With AAA or an insurance add-on, fuel delivery is often included, though the fuel itself may be billed to you and each plan caps how many calls you can make per year. Our breakdown of [Progressive's roadside coverage limits](/progressive-roadside-assistance-towing-coverage-limit/) and [GEICO's per-year roadside limits](/geico-roadside-assistance-how-many-times-per-year/) shows how those caps work. If you pay out of pocket and think the bill is inflated, see [how to dispute a towing charge](/how-to-dispute-a-towing-charge-if-overcharged/).
 

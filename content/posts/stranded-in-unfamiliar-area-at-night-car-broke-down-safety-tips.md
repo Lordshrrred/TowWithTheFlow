@@ -44,10 +44,10 @@ Call 911 first if you feel any immediate danger. Dispatchers can locate you usin
 
 To find your location, open Google Maps or Apple Maps and look at the pin on your current position. Read off the nearest cross streets or highway exit number to the dispatcher. If you are on a highway, look for green mile marker signs posted along the right shoulder. Those markers tell dispatchers exactly where you are on the road. If you have no cell service at all, the article on [what to do when your car breaks down with no cell service](/car-broke-down-no-cell-service-on-highway-what-to-do/) covers your options in detail.
 
-If you have roadside assistance through your insurance, AAA, or your automaker, call them directly. If not, search for a local tow truck or call a national dispatch service. Be ready to describe your exact location, the year, make, and model of your
+If you have roadside assistance through your insurance, AAA, or your automaker, call them directly. If not, search for a local tow truck or call a national dispatch service. Be ready to describe your exact location, the year, make, and model of your car, and whether it needs to be winched or can roll.
+
 ![hazard triangle road safety](/images/stranded-in-unfamiliar-area-at-night-car-broke-down-safety-tips/mid.jpg)
 *Photo: Pexels*
- car, and whether it needs to be winched or can roll.
 
 ## What Safety Mistakes Do People Make When Broken Down at Night?
 

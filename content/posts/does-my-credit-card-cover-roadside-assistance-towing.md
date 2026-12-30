@@ -57,10 +57,10 @@ Credit card coverage almost never matches a real roadside plan. The common gaps:
 - **Service limits.** Jump starts, fuel delivery, and lockouts may be listed, but sometimes at "cost of service only," meaning they send help and you pay.
 - **Winching and recovery.** If you're stuck in a ditch or snow, many cards exclude it.
 
-If your card is dispatch only, you're really paying the same price anyone else would
+If your card is dispatch only, you're really paying the same price anyone else would. See [how much roadside assistance costs without insurance](/how-much-does-roadside-assistance-cost-without-insurance/) for realistic numbers.
+
 ![tow truck loading car](/images/does-my-credit-card-cover-roadside-assistance-towing/mid.jpg)
 *Photo: Pexels*
-. See [how much roadside assistance costs without insurance](/how-much-does-roadside-assistance-cost-without-insurance/) for realistic numbers.
 
 ## Is My Card Better Than Insurance or AAA for Towing?
 

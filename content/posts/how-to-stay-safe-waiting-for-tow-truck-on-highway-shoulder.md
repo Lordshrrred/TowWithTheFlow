@@ -53,10 +53,10 @@ Then:
 3. Stay alert. Don't wander toward the road to look for the truck.
 4. If a stranger stops to offer help, you don't have to get in their vehicle. Say you've called and help is coming.
 
-If you haven't called anyone yet and you're not sure who to use, [roadside assistance wait times](/roadside-assistance-how-long-do-you-have-to-wait/) vary a lot by time of day and location, so ask for an honest estimate when you call. If you're stranded with a flat and can't safely change it, see [flat tire on highway too dangerous to change](/flat-tire-on-highway-too-dangero
+If you haven't called anyone yet and you're not sure who to use, [roadside assistance wait times](/roadside-assistance-how-long-do-you-have-to-wait/) vary a lot by time of day and location, so ask for an honest estimate when you call. If you're stranded with a flat and can't safely change it, see [flat tire on highway too dangerous to change](/flat-tire-on-highway-too-dangerous-to-change/).
+
 ![tow truck loading car](/images/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/mid.jpg)
 *Photo: Pexels*
-us-to-change/).
 
 ## When Should I Call 911 Instead of a Tow Company?
 

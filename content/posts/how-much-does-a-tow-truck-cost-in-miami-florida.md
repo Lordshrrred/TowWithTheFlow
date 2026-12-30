@@ -51,11 +51,11 @@ Ask for the total out-the-door price before the truck is dispatched, and get it 
 1. **Ask what's included.** Hook-up, mileage, and fuel or after-hours fees should be in the number.
 2. **Confirm the truck type.** Say whether you need a flatbed. If your car is AWD or has a low front bumper, insist on one.
 3. **Check for roadside coverage first.** Your insurer, your credit card, your car manufacturer, or AAA may cover some or all of the tow. Check before you pay out of pocket.
-4. **Photograph your car.** Take quick photos of all sides before it's loaded. Damage disputes a
+4. **Photograph your car.** Take quick photos of all sides before it's loaded. Damage disputes are much easier with timestamps.
+5. **Ask where it's going.** Know the shop address and its hours before the driver leaves.
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-miami-florida/mid.jpg)
 *Photo: Pexels*
-re much easier with timestamps.
-5. **Ask where it's going.** Know the shop address and its hours before the driver leaves.
 
 If you have no coverage at all, this breakdown helps: [tow truck cost in Miami Florida without insurance](/tow-truck-cost-in-miami-florida-without-insurance/).
 

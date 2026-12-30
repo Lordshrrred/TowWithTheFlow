@@ -44,10 +44,10 @@ Check your insurance app right now before you call a tow company. Knowing your c
 
 ## How Much Will the Emergency Tow Cost?
 
-Without roadside assistance, expect to pay $75 to $125 for a local tow under 10 miles, and $3 to $7 per mile beyond that. A seized engine tow needs a flatbed, which runs slightly higher than a
+Without roadside assistance, expect to pay $75 to $125 for a local tow under 10 miles, and $3 to $7 per mile beyond that. A seized engine tow needs a flatbed, which runs slightly higher than a standard wheel-lift truck, often $20 to $40 more depending on the market. If you're far from town, say 60 or 80 miles out on an interstate, costs can reach $300 to $500 or more. For longer hauls, check [how much to tow a car 100 miles on the interstate](/how-much-to-tow-car-100-miles-interstate/) to know what to expect before you agree to a price.
+
 ![tow truck loading car](/images/engine-seized-while-driving-need-emergency-tow/mid.jpg)
 *Photo: Pexels*
- standard wheel-lift truck, often $20 to $40 more depending on the market. If you're far from town, say 60 or 80 miles out on an interstate, costs can reach $300 to $500 or more. For longer hauls, check [how much to tow a car 100 miles on the interstate](/how-much-to-tow-car-100-miles-interstate/) to know what to expect before you agree to a price.
 
 Get the quote in writing or verbally confirmed before the driver hooks up. Tow bills can escalate with fuel surcharges, after-hours fees, and mileage rounding.
 

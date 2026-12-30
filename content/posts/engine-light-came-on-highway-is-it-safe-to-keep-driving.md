@@ -40,10 +40,10 @@ If the check engine light came on along with smoke from under the hood, stop rea
 
 A flashing check engine light means the engine is misfiring badly enough that unburned fuel is being pushed into the exhaust system. That fuel lights off in the catalytic converter, which runs at around 1,600 degrees Fahrenheit under normal conditions. A heavy misfire pushes that temperature much higher and can melt the converter's internal substrate, turning it into a clog that eventually kills the engine's ability to breathe.
 
-Pull over at the next safe spot, not the next exit if the next exit is five miles away. Turn the engine off. Call a tow. A misfire bad enough to flash the light is often caused by a failed ignition coil, a bad spark plug, or a fuel injector issue, all of which are manageable 
+Pull over at the next safe spot, not the next exit if the next exit is five miles away. Turn the engine off. Call a tow. A misfire bad enough to flash the light is often caused by a failed ignition coil, a bad spark plug, or a fuel injector issue, all of which are manageable repairs if you stop driving. Keep driving and you add a catalytic converter replacement to the bill. For more detail on this specific situation, [this breakdown of a flashing engine light on the highway](/engine-light-flashing-on-highway-should-i-pull-over/) covers it step by step.
+
 ![hazard lights car road](/images/engine-light-came-on-highway-is-it-safe-to-keep-driving/mid.jpg)
 *Photo: Pexels*
-repairs if you stop driving. Keep driving and you add a catalytic converter replacement to the bill. For more detail on this specific situation, [this breakdown of a flashing engine light on the highway](/engine-light-flashing-on-highway-should-i-pull-over/) covers it step by step.
 
 ## What Other Warning Signs Tell Me to Stop Immediately?
 

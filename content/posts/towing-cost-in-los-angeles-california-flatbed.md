@@ -41,10 +41,10 @@ If you're not sure who to call first, [this guide on who to call when your car b
 
 Yes, and the gap is real. If you have roadside assistance through your insurer, AAA, or your vehicle manufacturer, the flatbed may be covered up to a mileage limit, often 5 to 15 miles, with you paying any overage. Without coverage, you pay the full out-of-pocket rate, which in LA means roughly $175 to $350 cash or card for a standard flatbed haul.
 
-Some tow operators in Los Angeles add a surcharge if they cannot bill an insurance 
+Some tow operators in Los Angeles add a surcharge if they cannot bill an insurance company directly. Others require a credit card hold for the full estimated amount before they load your car. Have a card ready. For a deeper look at what out-of-pocket flatbed towing actually costs in LA without coverage, see [towing cost in Los Angeles with no insurance](/towing-cost-los-angeles-california-no-insurance/).
+
 ![tow truck loading car](/images/towing-cost-in-los-angeles-california-flatbed/mid.jpg)
 *Photo: Pexels*
-company directly. Others require a credit card hold for the full estimated amount before they load your car. Have a card ready. For a deeper look at what out-of-pocket flatbed towing actually costs in LA without coverage, see [towing cost in Los Angeles with no insurance](/towing-cost-los-angeles-california-no-insurance/).
 
 ## Does Time of Day or Traffic Change the Flatbed Rate?
 

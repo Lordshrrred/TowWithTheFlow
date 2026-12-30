@@ -51,10 +51,10 @@ If you are stranded without a phone, [How to Signal for Help If Your Car Breaks 
 
 ## Can You Speed Up the Wait Once You've Already Called?
 
-Yes, in a few ways. Call the tow company directly after you call your roadside assistance number. If
+Yes, in a few ways. Call the tow company directly after you call your roadside assistance number. If your insurer or AAA subcontracts to a local company, ask dispatch who they're sending and call that company yourself to confirm. This sometimes catches dispatch errors early, before you've waited 90 minutes for a truck that was never assigned.
+
 ![tow truck loading car](/images/how-long-can-you-wait-for-tow-truck-side-of-road/mid.jpg)
 *Photo: Pexels*
- your insurer or AAA subcontracts to a local company, ask dispatch who they're sending and call that company yourself to confirm. This sometimes catches dispatch errors early, before you've waited 90 minutes for a truck that was never assigned.
 
 Give exact location details. A highway exit number or mile marker is more useful than a street name. On interstate highways, green mile-marker signs appear every mile, and they are the fastest way to give a tow driver your precise position. Saying "mile marker 214 on I-70 eastbound, right shoulder" gets a driver to you faster than an address that may not show correctly in their GPS.
 

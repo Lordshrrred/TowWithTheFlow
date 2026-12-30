@@ -51,11 +51,11 @@ If you are waiting outside and cannot find a safer spot, these habits reduce you
 
 - Stand near the front of your vehicle, facing traffic so you can see approaching people.
 - Keep your phone out and lit. Being visibly connected to someone discourages most opportunists.
-- Don't pull out your wallet or d
+- Don't pull out your wallet or dig through a bag on the street.
+- If someone approaches and makes you uncomfortable, walk toward the nearest open business or a group of people. Do not get into a stranger's vehicle.
+
 ![mechanic car repair](/images/locked-out-of-car-in-unsafe-area-what-to-do/mid.jpg)
 *Photo: Pexels*
-ig through a bag on the street.
-- If someone approaches and makes you uncomfortable, walk toward the nearest open business or a group of people. Do not get into a stranger's vehicle.
 
 This is the same logic covered in [stranded in an unfamiliar area at night: safety tips that actually matter](/stranded-in-unfamiliar-area-at-night-car-broke-down-safety-tips/). The car is replaceable. Act accordingly.
 

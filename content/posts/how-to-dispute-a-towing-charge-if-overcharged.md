@@ -51,10 +51,10 @@ Dispute in writing, in this order, and keep copies of everything. Phone calls le
 2. **Email or send a certified letter** to the tow company. State the charge in question, what you were quoted, and the amount you want refunded. Set a deadline, such as 10 days.
 3. **Dispute the card charge** if you paid by credit card and they don't respond. Your issuer will ask for the invoice, the quote, and your written complaint. This is often the fastest way to get money back.
 4. **File a complaint with the regulator.** Towing is regulated at the state, county, or city level, depending on where you live. Search your state's name plus "towing complaint" or check the state attorney general's consumer protection page. Many cities, including large ones like Chicago, New York, and Denver, set maximum rates for certain tows, especially non-consensual ones.
-5. **Small claims court** is the last step. It's inexpensive and y
+5. **Small claims court** is the last step. It's inexpensive and you don't need a lawyer. Bring the invoice, photos, and your written dispute.
+
 ![tow truck loading car](/images/how-to-dispute-a-towing-charge-if-overcharged/mid.jpg)
 *Photo: Pexels*
-ou don't need a lawyer. Bring the invoice, photos, and your written dispute.
 
 Attach any dashcam footage, screenshots of the quote, and photos of posted rates.
 

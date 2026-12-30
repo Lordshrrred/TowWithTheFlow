@@ -42,10 +42,10 @@ Before you pay out of pocket, check these in order: your auto insurance app, you
 
 ## What If I'm Stuck Somewhere Remote or at a Highway Rest Stop?
 
-A locksmith can still reach you, it just may take longer. If you are at a highway rest stop, call a locksmith in the nearest town along that highway corridor and give them the mile marker or exit number closest to you. Many rest stops also have call boxes or staff who can help you locate a local service. If you have no phone signal, [How to Signal 
+A locksmith can still reach you, it just may take longer. If you are at a highway rest stop, call a locksmith in the nearest town along that highway corridor and give them the mile marker or exit number closest to you. Many rest stops also have call boxes or staff who can help you locate a local service. If you have no phone signal, [How to Signal for Help If Your Car Breaks Down and You Have No Phone](/how-to-signal-for-help-car-breaks-down-no-phone/) covers practical options for getting someone to stop and assist.
+
 ![mechanic car repair](/images/locked-keys-in-car-with-engine-running-who-to-call/mid.jpg)
 *Photo: Pexels*
-for Help If Your Car Breaks Down and You Have No Phone](/how-to-signal-for-help-car-breaks-down-no-phone/) covers practical options for getting someone to stop and assist.
 
 If your roadside assistance has a mobile app, use it. GPS dispatch through an app is faster and more accurate than reading your location over the phone. AAA's app, for example, drops a pin at your location automatically.
 

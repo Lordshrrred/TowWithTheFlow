@@ -39,10 +39,10 @@ A vapor lock or a faulty coolant temp sensor, by contrast, leaves no symptoms on
 
 Get off the road first. If you overheated on a highway, pull completely onto the shoulder and get as far from traffic as you can. Turn on your hazard lights immediately. If you have emergency triangles, set them 100-300 feet behind your vehicle to give drivers warning. [Emergency triangles vs. flares](/emergency-triangle-vs-flares-which-is-safer-on-highway/) is worth knowing before you're in this situation, but either beats nothing.
 
-Do not open the radiator cap while the engine is hot. The system is pressurized, and coolant at 200-plus degrees will eject and burn you. Wait until the engine is fully cool to the touc
+Do not open the radiator cap while the engine is hot. The system is pressurized, and coolant at 200-plus degrees will eject and burn you. Wait until the engine is fully cool to the touch before opening anything. If you see steam actively coming from under the hood, stay back from the front of the car entirely.
+
 ![tow truck loading car](/images/car-wont-start-after-overheating-do-i-need-tow/mid.jpg)
 *Photo: Pexels*
-h before opening anything. If you see steam actively coming from under the hood, stay back from the front of the car entirely.
 
 Once you're safe, check your insurance or auto club coverage. Roadside assistance through your insurer often covers a tow at no out-of-pocket cost. [State Farm's roadside coverage](/does-state-farm-roadside-assistance-cover-towing/) includes towing in most plans, but coverage limits vary, so confirm before you assume it's free.
 

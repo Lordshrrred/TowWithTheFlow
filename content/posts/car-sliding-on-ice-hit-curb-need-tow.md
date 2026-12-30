@@ -43,10 +43,10 @@ If any of those four checks fails, you need a tow. Do not drive a car with a cra
 
 A local tow of 5 to 10 miles runs roughly $75 to $150 in most markets. If the car needs to go to a specific shop across town, expect $125 to $200 or more depending on mileage and whether a flatbed is required. Suspension damage often means the wheels cannot roll freely, which means a flatbed, not a standard wheel-lift truck. Flatbeds typically cost $20 to $40 more than a wheel-lift tow for the same distance.
 
-Check your insurance before you pay out of pocket. Collision coverage applies here because you hit something, even if th
+Check your insurance before you pay out of pocket. Collision coverage applies here because you hit something, even if that something was a curb. Your insurer may also cover the tow under that same claim. If you have roadside assistance through your policy, the tow itself may cost nothing. [Does State Farm pay for towing after accident](/does-state-farm-pay-for-towing-after-accident/) and [who pays towing costs after a not at fault accident](/who-pays-towing-costs-after-not-at-fault-accident/) are worth checking if you are unsure how your coverage applies.
+
 ![tow truck loading car](/images/car-sliding-on-ice-hit-curb-need-tow/mid.jpg)
 *Photo: Pexels*
-at something was a curb. Your insurer may also cover the tow under that same claim. If you have roadside assistance through your policy, the tow itself may cost nothing. [Does State Farm pay for towing after accident](/does-state-farm-pay-for-towing-after-accident/) and [who pays towing costs after a not at fault accident](/who-pays-towing-costs-after-not-at-fault-accident/) are worth checking if you are unsure how your coverage applies.
 
 ## What Damage Should I Tell the Mechanic to Check?
 

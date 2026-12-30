@@ -52,10 +52,10 @@ If you break down on the I-8 near the College Avenue interchange or on the I-15 
 
 You pay out of pocket, and San Diego is not forgiving. Without AAA or insurance roadside coverage, a standard local tow in areas like Hillcrest, North Park, or Chula Vista will cost $100 to $175 cash or card. Some independent operators in the area will negotiate slightly, especially for cash payment, but do not count on a big discount.
 
-Get quotes from at least two companies before you commit. Call one company, get their quote, then call a second. Fifteen minutes of calls can save yo
+Get quotes from at least two companies before you commit. Call one company, get their quote, then call a second. Fifteen minutes of calls can save you $40 to $60.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-san-diego/mid.jpg)
 *Photo: Pexels*
-u $40 to $60.
 
 For a full breakdown of what to expect without coverage, see [towing cost in San Diego with no insurance](/towing-cost-san-diego-california-no-insurance/).
 

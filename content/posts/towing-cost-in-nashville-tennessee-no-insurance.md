@@ -48,12 +48,12 @@ Yes. Call at least two companies before you commit. Nashville has dozens of inde
 A few other levers:
 
 - **Ask for a cash discount.** Some smaller operators drop $10 to $20 for cash payment.
-- **Know your destination before you 
-![tow truck loading car](/images/towing-cost-in-nashville-tennessee-no-insurance/mid.jpg)
-*Photo: Pexels*
-call.** Changing the drop location after the truck is dispatched often triggers an extra fee.
+- **Know your destination before you call.** Changing the drop location after the truck is dispatched often triggers an extra fee.
 - **Avoid predatory impound lots.** If your car was towed without your request, that's a different situation with separate storage fees piling up daily.
 - **Check motor clubs.** AAA basic membership is roughly $60 to $80 per year and covers up to 5 miles per tow. If you break down regularly, one incident pays for it.
+
+![tow truck loading car](/images/towing-cost-in-nashville-tennessee-no-insurance/mid.jpg)
+*Photo: Pexels*
 
 If you're weighing whether to add roadside coverage to your next policy, read [Progressive Insurance towing coverage: how much will they pay](/progressive-insurance-towing-coverage-how-much-will-they-pay/) to understand what that coverage actually covers versus what you'd still owe out of pocket.
 

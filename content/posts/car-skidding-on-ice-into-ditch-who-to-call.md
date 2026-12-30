@@ -50,10 +50,10 @@ If visibility is poor and you're on a highway, call 911 even without injuries. W
 
 ## What Will It Cost to Get My Car Pulled Out of a Ditch?
 
-A winch-out alone typically runs $75 to $150. If the car also needs to be towed to a shop, you're looking at an additional $100 to $200 for a local haul, de
+A winch-out alone typically runs $75 to $150. If the car also needs to be towed to a shop, you're looking at an additional $100 to $200 for a local haul, depending on distance. Prices are higher at night, during storms, and in rural areas where a truck has to travel farther to reach you.
+
 ![mechanic car repair](/images/car-skidding-on-ice-into-ditch-who-to-call/mid.jpg)
 *Photo: Pexels*
-pending on distance. Prices are higher at night, during storms, and in rural areas where a truck has to travel farther to reach you.
 
 If you have roadside assistance through your insurance, this may be fully covered or reimbursed up to a set limit. [GEICO roadside assistance](/geico-roadside-assistance-towing-how-much-will-they-pay/) and similar policies typically cover winch-out as part of their roadside benefit, but limits vary. If you're paying out of pocket, get a price confirmed before they hook up. You can dispute a charge after the fact, but it's harder once the truck has already done the work. See [how to dispute a towing charge after a roadside emergency](/how-to-dispute-a-towing-charge-after-roadside-emergency/) if you think you were overcharged.
 

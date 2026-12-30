@@ -51,10 +51,10 @@ On a 60-mile haul like Portland to Salem down I-5, the per-mile portion dominate
 
 ## Should I Tow Locally or Pay for Long Distance?
 
-Tow locally unless you have a specific reason not to. The cheapest move is usually getting the car off the road to the nearest trusted shop, then de
+Tow locally unless you have a specific reason not to. The cheapest move is usually getting the car off the road to the nearest trusted shop, then dealing with the long haul later.
+
 ![tow truck loading car](/images/towing-cost-in-portland-oregon-local-vs-long-distance/mid.jpg)
 *Photo: Pexels*
-aling with the long haul later.
 
 A long tow makes sense when:
 

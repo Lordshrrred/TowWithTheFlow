@@ -49,10 +49,10 @@ The catch: your deductible still applies to any mechanical damage claim, and if 
 
 ## What Should I Do Right Now If I'm Broken Down in a Rental?
 
-Get off the road safely first. If you are on a highway, pull completely onto the shoulder, turn on hazards, and stay in the car or get fully behind the guardrail away from traffic. Do not stand between your car and moving lanes. If you broke down in a way that left the car in a dangerous spot, call 911 before yo
+Get off the road safely first. If you are on a highway, pull completely onto the shoulder, turn on hazards, and stay in the car or get fully behind the guardrail away from traffic. Do not stand between your car and moving lanes. If you broke down in a way that left the car in a dangerous spot, call 911 before you call the rental company.
+
 ![roadside assistance car](/images/roadside-assistance-rental-car-who-pays/mid.jpg)
 *Photo: Pexels*
-u call the rental company.
 
 Once you are safe:
 

@@ -58,10 +58,10 @@ Steps that matter:
 
 - Stay buckled in if you're right next to traffic. Get out only if you can move well away from the road and behind a barrier.
 - If you exit the car, use the passenger side and stand away from the lane.
-- Tell dispatch your highway, direction, and nearest exit or mile marker. For I-25, that's the cross street like Colorado Bouleva
+- Tell dispatch your highway, direction, and nearest exit or mile marker. For I-25, that's the cross street like Colorado Boulevard or Santa Fe Drive.
+
 ![tow truck loading car](/images/towing-cost-denver-colorado-after-hours/mid.jpg)
 *Photo: Pexels*
-rd or Santa Fe Drive.
 
 More detail is in [car broke down on highway in Denver](/car-broke-down-on-highway-in-denver-what-to-do/) and [car broke down in Denver at night](/car-broke-down-in-denver-at-night-who-to-call/).
 

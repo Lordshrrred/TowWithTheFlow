@@ -48,10 +48,10 @@ If the battery won't accept a charge at all or the car dies again within minutes
 
 ## What Does It Cost If I Do Need a Tow From a Parking Lot?
 
-A tow from a surface parking lot to a shop within 5 miles typically runs $75 to $125. Expect t
+A tow from a surface parking lot to a shop within 5 miles typically runs $75 to $125. Expect the base hookup fee to be $50 to $75, with a per-mile charge of $3 to $5 on top. If the truck has to winch your car out of a tight space, some companies add a winching fee of $50 to $100.
+
 ![mechanic checking car battery](/images/car-battery-dead-in-parking-lot-tow-truck-access/mid.jpg)
 *Photo: Pexels*
-he base hookup fee to be $50 to $75, with a per-mile charge of $3 to $5 on top. If the truck has to winch your car out of a tight space, some companies add a winching fee of $50 to $100.
 
 If you have roadside assistance through your insurance or a membership like AAA, a local tow is often fully covered or costs you a small copay. Check your policy before you pay out of pocket. [Liberty Mutual Roadside Assistance Towing Coverage Limits](/liberty-mutual-roadside-assistance-towing-coverage-limits/) is a good example of how coverage details vary between insurers.
 

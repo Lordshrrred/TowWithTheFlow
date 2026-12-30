@@ -57,10 +57,10 @@ If you're in a car with other people, everyone stays buckled. If someone absolut
 
 Only if the car actually runs and you can merge safely, and even then it's usually the wrong call.
 
-Pulling from a dead stop on the inside shoulder into fast left-lane traffic is dangerous. If the car stalled from overheating, a dead alternator, or a fuel problem, driving it c
+Pulling from a dead stop on the inside shoulder into fast left-lane traffic is dangerous. If the car stalled from overheating, a dead alternator, or a fuel problem, driving it can also turn a cheap fix into a ruined engine. If the car just ran out of gas and you have a safe, clear gap with no approaching traffic in your mirrors, a patrol officer can tell you whether it's okay to move. Let them make that call.
+
 ![mechanic car repair](/images/car-broke-down-on-interstate-median-what-to-do/mid.jpg)
 *Photo: Pexels*
-an also turn a cheap fix into a ruined engine. If the car just ran out of gas and you have a safe, clear gap with no approaching traffic in your mirrors, a patrol officer can tell you whether it's okay to move. Let them make that call.
 
 If you're unsure what failed, check the dash. A battery light points toward the alternator (see [alternator died while driving](/alternator-died-while-driving-can-i-make-it-home/)), and a red oil light means stop and don't restart (see [oil pressure warning light came on](/oil-pressure-warning-light-came-on-do-i-pull-over-immediately/)).
 

@@ -53,10 +53,10 @@ Common exclusions:
 - Towing a second vehicle at the same breakdown scene
 - Storage fees after the car reaches the shop
 - Off-road recovery, meaning if you drove into a field or ditch on private land, a standard tow benefit may not apply
-- Towing a vehicle that is not listed on your p
+- Towing a vehicle that is not listed on your policy
+
 ![tow truck loading car](/images/does-state-farm-roadside-assistance-cover-towing/mid.jpg)
 *Photo: Pexels*
-olicy
 
 If you have a borrowed car, a rental, or a recently purchased vehicle you have not yet added to your policy, do not assume you are covered. Call State Farm before you need it and confirm which vehicles are listed.
 

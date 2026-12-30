@@ -55,10 +55,10 @@ If you lost steering and also heard a loud snap or your engine temperature spike
 
 No. Do not drive the car. Highway driving without power assist is dangerous, and low-speed maneuvering into a parking lot or shop driveway requires serious physical effort and precise control most drivers are not prepared for under stress. Parking lots mean tight turns, which are exactly where unpowered steering fights you hardest.
 
-Beyond the safety issue: if the failure was caused by a serpentine belt, driving the car without that belt running means no alternator charging and potentially no cooling fan. You can seize the 
+Beyond the safety issue: if the failure was caused by a serpentine belt, driving the car without that belt running means no alternator charging and potentially no cooling fan. You can seize the engine within a few miles. [A seized engine is a far more expensive problem than a tow](https://towwiththeflow.com/car-engine-seized-up-on-highway-what-to-do/).
+
 ![hazard lights car road](/images/car-power-steering-failed-highway-emergency-protocol/mid.jpg)
 *Photo: Pexels*
-engine within a few miles. [A seized engine is a far more expensive problem than a tow](https://towwiththeflow.com/car-engine-seized-up-on-highway-what-to-do/).
 
 Call a tow truck from the shoulder. This is not a drive-it-in situation.
 

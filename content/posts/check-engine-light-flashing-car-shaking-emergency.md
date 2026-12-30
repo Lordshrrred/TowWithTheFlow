@@ -44,10 +44,10 @@ Call for a tow. Tell the dispatcher the car will not run reliably and you need a
 
 The repair cost depends entirely on what caused the misfire. A single ignition coil swap runs $80 to $200 parts and labor on most four- and six-cylinder engines. Spark plugs are cheaper. A fuel injector replacement is $150 to $400 per injector. If you have already cooked the catalytic converter by driving on it, add $800 to $2,500 on top of whatever triggered the misfire. Diagnosing a misfire is straightforward: any shop with an OBD-II scanner will pull a code like P0301 through P0308, which tells them exactly which cylinder misfired and narrows the cause fast.
 
-The tow itself will likely run $75 to $150 for a lo
+The tow itself will likely run $75 to $150 for a local pull to a shop, more if you are stranded far from town. If you have roadside assistance through AAA, State Farm, or your auto insurer, now is the time to use it. Check your [roadside assistance coverage costs](/roadside-assistance-without-insurance-membership-cost/) before you call a private tow company to avoid a surprise bill.
+
 ![mechanic obd scanner](/images/check-engine-light-flashing-car-shaking-emergency/mid.jpg)
 *Photo: Pexels*
-cal pull to a shop, more if you are stranded far from town. If you have roadside assistance through AAA, State Farm, or your auto insurer, now is the time to use it. Check your [roadside assistance coverage costs](/roadside-assistance-without-insurance-membership-cost/) before you call a private tow company to avoid a surprise bill.
 
 ## What If the Car Also Smells Like Rotten Eggs or Something is Smoking?
 

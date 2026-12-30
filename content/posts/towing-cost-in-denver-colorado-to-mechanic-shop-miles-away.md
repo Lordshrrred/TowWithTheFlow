@@ -46,10 +46,10 @@ If your car breaks down during evening rush on I-25 or on a Friday night in RiNo
 
 It depends on your policy. Most roadside assistance programs, including AAA and the add-ons offered through State Farm, GEICO, and Allstate, cover towing to the nearest qualified repair facility. That phrase matters: "nearest qualified facility." If your preferred mechanic is across town and there's a closer shop, some programs will only pay for the shorter distance and bill you the difference.
 
-Call your insurer or roa
+Call your insurer or roadside provider before the truck rolls if you can. Get confirmation of the coverage limit in miles or dollars. AAA's basic membership, for example, covers 5 miles of towing per incident. If your shop is 12 miles away, you pay the difference out of pocket at the tow company's per-mile rate.
+
 ![tow truck loading car](/images/towing-cost-in-denver-colorado-to-mechanic-shop-miles-away/mid.jpg)
 *Photo: Pexels*
-dside provider before the truck rolls if you can. Get confirmation of the coverage limit in miles or dollars. AAA's basic membership, for example, covers 5 miles of towing per incident. If your shop is 12 miles away, you pay the difference out of pocket at the tow company's per-mile rate.
 
 If you're carrying no coverage at all, you're paying cash on delivery. Tow companies in Denver generally require payment before dropping the vehicle. Check what you're actually covered for before you need it. The article on [how much roadside assistance costs in Denver](/how-much-does-roadside-assistance-cost-denver-colorado/) covers your coverage options in detail.
 

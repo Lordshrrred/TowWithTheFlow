@@ -44,10 +44,10 @@ Give them your VIN, your exact location, and a description of what the car is do
 
 ## What If Tesla's Coverage Does Not Apply to My Situation?
 
-If Tesla denies coverage or your warranty is expired, you have a few fallback options. Your auto insurance policy may include roadside assistance with towing. Check whether you added that rider when you bought the policy. Companies like GEICO, Progressive, USAA, and others offer towing reimbursement up to a set dollar limit per incident. See [
+If Tesla denies coverage or your warranty is expired, you have a few fallback options. Your auto insurance policy may include roadside assistance with towing. Check whether you added that rider when you bought the policy. Companies like GEICO, Progressive, USAA, and others offer towing reimbursement up to a set dollar limit per incident. See [how much GEICO roadside assistance actually pays for towing](/geico-roadside-assistance-towing-how-much-will-they-pay/) for a direct comparison.
+
 ![tow truck loading car](/images/does-tesla-roadside-assistance-cover-towing-cost/mid.jpg)
 *Photo: Pexels*
-how much GEICO roadside assistance actually pays for towing](/geico-roadside-assistance-towing-how-much-will-they-pay/) for a direct comparison.
 
 AAA is another option, but confirm your membership tier before you rely on it. Basic AAA covers towing up to 5 miles, which may not be enough to reach a Tesla Service Center. You can see [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/) broken down by membership level.
 

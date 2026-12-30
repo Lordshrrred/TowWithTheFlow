@@ -49,10 +49,10 @@ For the tow itself, request a flatbed. A flooded car with potential transmission
 
 Do not walk or drive into flood water to reach the car. [Ready.gov says](https://www.ready.gov/floods) six inches of moving water can knock you down and one foot can sweep a vehicle away. Once it is safe to approach, do these things in order.
 
-First, do not start the car. Second, stay clear of the electrics: do not reach into standing water or touch a wet battery. If it is a hybrid or electric car, leave the high-voltage system alone, keep the car away from buildings if you can do so safely, and tell the tow company it was flooded. Third, document everything wit
+First, do not start the car. Second, stay clear of the electrics: do not reach into standing water or touch a wet battery. If it is a hybrid or electric car, leave the high-voltage system alone, keep the car away from buildings if you can do so safely, and tell the tow company it was flooded. Third, document everything with photos before touching anything else. Your insurance claim depends on it. Fourth, contact your insurance company. Flood damage usually falls under comprehensive coverage rather than collision. Ask your insurer what they need before the car is moved. Fifth, call a tow truck if any of the conditions above apply.
+
 ![tow truck loading car](/images/car-flooded-with-water-after-heavy-rain-tow-or-dry-out/mid.jpg)
 *Photo: Pexels*
-h photos before touching anything else. Your insurance claim depends on it. Fourth, contact your insurance company. Flood damage usually falls under comprehensive coverage rather than collision. Ask your insurer what they need before the car is moved. Fifth, call a tow truck if any of the conditions above apply.
 
 One thing people skip: check whether your policy includes roadside assistance or towing reimbursement. [Understanding what emergency roadside assistance actually covers without a membership can save you from paying out of pocket.](/how-much-does-emergency-roadside-assistance-cost-without-membership/)
 

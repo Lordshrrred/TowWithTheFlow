@@ -63,10 +63,10 @@ If you're on a Tennessee interstate and can't tell what's safe, TDOT's SmartWay 
 
 ## How Do I Avoid Getting Overcharged on a Nashville Tow?
 
-Get the full price in writing or by text before the truck leaves the yard, and confirm it again wh
+Get the full price in writing or by text before the truck leaves the yard, and confirm it again when the driver arrives. People in a roadside panic are the easiest to overcharge, and the usual traps are vague quotes and surprise fees at drop-off.
+
 ![tow truck loading car](/images/towing-cost-in-nashville-tennessee-flatbed-no-insurance/mid.jpg)
 *Photo: Pexels*
-en the driver arrives. People in a roadside panic are the easiest to overcharge, and the usual traps are vague quotes and surprise fees at drop-off.
 
 Ask these questions every time:
 

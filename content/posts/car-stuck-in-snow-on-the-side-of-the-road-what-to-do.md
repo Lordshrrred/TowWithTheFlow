@@ -25,7 +25,7 @@ faq:
 
 Stay inside unless your car is clearly in danger of being hit. A car on the shoulder in snow is hard to see, and a driver on foot next to a travel lane is at far more risk than one sitting in a vehicle with the hazards on.
 
-Turn on your hazard lights and call 911 if you're on a highway shoulder, in a blind curve, or in whiteout conditions and you feel unsafe. If you do have to leave the car, exit on the side away from traffic and stand well off the road behind a guardrail. For more on shoulder safety, see [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
+Turn on your hazard lights and call 911 if you're on a highway shoulder, in a blind curve, or in whiteout conditions and you feel unsafe. If you do have to leave the car, exit on the side away from traffic and stand well off the road behind a guardrail. For more on shoulder safety, see [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/). If you are on a highway, see [who to call when you are stuck in snow on a highway shoulder](/car-stuck-in-snow-on-highway-shoulder-who-to-call/).
 
 ## What Do I Do First Before Trying to Dig Out?
 
@@ -54,10 +54,10 @@ Know which wheels are driving the car. On a front-wheel-drive sedan, dig out the
 
 ## When Should I Stop Trying and Call a Tow?
 
-Call for help once you've given rocking and traction a solid try without gaining ground, or the moment the car is high-centered, meaning snow is holding the frame off the ground
+Call for help once you've given rocking and traction a solid try without gaining ground, or the moment the car is high-centered, meaning snow is holding the frame off the ground. Further spinning at that point burns fuel and can overheat the transmission.
+
 ![car jump start cold weather](/images/car-stuck-in-snow-on-the-side-of-the-road-what-to-do/mid.jpg)
 *Photo: Pexels*
-. Further spinning at that point burns fuel and can overheat the transmission.
 
 Other reasons to call right away: you smell burning, the car is sunk to the door sills, you're in a deep ditch, or you're running low on fuel. A winch-out or recovery is a different job than a standard tow, so tell the dispatcher you're stuck in snow, not broken down, and ask about their recovery rates upfront. If a driver quotes one price and charges another, [here's what to do when a tow company charges more than quoted](/tow-company-charged-more-than-quoted-on-phone/).
 

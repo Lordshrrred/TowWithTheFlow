@@ -50,10 +50,10 @@ A shop confirms the damage with a compression test or a borescope inspection thr
 
 ## How Much Will This Cost?
 
-A timing belt replacement alone typically runs a few hundred to a bit over a thousand dollars depending on the engine, since the labor is the main cost. That's the best case, on a non-interference engine. If valves are bent, the repair adds a cylinder head rebuild or replacement and can climb into s
+A timing belt replacement alone typically runs a few hundred to a bit over a thousand dollars depending on the engine, since the labor is the main cost. That's the best case, on a non-interference engine. If valves are bent, the repair adds a cylinder head rebuild or replacement and can climb into several thousand dollars.
+
 ![mechanic car repair](/images/timing-belt-broke-while-driving-can-it-be-driven/mid.jpg)
 *Photo: Pexels*
-everal thousand dollars.
 
 On an older, high-mileage car, that bill can exceed what the car is worth. Get the diagnosis first, then decide whether to repair, replace the engine, or sell the car as-is.
 

@@ -44,10 +44,10 @@ If you stalled in traffic before reaching the shoulder, see [car stalled in inte
 
 Pop the hood after the engine is off and cooled for a few minutes. Look at the accessory drive area on the front of the engine. You will either see the broken belt draped over something, shredded rubber fragments on the engine, or simply an empty set of pulleys with no belt running between them. The alternator pulley, power steering pump pulley, and crankshaft pulley will all be sitting there with nothing connecting them. That is a confirmed serpentine belt failure.
 
-A seized AC compressor can also snap the serpentine belt suddenly, so look at the AC compressor pulley specifically. If it is not spinning freely by hand (engine off, obviously), the compressor may have locked up and taken the belt with it. That matters for the repair estimate. A [seized AC compressor](/car-ac-compressor-seized-engine-stopped-moving-tow-needed/) adds significant cost 
+A seized AC compressor can also snap the serpentine belt suddenly, so look at the AC compressor pulley specifically. If it is not spinning freely by hand (engine off, obviously), the compressor may have locked up and taken the belt with it. That matters for the repair estimate. A [seized AC compressor](/car-ac-compressor-seized-engine-stopped-moving-tow-needed/) adds significant cost on top of the belt itself.
+
 ![tow truck loading car](/images/serpentine-belt-snapped-while-driving-can-i-tow-or-drive/mid.jpg)
 *Photo: Pexels*
-on top of the belt itself.
 
 ## What Does It Cost to Replace a Serpentine Belt, and Is the Damage Worse If I Drove on It?
 

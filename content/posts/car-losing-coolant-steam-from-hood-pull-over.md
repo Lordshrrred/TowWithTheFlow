@@ -54,10 +54,10 @@ After the engine cools, look for:
 - **Milky, tan oil on the dipstick or under the oil cap.** That's coolant mixing with oil, a classic head gasket failure.
 - **White exhaust smoke with a sweet smell** after restarting, another head gasket sign.
 
-A radiator hose with a clean split can sometimes be wrapped with silico
+A radiator hose with a clean split can sometimes be wrapped with silicone repair tape to limp a short distance. A head gasket cannot be patched at the roadside.
+
 ![mechanic car repair](/images/car-losing-coolant-steam-from-hood-pull-over/mid.jpg)
 *Photo: Pexels*
-ne repair tape to limp a short distance. A head gasket cannot be patched at the roadside.
 
 ## Can I Add Water and Keep Driving?
 

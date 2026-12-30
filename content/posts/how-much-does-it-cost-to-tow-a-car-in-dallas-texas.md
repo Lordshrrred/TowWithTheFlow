@@ -40,10 +40,10 @@ Pull off the road as far right as you can and turn on your hazard lights immedia
 
 TxDOT's Highway Emergency Response Operators (HERO) patrol major Dallas freeways and will stop to help with minor issues like a flat tire or running out of gas at no charge. HERO trucks run on I-35E, I-30, I-635, US-75, and several other corridors. If HERO cannot resolve the problem, they will stay with you until a tow truck arrives. You can check TxDOT's DriveTexas app for live traffic and incident information. For a non-emergency tow, call a private company directly.
 
-If the breakdown is serious enough to need a tow regardless, knowing your exact location matters. Telling a dispatcher "southbound I-35E near the Illinois Avenue exit" gets you help faster th
+If the breakdown is serious enough to need a tow regardless, knowing your exact location matters. Telling a dispatcher "southbound I-35E near the Illinois Avenue exit" gets you help faster than "somewhere on 35."
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-dallas-texas/mid.jpg)
 *Photo: Pexels*
-an "somewhere on 35."
 
 ## How Do I Avoid Getting Overcharged by a Dallas Tow Company?
 

@@ -50,10 +50,10 @@ Once you're safely away from the vehicle, place your hazard lights on if they st
 
 Tell them the door is stuck so they know what they're dealing with when they arrive. A good technician can often pop a stuck latch with a slim jim or a flathead screwdriver through the door jamb without full disassembly. If the child lock is the issue, they can access the door edge from outside and toggle it off in under a minute.
 
-If you need a tow anyway because the car broke down in addition to the door problem
+If you need a tow anyway because the car broke down in addition to the door problem, make sure the driver knows about the door before they start loading the car. It affects how they'll access the vehicle and whether they can hook it safely. If you're uncertain about costs without coverage, [how much does emergency roadside assistance cost without membership](/how-much-does-emergency-roadside-assistance-cost-without-membership/) breaks down what you'll pay out of pocket.
+
 ![roadside assistance car](/images/car-door-wont-open-from-inside-broken-down-roadside/mid.jpg)
 *Photo: Pexels*
-, make sure the driver knows about the door before they start loading the car. It affects how they'll access the vehicle and whether they can hook it safely. If you're uncertain about costs without coverage, [how much does emergency roadside assistance cost without membership](/how-much-does-emergency-roadside-assistance-cost-without-membership/) breaks down what you'll pay out of pocket.
 
 If your breakdown has multiple issues going on, including the car not starting, check [car won't start after overheating: do I need a tow](/car-wont-start-after-overheating-do-i-need-tow/) to figure out your next call.
 

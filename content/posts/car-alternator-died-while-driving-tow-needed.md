@@ -50,10 +50,10 @@ This is a common mistake people make roadside. Someone jumps the car, it starts,
 
 The alternator is a belt-driven generator that keeps the battery topped off while the engine runs. Once it is dead, nothing you do roadside will fix it. The car needs to go to a shop on a flatbed or wheel-lift tow truck.
 
-If your battery has also given up, check out [dead battery jump start failed: w
+If your battery has also given up, check out [dead battery jump start failed: what a tow will cost you](/dead-battery-jump-start-failed-towing-cost/) for context on what happens next.
+
 ![tow truck loading car](/images/car-alternator-died-while-driving-tow-needed/mid.jpg)
 *Photo: Pexels*
-hat a tow will cost you](/dead-battery-jump-start-failed-towing-cost/) for context on what happens next.
 
 ## What Will a Tow Cost and Does Insurance Cover It?
 

@@ -46,10 +46,10 @@ Real-world examples:
 
 These are cash rates without insurance. If you have roadside coverage, your insurer may cap reimbursement at a flat dollar amount regardless of distance. Know your limit before authorizing a long haul. Check [Does Insurance Cover Towing After an Accident Deductible: What You'll Actually Pay](/insurance-covers-towing-after-accident-deductible/) if an accident triggered the breakdown.
 
-For a long-distance tow, always request a flatbed. Wheel-lift on a highway haul over 50 miles creates unnecessary drivetrain risk, especially on
+For a long-distance tow, always request a flatbed. Wheel-lift on a highway haul over 50 miles creates unnecessary drivetrain risk, especially on AWD and automatic transmission vehicles.
+
 ![tow truck loading car](/images/towing-cost-dallas-texas-local-vs-long-distance/mid.jpg)
 *Photo: Pexels*
- AWD and automatic transmission vehicles.
 
 ## What It Might Cost
 

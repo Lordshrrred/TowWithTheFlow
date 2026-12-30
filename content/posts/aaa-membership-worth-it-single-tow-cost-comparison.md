@@ -44,10 +44,10 @@ If you have no insurance roadside rider and no AAA, you're calling an independen
 
 Your insurance company's roadside add-on typically costs $10 to $25 per year per vehicle and covers a tow to the nearest qualified shop. That sounds cheaper than AAA, but the coverage is thinner. Most insurance roadside plans have a dollar cap (often $50 to $100 per incident) rather than a guaranteed mileage coverage. Once you hit the cap, you pay the rest.
 
-State Farm's roadside add-on, for example, has a per-incident dollar limit that may not cover a full tow in a high-cost city. GEICO's roadside assistance also has a [tow
+State Farm's roadside add-on, for example, has a per-incident dollar limit that may not cover a full tow in a high-cost city. GEICO's roadside assistance also has a [towing distance limit](https://towwiththeflow.com/geico-roadside-assistance-towing-distance-limit/) that catches people off guard. AAA is a flat mileage benefit with no dollar cap within your tier, which makes it more predictable when you're stuck on the side of the road trying to figure out what you owe.
+
 ![tow truck loading car](/images/aaa-membership-worth-it-single-tow-cost-comparison/mid.jpg)
 *Photo: Pexels*
-ing distance limit](https://towwiththeflow.com/geico-roadside-assistance-towing-distance-limit/) that catches people off guard. AAA is a flat mileage benefit with no dollar cap within your tier, which makes it more predictable when you're stuck on the side of the road trying to figure out what you owe.
 
 For a detailed side-by-side, the [State Farm roadside assistance vs. AAA comparison](https://towwiththeflow.com/state-farm-roadside-assistance-vs-aaa-which-is-better/) breaks down the real differences in coverage structure.
 

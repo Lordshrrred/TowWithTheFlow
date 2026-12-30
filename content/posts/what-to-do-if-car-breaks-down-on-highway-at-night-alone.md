@@ -52,10 +52,10 @@ Do not walk down the highway to find help. The risk of being struck while walkin
 
 Typical wait times for a tow truck at night run 45 minutes to over two hours depending on your location and provider. Rural stretches of highway, anything more than 30 miles from a metro area, consistently push toward the longer end. [Here's a realistic look at how long you can safely wait on the side of the road](/how-long-can-you-wait-for-tow-truck-side-of-road/) before the situation becomes more urgent.
 
-While you w
+While you wait:
+
 ![hazard lights car road](/images/what-to-do-if-car-breaks-down-on-highway-at-night-alone/mid.jpg)
 *Photo: Pexels*
-ait:
 
 - Keep your hazard lights running. If your battery is weak, weigh the risk: a dead battery is a problem, but being invisible at night on a highway is worse.
 - Keep your interior lights off. This lets your eyes adjust so you can see headlights approaching and react if a car drifts toward the shoulder.

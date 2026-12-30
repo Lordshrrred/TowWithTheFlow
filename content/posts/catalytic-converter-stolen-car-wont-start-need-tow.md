@@ -42,10 +42,10 @@ It needs a flatbed. A wheel-lift tow picks up one end of the vehicle and drags t
 
 ## How Much Is This Going to Cost Me, Total?
 
-The tow itself, if you're paying out of pocket, runs $75 to $200 for a local drop at a shop. The real money is the converter repair. Here is the
+The tow itself, if you're paying out of pocket, runs $75 to $200 for a local drop at a shop. The real money is the converter repair. Here is the rough breakdown by vehicle type:
+
 ![tow truck loading car](/images/catalytic-converter-stolen-car-wont-start-need-tow/mid.jpg)
 *Photo: Pexels*
- rough breakdown by vehicle type:
 
 - Standard sedan or SUV (domestic/import): $300 to $900 for an aftermarket converter, $800 to $1,800 for OEM
 - Toyota Prius (2004 to 2009 especially): $1,500 to $3,500 because the Prius catalytic converter contains more palladium and rhodium than most

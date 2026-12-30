@@ -42,10 +42,10 @@ Your best options are calling AAA to confirm what your club allows, using your a
 1. **Call AAA with your member number.** Ask whether your club allows you to authorize service for a vehicle you own when you are not present.
 2. **Check your auto insurance.** Many policies include optional roadside coverage that follows the vehicle. See [Does Car Insurance Cover Roadside Assistance If I Add It?](/does-car-insurance-cover-roadside-assistance-if-i-add-it/) for how that works.
 3. **Check your credit card.** Some cards include limited towing benefits. [Does My Credit Card Cover Roadside Assistance Towing?](/does-my-credit-card-cover-roadside-assistance-towing/) walks through it.
-4. 
+4. **Pay for a private tow.** This is the fallback, and it costs real money. See [How Much Does Emergency Roadside Assistance Cost Without Insurance?](/how-much-does-emergency-roadside-assistance-cost-without-insurance/) for realistic ranges.
+
 ![tow truck loading car](/images/does-aaa-membership-cover-towing-for-someone-else-in-my-car/mid.jpg)
 *Photo: Pexels*
-**Pay for a private tow.** This is the fallback, and it costs real money. See [How Much Does Emergency Roadside Assistance Cost Without Insurance?](/how-much-does-emergency-roadside-assistance-cost-without-insurance/) for realistic ranges.
 
 If the stranded person is on a highway shoulder, tell them to leave the hazards on, get out on the side away from traffic, and wait behind the guardrail. That matters more than sorting out the billing.
 

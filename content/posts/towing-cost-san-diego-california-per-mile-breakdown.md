@@ -54,10 +54,10 @@ AWD and 4WD vehicles, low-clearance sports cars, and anything with a damaged dri
 
 ## What If I Don't Have Insurance — Will It Cost More?
 
-Paying out of pocket does not automatically mean a higher rate per mile, but it does mean you absorb every dollar yourself. With insurance that includes roadside coverage, your insurer negotiates rates and often caps what 
+Paying out of pocket does not automatically mean a higher rate per mile, but it does mean you absorb every dollar yourself. With insurance that includes roadside coverage, your insurer negotiates rates and often caps what you owe. Without it, there is no cap.
+
 ![tow truck loading car](/images/towing-cost-san-diego-california-per-mile-breakdown/mid.jpg)
 *Photo: Pexels*
-you owe. Without it, there is no cap.
 
 San Diego is not a cheap market. Without any roadside plan, a mid-length tow of 12 to 15 miles can easily run $180 to $230. Storage fees at the destination shop, if you cannot arrange a repair quickly, stack on top of that. For a full breakdown of what you are looking at without coverage, read [Towing Cost in San Diego California No Insurance](/towing-cost-san-diego-california-no-insurance/).
 

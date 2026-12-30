@@ -49,10 +49,10 @@ One tactic that works: mention you've already gotten a quote from another compan
 
 ## What If I Can't Afford the Tow Right Now?
 
-Some Dallas tow companies accep
+Some Dallas tow companies accept payment plans or will hold a vehicle briefly while you arrange funds, but don't count on it. Most require full payment on delivery.
+
 ![tow truck loading car](/images/towing-cost-in-dallas-texas-flatbed-no-insurance/mid.jpg)
 *Photo: Pexels*
-t payment plans or will hold a vehicle briefly while you arrange funds, but don't count on it. Most require full payment on delivery.
 
 Your practical options without insurance:
 

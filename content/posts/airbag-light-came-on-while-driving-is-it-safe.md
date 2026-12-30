@@ -48,10 +48,10 @@ Stay calm, keep driving to a safe place, and check the easy things first. The li
 2. Check whether other warning lights came on at the same time. A battery, engine, or brake light alongside the airbag light changes the priority. See [engine light came on highway: is it safe to keep driving?](/engine-light-came-on-highway-is-it-safe-to-keep-driving/) if the check engine light is also lit.
 3. Turn the car off, wait 30 seconds, and restart. A one-time glitch can clear itself. If the light stays on, it's a real fault.
 4. Remove heavy items from the passenger seat and check that the seat isn't soaked.
-5. Don't poke around the airbag wiring yourself. 
+5. Don't poke around the airbag wiring yourself. The yellow connectors are part of a live explosive system. Leave that to a shop.
+
 ![mechanic car repair](/images/airbag-light-came-on-while-driving-is-it-safe/mid.jpg)
 *Photo: Pexels*
-The yellow connectors are part of a live explosive system. Leave that to a shop.
 
 If the light goes out after a restart and stays out, still get the car scanned. Intermittent faults come back.
 

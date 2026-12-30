@@ -60,10 +60,10 @@ Reimbursement is where claims go sideways. Keep every piece of paper:
 
 A receipt that says only "towing $240" is harder to claim than one that itemizes hookup, mileage, and storage. Ask the driver to write it out.
 
-Reimbursement can also hinge on whether Progressive approved the provider. If the stress of the moment allows, start the request through the app so the tow is 
+Reimbursement can also hinge on whether Progressive approved the provider. If the stress of the moment allows, start the request through the app so the tow is on record before it happens.
+
 ![tow truck loading car](/images/progressive-roadside-assistance-towing-coverage-limit/mid.jpg)
 *Photo: Pexels*
-on record before it happens.
 
 ## What Does Progressive Roadside Assistance Cover Besides Towing?
 

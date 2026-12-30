@@ -53,10 +53,10 @@ Portland's rain creates additional demand spikes. During heavy weather on I-5 ne
 
 ## Will My Insurance Cover a Flatbed Tow in Portland?
 
-Most standard roadside assistance add-ons cover towing, but they often cap reimbursement at a dollar amount, not a distance. A $75 cap won't get you far on a flatbed that starts at $95. Call your insurer before the tow if you have time to do it safely. If your car is on a busy stretch of I-84 near 
+Most standard roadside assistance add-ons cover towing, but they often cap reimbursement at a dollar amount, not a distance. A $75 cap won't get you far on a flatbed that starts at $95. Call your insurer before the tow if you have time to do it safely. If your car is on a busy stretch of I-84 near the Gateway Transit Center, get to safety first and sort the paperwork after.
+
 ![tow truck loading car](/images/towing-cost-portland-oregon-flatbed/mid.jpg)
 *Photo: Pexels*
-the Gateway Transit Center, get to safety first and sort the paperwork after.
 
 Progressive, GEICO, State Farm, and AAA all offer roadside towing coverage, but the actual payout limits differ. Check [Progressive Insurance Towing Coverage: How Much Will They Pay?](/progressive-insurance-towing-coverage-how-much-will-they-pay/) if you're on Progressive and want to know exactly where your cap sits before you approve a flatbed.
 

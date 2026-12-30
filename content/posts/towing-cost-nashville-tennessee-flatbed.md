@@ -45,10 +45,10 @@ Distance, timing, and how hard the car is to reach are what push a Nashville fla
 - **Time of day:** Late nights, Sunday service, and holidays often carry surcharges. Friday night near Broadway and the Gulch is a busy stretch, and demand can lengthen waits and raise prices.
 - **Highway location:** A breakdown on I-40, I-65, or I-24 during rush hour can mean longer response times. The I-40/I-65/I-24 interchange south of downtown (the "Stadium Loop" area) is a common congestion point.
 - **Recovery work:** If the car is in a ditch, off an embankment, or stuck in a lot, expect winching or recovery charges on top of the tow.
-- **Storage and gate fees:** Dropping at a shop after hours may mean storage fees if the shop is c
+- **Storage and gate fees:** Dropping at a shop after hours may mean storage fees if the shop is closed.
+
 ![tow truck loading car](/images/towing-cost-nashville-tennessee-flatbed/mid.jpg)
 *Photo: Pexels*
-losed.
 
 A car that is simply parked and dead costs far less to move than one wedged on the shoulder of I-440 at 6 p.m.
 

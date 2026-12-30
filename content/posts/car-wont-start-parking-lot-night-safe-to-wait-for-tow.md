@@ -48,10 +48,10 @@ Typical wait times run 45 to 90 minutes, though metro areas with heavy call volu
 
 When you call, ask the dispatcher for an estimated time of arrival and ask them to call or text you when the driver is 10 minutes out. That's standard, and most will do it. Keep your phone charged. If you're running low on battery, turn off Wi-Fi and lower your screen brightness right now.
 
-Do not leave the lot without telling the tow company. If you decide to relocate to a safer spot nearby, call dispatch and give them your new location before you move. A tow driver who arrives at the wrong spot will cancel the call, and you may face a re-dispatch fee or a longer wait. You can get a realistic picture of wait times for different services at [how long you can expect to wait for a AAA tow truck](/how-long-can-yo
+Do not leave the lot without telling the tow company. If you decide to relocate to a safer spot nearby, call dispatch and give them your new location before you move. A tow driver who arrives at the wrong spot will cancel the call, and you may face a re-dispatch fee or a longer wait. You can get a realistic picture of wait times for different services at [how long you can expect to wait for a AAA tow truck](/how-long-can-you-wait-for-aaa-tow-truck/).
+
 ![tow truck loading car](/images/car-wont-start-parking-lot-night-safe-to-wait-for-tow/mid.jpg)
 *Photo: Pexels*
-u-wait-for-aaa-tow-truck/).
 
 ## What If the Parking Lot Feels Unsafe?
 

@@ -61,10 +61,10 @@ Once you're safe:
 3. Use the Georgia 511 app or site for conditions, and call 911 if you're in a live lane or injured.
 4. If you call a private company, tell them your exact exit or mile marker, and that you need a flatbed.
 
-Highway pickups often cost more and attract unlicensed "tow chasers" who show up uninvited. Don't accept a tow fr
+Highway pickups often cost more and attract unlicensed "tow chasers" who show up uninvited. Don't accept a tow from a truck you didn't call. For help sorting out who to call, read [Car Broke Down on Atlanta Highway: Who to Call Fast](/car-broke-down-on-atlanta-highway-who-to-call/).
+
 ![tow truck loading car](/images/towing-cost-atlanta-georgia-flatbed/mid.jpg)
 *Photo: Pexels*
-om a truck you didn't call. For help sorting out who to call, read [Car Broke Down on Atlanta Highway: Who to Call Fast](/car-broke-down-on-atlanta-highway-who-to-call/).
 
 ## How Do I Avoid Getting Overcharged on a Flatbed Tow?
 

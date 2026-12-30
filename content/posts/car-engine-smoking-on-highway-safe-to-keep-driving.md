@@ -53,10 +53,10 @@ For a broader walkthrough, read [smoke coming from under hood while driving](/sm
 
 ## Can I Add Coolant or Water and Drive to a Shop?
 
-Only if the smoke was minor
+Only if the smoke was minor, stopped completely, and the engine has cooled for at least 30 to 45 minutes. Even then, it's a gamble.
+
 ![hazard lights car road](/images/car-engine-smoking-on-highway-safe-to-keep-driving/mid.jpg)
 *Photo: Pexels*
-, stopped completely, and the engine has cooled for at least 30 to 45 minutes. Even then, it's a gamble.
 
 If you do check, use a rag over the radiator cap and only open it when the engine is cold to the touch. Look at the coolant reservoir first. If it's empty, there's a leak, and topping off just dumps fluid onto the pavement a few miles later. A hose or water pump that has failed once will fail again under load.
 

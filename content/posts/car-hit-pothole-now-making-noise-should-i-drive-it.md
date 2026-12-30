@@ -54,10 +54,10 @@ The four components that take the most abuse are the tire, the wheel, the wheel 
 
 **Wheel bearing:** Not always visible. A mechanic will spin the wheel by hand and feel for roughness. On a front-wheel-drive car like a Honda Civic or Toyota Corolla, the front bearings are especially exposed because they handle both cornering and drive forces.
 
-**Tie rod:** If the car now pulls sharply to one side or the steering feels vague, the outer tie rod end may be bent or broken. A broken tie rod means you cannot steer the car. This is a do-not-drive situation, call a tow. Read more about what happens when axle and steering c
+**Tie rod:** If the car now pulls sharply to one side or the steering feels vague, the outer tie rod end may be bent or broken. A broken tie rod means you cannot steer the car. This is a do-not-drive situation, call a tow. Read more about what happens when axle and steering components fail in [Car Axle Broke While Driving: Can It Be Towed?](/car-axle-broke-while-driving-can-it-be-towed/)
+
 ![car wheel brake inspection](/images/car-hit-pothole-now-making-noise-should-i-drive-it/mid.jpg)
 *Photo: Pexels*
-omponents fail in [Car Axle Broke While Driving: Can It Be Towed?](/car-axle-broke-while-driving-can-it-be-towed/)
 
 **Strut or strut mount:** A clunking noise over every small bump often means the strut mount plate is cracked or the strut itself is bent.
 

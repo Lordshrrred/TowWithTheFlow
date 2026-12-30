@@ -51,10 +51,10 @@ If you pay out of pocket and want reimbursement, keep the itemized receipt from 
 
 Move yourself and passengers out of traffic if the car is drivable. If it's not, stay inside with seatbelts on until help arrives, especially on I-95 or the 836 where traffic moves fast. Turn on your hazards immediately.
 
-Call 911 if anyone is hurt or if the car is blocking a lane. Florida law requires you
+Call 911 if anyone is hurt or if the car is blocking a lane. Florida law requires you to report accidents involving injury, death, or property damage over $500 to police. In Miami, that threshold is crossed on almost every crash that requires a tow.
+
 ![tow truck loading car](/images/towing-cost-miami-florida-after-accident/mid.jpg)
 *Photo: Pexels*
- to report accidents involving injury, death, or property damage over $500 to police. In Miami, that threshold is crossed on almost every crash that requires a tow.
 
 Do not let the tow driver rush you into signing a blank authorization or an open-ended storage agreement. You can authorize the tow to a specific location, such as your preferred body shop in Wynwood, Kendall, or wherever, without agreeing to unlimited storage at their yard.
 

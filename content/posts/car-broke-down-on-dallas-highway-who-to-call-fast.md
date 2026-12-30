@@ -50,10 +50,10 @@ Yes, staying in the car is usually safer than standing on the shoulder, especial
 
 The exception: if your car is on fire, smoking from the engine bay, or you smell fuel, get out immediately and move well away from the vehicle. A burning car is not worth staying in. If you see smoke, read [car smoking under hood on highway](/car-smoking-under-hood-on-highway-pull-over-or-keep-driving/) for the right call.
 
-At night, a car on the shoulder of a Dallas highway is at real risk of being
+At night, a car on the shoulder of a Dallas highway is at real risk of being hit. If it's dark and you have any way to get behind a barrier or past the guardrail, do it.
+
 ![hazard lights car road](/images/car-broke-down-on-dallas-highway-who-to-call-fast/mid.jpg)
 *Photo: Pexels*
- hit. If it's dark and you have any way to get behind a barrier or past the guardrail, do it.
 
 ## How Long Will I Wait for Help on a Dallas Highway?
 

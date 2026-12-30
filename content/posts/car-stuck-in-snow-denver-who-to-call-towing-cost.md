@@ -52,10 +52,10 @@ Only exit the vehicle if you're in a location where traffic is a direct threat a
 
 ## How Long Will I Wait for a Tow Truck During a Denver Snow Emergency?
 
-During a heavy storm or official Denver snow emergency, wait times run 60 to 180 minutes for most tow companies. Demand saturates fast. The Tow Truck Response Time Denver Colorado a
+During a heavy storm or official Denver snow emergency, wait times run 60 to 180 minutes for most tow companies. Demand saturates fast. The Tow Truck Response Time Denver Colorado article has more detail on [what response times look like during high-demand periods](/tow-truck-response-time-denver-colorado/).
+
 ![tow truck loading car](/images/car-stuck-in-snow-denver-who-to-call-towing-cost/mid.jpg)
 *Photo: Pexels*
-rticle has more detail on [what response times look like during high-demand periods](/tow-truck-response-time-denver-colorado/).
 
 What you can do to shorten the wait:
 

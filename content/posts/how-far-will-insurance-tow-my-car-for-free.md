@@ -59,10 +59,10 @@ You have three ways to keep the bill down:
 
 - **Tow to a closer shop**, then move the car later when it isn't an emergency.
 - **Tow to your home** if the car is safe to sit there and the distance fits your cap.
-- **Ask d
+- **Ask dispatch** if the cap is per tow or per year. Some plans allow multiple tows with a smaller limit each.
+
 ![tow truck loading car](/images/how-far-will-insurance-tow-my-car-for-free/mid.jpg)
 *Photo: Pexels*
-ispatch** if the cap is per tow or per year. Some plans allow multiple tows with a smaller limit each.
 
 If money is the problem, [Car Broke Down and No Money for a Tow Truck](/car-broke-down-no-money-for-tow-truck-what-are-my-options/) lays out realistic fallbacks.
 

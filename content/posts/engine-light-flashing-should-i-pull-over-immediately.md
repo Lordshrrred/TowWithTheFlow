@@ -44,10 +44,10 @@ Other causes include a failing fuel injector, a cracked spark plug wire (common 
 
 ## Do I Need a Tow, or Can I Drive Slowly to a Mechanic?
 
-Get a tow. The distance does not matter much here. Even a mile of driving with a severe misfire is enough to 
+Get a tow. The distance does not matter much here. Even a mile of driving with a severe misfire is enough to melt the substrate inside a catalytic converter. Once that substrate melts, fragments can also be sucked back into the engine through the exhaust valves, which turns a bad day into a catastrophic one.
+
 ![mechanic car repair](/images/engine-light-flashing-should-i-pull-over-immediately/mid.jpg)
 *Photo: Pexels*
-melt the substrate inside a catalytic converter. Once that substrate melts, fragments can also be sucked back into the engine through the exhaust valves, which turns a bad day into a catastrophic one.
 
 The only exception: if you restart the engine and the light has gone steady (not flashing), and the car idles smoothly with no shaking, you can drive carefully to a shop the same day. But if it flashes again the moment you start moving, shut it down and call for help. If you have had your car overheat and now it will not restart on top of this, read [Car Won't Start After Overheating: Do I Need a Tow?](/car-wont-start-after-overheating-do-i-need-tow/) before you decide what to do next.
 

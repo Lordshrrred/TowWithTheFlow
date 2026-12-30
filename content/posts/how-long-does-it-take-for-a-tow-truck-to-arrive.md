@@ -49,10 +49,10 @@ For detailed guidance on what to do while you wait in the dark, [this breakdown 
 
 Yes, it often does. When you call AAA or your insurance's roadside line, they take your information, then dispatch a contracted local tower. That relay adds time. You are not calling a truck directly. You are calling a call center that calls a truck.
 
-The practical difference is usually 10 to 20 minutes, though during peak demand it can be longer if the first contracted company they call is already busy and dispatch has to try a secon
+The practical difference is usually 10 to 20 minutes, though during peak demand it can be longer if the first contracted company they call is already busy and dispatch has to try a second one.
+
 ![tow truck loading car](/images/how-long-does-it-take-for-a-tow-truck-to-arrive/mid.jpg)
 *Photo: Pexels*
-d one.
 
 Calling a local tow company directly is often faster because you are one step closer to the truck. If you are in a situation where speed matters, look up local towers in your area before you need them and save a number in your phone. When you are already stranded is not the time to start searching.
 

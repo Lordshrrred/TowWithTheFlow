@@ -46,10 +46,10 @@ For more detail on what a flatbed tow actually costs and when it is required, se
 
 ## How Do I Stay Safe While Waiting for the Tow Truck?
 
-Get as far off the travel lanes as possible. If the axle broke on a highway, steer to the right shoulder using whatever controlled movement you have left, then turn your hazard lights on immediately. Do not stay in the car if you are on a highway shoulder with tra
+Get as far off the travel lanes as possible. If the axle broke on a highway, steer to the right shoulder using whatever controlled movement you have left, then turn your hazard lights on immediately. Do not stay in the car if you are on a highway shoulder with traffic passing close by. Get out of the passenger side and stand behind the guardrail or up the embankment, away from the road.
+
 ![mechanic under car repair](/images/car-axle-broke-while-driving-can-it-be-driven-to-shop/mid.jpg)
 *Photo: Pexels*
-ffic passing close by. Get out of the passenger side and stand behind the guardrail or up the embankment, away from the road.
 
 Set out a warning triangle or flare at least 200 feet behind your vehicle if you have one. For guidance on which to use in different situations, [emergency triangle vs flares](/emergency-triangle-vs-flares-which-is-safer-on-highway/) breaks down the tradeoffs clearly.
 

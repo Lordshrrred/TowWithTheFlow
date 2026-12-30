@@ -42,10 +42,10 @@ Check whether your policy or membership covers this. [Does roadside assistance c
 
 ## Can I Use Tire Inflator Foam to Get Off the Highway?
 
-Tire foam like Fix-a-Flat can get you moving again only if the tire has a small puncture and the sidewall is not damaged. After a blowout at highway speed, the sidewall is almost always shredded. Foam will not seal a sidewall failure. You'll just waste the can and still
+Tire foam like Fix-a-Flat can get you moving again only if the tire has a small puncture and the sidewall is not damaged. After a blowout at highway speed, the sidewall is almost always shredded. Foam will not seal a sidewall failure. You'll just waste the can and still be stuck.
+
 ![hazard lights car road](/images/blew-a-tire-on-highway-no-spare-what-to-do-now/mid.jpg)
 *Photo: Pexels*
- be stuck.
 
 If the tire is visibly deformed, flat to the rim, or has a tear you can see, skip the foam. It won't hold pressure, and driving on it risks damaging your rim, which turns a $150 tire swap into a $400 repair.
 

@@ -44,10 +44,10 @@ Once you are out of the tunnel, the normal towing process kicks in. If you need 
 
 ## What If My Car Died in the Tunnel and Won't Restart?
 
-Do not keep cranking the engine. If your car stalled and will not restart, the most common culprits are a dea
+Do not keep cranking the engine. If your car stalled and will not restart, the most common culprits are a dead battery, a failed fuel pump, or an overheated engine. Trying to restart repeatedly drains whatever battery power you have left and can make the situation worse, especially if there is an underlying electrical failure. [Alternator dies while driving](/alternator-dies-while-driving-signs-and-what-to-do/) covers one scenario where restarting will not work no matter what you try.
+
 ![mechanic car repair](/images/car-broke-down-in-tunnel-who-to-call/mid.jpg)
 *Photo: Pexels*
-d battery, a failed fuel pump, or an overheated engine. Trying to restart repeatedly drains whatever battery power you have left and can make the situation worse, especially if there is an underlying electrical failure. [Alternator dies while driving](/alternator-dies-while-driving-signs-and-what-to-do/) covers one scenario where restarting will not work no matter what you try.
 
 Put the car in neutral so responders can push it if needed. Leave the ignition in the "on" position so your hazard lights stay powered. If the battery is completely dead and the hazards will not work, open the trunk and tie something bright to the car if you have it.
 

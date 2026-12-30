@@ -43,9 +43,9 @@ If you have roadside assistance through your insurance, check your policy before
 ## What Do I Tell the Tow Truck Driver?
 
 Tell them the transmission is slipping and the car was shaking under acceleration. That tells the driver to use a flatbed rather than a wheel-lift or dolly, because towing an automatic transmission vehicle with the drive wheels on the ground can cause additional damage if the transmission fluid is not circulating. Most experienced drivers will already know to use a flatbed for a transmission issue, but confirm it before they hook up.
+
 ![tow truck loading car](/images/transmission-slipping-car-shaking-need-tow-truck/mid.jpg)
 *Photo: Pexels*
-
 
 Also tell them where you want it delivered. Have a transmission shop in mind before the truck arrives. A general mechanic can diagnose the problem, but for a rebuild or replacement you want a specialist. If you are stranded in an unfamiliar area, ask the tow driver. They deal with shops daily and can give you a straight answer on who does quality transmission work locally.
 

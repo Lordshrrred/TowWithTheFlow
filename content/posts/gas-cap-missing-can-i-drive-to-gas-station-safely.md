@@ -44,10 +44,10 @@ Beyond the check engine light, three real problems can develop over longer dista
 
 **Fuel evaporation.** Gasoline evaporates. In hot weather, a missing cap means you are losing fuel you paid for. Not a lot on a short trip, but enough to matter if the car sits outside all day uncapped.
 
-**Fire risk 
+**Fire risk near the filler neck.** Raw fuel vapor around a hot exhaust or a lit cigarette is not theoretical. It is unlikely under normal driving, but it is a real reason not to park an uncapped car in an enclosed garage or near any ignition source.
+
 ![mechanic car repair](/images/gas-cap-missing-can-i-drive-to-gas-station-safely/mid.jpg)
 *Photo: Pexels*
-near the filler neck.** Raw fuel vapor around a hot exhaust or a lit cigarette is not theoretical. It is unlikely under normal driving, but it is a real reason not to park an uncapped car in an enclosed garage or near any ignition source.
 
 ## What Can I Use as a Temporary Gas Cap?
 

@@ -55,10 +55,10 @@ One tip that saves real money: if your car is drivable-adjacent, like a dead bat
 
 ## Where Should I Have the Car Towed on a Sunday Night?
 
-Have it towed home or to a shop's lot, not to a repair bay that's
+Have it towed home or to a shop's lot, not to a repair bay that's closed. Most Denver repair shops are shut Sunday night, so a tow to a mechanic means you're paying to drop the car in a locked yard.
+
 ![tow truck loading car](/images/tow-truck-cost-denver-colorado-sunday-night/mid.jpg)
 *Photo: Pexels*
- closed. Most Denver repair shops are shut Sunday night, so a tow to a mechanic means you're paying to drop the car in a locked yard.
 
 You have two sensible choices. Tow it to your home or a safe parking spot and call the shop Monday morning. Or tow it to the shop and ask the driver whether they can leave it in a secured lot with a key drop. Confirm the shop allows after-hours drop-offs first, or you may end up in a storage dispute.
 

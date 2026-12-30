@@ -52,10 +52,10 @@ Tell the dispatcher three things: the name of the bridge or the highway and dire
 
 Many states run highway assistance patrols that clear stalled cars off bridges and busy corridors at no charge. You can usually reach them through 511, your state DOT's traffic app, or by asking the 911 dispatcher. Don't assume one exists on your route, ask.
 
-If you're not blocking traffic and the car is safely on a shoulder, you can call your roadside provider directly. For help picking who to call, see [car broke down on a toll road: who do I call](/car-broke-down-on-toll-road-who-do-i-call/), since many toll bridges have their own response crew
+If you're not blocking traffic and the car is safely on a shoulder, you can call your roadside provider directly. For help picking who to call, see [car broke down on a toll road: who do I call](/car-broke-down-on-toll-road-who-do-i-call/), since many toll bridges have their own response crews.
+
 ![mechanic car repair](/images/car-broke-down-on-bridge-what-to-do-safety-steps/mid.jpg)
 *Photo: Pexels*
-s.
 
 ## How Do I Make My Car Visible and Stay Safe While Waiting?
 

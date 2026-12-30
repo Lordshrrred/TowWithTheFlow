@@ -43,10 +43,10 @@ You have three realistic paths. First, call multiple companies. Detroit has a co
 
 Second, check whether your auto club membership covers you. AAA members get towing included up to a set distance per call. If you have AAA and forgot about it, now is the time to use it.
 
-Third, if the car is on a state highway or interstate, MDOT's freeway service patrol covers certain corridors during daylight hours and can sometimes push your car to safety at no charge, buying you time to arrange a cheaper tow. This is not guaranteed, 
+Third, if the car is on a state highway or interstate, MDOT's freeway service patrol covers certain corridors during daylight hours and can sometimes push your car to safety at no charge, buying you time to arrange a cheaper tow. This is not guaranteed, but it is worth knowing. Do not assume a tow truck that pulls up on the highway was dispatched for you and is free. Confirm who called them and what the cost is before they touch your vehicle. [Unsolicited tow trucks at accident scenes are a known issue](/car-accident-tow-truck-showed-up-without-being-called-scam/).
+
 ![tow truck loading car](/images/towing-cost-detroit-michigan-no-insurance/mid.jpg)
 *Photo: Pexels*
-but it is worth knowing. Do not assume a tow truck that pulls up on the highway was dispatched for you and is free. Confirm who called them and what the cost is before they touch your vehicle. [Unsolicited tow trucks at accident scenes are a known issue](/car-accident-tow-truck-showed-up-without-being-called-scam/).
 
 ## How Do I Avoid Getting Overcharged?
 

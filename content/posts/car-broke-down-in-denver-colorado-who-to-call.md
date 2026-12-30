@@ -56,10 +56,10 @@ If this happened after an accident, the math changes. See [towing cost in Denver
 
 Night rates and snow emergency rates are also higher. Get a price quoted verbally before the driver hooks up. A reputable company will give you a number up front.
 
-## Does My Insurance or Roadside Plan Cover
+## Does My Insurance or Roadside Plan Cover This?
+
 ![mechanic car repair](/images/car-broke-down-in-denver-colorado-who-to-call/mid.jpg)
 *Photo: Pexels*
- This?
 
 Most policies with roadside assistance cover a tow to the nearest qualified repair facility, not necessarily the shop you prefer. Read that carefully before you direct the driver.
 

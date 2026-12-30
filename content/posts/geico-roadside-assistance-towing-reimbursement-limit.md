@@ -42,10 +42,10 @@ If you get hit with a tow bill you think is unfair, you have options. Read throu
 
 For longer tows, it is also worth comparing what GEICO pays against what AAA would cover at the same distance. [How far will AAA tow your car for free](/how-far-will-aaa-tow-your-car-for-free/) breaks down the mileage limits by membership tier, which is useful context if you are deciding whether to add or switch coverage.
 
-## 
+## Does GEICO Roadside Cover More Than Just Towing?
+
 ![tow truck loading car](/images/geico-roadside-assistance-towing-reimbursement-limit/mid.jpg)
 *Photo: Pexels*
-Does GEICO Roadside Cover More Than Just Towing?
 
 Yes. GEICO's ERS add-on covers towing, battery jump-starts, flat tire changes (using your spare), fuel delivery, lockout service, and winching if your car is stuck. Each service has its own limit listed in the policy, and towing typically has the highest cap of the group.
 

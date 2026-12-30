@@ -52,10 +52,10 @@ If you're stuck overnight or in a remote stretch, [car broke down on highway at 
 
 A standard local tow runs $75 to $150. A ditch recovery is not a standard tow. Expect $150 to $400 for a straightforward winch-out on flat terrain, and $400 to $800 or higher if the vehicle is deeply buried, on a slope, or requires a heavy-duty truck. Some recovery operators charge by the hour once equipment is deployed, typically $100 to $200 per hour.
 
-Factors that push the price up
+Factors that push the price up:
+
 ![tow truck loading car](/images/car-stuck-in-ditch-on-highway-who-pays-for-tow/mid.jpg)
 *Photo: Pexels*
-:
 
 - Soft ground or mud requires more cable and anchor work.
 - Steep embankment or rollover position may need a rotator truck.

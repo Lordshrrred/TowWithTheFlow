@@ -44,10 +44,10 @@ If you have AAA, your policy tier determines how many free tow miles you get. Ba
 
 ## How Much Does Fixing a Fuel Pump Cost After the Tow?
 
-Parts run $150 to $600 depending on the make and model. A pump for a common vehicle like a 2015 Ford F-150 or Honda Accord sits at the lower end. A pump for a European model or a truck with a dual-tank setup can push past $400 for parts alone. Labor typically runs $100 to $200 becaus
+Parts run $150 to $600 depending on the make and model. A pump for a common vehicle like a 2015 Ford F-150 or Honda Accord sits at the lower end. A pump for a European model or a truck with a dual-tank setup can push past $400 for parts alone. Labor typically runs $100 to $200 because most fuel pumps require dropping the gas tank to access.
+
 ![tow truck road](/images/car-fuel-pump-went-out-highway-breakdown-cost/mid.jpg)
 *Photo: Pexels*
-e most fuel pumps require dropping the gas tank to access.
 
 Total repair cost at an independent shop: $300 to $700 for most domestic vehicles. At a dealership, budget $600 to $900. If you're on a road trip and have to use a shop in an unfamiliar city, get a written estimate before they start. Most states require this by law. For what to expect when your car breaks down far from home, [Car Broke Down on a Road Trip in an Unfamiliar City: What to Do](/car-broke-down-on-road-trip-in-unfamiliar-city-what-to-do/) has practical guidance.
 

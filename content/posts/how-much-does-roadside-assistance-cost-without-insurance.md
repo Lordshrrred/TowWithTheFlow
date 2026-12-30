@@ -52,10 +52,10 @@ Your bill also changes if you were cited or the car was impounded. Impound and s
 
 ## How Do I Avoid Getting Overcharged When I'm Stranded?
 
-A
+Ask for the total price before the truck is dispatched, and get it in writing by text if you can. That one step prevents most of the surprise charges people complain about.
+
 ![tow truck road](/images/how-much-does-roadside-assistance-cost-without-insurance/mid.jpg)
 *Photo: Pexels*
-sk for the total price before the truck is dispatched, and get it in writing by text if you can. That one step prevents most of the surprise charges people complain about.
 
 Ask these questions on the phone:
 

@@ -51,10 +51,10 @@ You can also pick a closer shop. If the covered distance gets your car to a repu
 
 ## Does AAA Pay Me Back If I Already Called My Own Tow Truck?
 
-Sometimes, but reimbursement is capped and slower than dispatch. If you paid a tow company directly, AAA may reimburse you up to a set dollar a
+Sometimes, but reimbursement is capped and slower than dispatch. If you paid a tow company directly, AAA may reimburse you up to a set dollar amount, and you must submit your receipt and details afterward. The reimbursement ceiling is typically well below what a long flatbed tow costs.
+
 ![tow truck loading car](/images/aaa-towing-coverage-limit-miles-per-year/mid.jpg)
 *Photo: Pexels*
-mount, and you must submit your receipt and details afterward. The reimbursement ceiling is typically well below what a long flatbed tow costs.
 
 If you can wait for AAA dispatch, you avoid fronting the money. The full rules are in [does AAA pay back towing costs if I already called a tow truck](/does-aaa-pay-back-towing-costs-if-i-already-called-a-tow-truck/).
 

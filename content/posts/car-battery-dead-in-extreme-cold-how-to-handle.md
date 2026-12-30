@@ -44,10 +44,10 @@ For a full breakdown of whether to jump or call a tow in freezing conditions, se
 
 The battery is either too far gone to hold a charge, or your alternator isn't charging it. If you get the car running and the [battery warning light](/battery-warning-light-on-while-driving-what-does-it-mean/) comes on within a minute or two, the alternator is the likely culprit. At that point, driving home is a gamble. The car will run until the battery drains completely, and then you'll be stuck somewhere worse than your driveway.
 
-A battery that repeatedly dies after a jump in cold weather usually has a dead cell. Most auto parts stores will load-test a battery for
+A battery that repeatedly dies after a jump in cold weather usually has a dead cell. Most auto parts stores will load-test a battery for free if you can get the car to them. Cold cranking amps is the number you care about in winter: a typical passenger car needs 400 to 600 CCA. If the battery tests below its rated CCA, replace it before the next cold snap.
+
 ![mechanic checking car battery](/images/car-battery-dead-in-extreme-cold-how-to-handle/mid.jpg)
 *Photo: Pexels*
- free if you can get the car to them. Cold cranking amps is the number you care about in winter: a typical passenger car needs 400 to 600 CCA. If the battery tests below its rated CCA, replace it before the next cold snap.
 
 ## Is It Safe to Wait Outside for Help in Extreme Cold?
 

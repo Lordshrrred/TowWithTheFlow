@@ -42,10 +42,10 @@ A broken shift cable is less common but more serious. The cable runs from your s
 
 If you're stopped in a safe off-road location like a parking lot or driveway, stay in the car and work through the troubleshooting steps. If you're on the shoulder of a highway or any active travel lane, get out of the vehicle, move behind the guardrail or as far from traffic as possible, and call for help. Do not stand between your car and moving traffic while trying to troubleshoot.
 
-If you broke down at night or in low visibility, turn on your hazard lights the moment you stop. A
+If you broke down at night or in low visibility, turn on your hazard lights the moment you stop. A [broken down situation on a highway at night](/broken-down-on-highway-at-night-safety-tips-what-to-do/) is a different calculation entirely. Your safety is not worth saving a tow bill.
+
 ![roadside assistance car](/images/car-wont-shift-out-of-park-roadside-help/mid.jpg)
 *Photo: Pexels*
- [broken down situation on a highway at night](/broken-down-on-highway-at-night-safety-tips-what-to-do/) is a different calculation entirely. Your safety is not worth saving a tow bill.
 
 ## When Do I Need to Call a Tow Truck?
 

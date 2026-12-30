@@ -43,10 +43,10 @@ After you are safely stopped and have let the engine sit for two to three minute
 
 Listen carefully before you shut it down and when you restart after adding oil. A knocking or ticking sound from deep inside the engine, sometimes described as a rod knock, is a sign that bearing surfaces have already taken damage. On many four-cylinder engines, a rod knock sounds like a dull, rhythmic thud that gets faster as RPM rises. If you hear that, stop immediately and do not restart.
 
-Other warning signs of internal damage: white or blue smoke from the exhaust, metal shavings visible on the dipstick, or a grinding sensation during restart. If any of these appear alongside the pressure light, the engine has likely suffered serious damage and needs evaluation before it runs again. At that point you are looking at a tow, not a roadside fix. A [car broke down on highw
+Other warning signs of internal damage: white or blue smoke from the exhaust, metal shavings visible on the dipstick, or a grinding sensation during restart. If any of these appear alongside the pressure light, the engine has likely suffered serious damage and needs evaluation before it runs again. At that point you are looking at a tow, not a roadside fix. A [car broke down on highway at night](/car-broke-down-on-highway-at-night-safety-tips/) situation with a seized engine is not something you drive out of.
+
 ![mechanic checking oil dipstick](/images/engine-oil-pressure-warning-light-came-on-while-driving/mid.jpg)
 *Photo: Pexels*
-ay at night](/car-broke-down-on-highway-at-night-safety-tips/) situation with a seized engine is not something you drive out of.
 
 ## What Do I Do If Adding Oil Doesn't Fix It?
 

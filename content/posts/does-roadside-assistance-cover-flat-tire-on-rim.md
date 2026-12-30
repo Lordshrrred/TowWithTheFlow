@@ -46,10 +46,10 @@ If the rim itself is bent or cracked from driving on a flat, that's also not cov
 
 Pull as far right as you can and call roadside assistance immediately. Don't try to change the tire yourself on a live lane or a narrow shoulder on an interstate. The risk isn't worth it.
 
-Once you're stopped safely, turn on your hazards, stay in the car if traffic is close, and call your roadside plan. State DOTs in most states operate highway service patrols, especially on high-traffic corr
+Once you're stopped safely, turn on your hazards, stay in the car if traffic is close, and call your roadside plan. State DOTs in most states operate highway service patrols, especially on high-traffic corridors, that may reach you before your roadside provider does. They can push your car to a safer location at no charge.
+
 ![changing tire car](/images/does-roadside-assistance-cover-flat-tire-on-rim/mid.jpg)
 *Photo: Pexels*
-idors, that may reach you before your roadside provider does. They can push your car to a safer location at no charge.
 
 For a step-by-step on what to do while you wait, [how to stay safe waiting for a tow truck on the highway](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) covers the specifics. If your spare is also flat, [flat tire spare is also flat: what a tow will cost you](/flat-tire-spare-is-also-flat-tow-cost/) breaks down the exact costs you're looking at.
 

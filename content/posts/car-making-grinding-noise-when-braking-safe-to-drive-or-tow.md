@@ -54,10 +54,10 @@ You can get useful information in two minutes without tools. Park on level groun
 - **Deep grooves or a rusty lip on the rotor edge:** The pads have been gone a while. The rotor likely needs replacing.
 - **Very thin pad material:** You should see at least a few millimeters of pad against the rotor. If you see almost none, or just metal, that confirms it.
 - **One wheel noticeably hotter than the rest after a short drive:** Carefully hold your hand near, not on, the wheel. A much hotter wheel points to a stuck caliper.
-- **Brake fluid low or dark in the reservoir:** A low level can mean a leak or heavily worn pa
+- **Brake fluid low or dark in the reservoir:** A low level can mean a leak or heavily worn pads.
+
 ![tow truck loading car](/images/car-making-grinding-noise-when-braking-safe-to-drive-or-tow/mid.jpg)
 *Photo: Pexels*
-ds.
 
 Actionable tip: on the next stop, brake gently from low speed in an empty lot. If the car stays straight and the pedal stays high, you have more margin. If it pulls or the pedal drops, you are done driving.
 

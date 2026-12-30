@@ -50,10 +50,10 @@ A traditional hook-and-chain or wheel-lift tow spins the driveline without the e
 
 This matters even more on all-wheel-drive vehicles, where dragging any wheels can damage the center differential or transfer case. We cover it in detail in [towing a car with all wheel drive: damage risks and how to avoid them](/towing-a-car-with-all-wheel-drive-damage-risks/).
 
-When you call, say this: "Automatic transmission failure, car is stuck in gear, I need a flatbed." If the dispatcher says they only have a wh
+When you call, say this: "Automatic transmission failure, car is stuck in gear, I need a flatbed." If the dispatcher says they only have a wheel-lift truck available, wait for a flatbed or call another company.
+
 ![tow truck loading car](/images/transmission-slipping-stuck-in-gear-need-tow/mid.jpg)
 *Photo: Pexels*
-eel-lift truck available, wait for a flatbed or call another company.
 
 ## How Much Will the Tow Cost, and Will Insurance Cover It?
 

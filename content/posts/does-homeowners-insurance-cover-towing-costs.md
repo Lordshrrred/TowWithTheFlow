@@ -42,10 +42,10 @@ You still have options. Check these three in order:
 
 1. **AAA membership.** Covers towing up to a set number of miles per year depending on your membership tier. Classic members get up to 5 miles per tow; Plus and Premier members get significantly more. [AAA vs. roadside assistance through insurance](/aaa-vs-roadside-assistance-through-insurance-which-is-better/) lays out when one beats the other.
 
-2. **Credit card benefits.** Many Visa Signature, Mastercard World Elite, and certain American Express cards include roadside assistance. Coverage is usually capped at $50 to $80 per incident and may be limited to a set num
+2. **Credit card benefits.** Many Visa Signature, Mastercard World Elite, and certain American Express cards include roadside assistance. Coverage is usually capped at $50 to $80 per incident and may be limited to a set number of uses per year. Call the number on the back of your card right now to ask.
+
 ![tow truck loading car](/images/does-homeowners-insurance-cover-towing-costs/mid.jpg)
 *Photo: Pexels*
-ber of uses per year. Call the number on the back of your card right now to ask.
 
 3. **Pay out of pocket.** A local tow typically runs $75 to $125 for the first 5 to 10 miles, then $3 to $5 per mile after that. [How much does roadside assistance cost without a membership](/how-much-does-roadside-assistance-cost-without-a-membership/) gives you current out-of-pocket numbers so you're not surprised by the invoice.
 

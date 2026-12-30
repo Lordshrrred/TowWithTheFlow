@@ -54,10 +54,10 @@ If your car is on a state highway or I-35 inside Austin city limits, TxDOT's Roa
 
 ## Are There Hidden Fees I Should Watch Out For?
 
-Yes. After-hours fees (typically anything after 6 p.m. or before 7 a.m.) can add $25 to $75 to your bill. Weekend and holiday surcharges are common. Some companies charge a "storage fee" that starts accruing the moment your car reaches their lot, sometimes $40 to $
+Yes. After-hours fees (typically anything after 6 p.m. or before 7 a.m.) can add $25 to $75 to your bill. Weekend and holiday surcharges are common. Some companies charge a "storage fee" that starts accruing the moment your car reaches their lot, sometimes $40 to $75 per day. If your car was in an accident, you may also see an "accident scene" or "cleanup" fee.
+
 ![tow truck loading car](/images/towing-cost-austin-texas-no-insurance/mid.jpg)
 *Photo: Pexels*
-75 per day. If your car was in an accident, you may also see an "accident scene" or "cleanup" fee.
 
 Ask these four questions before you agree to anything: What is the hookup fee? What is the per-mile rate? Are there after-hours surcharges? Does storage start today or tomorrow morning? Get the answers in writing, or at minimum repeat them back to the driver and note the time.
 

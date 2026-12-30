@@ -42,10 +42,10 @@ Storage fees are where people get burned. Once your car sits in a tow yard, most
 
 Here is the specific problem: your insurer typically covers reasonable towing and storage as part of the collision or comprehensive claim, but that coverage is not unlimited. Push your adjuster to move the vehicle quickly, or ask them to confirm in writing how many storage days they will cover. Do not assume the yard fees stop accruing while you wait.
 
-If you are disputing a tow charge that was added during this process, [how to dispute a towing charge after a roadside e
+If you are disputing a tow charge that was added during this process, [how to dispute a towing charge after a roadside emergency](/how-to-dispute-a-towing-charge-after-roadside-emergency/) walks through exactly how to handle that.
+
 ![tow truck loading car](/images/does-gap-insurance-cover-towing-after-total-loss/mid.jpg)
 *Photo: Pexels*
-mergency](/how-to-dispute-a-towing-charge-after-roadside-emergency/) walks through exactly how to handle that.
 
 ## Does It Matter Whether My Car Was Totaled in a Crash or Due to a Mechanical Failure?
 

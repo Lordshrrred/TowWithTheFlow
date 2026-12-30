@@ -49,11 +49,11 @@ The most common culprit is worn brake pads. Most pads have a small steel wear in
 Beyond worn pads, watch for these:
 
 - **Seized caliper:** The caliper piston or slide pins freeze and keep the pad pressed against the rotor constantly. The rotor overheats, the pad destroys itself, and the whole corner of your car runs dangerously hot.
-- **Debris in the rotor:** A small rock can wedg
+- **Debris in the rotor:** A small rock can wedge between the pad and rotor and score it. This usually causes a rhythmic grinding or scraping that changes with wheel speed.
+- **Collapsed brake hose:** The hose feeds fluid pressure to the caliper. If it collapses internally, it can trap pressure and hold the caliper applied even after you release the pedal.
+
 ![tow truck loading car](/images/car-making-grinding-noise-when-braking-tow/mid.jpg)
 *Photo: Pexels*
-e between the pad and rotor and score it. This usually causes a rhythmic grinding or scraping that changes with wheel speed.
-- **Collapsed brake hose:** The hose feeds fluid pressure to the caliper. If it collapses internally, it can trap pressure and hold the caliper applied even after you release the pedal.
 
 Any of these except minor debris can make the car genuinely dangerous to drive.
 

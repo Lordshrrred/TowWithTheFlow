@@ -49,10 +49,10 @@ If the crossing gates are down and lights are flashing while you are still in th
 
 Most stalls on tracks come from the same short list: a dead battery, a failing [alternator that stops charging while you drive](/alternator-died-while-driving-symptoms-what-happens-next/), running out of fuel, or a low-clearance vehicle getting hung up on the raised crossing surface.
 
-That last one catches people off guard. 
+That last one catches people off guard. Humped crossings, common on rural roads and older city streets, can high-center lowered cars, trailers, and long-wheelbase vehicles. The undercarriage rests on the rails and the wheels lose traction. If your car sits low or you are pulling a trailer, look at the crossing before you commit to it and do not stop on the tracks in traffic.
+
 ![mechanic car repair](/images/car-broke-down-on-railroad-tracks-what-to-do/mid.jpg)
 *Photo: Pexels*
-Humped crossings, common on rural roads and older city streets, can high-center lowered cars, trailers, and long-wheelbase vehicles. The undercarriage rests on the rails and the wheels lose traction. If your car sits low or you are pulling a trailer, look at the crossing before you commit to it and do not stop on the tracks in traffic.
 
 Another common cause is stopping on the tracks because traffic ahead is backed up. Never enter a crossing unless you can clear the far side completely. Wait before the tracks, not on them.
 

@@ -44,10 +44,10 @@ If the wait time is unacceptable and you hire your own locksmith, keep the recei
 
 ## Does GEICO Cover Lockouts If My Keys Were Stolen, Not Just Locked Inside?
 
-A stolen key is a different situation from a lockout. If your keys were taken during a theft or break-in, that falls under your comprehensive coverage, not roadside assistance. You would file a separate comprehensive claim. GEICO
+A stolen key is a different situation from a lockout. If your keys were taken during a theft or break-in, that falls under your comprehensive coverage, not roadside assistance. You would file a separate comprehensive claim. GEICO's Emergency Road Service lockout benefit applies specifically to situations where your key is inaccessible, meaning locked inside the vehicle or you simply cannot find it.
+
 ![roadside assistance car](/images/does-geico-roadside-assistance-cover-lockout/mid.jpg)
 *Photo: Pexels*
-'s Emergency Road Service lockout benefit applies specifically to situations where your key is inaccessible, meaning locked inside the vehicle or you simply cannot find it.
 
 If your car itself was broken into and you need a tow because the vehicle is damaged or undriveable, that is handled through your comprehensive claim and potentially roadside as a separate service. For a breakdown of who pays for towing after an incident that was not your fault, [this article on tow costs after accidents](/tow-truck-cost-after-accident-not-my-fault-who-pays/) is worth reading.
 

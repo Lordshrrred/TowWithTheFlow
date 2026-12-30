@@ -47,10 +47,10 @@ Location matters. If you break down on the Aurora Bridge (SR-99) or anywhere alo
 
 Breakdowns on I-5 between the Ship Canal Bridge and the I-90 interchange sit in one of the highest-traffic corridors in the state. WSDOT's Incident Response trucks patrol that stretch and can push your car to a safe exit at no charge, but they do not tow you to a shop. You still need a private tow company for that leg.
 
-Highway 2 going over Stevens Pass and I-90 over Snoqualmie Pass are a different category entirely. Longer distance, mountain terrain, and limited tower availability all drive costs up significantly. If that is your situation, the breakdown math changes fast. See
+Highway 2 going over Stevens Pass and I-90 over Snoqualmie Pass are a different category entirely. Longer distance, mountain terrain, and limited tower availability all drive costs up significantly. If that is your situation, the breakdown math changes fast. See [Towing Cost Seattle Mountain Pass Breakdown](/towing-cost-seattle-mountain-pass-breakdown/) for what those runs actually cost.
+
 ![tow truck loading car](/images/towing-cost-seattle-washington-no-insurance-rates/mid.jpg)
 *Photo: Pexels*
- [Towing Cost Seattle Mountain Pass Breakdown](/towing-cost-seattle-mountain-pass-breakdown/) for what those runs actually cost.
 
 ## How Do I Pay for a Tow in Seattle With No Insurance and No AAA?
 

@@ -50,10 +50,10 @@ Highway shoulders are the other trap. If you're on a busy interstate and a drive
 
 Time also kills leverage. At 2 a.m. in bad weather, you won't find three competing quotes. Weekend and night rates run higher for a reason, and you can see how that plays out in [weekend emergency towing costs](/how-much-does-emergency-towing-cost-on-weekends/).
 
-## Should I Call Around Before Accepting a 
+## Should I Call Around Before Accepting a Tow Quote?
+
 ![tow truck loading car](/images/can-you-negotiate-tow-truck-price/mid.jpg)
 *Photo: Pexels*
-Tow Quote?
 
 Yes, if you're safe, because quotes for the same tow can differ by $50 or more. If you're on a fast shoulder, in a travel lane, or on a bridge, don't shop around. Get out of the car, get behind a barrier, and take the first reputable company you can reach. Safety beats savings.
 

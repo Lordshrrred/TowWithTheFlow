@@ -49,10 +49,10 @@ Los Angeles has specific conditions that add to a standard tow bill.
 
 **Time of day.** After 10 PM and before 6 AM, expect a surcharge. Same for Sundays and holidays.
 
-**Police-dispatched tows.** If law enforcement calls the tow company, you have n
+**Police-dispatched tows.** If law enforcement calls the tow company, you have no say in the vendor. Those tow yards in LA often charge storage fees starting at $65 per day, plus a lien fee if the car sits. Get there before the next business day closes.
+
 ![tow truck loading car](/images/towing-cost-per-mile-los-angeles/mid.jpg)
 *Photo: Pexels*
-o say in the vendor. Those tow yards in LA often charge storage fees starting at $65 per day, plus a lien fee if the car sits. Get there before the next business day closes.
 
 ## What It Might Cost: Quick Reference
 

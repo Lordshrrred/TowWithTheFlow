@@ -50,10 +50,10 @@ Additional charges that stack up fast after a crash:
 
 ## What Should I Do Right After the Accident to Avoid Getting Overcharged?
 
-Call 911, move yourself to safety, and let the police handle the scene. While you wait, do these three things b
+Call 911, move yourself to safety, and let the police handle the scene. While you wait, do these three things before you let anyone hook up your car:
+
 ![tow truck loading car](/images/tow-truck-cost-in-atlanta-georgia-after-accident/mid.jpg)
 *Photo: Pexels*
-efore you let anyone hook up your car:
 
 1. **Ask the tow driver for a written estimate before they touch the vehicle.** Georgia requires tow operators to provide a rate sheet on request. If they refuse, note that and photograph their truck's license plate.
 2. **Get the name of the tow company and the destination yard.** Text it to yourself or a family member immediately. Once the car is in a private impound yard, storage fees run by the hour in some cases.

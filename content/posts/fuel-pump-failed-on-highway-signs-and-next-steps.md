@@ -52,10 +52,10 @@ If your check engine light came on before the car died, there may be a stored fa
 
 It's a tow. Fuel pump replacement is not a parking lot job in most cases. On fuel-injected cars built after the mid-1990s, the pump is a modular assembly mounted inside the tank. Access requires either removing the tank or using a pump lock ring tool to open an access hatch. Most vehicles also require depressurizing the fuel system first.
 
-A mobile mechanic with the right parts and tools can do this job in a driveway or
+A mobile mechanic with the right parts and tools can do this job in a driveway or parking lot on some vehicles, specifically sedans and trucks with a top-access fuel pump hatch. But on the highway shoulder? Not safe for them or you. Get towed to a shop or at minimum to a safe, level parking lot first.
+
 ![hazard lights car road](/images/fuel-pump-failed-on-highway-signs-and-next-steps/mid.jpg)
 *Photo: Pexels*
- parking lot on some vehicles, specifically sedans and trucks with a top-access fuel pump hatch. But on the highway shoulder? Not safe for them or you. Get towed to a shop or at minimum to a safe, level parking lot first.
 
 If you're also dealing with a situation where your car won't start at all after this happens, [Fuel Pump Failed and Car Won't Start: Is It a Tow?](/fuel-pump-failed-car-wont-start-is-it-a-tow/) walks through exactly that scenario.
 

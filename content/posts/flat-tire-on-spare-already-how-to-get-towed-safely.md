@@ -46,10 +46,10 @@ Be specific when you call. Tell the dispatcher exactly this: the year, make, mod
 
 Also tell them the condition of the rim. If you drove on the flat even briefly, say so. The driver may need a different type of wheel cradle or extra straps to load the car safely without the flat tire spinning freely on the rim.
 
-If you have roadside assistance through your insurer or AAA, call them instead of shopping around, but ask the same question directly: "Can you send a flatbed?" Most plans cover flatbeds. Knowing what your policy actually covers before the 
+If you have roadside assistance through your insurer or AAA, call them instead of shopping around, but ask the same question directly: "Can you send a flatbed?" Most plans cover flatbeds. Knowing what your policy actually covers before the next emergency is worth reading up on. Check [State Farm roadside assistance vs AAA](/state-farm-roadside-assistance-vs-aaa-which-is-better/) for a direct comparison.
+
 ![tow truck loading car](/images/flat-tire-on-spare-already-how-to-get-towed-safely/mid.jpg)
 *Photo: Pexels*
-next emergency is worth reading up on. Check [State Farm roadside assistance vs AAA](/state-farm-roadside-assistance-vs-aaa-which-is-better/) for a direct comparison.
 
 ## Will My Insurance Cover This Tow?
 

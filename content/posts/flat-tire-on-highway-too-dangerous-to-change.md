@@ -57,10 +57,10 @@ Call your roadside assistance provider first if you have one, then a local tow c
 - **Your insurance or auto club roadside service.** Many plans cover a tire change. Check [whether your roadside assistance covers a flat tire or just towing](/does-roadside-assistance-cover-flat-tire-or-just-towing/).
 - **A tire-change service call.** Some tow operators will swap on your spare for a flat fee, usually cheaper than a full tow.
 - **A tow truck.** If the spare is also bad, or the wheel is damaged, this is the right call.
-- **Highway patrol or state highway assis
+- **Highway patrol or state highway assistance.** Some highways have free safety patrol programs. Ask the 911 dispatcher whether one covers your road.
+
 ![hazard lights car road](/images/flat-tire-on-highway-too-dangerous-to-change/mid.jpg)
 *Photo: Pexels*
-tance.** Some highways have free safety patrol programs. Ask the 911 dispatcher whether one covers your road.
 
 Be honest with the dispatcher about how unsafe your spot is. Say "narrow shoulder, high-speed traffic, I can't safely change this." It changes how fast they prioritize you. If you're curious how long you'll sit there, read [how long it takes a tow truck to arrive on the highway](/how-long-does-it-take-for-a-tow-truck-to-arrive-on-highway/).
 

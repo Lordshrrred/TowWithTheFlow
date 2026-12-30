@@ -62,10 +62,10 @@ Practical tip: after a short drive, carefully hover your hand near each wheel wi
 
 ## How Much Does It Cost to Fix Grinding Brakes?
 
-Catch it early and it's a standard pad job, often a few hundred dollars per axle. Wait too long and you're also replacing rotors, and sometimes calipers, which can push the bill up to s
+Catch it early and it's a standard pad job, often a few hundred dollars per axle. Wait too long and you're also replacing rotors, and sometimes calipers, which can push the bill up to several hundred more per axle. Prices vary a lot by vehicle, shop, and region, so get a written estimate before you approve work.
+
 ![car wheel brake inspection](/images/car-making-grinding-noise-when-braking-can-i-drive/mid.jpg)
 *Photo: Pexels*
-everal hundred more per axle. Prices vary a lot by vehicle, shop, and region, so get a written estimate before you approve work.
 
 Here's the mechanic's math. Pads are the cheap, sacrificial part. Rotors are the expensive part you're trying to protect. Every mile you drive on a metal-to-metal grind turns a pad replacement into a pad-and-rotor replacement. If you're hearing grinding today, stop driving on it and get it looked at today if you can.
 

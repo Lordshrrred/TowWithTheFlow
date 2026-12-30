@@ -45,10 +45,10 @@ Flatbed tow rates price per mile after the base fee, and in Las Vegas the geogra
 
 A breakdown on I-15 near Blue Diamond Road heading south toward Primm means a longer tow than one in the central valley. A breakdown on US-93 near Boulder City, heading toward Henderson, can add 15 to 20 miles to a tow into central Las Vegas. At $5 per mile after the first 5, that is an extra $50 to $75 before any surcharges.
 
-Know this before you authorize a tow: ask the dispatch
+Know this before you authorize a tow: ask the dispatcher the estimated mileage and the per-mile rate. Get a total estimate in writing or via text if possible. Some companies require you to authorize the tow verbally first, but reputable operators will give you a number before they hook up.
+
 ![tow truck loading car](/images/towing-cost-in-las-vegas-nevada-flatbed-summer-heat/mid.jpg)
 *Photo: Pexels*
-er the estimated mileage and the per-mile rate. Get a total estimate in writing or via text if possible. Some companies require you to authorize the tow verbally first, but reputable operators will give you a number before they hook up.
 
 ## Does It Cost More to Tow Without Insurance in Las Vegas Summer?
 

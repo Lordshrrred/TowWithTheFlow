@@ -50,14 +50,14 @@ Get off the travel lanes immediately. If you're on I-95 or SR-826, get to the ri
 Then take these steps in order:
 
 1. Call 911 if there's any safety risk. FHP can block traffic and assist.
-2. Check your glove box or your lender's app for any b
-![tow truck loading car](/images/towing-cost-miami-florida-no-insurance/mid.jpg)
-*Photo: Pexels*
-undled roadside plan.
+2. Check your glove box or your lender's app for any bundled roadside plan.
 3. If none exists, search "tow truck near me" and call at least two companies for a quote.
 4. Confirm the hook-up fee, per-mile rate, and destination address before agreeing.
 5. Ask if they accept a debit or credit card. Most Miami operators do, but confirm.
 6. Get a receipt that shows the itemized charges.
+
+![tow truck loading car](/images/towing-cost-miami-florida-no-insurance/mid.jpg)
+*Photo: Pexels*
 
 If your car is smoking or overheating, do not drive it. [A car smoking from the hood in Miami](/car-smoking-hood-tow-truck-miami/) is a situation where you need a tow, not a temporary fix.
 

@@ -60,13 +60,13 @@ Ask these questions on the phone:
 
 Then protect yourself:
 
-- **Do not accept help from an unsolicited truck.** Drivers who "just happen" to show up on I-55 or near the Walnut Grove Road exit may be looking for a vulnerable customer. Only use a
-![tow truck loading car](/images/towing-cost-in-memphis-tennessee-without-roadside-assistance/mid.jpg)
-*Photo: Pexels*
- company you called.
+- **Do not accept help from an unsolicited truck.** Drivers who "just happen" to show up on I-55 or near the Walnut Grove Road exit may be looking for a vulnerable customer. Only use a company you called.
 - **Get the price in a text if you can.** A written quote is hard to argue with later.
 - **Pay by card, not cash.** A card gives you a dispute option.
 - **Photograph your car** before it's loaded, so any damage claim has a record.
+
+![tow truck loading car](/images/towing-cost-in-memphis-tennessee-without-roadside-assistance/mid.jpg)
+*Photo: Pexels*
 
 ## Should I Tow to a Shop or My Home in Memphis?
 

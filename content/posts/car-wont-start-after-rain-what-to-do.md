@@ -46,10 +46,10 @@ A single click points to a bad connection or a failed starter. Rapid clicking me
 
 Jump-starting is the fastest first move when you hear rapid clicking after rain. If the battery takes a jump and holds it, the battery was just depleted. If it dies again within a few minutes of running, the alternator is not recharging it. The [battery warning light article](/battery-warning-light-came-on-while-driving-how-long-do-i-have/) covers exactly how long you can push that situation before the car dies completely.
 
-If the battery is good but the car still does nothing, check the main fuse box under the hood for any fuses that look blown. Water can cause a short that pops a fuse. The fuse box location and diagram are on the inside of the cover lid
+If the battery is good but the car still does nothing, check the main fuse box under the hood for any fuses that look blown. Water can cause a short that pops a fuse. The fuse box location and diagram are on the inside of the cover lid or in your owner's manual.
+
 ![mechanic car engine diagnostic](/images/car-wont-start-after-rain-what-to-do/mid.jpg)
 *Photo: Pexels*
- or in your owner's manual.
 
 ## Should I Try to Drive Through Water Again or Just Wait for a Tow?
 

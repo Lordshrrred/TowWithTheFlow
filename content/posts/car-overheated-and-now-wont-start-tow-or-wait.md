@@ -46,10 +46,10 @@ For more on what to do when you notice smoke before the car dies, see [Car Smoki
 
 The most common culprit is heat soak to the crankshaft position sensor or ignition control module. These sensors sit close to the engine block and can fail temporarily when the block gets too hot, then recover once things cool down. If the car cranks, sounds healthy, but just won't fire, this is often why and it will frequently start fine after a 30 to 45 minute cool-down.
 
-A blown head gasket is the other common cause. When a gasket fails, combustion gases push into the cooling system
+A blown head gasket is the other common cause. When a gasket fails, combustion gases push into the cooling system, coolant gets forced out, and the engine overheats fast. Coolant can also enter cylinders, and a hydrolocked cylinder will stop the engine instantly. A hydrolocked engine will feel like it cranks very hard or barely moves. Do not keep cranking it. You will bend the connecting rod.
+
 ![tow truck loading car](/images/car-overheated-and-now-wont-start-tow-or-wait/mid.jpg)
 *Photo: Pexels*
-, coolant gets forced out, and the engine overheats fast. Coolant can also enter cylinders, and a hydrolocked cylinder will stop the engine instantly. A hydrolocked engine will feel like it cranks very hard or barely moves. Do not keep cranking it. You will bend the connecting rod.
 
 Finally, a snapped serpentine belt can cut power to the water pump in the same moment it kills the alternator, causing a fast overheat and an immediate no-start. Check whether your belt is still on. If it is gone, read [Serpentine Belt Snapped While Driving: Emergency Steps to Take Right Now](/serpentine-belt-snapped-while-driving-emergency-steps/) before you do anything else.
 

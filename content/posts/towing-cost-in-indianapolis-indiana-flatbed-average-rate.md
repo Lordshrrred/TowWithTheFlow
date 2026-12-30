@@ -48,10 +48,10 @@ Lake-effect snow does not hit Indianapolis the way it hits northern Indiana, but
 
 Request a flatbed if your car is all-wheel drive, four-wheel drive, electric, lowered, or has transmission, axle, or drivetrain trouble. Dragging drive wheels can damage an AWD transfer case or a drivetrain that is already failing.
 
-A wheel-lift truck is fine for a basic front-wheel-drive car with a dead battery or a flat. A flatbed is the right call for a Subaru, a Tesla, a Ford F-150 with 4x4 engaged, or anything with a broken axle. If you're not sure, the checklist at [how to know if my car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/) walks yo
+A wheel-lift truck is fine for a basic front-wheel-drive car with a dead battery or a flat. A flatbed is the right call for a Subaru, a Tesla, a Ford F-150 with 4x4 engaged, or anything with a broken axle. If you're not sure, the checklist at [how to know if my car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/) walks you through it.
+
 ![tow truck loading car](/images/towing-cost-in-indianapolis-indiana-flatbed-average-rate/mid.jpg)
 *Photo: Pexels*
-u through it.
 
 Say the words "flatbed, please" when you call. Some dispatchers send whatever truck is closest.
 

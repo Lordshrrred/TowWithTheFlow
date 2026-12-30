@@ -62,10 +62,10 @@ If you're safely off the road:
 
 For a list of who to contact, see [who to call for towing in Detroit](/car-broke-down-in-detroit-who-to-call-for-towing/).
 
-## Can I Avoid the After-Hours Surchar
+## Can I Avoid the After-Hours Surcharge in Detroit?
+
 ![tow truck loading car](/images/towing-cost-detroit-michigan-after-hours/mid.jpg)
 *Photo: Pexels*
-ge in Detroit?
 
 Sometimes, but only if you can safely wait. If your car is parked and not in danger, ask whether a morning tow costs less. Many companies drop the surcharge after 7 or 8 a.m.
 

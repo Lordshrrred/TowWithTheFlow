@@ -52,10 +52,10 @@ Rotation tows aren't automatically more expensive, but you're in a bad spot to n
 3. Get the company name, truck number, and a written receipt.
 4. Ask where the car is going and what the daily storage rate is.
 
-You can usually request a d
+You can usually request a different destination, like your preferred body shop or your home, but the company may charge extra mileage. Ask before agreeing.
+
 ![tow truck loading car](/images/towing-cost-in-las-vegas-nevada-after-accident/mid.jpg)
 *Photo: Pexels*
-ifferent destination, like your preferred body shop or your home, but the company may charge extra mileage. Ask before agreeing.
 
 ## Can I Pick My Own Tow Company After an Accident?
 

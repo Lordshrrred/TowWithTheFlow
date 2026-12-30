@@ -59,10 +59,10 @@ Ask these four things:
 3. Is this a flatbed, and is it required for my car?
 4. Where exactly are you taking it, and are there storage fees if the shop is closed?
 
-Take a photo of your car, the truck's company name, and the driver's license plate before it leaves. If a truck shows up that you did not call, especially on an interstate shoulder, do not let it hook up. Unrequested "courtesy" tows are a kno
+Take a photo of your car, the truck's company name, and the driver's license plate before it leaves. If a truck shows up that you did not call, especially on an interstate shoulder, do not let it hook up. Unrequested "courtesy" tows are a known problem near busy interchanges, and they often end at a lot that charges steep release fees.
+
 ![tow truck loading car](/images/towing-cost-in-indianapolis-indiana-near-me/mid.jpg)
 *Photo: Pexels*
-wn problem near busy interchanges, and they often end at a lot that charges steep release fees.
 
 ## Can I Get a Tow in Indianapolis Without Insurance?
 

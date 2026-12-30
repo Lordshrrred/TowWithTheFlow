@@ -44,10 +44,10 @@ You pay the difference out of pocket, either at the scene or when the bill comes
 
 A few things that help: First, negotiate the per-mile rate before the truck moves. Tow rates are not fixed by law in most states, and some operators will work with you, especially if you show them your insurance card and explain your situation. Second, if you pay the full amount yourself, keep every receipt. State Farm's reimbursement claim process requires documentation, and they will only reimburse up to your policy limit regardless of what you paid. Third, if the tow is going to be expensive and you have AAA, compare which benefit pays more before you call. If you are weighing those two options long-term, the [State Farm Roadside Assistance vs AAA comparison](/state-farm-roadside-assistance-vs-aaa-which-is-better/) is worth reading.
 
-If the overage is significant and you did not cause the breakdown, also check whether the other driver's liability coverage or your own collision coverage applies. A car hydroplaned into a ditch by another driver, for instance, is a different claims situ
+If the overage is significant and you did not cause the breakdown, also check whether the other driver's liability coverage or your own collision coverage applies. A car hydroplaned into a ditch by another driver, for instance, is a different claims situation entirely. See [who pays the tow when you're not at fault](/who-pays-tow-truck-cost-when-not-at-fault-accident/) for how that breaks down.
+
 ![tow truck loading car](/images/state-farm-roadside-assistance-towing-coverage-limit/mid.jpg)
 *Photo: Pexels*
-ation entirely. See [who pays the tow when you're not at fault](/who-pays-tow-truck-cost-when-not-at-fault-accident/) for how that breaks down.
 
 ## Does State Farm Roadside Cover Anything Besides Towing?
 

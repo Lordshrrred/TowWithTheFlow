@@ -51,9 +51,9 @@ Ask these questions on the call:
 - Do you pay the tow company directly?
 
 If dispatch is slow or you are in a dangerous spot, don't wait on hold. Safety comes first. Get towed, keep the receipt, and file for reimbursement. Our post on [whether AAA pays back towing costs if you already called a tow truck](/does-aaa-pay-back-towing-costs-if-i-already-called-a-tow-truck/) explains how reimbursement tends to go.
+
 ![tow truck loading car](/images/insurance-cover-towing-after-deer-collision/mid.jpg)
 *Photo: Pexels*
-
 
 ## What If I Only Have Liability Insurance?
 

@@ -49,10 +49,10 @@ For a deeper look at how coverage plays out when your car cannot be driven, see 
 
 ## What Happens If the Tow Goes to an Impound Lot?
 
-If police order the tow and your car goes to an impound lot rather than a body shop, the costs compound fast. Atlanta-area impound fees run $25 to $50 per day in storage fees, and you will not get the car released wit
+If police order the tow and your car goes to an impound lot rather than a body shop, the costs compound fast. Atlanta-area impound fees run $25 to $50 per day in storage fees, and you will not get the car released without paying the full tow bill first, which can be $250 to $500 or more for a police-dispatched wrecker.
+
 ![tow truck loading car](/images/towing-cost-atlanta-georgia-after-accident/mid.jpg)
 *Photo: Pexels*
-hout paying the full tow bill first, which can be $250 to $500 or more for a police-dispatched wrecker.
 
 Retrieve your car as quickly as possible. Storage fees after an accident add up in a matter of days. Bring your title, ID, and insurance card to the lot. Some lots near Fulton County and DeKalb County accept card payments. Get a receipt showing the full breakdown of fees.
 

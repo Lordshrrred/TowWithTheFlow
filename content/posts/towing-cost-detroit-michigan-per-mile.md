@@ -56,10 +56,10 @@ It depends entirely on your policy. If you have roadside assistance through your
 
 AAA Basic covers towing up to 5 miles per incident. AAA Plus bumps that to 100 miles. If you break down on I-94 near the Dearborn city line and your shop is in Livonia, AAA Basic may not get you there without a mileage overage charge.
 
-If you have no insurance at all, you pa
+If you have no insurance at all, you pay the full rate before the driver releases the vehicle. [See the full breakdown of what uninsured drivers pay for towing in Detroit](/towing-cost-detroit-michigan-no-insurance/).
+
 ![tow truck loading car](/images/towing-cost-detroit-michigan-per-mile/mid.jpg)
 *Photo: Pexels*
-y the full rate before the driver releases the vehicle. [See the full breakdown of what uninsured drivers pay for towing in Detroit](/towing-cost-detroit-michigan-no-insurance/).
 
 Wondering whether roadside assistance through your insurer is worth keeping on your policy? [This comparison of AAA versus insurance-based roadside assistance](/aaa-vs-roadside-assistance-through-insurance-which-is-better/) runs through the actual numbers.
 

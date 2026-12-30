@@ -52,10 +52,10 @@ Parts and repairs are never included. They tow you to the shop. You pay for the 
 
 It's usually cheap, often just a few dollars per vehicle per policy period, but the price depends on your state, vehicle, and policy. I won't quote you a number I can't verify. Your quote or declarations page shows the exact line item.
 
-For perspective, a single flatbed tow can cost more than a year of the add-on, depending on where you break down. If you're comparing op
+For perspective, a single flatbed tow can cost more than a year of the add-on, depending on where you break down. If you're comparing options, see [does car insurance cover roadside assistance if I add it](/does-car-insurance-cover-roadside-assistance-if-i-add-it/) for how add-ons stack up against a standalone membership.
+
 ![tow truck loading car](/images/does-geico-cover-towing-and-roadside-assistance/mid.jpg)
 *Photo: Pexels*
-tions, see [does car insurance cover roadside assistance if I add it](/does-car-insurance-cover-roadside-assistance-if-i-add-it/) for how add-ons stack up against a standalone membership.
 
 ## What If I Don't Have It and I'm Stuck Right Now?
 

@@ -50,10 +50,10 @@ One exception worth knowing: if the car is a diesel or has an electric water pum
 
 ## How Do I Check If It Was the Belt?
 
-Pop the hood once the engine is off and look at the front of the engine, wh
+Pop the hood once the engine is off and look at the front of the engine, where pulleys line up. A snapped belt is either gone entirely, hanging loose, or shredded. It may have flung itself down by the splash shield.
+
 ![tow truck loading car](/images/serpentine-belt-snapped-while-driving-is-it-a-tow/mid.jpg)
 *Photo: Pexels*
-ere pulleys line up. A snapped belt is either gone entirely, hanging loose, or shredded. It may have flung itself down by the splash shield.
 
 Signs that point to the belt rather than something else:
 

@@ -46,10 +46,10 @@ You pay the difference directly to the tow operator at time of service. The tow 
 
 Keep the itemized receipt. Some policies allow you to submit the overage for reimbursement consideration, though roadside assistance dollar limits are generally hard caps, not subject to reimbursement above the stated amount. Confirm this with your agent after the fact.
 
-If your car broke down on the highway and you are wei
+If your car broke down on the highway and you are weighing whether to call State Farm or pay out of pocket entirely, check what a private tow actually costs in your area. The [roadside assistance without insurance membership cost](/roadside-assistance-without-insurance-membership-cost/) article breaks down the real comparison.
+
 ![tow truck loading car](/images/state-farm-roadside-assistance-dollar-limit-towing/mid.jpg)
 *Photo: Pexels*
-ghing whether to call State Farm or pay out of pocket entirely, check what a private tow actually costs in your area. The [roadside assistance without insurance membership cost](/roadside-assistance-without-insurance-membership-cost/) article breaks down the real comparison.
 
 ## Should I Use State Farm Roadside or Call a Private Tow Company?
 

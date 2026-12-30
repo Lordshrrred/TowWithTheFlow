@@ -49,10 +49,10 @@ If you break down on I-5 south of the Marquam Bridge or on I-84 headed toward Tr
 
 Yes, after-hours and weekend tows typically add $25 to $75 to the base price. Portland companies define after-hours differently, but most treat anything after 9 p.m. and before 7 a.m. as a premium call. Weekends often carry a flat surcharge rather than a higher per-mile rate.
 
-Rush-hour congestion on I-5 through the Rose Quarter or I-84 through the Hollywood District does not usually trigger a direct surcharge on its own, but it slows response time significantl
+Rush-hour congestion on I-5 through the Rose Quarter or I-84 through the Hollywood District does not usually trigger a direct surcharge on its own, but it slows response time significantly, which means you're waiting longer on the shoulder. Rainy conditions are another factor. Portland's wet season brings winch-outs and hard-to-access breakdowns that cost more. The [rainy weather towing costs for Portland](towing-cost-portland-oregon-rainy-weather/) covers exactly what to expect when it's pouring.
+
 ![tow truck loading car](/images/tow-truck-cost-portland-oregon-per-mile/mid.jpg)
 *Photo: Pexels*
-y, which means you're waiting longer on the shoulder. Rainy conditions are another factor. Portland's wet season brings winch-outs and hard-to-access breakdowns that cost more. The [rainy weather towing costs for Portland](towing-cost-portland-oregon-rainy-weather/) covers exactly what to expect when it's pouring.
 
 ## Does My Insurance or Roadside Plan Actually Cover the Per-Mile Rate?
 

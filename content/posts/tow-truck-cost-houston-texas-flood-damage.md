@@ -50,10 +50,10 @@ Get yourself out first, then deal with the car. Houston's low spots flood fast: 
 3. **Take photos and video** of the water line on the car, the surrounding road, and any visible damage. You will need these for insurance.
 4. **Do not accept the first tow that stops.** Predatory operators work flooded roads after big storms. Ask for the company name, a total price, and where the car is going before anything gets hooked up.
 
-If you are stuc
+If you are stuck on a roadway with traffic around you, the steps in [car broke down on Houston freeway: who to call](/car-broke-down-on-houston-freeway-who-to-call/) apply here too.
+
 ![tow truck loading car](/images/tow-truck-cost-houston-texas-flood-damage/mid.jpg)
 *Photo: Pexels*
-k on a roadway with traffic around you, the steps in [car broke down on Houston freeway: who to call](/car-broke-down-on-houston-freeway-who-to-call/) apply here too.
 
 ## Will My Insurance Pay for Flood Towing?
 

@@ -48,10 +48,10 @@ Without cables or a donor car, your best options are a portable jump starter, as
 
 A portable jump starter is the cleanest fix. It's a battery pack about the size of a paperback that clamps to your terminals, no second car needed. If you don't own one, [how to jump start a car without jumper cables](/jump-start-car-without-jumper-cables/) covers the alternatives that actually work.
 
-Don't try to push star
+Don't try to push start an automatic transmission. It won't work, and in a garage ramp, a rolling car is a real hazard. Manual cars can be bump started, but only on a flat, clear stretch with a helper, which most garages don't offer.
+
 ![mechanic checking car battery](/images/car-battery-died-in-parking-garage-how-to-jump-start/mid.jpg)
 *Photo: Pexels*
-t an automatic transmission. It won't work, and in a garage ramp, a rolling car is a real hazard. Manual cars can be bump started, but only on a flat, clear stretch with a helper, which most garages don't offer.
 
 ## What If My Car Still Won't Start After the Jump?
 

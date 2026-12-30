@@ -40,10 +40,10 @@ If you're on a divided highway at night, read the safety guidance at [Broken Dow
 
 ## What Will It Cost to Tow a Manual Transmission Car?
 
-A standard local tow of 5 to 10 miles runs $75 to $150. If you need a flatbed specifically because the transmission won't go into neutral and the wheels can't rol
+A standard local tow of 5 to 10 miles runs $75 to $150. If you need a flatbed specifically because the transmission won't go into neutral and the wheels can't roll freely, expect the higher end of that range. Flatbeds are standard for most modern vehicles anyway, so this usually isn't an added premium. For longer distances, per-mile rates run $2 to $5 per mile after the base hookup fee. A transmission repair itself is a separate hit: clutch replacement typically runs $600 to $1,500 depending on the vehicle, and a synchro or full gearbox rebuild can push $1,500 to $3,000 or more at an independent shop. Check what your roadside assistance covers before you call a private tow company.
+
 ![tow truck loading car](/images/car-wont-shift-gears-manual-transmission-towing/mid.jpg)
 *Photo: Pexels*
-l freely, expect the higher end of that range. Flatbeds are standard for most modern vehicles anyway, so this usually isn't an added premium. For longer distances, per-mile rates run $2 to $5 per mile after the base hookup fee. A transmission repair itself is a separate hit: clutch replacement typically runs $600 to $1,500 depending on the vehicle, and a synchro or full gearbox rebuild can push $1,500 to $3,000 or more at an independent shop. Check what your roadside assistance covers before you call a private tow company.
 
 If your clutch specifically gave out, check [Car Clutch Went Out Manual Transmission: Tow Cost and What to Do](/car-clutch-went-out-manual-transmission-tow-cost/) for a closer look at what that repair and tow will run.
 

@@ -46,10 +46,10 @@ If you are in a parking lot or on a surface street, stay in the car with your ha
 
 Call your roadside assistance provider first. If you do not have one, use a national dispatch app like Urgently or Honk, or search "tow truck near me" and call a local company directly. Give them your exact location using GPS coordinates from your phone if you are unsure of the address. This one step prevents a lot of delay.
 
-Do not attempt to drive on a flat, even slowly
+Do not attempt to drive on a flat, even slowly, to reach a better spot. Driving on a flat destroys the tire and can damage the rim and wheel well. A rim repair adds cost you do not need.
+
 ![tow truck loading car](/images/flat-tire-spare-is-also-flat-tow-cost/mid.jpg)
 *Photo: Pexels*
-, to reach a better spot. Driving on a flat destroys the tire and can damage the rim and wheel well. A rim repair adds cost you do not need.
 
 If you are stranded on a freeway at night, the situation carries added risk. [Flat Tire on Freeway at Night: Who to Call Right Now](/flat-tire-on-freeway-at-night-who-to-call/) has specifics on freeway protocols that are worth knowing.
 

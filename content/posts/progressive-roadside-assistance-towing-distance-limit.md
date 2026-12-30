@@ -40,10 +40,10 @@ You can ask, but the coverage only obligates Progressive to pay for the nearest 
 
 ## Is Progressive Roadside Assistance Actually Worth It for Breakdowns Far From Home?
 
-For short local tows, Progressive's roadside add-on is usually adequate and cheap. For long-distance breakdowns, it starts showing its limits. If you break down on a road trip and the nearest repair shop can't fix your specific issue, getting your car towed to a dealer or specialist that's 60
+For short local tows, Progressive's roadside add-on is usually adequate and cheap. For long-distance breakdowns, it starts showing its limits. If you break down on a road trip and the nearest repair shop can't fix your specific issue, getting your car towed to a dealer or specialist that's 60 miles out is mostly on you.
+
 ![tow truck loading car](/images/progressive-roadside-assistance-towing-distance-limit/mid.jpg)
 *Photo: Pexels*
- miles out is mostly on you.
 
 AAA's Classic membership, by contrast, covers up to 5 miles per tow (though Premier covers up to 200 miles). Understanding the tradeoffs is worth doing before a breakdown, not during one. The comparison at [AAA vs Roadside Assistance Through Insurance: Which Is Actually Better?](/aaa-vs-roadside-assistance-through-insurance-which-is-better/) lays this out clearly. You might also want to know [Is Roadside Assistance Worth It If You Already Have Insurance?](/roadside-assistance-worth-it-if-you-have-insurance-already/) before renewing.
 

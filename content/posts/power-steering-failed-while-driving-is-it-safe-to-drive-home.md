@@ -53,10 +53,10 @@ You can top it off, but only if the reservoir is low and you can see no active l
 
 Use the fluid type printed on the reservoir cap or in the owner's manual. Some systems take dedicated power steering fluid, others take ATF, and some Hondas require their own specific fluid. Wrong fluid can swell the seals and make the leak worse.
 
-After topping off, start the car and turn the wheel lock to lock a few times with the engi
+After topping off, start the car and turn the wheel lock to lock a few times with the engine running. If the assist comes back and the fluid level holds, you likely have a slow leak from a hose or the pump seal. Drive to a shop, check the level again halfway, and keep a bottle of the right fluid in the trunk.
+
 ![mechanic car repair](/images/power-steering-failed-while-driving-is-it-safe-to-drive-home/mid.jpg)
 *Photo: Pexels*
-ne running. If the assist comes back and the fluid level holds, you likely have a slow leak from a hose or the pump seal. Drive to a shop, check the level again halfway, and keep a bottle of the right fluid in the trunk.
 
 If the fluid is dark, foamy, or smells burnt, or the assist doesn't return, stop. The pump is probably damaged, and running it dry will finish it off. Foamy fluid means air is getting into the system, often from a loose hose clamp or a failing pump.
 

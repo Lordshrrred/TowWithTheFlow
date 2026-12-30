@@ -55,10 +55,10 @@ Stay in the vehicle with your seatbelt on, hazards flashing, and call 911 if you
 
 On I-90, the Mercer Island floating bridge approach and the I-90 tunnel have little room to stop. If your engine is dying, try to coast to the nearest exit or wide pullout rather than stopping in a travel lane.
 
-Don't stand behind or beside your car on a freeway. If you must get out, exit on the passenger side, move well past the guardrail, and wait there. Highway towing is often priced higher because of the risk 
+Don't stand behind or beside your car on a freeway. If you must get out, exit on the passenger side, move well past the guardrail, and wait there. Highway towing is often priced higher because of the risk and the time. For more on bridge-related charges, see [Seattle bridge toll and towing costs](/towing-cost-seattle-washington-bridge-tolls/).
+
 ![tow truck loading car](/images/towing-cost-in-seattle-washington-no-roadside-assistance/mid.jpg)
 *Photo: Pexels*
-and the time. For more on bridge-related charges, see [Seattle bridge toll and towing costs](/towing-cost-seattle-washington-bridge-tolls/).
 
 ## How Can I Avoid Getting Overcharged on a Tow in Seattle?
 

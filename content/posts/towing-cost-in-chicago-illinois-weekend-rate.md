@@ -44,10 +44,10 @@ A weekday tow during business hours in Chicago typically runs $75 to $125 for th
 
 The gap closes somewhat if you have AAA or another roadside assistance plan, since those plans do not typically apply a separate weekend surcharge on their end. You pay your membership fee and they dispatch. See the [AAA vs non-AAA tow truck cost breakdown for Chicago](/tow-truck-cost-aaa-vs-non-aaa-chicago/) to see whether your membership actually covers what you think it does.
 
-If you have roadside coverage through your auto insurance, check your policy's reimbursement cap. Many policies have a flat $50 or $75 limit per incident, which won't come close to covering a full weekend tow in Chicago. [State Farm's roadside towing dollar limit](/state-farm-roadside-assistance-dollar-limit-towi
+If you have roadside coverage through your auto insurance, check your policy's reimbursement cap. Many policies have a flat $50 or $75 limit per incident, which won't come close to covering a full weekend tow in Chicago. [State Farm's roadside towing dollar limit](/state-farm-roadside-assistance-dollar-limit-towing/) is a common surprise for drivers who assumed they were fully covered.
+
 ![tow truck loading car](/images/towing-cost-in-chicago-illinois-weekend-rate/mid.jpg)
 *Photo: Pexels*
-ng/) is a common surprise for drivers who assumed they were fully covered.
 
 ## What Should I Do Right Now If I'm Stuck in Chicago on a Weekend?
 

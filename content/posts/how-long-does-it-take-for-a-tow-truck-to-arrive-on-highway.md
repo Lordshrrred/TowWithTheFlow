@@ -57,11 +57,11 @@ If you can still move, get as far right as possible, with your wheels turned awa
 Once stopped:
 
 - Get everyone out on the passenger side, away from traffic, and stand well behind the guardrail if there is one. Do not stand between your car and traffic.
-- In an unsafe spot with no guardrail, or at night, staying belted in the car with hazards on is some
+- In an unsafe spot with no guardrail, or at night, staying belted in the car with hazards on is sometimes safer. Use judgment.
+- Reflective triangles go 50 to 100 feet behind the car only if you can place them without stepping into a live lane.
+
 ![tow truck loading car](/images/how-long-does-it-take-for-a-tow-truck-to-arrive-on-highway/mid.jpg)
 *Photo: Pexels*
-times safer. Use judgment.
-- Reflective triangles go 50 to 100 feet behind the car only if you can place them without stepping into a live lane.
 
 We cover the details in [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) and [Car Broke Down on Interstate at Night: What to Do Right Now](/car-broke-down-on-interstate-at-night-what-to-do/).
 

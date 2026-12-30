@@ -53,10 +53,10 @@ If you were in an accident and need a tow, the cost calculation changes. See [wh
 
 ## How Do I Avoid Getting Overcharged by a Tow Truck Driver in NYC?
 
-Get a written or verbal price confirmation before the hook goes under your car. In New York State, towing companies are required to provide a price estimate be
+Get a written or verbal price confirmation before the hook goes under your car. In New York State, towing companies are required to provide a price estimate before towing. If a driver refuses to quote a price, that's a reason to call a different company.
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-new-york-city/mid.jpg)
 *Photo: Pexels*
-fore towing. If a driver refuses to quote a price, that's a reason to call a different company.
 
 Watch for these specific add-ons that inflate bills:
 

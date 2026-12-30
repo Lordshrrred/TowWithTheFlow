@@ -39,10 +39,10 @@ On top of that, if your car gets towed to a storage yard rather than a shop of y
 
 Get a quote before the truck hooks up your car. That is the single most important thing you can do. Ask specifically: What is your hook-up fee? What is your per-mile rate? Is there a fuel surcharge? Get the answers verbally, then confirm them in writing on the invoice before they lift your vehicle.
 
-LA has a real predatory towing problem. It shows up most on busy corridors like the 405 near Sepulveda Pass, the 101 through downtown, and the 10 through East LA where breakdown volume is high and drivers are stressed. Some operators quote low on the phone and inflate the invoice after the car is on the hook. If a company refuses to give you a written quote upfront, 
+LA has a real predatory towing problem. It shows up most on busy corridors like the 405 near Sepulveda Pass, the 101 through downtown, and the 10 through East LA where breakdown volume is high and drivers are stressed. Some operators quote low on the phone and inflate the invoice after the car is on the hook. If a company refuses to give you a written quote upfront, call a different one.
+
 ![tow truck loading car](/images/towing-cost-in-los-angeles-california-no-insurance/mid.jpg)
 *Photo: Pexels*
-call a different one.
 
 If you are stuck on a freeway and cannot call around, ask CHP dispatch which company they are sending and call that company directly to confirm rates before they arrive.
 

@@ -51,10 +51,10 @@ Stop cranking, then try a jump start if the symptoms point to the battery. Repea
 4. Let the donor car run for 3 to 5 minutes before you try to start yours. Cold batteries accept charge slowly.
 5. Once it starts, drive at least 20 to 30 minutes so the alternator can recharge it.
 
-If you can't jump it, or it jumps and dies again, call for help. Our guide on [whether roadside assistance covers a dead battery jumpstart](/does-roadside-assistance-cover-dead-battery-jumpstart/) breaks down who pays for it. If yo
+If you can't jump it, or it jumps and dies again, call for help. Our guide on [whether roadside assistance covers a dead battery jumpstart](/does-roadside-assistance-cover-dead-battery-jumpstart/) breaks down who pays for it. If you're stuck in a lot, see [who can help with a dead battery in a parking lot](/car-battery-dead-in-parking-lot-who-can-help/).
+
 ![mechanic checking car battery](/images/car-wont-start-in-cold-weather-dead-battery-or-something-else/mid.jpg)
 *Photo: Pexels*
-u're stuck in a lot, see [who can help with a dead battery in a parking lot](/car-battery-dead-in-parking-lot-who-can-help/).
 
 ## What If It Jumps Fine but Dies Again?
 

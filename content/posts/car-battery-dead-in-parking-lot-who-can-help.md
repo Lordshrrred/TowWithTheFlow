@@ -56,10 +56,10 @@ If the battery is simply dead and old, a mobile service that replaces it on-site
 
 If you're tight on money, see [car broke down and no money for a tow truck: what are your options](/car-broke-down-no-money-for-tow-truck-what-are-my-options/). A parts store battery test is free, and a jump from a friend costs nothing.
 
-## How Do I Jump a Ca
+## How Do I Jump a Car Safely in a Parking Lot?
+
 ![mechanic checking car battery](/images/car-battery-dead-in-parking-lot-who-can-help/mid.jpg)
 *Photo: Pexels*
-r Safely in a Parking Lot?
 
 Park the donor car nose to nose with yours, close enough for the cables to reach but not touching. Turn both cars off, then connect in this exact order:
 

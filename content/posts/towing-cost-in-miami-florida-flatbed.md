@@ -55,12 +55,12 @@ Get the car as far onto the right shoulder as possible, turn on your hazards, an
 
 1. **Pull right.** Don't stop in a travel lane unless the car is dead and you can't move it.
 2. **Hazards on, phone out.** Note your highway, direction, and nearest exit or mile marker. That is what the dispatcher needs.
-3. **Exit the car on the passenger side** if the shoulder is narrow, and stand well off the road behind 
-![tow truck loading car](/images/towing-cost-in-miami-florida-flatbed/mid.jpg)
-*Photo: Pexels*
-a barrier or guardrail.
+3. **Exit the car on the passenger side** if the shoulder is narrow, and stand well off the road behind a barrier or guardrail.
 4. **Call 911 if you're in a live lane** or the shoulder isn't safe. Florida Highway Patrol can also be reached through 911 for disabled vehicles in dangerous spots.
 5. **Then call a tow.** Give the dispatcher your exact location and vehicle type, and tell them you need a flatbed.
+
+![tow truck loading car](/images/towing-cost-in-miami-florida-flatbed/mid.jpg)
+*Photo: Pexels*
 
 If you're worried about the wait, read [how long does it take for a tow truck to arrive](/how-long-does-it-take-for-a-tow-truck-to-arrive/). For breakdowns that happen in Miami storm season, check [towing cost in Miami Florida hurricane season](/towing-cost-miami-florida-hurricane-season/).
 

@@ -44,10 +44,10 @@ Turn on your hazard lights the moment the blowout happens and leave them on. If 
 
 If you have a full-size spare or a compact spare (the narrow "donut" spare), you can change the tire yourself on a flat, stable shoulder. A compact spare is rated for 50 mph maximum and typically no more than 50 to 70 miles. It is a get-you-to-a-shop solution, not a long-distance one.
 
-If you have no spare, run-flat tires that have already been run flat, or a damaged rim, you need a tow. Run-flat tires, which are common on BMW, MINI, and some Toyota models, can 
+If you have no spare, run-flat tires that have already been run flat, or a damaged rim, you need a tow. Run-flat tires, which are common on BMW, MINI, and some Toyota models, can be driven at low speed after pressure loss, but once a run-flat has been driven flat past its limit (check your owner's manual, usually 50 miles at 50 mph), it cannot be repaired and must be replaced. Check out [flat tire no spare: what are your options](/flat-tire-no-spare-what-are-my-options/) if you are stuck without a spare, and [does roadside assistance cover a flat tire on the rim](/does-roadside-assistance-cover-flat-tire-on-rim/) to know what your coverage will actually handle.
+
 ![hazard lights car road](/images/tire-blowout-on-highway-70-mph-what-to-do-immediately/mid.jpg)
 *Photo: Pexels*
-be driven at low speed after pressure loss, but once a run-flat has been driven flat past its limit (check your owner's manual, usually 50 miles at 50 mph), it cannot be repaired and must be replaced. Check out [flat tire no spare: what are your options](/flat-tire-no-spare-what-are-my-options/) if you are stuck without a spare, and [does roadside assistance cover a flat tire on the rim](/does-roadside-assistance-cover-flat-tire-on-rim/) to know what your coverage will actually handle.
 
 ## What Does a Tire Blowout Tow Actually Cost?
 

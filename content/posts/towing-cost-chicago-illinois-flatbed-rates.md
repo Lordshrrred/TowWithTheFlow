@@ -48,10 +48,10 @@ If you're dealing with a weekend breakdown, [Towing Cost in Chicago Illinois Wee
 
 Use a flatbed if your car is all-wheel drive, front-wheel drive with the front axle damaged, has suspension failure, or sits too low to accept wheel-lift equipment without scraping. Wheel-lift tows are cheaper, typically $75 to $120 for a local run, but they lift only two wheels off the ground. Dragging a seized axle or a damaged driveshaft on a wheel-lift truck will create new damage you will pay to fix.
 
-If you are unsure, tell the dispatcher your make, model, drivetrain type, and what is wrong with the car. A reputable operator will tell you which truck 
+If you are unsure, tell the dispatcher your make, model, drivetrain type, and what is wrong with the car. A reputable operator will tell you which truck type is appropriate. Never let a company send a wheel-lift truck for an AWD vehicle to save money on your bill.
+
 ![tow truck loading car](/images/towing-cost-chicago-illinois-flatbed-rates/mid.jpg)
 *Photo: Pexels*
-type is appropriate. Never let a company send a wheel-lift truck for an AWD vehicle to save money on your bill.
 
 ## What Should I Do Right Now While I Wait for the Flatbed?
 

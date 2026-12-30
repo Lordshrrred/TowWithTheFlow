@@ -58,11 +58,11 @@ If you do call yourself, be careful with anyone who just stops and offers help. 
 
 - Ask for the company name, a quoted price, and where they're taking the car.
 - Get the price in writing or by text before the hookup.
-- Ask whether it's a flatbed. All-wheel-drive and low-clearance cars should go on a flatbed. See [how to kno
+- Ask whether it's a flatbed. All-wheel-drive and low-clearance cars should go on a flatbed. See [how to know if your car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/).
+- Never sign a blank authorization form.
+
 ![hazard lights car road](/images/car-broke-down-on-boston-highway-who-to-call/mid.jpg)
 *Photo: Pexels*
-w if your car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/).
-- Never sign a blank authorization form.
 
 For realistic numbers, check [how much it costs to tow a car in Boston](/how-much-does-it-cost-to-tow-a-car-in-boston-massachusetts/) before you agree to a price on the shoulder.
 

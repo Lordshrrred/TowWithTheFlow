@@ -48,10 +48,10 @@ Denver gets real winters. A snowstorm breakdown means every tow truck in the met
 
 If you have coverage through your insurance, check your policy limits before authorizing a long tow. Some policies cap reimbursement at 15 miles or a flat dollar amount, and anything beyond that comes out of your pocket. [GEICO Roadside Assistance Towing Limits: How Many Miles Coverage You Get](/geico-roadside-assistance-towing-limits-how-many-miles/) walks through how one major insurer structures this.
 
-## What It Mi
+## What It Might Cost
+
 ![tow truck loading car](/images/towing-cost-in-denver-to-repair-shop-distance-fees/mid.jpg)
 *Photo: Pexels*
-ght Cost
 
 | Situation | Estimated Total |
 |---|---|

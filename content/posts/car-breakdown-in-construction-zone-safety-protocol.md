@@ -50,10 +50,10 @@ Skip both if you're in an active work lane or surrounded by construction equipme
 
 If you're stopped on a cleared shoulder or past the active work area, reflective triangles are your safer option. Place the first one directly behind your car, the second about 100 feet back, and the third about 300 feet back. In a standard construction zone with reduced speed limits (commonly 55 mph or lower), those distances give drivers a fighting chance to react.
 
-Flares are acceptable only if you're on a dead-still, wide shoulder with no fuel leaks visible. See [Emergency Triangle vs Flares: Which Is Safer on the Highway?](/emergency-triangle-vs-flares-which-is-safer-
+Flares are acceptable only if you're on a dead-still, wide shoulder with no fuel leaks visible. See [Emergency Triangle vs Flares: Which Is Safer on the Highway?](/emergency-triangle-vs-flares-which-is-safer-on-highway/) for a full comparison.
+
 ![mechanic car repair](/images/car-breakdown-in-construction-zone-safety-protocol/mid.jpg)
 *Photo: Pexels*
-on-highway/) for a full comparison.
 
 ## Who Do I Actually Call, and What Do I Tell Them?
 

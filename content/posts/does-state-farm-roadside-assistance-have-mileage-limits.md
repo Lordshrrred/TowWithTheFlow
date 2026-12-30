@@ -55,10 +55,10 @@ Storage fees are the other trap. If the car sits at a shop or yard for several d
 
 ## Does the Mileage Limit Change After an Accident?
 
-It can. Towing after a 
+It can. Towing after a collision often falls under your collision coverage rather than Emergency Road Service, and the rules differ. A breakdown (dead battery, flat, mechanical failure) is a roadside assistance event. A crash is usually a claims event.
+
 ![roadside assistance car](/images/does-state-farm-roadside-assistance-have-mileage-limits/mid.jpg)
 *Photo: Pexels*
-collision often falls under your collision coverage rather than Emergency Road Service, and the rules differ. A breakdown (dead battery, flat, mechanical failure) is a roadside assistance event. A crash is usually a claims event.
 
 If you hit something or someone hit you, call the claims line and tell them you need a tow. Don't assume the roadside add-on applies. For how this works with other carriers, see [how far insurance will tow your car after a breakdown](/how-far-will-insurance-tow-my-car-after-a-breakdown/) and [who pays for towing after a not-at-fault accident](/who-pays-for-towing-after-a-car-accident-not-my-fault/).
 

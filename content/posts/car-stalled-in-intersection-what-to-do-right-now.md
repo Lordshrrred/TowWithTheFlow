@@ -46,10 +46,10 @@ Do not stand at the driver's door talking to other drivers or looking under the 
 
 ## Who Do I Call to Get the Car Towed After a Stall?
 
-Call your roadside assistance provider first. AAA, GEICO roadside, S
+Call your roadside assistance provider first. AAA, GEICO roadside, State Farm roadside, and Allstate all dispatch tow trucks, and using a covered tow costs you nothing out of pocket. If you are not covered, call a local tow directly. Expect to pay $75 to $125 for a short local tow in most U.S. cities.
+
 ![mechanic car engine](/images/car-stalled-in-intersection-what-to-do-right-now/mid.jpg)
 *Photo: Pexels*
-tate Farm roadside, and Allstate all dispatch tow trucks, and using a covered tow costs you nothing out of pocket. If you are not covered, call a local tow directly. Expect to pay $75 to $125 for a short local tow in most U.S. cities.
 
 Give the dispatcher your exact cross streets, not just a neighborhood. Tell them the car is in or near a traffic intersection so they know to prioritize. Most tow trucks arrive within 30 to 60 minutes in urban areas. If you want to understand what your insurance actually covers for a situation like this, [this breakdown on towing coverage is worth reading before you get billed.](/does-insurance-cover-towing-if-car-is-not-driveable/)
 

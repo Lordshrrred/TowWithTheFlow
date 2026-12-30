@@ -58,10 +58,10 @@ If it's extreme weather, run the engine only if the car is drivable and ventilat
 
 ## How Much Will It Cost to Pay for My Own Tow?
 
-Expect roughly $75 to $150 for a lo
+Expect roughly $75 to $150 for a local tow of a few miles, plus a per-mile charge beyond that, with after-hours and holiday surcharges common. Flatbeds cost more than hook-and-chain trucks, and highway recoveries cost more than parking-lot pulls. Prices vary by region, so treat these as ballpark figures.
+
 ![tow truck loading car](/images/tow-truck-wont-come-roadside-assistance-what-to-do/mid.jpg)
 *Photo: Pexels*
-cal tow of a few miles, plus a per-mile charge beyond that, with after-hours and holiday surcharges common. Flatbeds cost more than hook-and-chain trucks, and highway recoveries cost more than parking-lot pulls. Prices vary by region, so treat these as ballpark figures.
 
 Protect yourself on price:
 

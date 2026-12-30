@@ -48,12 +48,12 @@ Warning signs of a predatory tow: no company name on the truck, a price that cha
 
 If you're stranded and the driver won't budge:
 
-- **Call your insurer or auto club first.** Many policies include r
-![tow truck loading car](/images/tow-truck-refused-to-tow-without-payment-first/mid.jpg)
-*Photo: Pexels*
-oadside coverage, and the company pays the tow operator directly. Check whether [State Farm roadside assistance includes towing](/does-state-farm-roadside-assistance-include-towing/) or [how far AAA will tow for free](/how-far-will-aaa-tow-my-car-for-free/) before you pay out of pocket.
+- **Call your insurer or auto club first.** Many policies include roadside coverage, and the company pays the tow operator directly. Check whether [State Farm roadside assistance includes towing](/does-state-farm-roadside-assistance-include-towing/) or [how far AAA will tow for free](/how-far-will-aaa-tow-my-car-for-free/) before you pay out of pocket.
 - **Call 911 if you're in danger.** A disabled car in a travel lane is an emergency. Police can help clear the road and sometimes call a rotation tow with regulated rates.
 - **Move to safety.** Stay out of the car if you're on a busy shoulder, ideally behind a guardrail.
+
+![tow truck loading car](/images/tow-truck-refused-to-tow-without-payment-first/mid.jpg)
+*Photo: Pexels*
 
 ## Can I Get My Money Back If I Overpaid?
 

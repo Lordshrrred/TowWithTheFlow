@@ -47,10 +47,10 @@ For a broader look at how comprehensive coverage interacts with towing costs, se
 
 You pay the overage directly to the tow company at the time of service or upon delivery of the vehicle. The tow driver is not going to wait for an insurance check. Get a written receipt showing the total charge, the mileage, and the destination. You will need that if you plan to dispute anything or submit the overage to a flex spending account or reimbursement program.
 
-If you are on a highway and the tow is going to be long, ask the dispatcher upfront for a mileage estimate and a rate per mile. Most tow companies charge a hookup fee (often $50 to $7
+If you are on a highway and the tow is going to be long, ask the dispatcher upfront for a mileage estimate and a rate per mile. Most tow companies charge a hookup fee (often $50 to $75) plus a per-mile rate (typically $3 to $7 per mile depending on region and vehicle type). Do that math before the truck rolls so you know your out-of-pocket exposure.
+
 ![tow truck loading car](/images/usaa-roadside-assistance-towing-coverage-limit/mid.jpg)
 *Photo: Pexels*
-5) plus a per-mile rate (typically $3 to $7 per mile depending on region and vehicle type). Do that math before the truck rolls so you know your out-of-pocket exposure.
 
 If you are stuck somewhere remote or the vehicle requires a flatbed or a winch-out, costs escalate fast. A winch recovery alone can run $150 to $300 before any mileage. USAA's $100 limit will not touch a situation like that.
 

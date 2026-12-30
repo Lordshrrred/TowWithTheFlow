@@ -61,10 +61,10 @@ Two ways to avoid overage:
 - **Tow to the nearest reputable shop,** then move the car later. Many shops will hold it for a day or two.
 - **Pay the difference to reach your preferred shop.** Ask the driver for the total in advance, in writing or by text.
 
-If you're deciding between a short tow and a long one, [how far insurance will tow after a breakdown](/how-far-wi
+If you're deciding between a short tow and a long one, [how far insurance will tow after a breakdown](/how-far-will-insurance-tow-my-car-after-breakdown/) covers the real-world limits.
+
 ![tow truck loading car](/images/towing-limit-roadside-assistance-policy-how-many-miles/mid.jpg)
 *Photo: Pexels*
-ll-insurance-tow-my-car-after-breakdown/) covers the real-world limits.
 
 ## Does the Mileage Limit Reset Every Time I Call?
 

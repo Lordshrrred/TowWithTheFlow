@@ -54,13 +54,13 @@ If you're not sure where to go, the nearest AAA Approved Auto Repair facility is
 
 AAA's free tow covers one vehicle you're in or associated with, and it usually does not cover certain situations. These are the ones that catch people:
 
-- **Accidents.** Many plans cover towing after a collision, but with limits. See [whether AAA covers towing after an at-fault accident](/does-aaa-cover-towing-after-an-at-fault-accident/) an
-![tow truck loading car](/images/how-far-will-aaa-tow-my-car-for-free/mid.jpg)
-*Photo: Pexels*
-d [whether it covers accidents or only breakdowns](/does-aaa-cover-towing-cost-after-accident-or-only-breakdowns/).
+- **Accidents.** Many plans cover towing after a collision, but with limits. See [whether AAA covers towing after an at-fault accident](/does-aaa-cover-towing-after-an-at-fault-accident/) and [whether it covers accidents or only breakdowns](/does-aaa-cover-towing-cost-after-accident-or-only-breakdowns/).
 - **Someone else driving your car.** Coverage follows the member, not always the vehicle. Read [how AAA handles someone else driving your car](/does-aaa-cover-towing-for-someone-else-driving-my-car/).
 - **Heavy, oversized, or modified vehicles.** Lifted trucks, dually pickups, and anything needing specialized equipment may trigger extra charges.
 - **Stuck or recovery situations.** A car in a ditch, mud, or snow bank may count as winching, not towing, and has its own limits.
+
+![tow truck loading car](/images/how-far-will-aaa-tow-my-car-for-free/mid.jpg)
+*Photo: Pexels*
 
 Your plan also caps the number of service calls per year, commonly four. A fifth tow in the same membership year gets billed.
 

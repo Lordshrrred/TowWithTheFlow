@@ -62,10 +62,10 @@ The most common cause is a broken or slipped serpentine belt, followed by low fl
 - **Leaking hose or low fluid.** A burst high-pressure line dumps fluid fast. Look for a reddish or amber puddle near the front. A pump running dry whines and can seize.
 
 **Electric systems** (EPS, common on newer Hondas, Toyotas, Fords, and most modern cars):
-- No fluid or belt to check. A failure usually shows a steering wheel or "EPS" warning light. Causes include a failed motor, a sensor fault, or low voltage. A tired battery or failing alternator can trigger it. Sometimes shutting the car off and restarting restores assist temporarily. Don't count on it l
+- No fluid or belt to check. A failure usually shows a steering wheel or "EPS" warning light. Causes include a failed motor, a sensor fault, or low voltage. A tired battery or failing alternator can trigger it. Sometimes shutting the car off and restarting restores assist temporarily. Don't count on it lasting.
+
 ![mechanic car repair](/images/power-steering-went-out-while-driving-is-it-safe-to-drive-home/mid.jpg)
 *Photo: Pexels*
-asting.
 
 ## What Should I Check Before Deciding?
 

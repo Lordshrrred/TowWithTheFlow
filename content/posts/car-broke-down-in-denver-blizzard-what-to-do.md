@@ -53,10 +53,10 @@ If you have any emergency supplies in the car, now is the time to use them. A my
 
 ## How Long Will I Wait for a Tow in a Denver Blizzard?
 
-Expect 90 minutes to 3 hours during a declared snow emergency. Response times are much longer than usual because every tow company in the 
+Expect 90 minutes to 3 hours during a declared snow emergency. Response times are much longer than usual because every tow company in the metro is running at full capacity. [Emergency tow truck response times in Denver](/emergency-tow-truck-response-time-denver-colorado/) are typically 30 to 60 minutes on a normal day. A blizzard doubles or triples that.
+
 ![mechanic car repair](/images/car-broke-down-in-denver-blizzard-what-to-do/mid.jpg)
 *Photo: Pexels*
-metro is running at full capacity. [Emergency tow truck response times in Denver](/emergency-tow-truck-response-time-denver-colorado/) are typically 30 to 60 minutes on a normal day. A blizzard doubles or triples that.
 
 Specific bottlenecks where you'll wait longest:
 

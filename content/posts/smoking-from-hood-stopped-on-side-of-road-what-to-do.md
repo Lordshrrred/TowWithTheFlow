@@ -49,10 +49,10 @@ If your temperature gauge was pegged into the red before you stopped, you have a
 
 Do not drive it. A car that is visibly smoking from the hood is telling you the engine is in distress. Driving even a quarter mile in that condition can warp a cylinder head, seize an engine, or start a fire.
 
-The only exception worth considering: if the temperature gauge drops back to normal within a few minutes of idling down, the smoke completely stops, and you have a strong reason to believe it was a one-time coolant splash on the exhaust (not a leak), you might carefully drive a short distance with the heat blasting on full to help cool the engine. But if there is any doubt, call a tow. An engine replacement costs several thousand do
+The only exception worth considering: if the temperature gauge drops back to normal within a few minutes of idling down, the smoke completely stops, and you have a strong reason to believe it was a one-time coolant splash on the exhaust (not a leak), you might carefully drive a short distance with the heat blasting on full to help cool the engine. But if there is any doubt, call a tow. An engine replacement costs several thousand dollars. A tow runs $75 to $200 for most local distances. That math is simple.
+
 ![mechanic car repair](/images/smoking-from-hood-stopped-on-side-of-road-what-to-do/mid.jpg)
 *Photo: Pexels*
-llars. A tow runs $75 to $200 for most local distances. That math is simple.
 
 If the oil pressure warning light came on before the smoke started, stop reading and call a tow now. Driving with no oil pressure destroys engines in minutes. See [what to do when the oil pressure warning light comes on while driving](/oil-pressure-warning-light-came-on-driving-what-to-do/) for a full breakdown.
 

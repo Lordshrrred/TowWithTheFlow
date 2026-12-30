@@ -52,10 +52,10 @@ If you've got coolant or distilled water, you can add it to the reservoir after 
 
 Only if the cause was minor and the coolant level is back to normal, and even then, drive to the nearest exit or shop, not the rest of your trip.
 
-Restarting is reasonable when the gauge was high but nothing visibly leaked, you topped off the coolant, and the temp stays normal after restart. Watch the gauge constantly. If it starts climbing again, shut it off. A repeat overheat means something is actually failing: a stuck thermostat, dead radiator fan, failed water pump, or a coolant leak. We co
+Restarting is reasonable when the gauge was high but nothing visibly leaked, you topped off the coolant, and the temp stays normal after restart. Watch the gauge constantly. If it starts climbing again, shut it off. A repeat overheat means something is actually failing: a stuck thermostat, dead radiator fan, failed water pump, or a coolant leak. We cover that pattern in [car overheating every few miles](/car-overheating-every-few-miles-can-i-drive-or-do-i-tow/).
+
 ![mechanic engine coolant](/images/car-overheating-on-freeway-should-i-pull-over-or-keep-driving/mid.jpg)
 *Photo: Pexels*
-ver that pattern in [car overheating every few miles](/car-overheating-every-few-miles-can-i-drive-or-do-i-tow/).
 
 Call a tow instead if:
 

@@ -52,10 +52,10 @@ If you know you are going to need a long tow, ask the dispatcher upfront what th
 
 AAA limits you to four service calls per membership year, not per vehicle. That four-call limit covers all roadside services combined: tows, jump starts, lockouts, fuel delivery, and tire changes. A tow counts as one call regardless of how many miles it covers.
 
-If you hit your four-call limit before your membership renews, AAA can still dispatch a truck, but you pay the full cost yourself. Families with multiple drivers on one membership burn through calls faster than solo members, so it is wo
+If you hit your four-call limit before your membership renews, AAA can still dispatch a truck, but you pay the full cost yourself. Families with multiple drivers on one membership burn through calls faster than solo members, so it is worth tracking usage if you have had a rough stretch of car trouble.
+
 ![tow truck loading car](/images/aaa-towing-coverage-miles-per-year-limit/mid.jpg)
 *Photo: Pexels*
-rth tracking usage if you have had a rough stretch of car trouble.
 
 This is different from the miles-per-call cap. You can call four times and get four 100-mile tows on AAA Plus. What you cannot do is call a fifth time and expect coverage.
 

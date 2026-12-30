@@ -54,10 +54,10 @@ If your car needed a flatbed and got hooked to a wheel-lift, that is a bigger de
 
 ## How Do I Get the Tow Company to Pay for Repairs?
 
-Send a written claim with photos, the invoice, and
+Send a written claim with photos, the invoice, and a repair estimate within a few days. Phone calls get forgotten. Emails and certified letters create a record.
+
 ![tow truck loading car](/images/what-happens-if-tow-truck-driver-damages-wheels-during-tow/mid.jpg)
 *Photo: Pexels*
- a repair estimate within a few days. Phone calls get forgotten. Emails and certified letters create a record.
 
 1. **Get an estimate** from a wheel repair shop or dealer. Cosmetic alloy refinishing is often cheaper than replacement, but a cracked or bent wheel usually must be replaced for safety.
 2. **Email the tow company** the photos, invoice number, date, and estimate. Ask for their insurance carrier's claim contact.

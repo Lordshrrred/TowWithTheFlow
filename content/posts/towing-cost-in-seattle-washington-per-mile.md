@@ -57,10 +57,10 @@ A few local factors:
 - **Bridges:** the SR-520 floating bridge has tolls, and you should ask whether a tolled route would be added to your bill. See [towing cost with Seattle bridge tolls](/towing-cost-seattle-washington-bridge-tolls/)
 - **Hills and tight streets:** Capitol Hill, Queen Anne, and West Seattle have steep grades and narrow streets that can complicate loading
 
-If you're stopped on a freeway shoulder, call 911 first if you feel unsafe, then arrange the tow. Washington State Patrol often coo
+If you're stopped on a freeway shoulder, call 911 first if you feel unsafe, then arrange the tow. Washington State Patrol often coordinates highway tows, and you may be assigned a rotation company rather than choosing your own.
+
 ![tow truck loading car](/images/towing-cost-in-seattle-washington-per-mile/mid.jpg)
 *Photo: Pexels*
-rdinates highway tows, and you may be assigned a rotation company rather than choosing your own.
 
 ## Should I Ask for a Flatbed, and Does It Cost More?
 

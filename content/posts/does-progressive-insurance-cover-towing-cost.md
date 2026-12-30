@@ -47,10 +47,10 @@ If you're stopped on a highway, don't spend twenty minutes hunting through paper
 
 ## How Much Will I Pay If Progressive Doesn't Cover the Tow?
 
-Expect roughly $75 to $150 for a local tow of a few miles, with a per-mile ch
+Expect roughly $75 to $150 for a local tow of a few miles, with a per-mile charge on top once you pass the included distance. Flatbeds, nights, weekends, and heavy traffic areas run higher. Check [How Much Does Emergency Towing Cost on Weekends](/how-much-does-emergency-towing-cost-on-weekends/) before you accept a quote at 2 a.m.
+
 ![tow truck loading car](/images/does-progressive-insurance-cover-towing-cost/mid.jpg)
 *Photo: Pexels*
-arge on top once you pass the included distance. Flatbeds, nights, weekends, and heavy traffic areas run higher. Check [How Much Does Emergency Towing Cost on Weekends](/how-much-does-emergency-towing-cost-on-weekends/) before you accept a quote at 2 a.m.
 
 Three habits protect your wallet:
 

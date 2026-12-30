@@ -50,11 +50,11 @@ Here are real-route estimates based on current Indianapolis market rates:
 | Stalled on I-65 near downtown, tow to Broad Ripple shop | 5 miles | $70 to $135 |
 | Breakdown on I-465 near Greenwood, tow to Southport shop | 4 miles | $66 to $128 |
 | Dead battery on Keystone Ave, tow to Nora area shop | 3 miles | $62 to $121 |
-| Accident on I-70 near Plainfield, tow to Speedway | 7 miles | $81 to $1
+| Accident on I-70 near Plainfield, tow to Speedway | 7 miles | $81 to $149 |
+| Blown tire on I-69 near Fishers, tow to Geist area | 6 miles | $74 to $142 |
+
 ![tow truck loading car](/images/towing-cost-indianapolis-indiana-per-mile/mid.jpg)
 *Photo: Pexels*
-49 |
-| Blown tire on I-69 near Fishers, tow to Geist area | 6 miles | $74 to $142 |
 
 These are cash or card estimates without insurance. If you have roadside assistance through your insurer or motor club, your out-of-pocket may be zero or capped at a fixed reimbursement limit.
 

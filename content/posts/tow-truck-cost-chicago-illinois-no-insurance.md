@@ -51,10 +51,10 @@ Ask these exact questions on the phone:
 
 Be wary of anyone who won't quote a number or says "we'll figure it out when we get there." That is how a $150 tow becomes $400. Illinois requires towers to be licensed, and a legitimate driver will show company ID and give you an itemized receipt. Take photos of your car before the hookup so there's a record if something gets damaged. If it does, [who pays when a tow truck damages your car in Chicago](/tow-truck-damaged-my-car-who-pays-chicago/) explains your options.
 
-Prices are also negotiable
+Prices are also negotiable more often than people think. [Can you negotiate tow truck price](/can-you-negotiate-tow-truck-price/) covers what works.
+
 ![tow truck loading car](/images/tow-truck-cost-chicago-illinois-no-insurance/mid.jpg)
 *Photo: Pexels*
- more often than people think. [Can you negotiate tow truck price](/can-you-negotiate-tow-truck-price/) covers what works.
 
 ## What Do I Do Right Now If My Car Dies and I Have No Insurance?
 

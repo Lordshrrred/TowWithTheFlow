@@ -58,10 +58,10 @@ No coverage? Read [towing cost in Seattle with no roadside assistance](/towing-c
 
 ## What Questions Should I Ask Before I Agree to the Price?
 
-Ask for a total, not a rate. A quote like "$85 hookup" tells you almost nothing about t
+Ask for a total, not a rate. A quote like "$85 hookup" tells you almost nothing about the final bill. Ask these exact questions:
+
 ![tow truck loading car](/images/towing-cost-seattle-washington-flatbed-2/mid.jpg)
 *Photo: Pexels*
-he final bill. Ask these exact questions:
 
 - "What is the total, including mileage, to take my car from [location] to [destination]?"
 - "Is that a flatbed, and is it available right now?"

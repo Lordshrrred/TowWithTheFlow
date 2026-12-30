@@ -47,10 +47,10 @@ Your phone's GPS is the most reliable backup. Open Google Maps or Apple Maps and
 
 ## Is It Safe to Wait at a Rest Stop Alone?
 
-Rest stops are generally sa
+Rest stops are generally safer waiting spots than a highway shoulder, which is why you want to stay put rather than walk anywhere. Stay inside the building or near the vending area if it is staffed. If it is late at night and the rest stop feels isolated, stay near other travelers and keep your phone charged.
+
 ![hazard lights car road](/images/locked-keys-in-car-highway-rest-stop-what-to-do/mid.jpg)
 *Photo: Pexels*
-fer waiting spots than a highway shoulder, which is why you want to stay put rather than walk anywhere. Stay inside the building or near the vending area if it is staffed. If it is late at night and the rest stop feels isolated, stay near other travelers and keep your phone charged.
 
 Do not accept help from strangers offering to slim-jim your door. Beyond the obvious security risk, an amateur using a slim-jim on a modern car with side-curtain airbags can trigger an airbag deployment or damage the door seal. A professional locksmith uses proper tools specific to your vehicle's lock cylinder.
 

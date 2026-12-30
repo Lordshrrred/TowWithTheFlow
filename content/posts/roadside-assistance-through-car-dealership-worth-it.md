@@ -36,10 +36,10 @@ Your auto insurance policy may already include roadside assistance for a few dol
 
 ## When Is the Dealership Plan Actually the Better Choice?
 
-It makes sense in two situations. First, if the manufacturer includes it free with a new vehicle purchase, take it. There is no cost decision to make, and it is a solid backup layer during the warranty period. Second, if you bought a luxury or specialty vehicle and the dealer's plan covers transportation to a certified shop with loaner car service, that benefit alone can justify the cost. BMW, Mercedes-Benz, and Lexus dealership programs sometimes include towing plus a loaner vehicle or hotel reimbursement if you break down far from home. That is genuinely useful and hard to replicate with a basic insur
+It makes sense in two situations. First, if the manufacturer includes it free with a new vehicle purchase, take it. There is no cost decision to make, and it is a solid backup layer during the warranty period. Second, if you bought a luxury or specialty vehicle and the dealer's plan covers transportation to a certified shop with loaner car service, that benefit alone can justify the cost. BMW, Mercedes-Benz, and Lexus dealership programs sometimes include towing plus a loaner vehicle or hotel reimbursement if you break down far from home. That is genuinely useful and hard to replicate with a basic insurance add-on.
+
 ![roadside assistance car](/images/roadside-assistance-through-car-dealership-worth-it/mid.jpg)
 *Photo: Pexels*
-ance add-on.
 
 Do not pay extra for dealership roadside on a used vehicle purchase if you already carry AAA or a robust insurance roadside rider. The programs rarely stack. You will file with one and forfeit the other.
 

@@ -47,10 +47,10 @@ Call 911 first if you're in an active lane or if there's any safety risk. For a 
 
 ## Does Insurance or AAA Cover Towing in Memphis?
 
-Most comprehensive auto insurance policies include roadside assistance as an add-on, and it typically covers $50 to $100 of towing cost per incident. That covers a short local Memphis tow most of the time, 
+Most comprehensive auto insurance policies include roadside assistance as an add-on, and it typically covers $50 to $100 of towing cost per incident. That covers a short local Memphis tow most of the time, but not a long haul to a specialty shop in Bartlett or a recovery situation off the shoulder of I-55 near the Mississippi state line.
+
 ![tow truck loading car](/images/towing-cost-memphis-tennessee-local-rate/mid.jpg)
 *Photo: Pexels*
-but not a long haul to a specialty shop in Bartlett or a recovery situation off the shoulder of I-55 near the Mississippi state line.
 
 AAA Basic covers towing up to 5 miles, which in Memphis traffic geography might not even get you from the I-40/Covington Pike interchange to the nearest dealership. AAA Plus bumps coverage to 100 miles, which handles nearly any in-metro or mid-state tow. Progressive and State Farm both offer roadside towing reimbursement, but you typically pay out of pocket first and get reimbursed later. Check your policy before you're stranded, not during. For State Farm specifics, see [State Farm roadside assistance towing coverage limits](/state-farm-roadside-assistance-towing-coverage-limit/).
 

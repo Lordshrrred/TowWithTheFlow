@@ -64,13 +64,13 @@ For more detail on how long it is safe to wait and what to expect from highway t
 
 Call in this order based on what you have.
 
-1. **Your roadside assistance plan 
-![hazard lights car road](/images/flat-tire-on-highway-no-spare-what-to-do/mid.jpg)
-*Photo: Pexels*
-first.** Check your insurance app, your AAA card, or your vehicle's built-in concierge button (OnStar, BMW Assist, etc.). Many auto insurance policies include roadside assistance as an add-on. GEICO, Progressive, and State Farm all offer it. [Progressive's towing coverage](/progressive-insurance-towing-coverage-how-much-will-they-pay/) and [State Farm's roadside limits](/state-farm-roadside-assistance-towing-coverage-limit/) both have per-incident caps worth knowing before you assume you're fully covered.
+1. **Your roadside assistance plan first.** Check your insurance app, your AAA card, or your vehicle's built-in concierge button (OnStar, BMW Assist, etc.). Many auto insurance policies include roadside assistance as an add-on. GEICO, Progressive, and State Farm all offer it. [Progressive's towing coverage](/progressive-insurance-towing-coverage-how-much-will-they-pay/) and [State Farm's roadside limits](/state-farm-roadside-assistance-towing-coverage-limit/) both have per-incident caps worth knowing before you assume you're fully covered.
 2. **AAA.** If you are a member, AAA dispatches directly and covers a flat tire service or tow depending on your membership tier.
 3. **A local tow company.** Search your location on Google Maps for the nearest tow truck. Tell them you have a flat with no spare and need a flatbed or wheel-lift to a tire shop. Confirm the rate before they hook up your car.
 4. **911 or 511.** If you are in a genuinely dangerous position, such as a narrow bridge or active lane, call 911. State DOT courtesy patrol trucks also patrol major interstates in many states and will stop to assist.
+
+![hazard lights car road](/images/flat-tire-on-highway-no-spare-what-to-do/mid.jpg)
+*Photo: Pexels*
 
 ---
 

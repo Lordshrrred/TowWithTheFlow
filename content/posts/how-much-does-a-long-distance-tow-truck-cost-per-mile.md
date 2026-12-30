@@ -58,10 +58,10 @@ Most standard roadside assistance plans do not cover long distance towing at ful
 
 AAA Classic, for example, covers up to 5 miles per tow. AAA Plus covers up to 100 miles, and AAA Premier covers up to 200 miles. If you need 300 miles, even Premier members pay out of pocket for the overage. [How far AAA will tow your car for free breaks down the exact numbers by membership tier](/how-far-will-aaa-tow-your-car-for-free/).
 
-Insurance-based roadside assistance is usually worse. GEICO, Progressive, and most others cap towing reimbursem
+Insurance-based roadside assistance is usually worse. GEICO, Progressive, and most others cap towing reimbursement at $50 to $100 per incident, which covers a local tow but leaves a large gap on anything over 50 miles. [Progressive's roadside assistance towing distance limit](/progressive-roadside-assistance-towing-distance-limit/) is a good example of how these caps work in practice.
+
 ![tow truck loading car](/images/how-much-does-a-long-distance-tow-truck-cost-per-mile/mid.jpg)
 *Photo: Pexels*
-ent at $50 to $100 per incident, which covers a local tow but leaves a large gap on anything over 50 miles. [Progressive's roadside assistance towing distance limit](/progressive-roadside-assistance-towing-distance-limit/) is a good example of how these caps work in practice.
 
 If you're using a credit card roadside benefit, read the fine print. Many reimburse only a set dollar amount, not the full bill.
 

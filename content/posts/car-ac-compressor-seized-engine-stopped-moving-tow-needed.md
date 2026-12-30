@@ -46,10 +46,10 @@ Get safe first, then make your calls. Here is the sequence:
 
 Do not try to disconnect the AC compressor yourself on the side of the road to "bypass" it. That bypass requires removing the belt and installing a shorter bypass belt sized for your specific vehicle. It is a shop job, not a shoulder job.
 
-If you are curio
+If you are curious whether your roadside coverage actually applies here, [this breakdown of what insurance covers when a car is not driveable](/does-insurance-cover-towing-if-car-is-not-driveable/) is worth a quick read while you wait.
+
 ![tow truck loading car](/images/car-ac-compressor-seized-engine-stopped-moving-tow-needed/mid.jpg)
 *Photo: Pexels*
-us whether your roadside coverage actually applies here, [this breakdown of what insurance covers when a car is not driveable](/does-insurance-cover-towing-if-car-is-not-driveable/) is worth a quick read while you wait.
 
 ## What Is This Going to Cost to Fix?
 

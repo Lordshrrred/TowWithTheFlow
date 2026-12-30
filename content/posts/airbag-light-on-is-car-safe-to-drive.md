@@ -48,10 +48,10 @@ Treat it as a different situation and have the car inspected before you keep dri
 
 Look for a deployed bag, a damaged dash or steering wheel cover, or crash damage near the front sensors. If the car is otherwise drivable, a short trip to a shop is possible, but if the front end is crushed or fluids are leaking, don't drive it. Our guide on [the airbag light after an accident](/airbag-light-on-after-accident-can-i-still-drive-car/) covers that case in detail.
 
-If 
+If another driver caused the crash, see [who pays for towing after an accident that wasn't your fault](/who-pays-for-towing-after-a-car-accident-not-my-fault/).
+
 ![mechanic car repair](/images/airbag-light-on-is-car-safe-to-drive/mid.jpg)
 *Photo: Pexels*
-another driver caused the crash, see [who pays for towing after an accident that wasn't your fault](/who-pays-for-towing-after-a-car-accident-not-my-fault/).
 
 ## When Should I Stop Driving and Call a Tow Truck?
 

@@ -54,10 +54,10 @@ Wait about five minutes after shutoff so oil drains back to the pan, then pull t
 - **Dipstick dry or below the bottom mark:** You're low. Add oil to the full mark if you have it or can get it nearby. Use the weight printed on your oil cap, such as 5W-30 or 0W-20. Any quality oil of the right weight is better than none.
 - **Level is fine:** Do not drive. The problem is pressure, not volume. Tow it.
 - **Oil looks milky or like a coffee milkshake:** Coolant is mixing in, which points to a head gasket. See [blown head gasket symptoms](/blown-head-gasket-symptoms-should-i-tow-or-drive/). Tow it.
-- **Oil is thin, bla
+- **Oil is thin, black, and gritty:** Overdue for service, possibly sludged. Tow it.
+
 ![mechanic checking oil dipstick](/images/oil-pressure-warning-light-came-on-do-i-pull-over-immediately/mid.jpg)
 *Photo: Pexels*
-ck, and gritty:** Overdue for service, possibly sludged. Tow it.
 
 After topping off, start the engine and watch the light. If it goes out and stays out, you can drive gently to the nearest shop, not across the state. If it comes back on, even briefly, shut it off and call for a tow. If the engine makes any knocking sound at all, it's done for the day.
 

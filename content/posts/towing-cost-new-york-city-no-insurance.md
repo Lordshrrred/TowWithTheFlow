@@ -58,10 +58,10 @@ Protect yourself:
 - **Verify the company name** on the truck matches the company you called
 - **Take photos** of your car's condition before it's hooked up
 - **Never sign a blank authorization.** Make sure the total is filled in
-- **Know where it's going.** Don't let them default to a yard you've never 
+- **Know where it's going.** Don't let them default to a yard you've never heard of
+
 ![tow truck loading car](/images/towing-cost-new-york-city-no-insurance/mid.jpg)
 *Photo: Pexels*
-heard of
 
 If the driver demands more than quoted once the car is on the hook, read [what to do when a tow company charges more than quoted](/tow-company-charged-more-than-quoted-on-phone/). If a driver refuses to move your car until you pay, see [what to do when a tow truck refuses to tow without payment first](/tow-truck-refused-to-tow-without-payment-first/).
 

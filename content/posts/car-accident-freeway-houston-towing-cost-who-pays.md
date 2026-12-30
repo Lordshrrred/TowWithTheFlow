@@ -50,10 +50,10 @@ Texas has a serious uninsured motorist problem, and Houston freeways see plenty 
 
 - **Uninsured Motorist Property Damage (UMPD):** If you carry this coverage, it pays for your car and typically covers towing. Check your declarations page.
 - **Collision coverage:** Covers your vehicle regardless of fault. Your insurer pays and then pursues the other driver.
-- **Roadside assistance add-on:** If you have it t
+- **Roadside assistance add-on:** If you have it through your insurer, AAA, or a credit card, it covers the tow but not the car damage itself.
+
 ![tow truck loading car](/images/car-accident-freeway-houston-towing-cost-who-pays/mid.jpg)
 *Photo: Pexels*
-hrough your insurer, AAA, or a credit card, it covers the tow but not the car damage itself.
 
 If you are carrying only liability coverage (the Texas state minimum), you are responsible for your own tow out of pocket. A local haul from the 59/610 interchange area to a shop in Greenway Plaza or Midtown will run you $150 to $225 cash.
 

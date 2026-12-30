@@ -56,10 +56,10 @@ The most likely causes, in order:
 
 **Loose wheel bearing.** A failing wheel bearing can produce a grinding or rumbling noise that changes with speed and feels worse in turns. It may seem worse during braking because weight shifts to the front axle. This is a separate issue but equally serious.
 
-**Debris.** A small rock or road debris can wedge between the pad and rotor and produce a grinding sound that disappears after a few brake applications. If the n
+**Debris.** A small rock or road debris can wedge between the pad and rotor and produce a grinding sound that disappears after a few brake applications. If the noise stops within a mile of driving, this was likely the cause.
+
 ![car wheel brake inspection](/images/car-making-grinding-noise-when-braking-safe-to-drive/mid.jpg)
 *Photo: Pexels*
-oise stops within a mile of driving, this was likely the cause.
 
 ## What Should I Do Right Now if I'm on the Road?
 

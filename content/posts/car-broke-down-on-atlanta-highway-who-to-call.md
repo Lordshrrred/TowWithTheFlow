@@ -47,10 +47,10 @@ Expect 30 to 60 minutes during normal traffic. During rush hour on I-285 or the 
 
 Atlanta traffic is not forgiving. A tow truck coming from Marietta to reach you near the I-75/I-285 interchange at the top of the Perimeter is fighting the same gridlock you're stuck in. If you called through your insurance app and the estimated wait is over an hour, call a second company directly and take whoever arrives first.
 
-Give dispatchers specific information: highway number, direction of travel, nearest exit or milepost, and whether you're on the inside or outside shoulder. "Eastbound I-20 near the Lakewood Freeway exit, outside shoulder" is far more useful than "I'm on I-20 near the south sid
+Give dispatchers specific information: highway number, direction of travel, nearest exit or milepost, and whether you're on the inside or outside shoulder. "Eastbound I-20 near the Lakewood Freeway exit, outside shoulder" is far more useful than "I'm on I-20 near the south side."
+
 ![hazard lights car road](/images/car-broke-down-on-atlanta-highway-who-to-call/mid.jpg)
 *Photo: Pexels*
-e."
 
 For a realistic look at wait times by scenario, see [How Long Does It Take for a Tow Truck to Arrive](/how-long-does-it-take-for-a-tow-truck-to-arrive/).
 

@@ -42,10 +42,10 @@ A failing alternator often produces a voltage somewhere between 11 and 13 volts 
 
 Get to a safe location without shutting the engine off. Your priority order is: immediate safety, then the nearest auto parts store, then a mechanic shop. Do not aim for home if it is more than 10 to 15 minutes away.
 
-Pull into the right lane now. Turn on your hazard lights, because you may lose power suddenly with no warning. If you see your dashboard lights dimming, the speedometer dropping, or 
+Pull into the right lane now. Turn on your hazard lights, because you may lose power suddenly with no warning. If you see your dashboard lights dimming, the speedometer dropping, or the power steering getting sluggish, you have minutes left. Guide the car to the shoulder before the engine stalls completely.
+
 ![mechanic checking car battery](/images/battery-warning-light-came-on-while-driving-how-long-do-i-have/mid.jpg)
 *Photo: Pexels*
-the power steering getting sluggish, you have minutes left. Guide the car to the shoulder before the engine stalls completely.
 
 Once parked safely, call for a tow. Do not attempt to jump-start the car and keep driving if the alternator is dead. A jump start puts you right back on the depleted battery with no way to recharge it. The same outcome plays out again, just with less margin. If you need to understand your towing options and costs before you call, [this guide on how long you can wait on the side of a highway for a tow](/how-long-can-you-wait-on-side-of-highway-for-tow/) is worth a quick read while you wait.
 

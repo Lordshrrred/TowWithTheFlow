@@ -49,10 +49,10 @@ If the reservoir is empty, you have a leak or a boil-over. Adding coolant or wat
 
 If it still will not start after cooling and refilling, stop. That points to something beyond low coolant, such as a hydrolocked cylinder, a failed starter heat-soaked from the bay temperature, or internal damage. Call for the tow.
 
-One useful tip: watch the temperature gauge at the moment it overheated. A gauge that spiked fast usually means a coolant loss or a failed water p
+One useful tip: watch the temperature gauge at the moment it overheated. A gauge that spiked fast usually means a coolant loss or a failed water pump. A gauge that crept up slowly in traffic often means a stuck thermostat or a dead radiator fan.
+
 ![tow truck loading car](/images/car-overheated-and-wont-start-should-i-call-a-tow-truck/mid.jpg)
 *Photo: Pexels*
-ump. A gauge that crept up slowly in traffic often means a stuck thermostat or a dead radiator fan.
 
 ## What Will a Tow Cost, and Will Insurance Cover It?
 

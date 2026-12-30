@@ -48,11 +48,11 @@ Look before you touch anything, because most dangerous situations are visible wi
 1. Engine off. Hazards on.
 2. Check the dash. Was the temperature gauge in the red or the oil light on before you stopped?
 3. Walk around the car. Look under it for drips and check each wheel. A wheel too hot to hold your hand near points to a dragging brake.
-4. Wait 15 to 20 
+4. Wait 15 to 20 minutes before opening the hood. Then look for visible smoke, wet spots, shredded belt pieces, or melted wire insulation.
+5. Sniff near each wheel and the engine bay to locate the source.
+
 ![mechanic car repair](/images/car-making-burning-smell-after-driving-should-i-pull-over/mid.jpg)
 *Photo: Pexels*
-minutes before opening the hood. Then look for visible smoke, wet spots, shredded belt pieces, or melted wire insulation.
-5. Sniff near each wheel and the engine bay to locate the source.
 
 One practical tip: if you smell it after a hard stop or long descent, touch-test is not safe, but a quick look for smoke off a single wheel tells you it's a brake, not the engine.
 

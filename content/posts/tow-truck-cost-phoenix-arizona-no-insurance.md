@@ -57,11 +57,11 @@ Ways to cut the bill:
 - **Pick a nearby repair shop** instead of your favorite one across town. You can move the car later, or get a free tow from the shop if they do the repair.
 - **Ask about flat-rate towing** to a specific destination instead of per-mile billing.
 - **Try the repair shop first.** Many Phoenix shops have their own truck or a partner who tows at a discount if you commit to the repair.
-- **Avoid the freeway pickup surcharge** if you can safely get the car to an exit or surfa
+- **Avoid the freeway pickup surcharge** if you can safely get the car to an exit or surface street, like a side street off Camelback Road or Indian School Road. Only do this if the car is drivable. Never push or limp a damaged car into traffic.
+- **Check your credit card and phone plan.** Some cards and carrier add-ons include roadside benefits even when you carry no auto policy. It's worth a two-minute check.
+
 ![tow truck loading car](/images/tow-truck-cost-phoenix-arizona-no-insurance/mid.jpg)
 *Photo: Pexels*
-ce street, like a side street off Camelback Road or Indian School Road. Only do this if the car is drivable. Never push or limp a damaged car into traffic.
-- **Check your credit card and phone plan.** Some cards and carrier add-ons include roadside benefits even when you carry no auto policy. It's worth a two-minute check.
 
 For a longer rundown, see [towing cost in Phoenix with no insurance](/towing-cost-in-phoenix-arizona-no-insurance/).
 

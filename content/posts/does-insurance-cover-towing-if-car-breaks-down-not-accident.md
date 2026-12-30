@@ -48,10 +48,10 @@ AAA does not file anything with your auto insurer. It is a separate membership s
 
 ## How Much Will a Breakdown Tow Cost If I Am Not Covered?
 
-Expect $75 to $125 for a local tow under 10 miles. Beyond that, most tow co
+Expect $75 to $125 for a local tow under 10 miles. Beyond that, most tow companies charge $3 to $7 per mile. A 50-mile tow to a dealership or specialty shop can run $250 to $400 before any after-hours or hookup fees.
+
 ![tow truck loading car](/images/does-insurance-cover-towing-if-car-breaks-down-not-accident/mid.jpg)
 *Photo: Pexels*
-mpanies charge $3 to $7 per mile. A 50-mile tow to a dealership or specialty shop can run $250 to $400 before any after-hours or hookup fees.
 
 If your engine seized, your fuel pump died on the highway, or your transmission gave out at highway speed, you are probably looking at a longer tow to a shop that can actually handle the repair. Those situations add up fast. [How much it costs to tow a car 100 miles on the interstate](/how-much-to-tow-car-100-miles-interstate/) gives you real numbers if you are facing a longer haul.
 

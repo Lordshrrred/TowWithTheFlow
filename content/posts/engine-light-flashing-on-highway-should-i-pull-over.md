@@ -42,10 +42,10 @@ None of these are drivable conditions when the light is flashing. Some, like a s
 
 You need a tow if the light is still flashing after you restart the engine. If you pull over, let the engine cool for 10 minutes, restart it, and the light is now steady instead of flashing, you may be able to drive carefully to a nearby shop at low speeds with no hard acceleration. But if it starts flashing again within a few minutes, stop again and call for a tow.
 
-Do not drive on the highway with a flashing check engine light u
+Do not drive on the highway with a flashing check engine light under any circumstances. Surface streets at 30 to 40 mph are a much lower-risk option if you have no choice, but a tow is the right call. If you are not sure whether your situation warrants a flatbed versus a standard tow, [this breakdown of flatbed tow requirements](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) will help you figure it out before you call.
+
 ![hazard lights car road](/images/engine-light-flashing-on-highway-should-i-pull-over/mid.jpg)
 *Photo: Pexels*
-nder any circumstances. Surface streets at 30 to 40 mph are a much lower-risk option if you have no choice, but a tow is the right call. If you are not sure whether your situation warrants a flatbed versus a standard tow, [this breakdown of flatbed tow requirements](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) will help you figure it out before you call.
 
 ## How Do I Stay Safe While Broken Down on the Highway?
 

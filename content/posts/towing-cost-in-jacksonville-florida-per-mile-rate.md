@@ -60,10 +60,10 @@ Get the total price quoted by phone, then confirm it again when the driver arriv
 
 ## What Should I Do Right Now If My Car Breaks Down in Jacksonville?
 
-Get to a safe spot first, then make the call. If you're on I-95, I-10, I-295, or the JTB (J. Turner Butler
+Get to a safe spot first, then make the call. If you're on I-95, I-10, I-295, or the JTB (J. Turner Butler Blvd), pull as far onto the shoulder as you can, turn on your hazards, and stay belted in if traffic is close.
+
 ![tow truck loading car](/images/towing-cost-in-jacksonville-florida-per-mile-rate/mid.jpg)
 *Photo: Pexels*
- Blvd), pull as far onto the shoulder as you can, turn on your hazards, and stay belted in if traffic is close.
 
 Then:
 

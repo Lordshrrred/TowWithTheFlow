@@ -62,10 +62,10 @@ Ask these exact questions:
 
 Be cautious of unsolicited tow trucks that show up at a breakdown or accident scene without being called. Cash-only demands and refusal to quote a number are red flags. Call the company yourself, or use your insurer or AAA, so you know who is coming.
 
-Write down the comp
+Write down the company name, truck number, and plate. Take a photo of your car's condition before it's loaded.
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-phoenix-arizona/mid.jpg)
 *Photo: Pexels*
-any name, truck number, and plate. Take a photo of your car's condition before it's loaded.
 
 ## Can I Get a Cheaper Tow in Phoenix?
 

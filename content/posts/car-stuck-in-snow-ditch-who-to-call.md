@@ -44,10 +44,10 @@ Mileage fees apply if you need a full tow to a shop afterward, usually $3 to $7 
 
 Give them your exact location first. "I'm on Route 9 heading north, about a mile past the junction with County Road 14" is far more useful than "I'm near the gas station." If you're on a numbered highway, look for green mile marker signs along the guardrail or shoulder. Those are accurate to within a few hundred feet and dispatchers use them constantly.
 
-Then tell them: the year, make, and model of your car, which direction the car is f
+Then tell them: the year, make, and model of your car, which direction the car is facing, how far off the road it went, and whether the car is drivable or fully stuck. A front-wheel-drive sedan that just slid off a gravel shoulder needs a different approach than an SUV that dropped two feet into a roadside ditch.
+
 ![car jump start cold weather](/images/car-stuck-in-snow-ditch-who-to-call/mid.jpg)
 *Photo: Pexels*
-acing, how far off the road it went, and whether the car is drivable or fully stuck. A front-wheel-drive sedan that just slid off a gravel shoulder needs a different approach than an SUV that dropped two feet into a roadside ditch.
 
 ## Can I Try to Drive Out Myself Before Calling Anyone?
 

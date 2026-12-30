@@ -55,10 +55,10 @@ Tell the dispatcher your drivetrain up front. "Front-wheel drive Corolla" and "A
 
 Paying the extra $25 to $75 for a flatbed is cheaper than a $2,000 transmission repair caused by the wrong truck.
 
-## How Do I Avoid Getting Overcharged on a 
+## How Do I Avoid Getting Overcharged on a Tow in Austin?
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-austin-texas/mid.jpg)
 *Photo: Pexels*
-Tow in Austin?
 
 Ask for the total price, in writing or by text, before the driver touches your car. That one habit prevents most tow disputes.
 

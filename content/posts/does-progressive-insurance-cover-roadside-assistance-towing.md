@@ -47,10 +47,10 @@ Practical tip: before the driver hooks up, ask where they plan to take the car a
 
 ## What Do I Do If I Don't Have Roadside Assistance With Progressive?
 
-Call a local tow company directly and get a price before you agree to anything. Without coverage, you pay the full bill. A typical local tow runs roughly $75 to $150 for the hook-up and first few miles, plus per-mile 
+Call a local tow company directly and get a price before you agree to anything. Without coverage, you pay the full bill. A typical local tow runs roughly $75 to $150 for the hook-up and first few miles, plus per-mile charges after that. Nights, weekends, and highway recoveries cost more. Ask whether the quote is all-in.
+
 ![tow truck loading car](/images/does-progressive-insurance-cover-roadside-assistance-towing/mid.jpg)
 *Photo: Pexels*
-charges after that. Nights, weekends, and highway recoveries cost more. Ask whether the quote is all-in.
 
 Other options worth a quick check:
 

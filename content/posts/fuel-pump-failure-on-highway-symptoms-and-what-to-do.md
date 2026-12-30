@@ -56,10 +56,10 @@ Try this once, safely, after you're parked on the shoulder:
 
 - Turn the key to "on" without starting. Listen near the back of the car. A healthy pump hums for 2 to 3 seconds as it primes. Silence points to the pump, its relay, or a fuse.
 - Look at the fuel gauge. A stuck gauge can mean you're simply out of gas. Compare this against [Ran Out of Gas on the Freeway: What to Do Right Now](/ran-out-of-gas-on-freeway-what-to-do/).
-- Note the symptoms. A dead battery or alternator problem gives you dim
+- Note the symptoms. A dead battery or alternator problem gives you dimming lights and clicking. A pump failure leaves electronics normal while the engine won't catch. If the lights went weak first, see [Alternator Died While Driving: Signs and What to Do](/alternator-died-while-driving-signs-and-what-to-do/).
+
 ![hazard lights car road](/images/fuel-pump-failure-on-highway-symptoms-and-what-to-do/mid.jpg)
 *Photo: Pexels*
-ming lights and clicking. A pump failure leaves electronics normal while the engine won't catch. If the lights went weak first, see [Alternator Died While Driving: Signs and What to Do](/alternator-died-while-driving-signs-and-what-to-do/).
 
 Don't crank the engine over and over hoping it catches. Repeated cranking drains the battery and can strand you with two problems. Two or three short tries is the limit.
 

@@ -50,10 +50,10 @@ While you wait, keep the doors locked, keep the hazards running, and keep your p
 
 Do not roll the window down. Crack it an inch at most if you need to communicate. A brief "I already have help on the way, thanks" through a cracked window is enough.
 
-If the person is aggressive, persistent, or trying to open your door, lay on the horn continuously and call 911 immediat
+If the person is aggressive, persistent, or trying to open your door, lay on the horn continuously and call 911 immediately. Noise draws attention, and attention is what you want.
+
 ![mechanic car repair](/images/car-broke-down-bad-neighborhood-safe-steps/mid.jpg)
 *Photo: Pexels*
-ely. Noise draws attention, and attention is what you want.
 
 Do not accept offers from strangers to look at your engine, give you a ride, or push your car. These situations, even when they start with genuine intent, can escalate. Your tow truck driver is a verified professional who dispatched to your location. Everyone else is an unknown.
 

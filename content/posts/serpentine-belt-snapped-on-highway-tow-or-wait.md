@@ -42,10 +42,10 @@ If your specific engine uses a separate timing belt to drive the water pump (som
 
 ## What Will a Tow Cost Me and Who Pays?
 
-A local tow of 5 to 10 miles 
+A local tow of 5 to 10 miles runs $75 to $125 in most markets. If you need a longer haul to a specific shop, expect $150 to $300 or more depending on distance and region. If you have AAA or roadside assistance through your insurance or credit card, your first few miles are likely covered. Call them first.
+
 ![tow truck loading car](/images/serpentine-belt-snapped-on-highway-tow-or-wait/mid.jpg)
 *Photo: Pexels*
-runs $75 to $125 in most markets. If you need a longer haul to a specific shop, expect $150 to $300 or more depending on distance and region. If you have AAA or roadside assistance through your insurance or credit card, your first few miles are likely covered. Call them first.
 
 If you are paying out of pocket, ask the tow company for a flat rate to your destination before they hook up. Per-mile rates can climb fast on longer hauls. For a full picture of what you will pay without a membership, [How Much Does Emergency Roadside Assistance Cost Without Membership](/how-much-does-emergency-roadside-assistance-cost-without-membership/) breaks it down clearly.
 

@@ -49,10 +49,10 @@ The battery light itself does not drain power. What drains power is every other 
 
 ## What Do I Do Once I Pull Over?
 
-Get fully off the road, hazard lights on, and stay in the car if you are on a high-speed highway. Call a tow truck before you do anything el
+Get fully off the road, hazard lights on, and stay in the car if you are on a high-speed highway. Call a tow truck before you do anything else. Do not try to jump-start the car yourself if the problem is the alternator. A jump start restores voltage temporarily but does nothing for a failed alternator. You will drive two blocks and the light will come right back on because nothing has changed.
+
 ![mechanic checking car battery](/images/battery-light-came-on-while-driving-should-i-pull-over/mid.jpg)
 *Photo: Pexels*
-se. Do not try to jump-start the car yourself if the problem is the alternator. A jump start restores voltage temporarily but does nothing for a failed alternator. You will drive two blocks and the light will come right back on because nothing has changed.
 
 If you have a voltmeter or a phone with an OBD2 adapter (like a Veepeak or BAFX Bluetooth reader plugged into the diagnostic port under the dash), you can check battery voltage. A healthy charging system reads 13.5 to 14.7 volts at idle. Below 12.4 volts with the engine running means the alternator is not charging. This is useful information to give a mechanic when they arrive.
 

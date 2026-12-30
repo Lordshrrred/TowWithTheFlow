@@ -56,10 +56,10 @@ Ask these four questions:
 3. Is that price for a flatbed or a wheel lift?
 4. Do you take card, and is there a fee for it?
 
-Get the quote by text if you can. Take a photo of the truck's company name and plate before loading. This matters most if you broke down on a high
+Get the quote by text if you can. Take a photo of the truck's company name and plate before loading. This matters most if you broke down on a highway shoulder, where unsolicited trucks sometimes show up. Never accept a tow from a driver you did not call or who was not sent by your insurer, roadside plan, or a police dispatcher.
+
 ![tow truck loading car](/images/towing-cost-in-atlanta-georgia-per-mile/mid.jpg)
 *Photo: Pexels*
-way shoulder, where unsolicited trucks sometimes show up. Never accept a tow from a driver you did not call or who was not sent by your insurer, roadside plan, or a police dispatcher.
 
 If you are stuck on a highway and unsure who to call, start with [Car Broke Down on Atlanta Highway: Who to Call Fast](/car-broke-down-on-atlanta-highway-who-to-call/).
 

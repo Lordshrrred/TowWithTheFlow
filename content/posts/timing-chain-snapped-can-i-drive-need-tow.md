@@ -42,10 +42,10 @@ An oil pressure warning light that came on before the failure is another clue. A
 
 ## What Kind of Tow Does a Car with a Snapped Timing Chain Need?
 
-In most cases, a standard wheel-lift tow is fine if the car can roll freely in neutral. However, if the timing chain debris has locked up the engine (seized it), the drive wheels may not spin. That means the car cannot be to
+In most cases, a standard wheel-lift tow is fine if the car can roll freely in neutral. However, if the timing chain debris has locked up the engine (seized it), the drive wheels may not spin. That means the car cannot be towed on a wheel-lift from the drive axle without dragging tires. A flatbed is the safer call here. It eliminates that risk entirely and protects a car that may already have significant internal damage from any additional stress during transport.
+
 ![tow truck loading car](/images/timing-chain-snapped-can-i-drive-need-tow/mid.jpg)
 *Photo: Pexels*
-wed on a wheel-lift from the drive axle without dragging tires. A flatbed is the safer call here. It eliminates that risk entirely and protects a car that may already have significant internal damage from any additional stress during transport.
 
 If you are not sure whether your car needs a flatbed, read [how do I know if my car needs a flatbed tow](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) before you call. It will save you a potential argument with the tow driver.
 

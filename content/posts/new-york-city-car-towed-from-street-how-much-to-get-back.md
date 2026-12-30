@@ -51,10 +51,10 @@ Practical tips that save a second trip:
 
 - Go early. Lines build as the day goes on, and storage accrues whether you're standing in line or not.
 - Check the car for damage before you leave the lot. Photograph every panel and note anything new on the paperwork. Once you drive off, disputing damage gets much harder.
-- Grab your belongings. Anything inside the car stays with the car, so don't leave a laptop or child seat on the back seat longer
+- Grab your belongings. Anything inside the car stays with the car, so don't leave a laptop or child seat on the back seat longer than needed.
+
 ![tow truck loading car](/images/new-york-city-car-towed-from-street-how-much-to-get-back/mid.jpg)
 *Photo: Pexels*
- than needed.
 
 Getting there is its own problem. Several of the city's tow pounds sit far from transit, often near the waterfront or in industrial stretches of the outer boroughs. Plan a ride, and budget the time. A round trip from Manhattan can eat half a day.
 

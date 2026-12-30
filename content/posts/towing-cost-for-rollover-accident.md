@@ -50,10 +50,10 @@ Do not agree to a tow company until police or your insurer's dispatch confirms w
 
 If you carry collision coverage, your insurer pays the recovery and tow as part of the claim, minus your deductible. A rollover is a collision loss even when no other vehicle is involved. Liability-only policies pay nothing toward your own car's tow. See [does liability only insurance cover towing](/does-liability-only-insurance-cover-towing/).
 
-If another driver caused the rollover, their liability insurance owes the recovery cost. Read [who pays for towing after a car accident that wasn't
+If another driver caused the rollover, their liability insurance owes the recovery cost. Read [who pays for towing after a car accident that wasn't your fault](/who-pays-for-towing-after-a-car-accident-not-my-fault/) before you pay anything out of pocket.
+
 ![tow truck loading car](/images/towing-cost-for-rollover-accident/mid.jpg)
 *Photo: Pexels*
- your fault](/who-pays-for-towing-after-a-car-accident-not-my-fault/) before you pay anything out of pocket.
 
 Roadside assistance plans usually do not cover this. Most cap towing at a mileage limit and exclude recovery from ditches or off-road positions. Check your plan's fine print before assuming it applies.
 

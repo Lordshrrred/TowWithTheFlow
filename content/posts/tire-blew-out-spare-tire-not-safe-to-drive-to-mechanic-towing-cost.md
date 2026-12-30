@@ -54,11 +54,11 @@ Once stopped:
 
 1. Stay in the car with your seatbelt on if you are on a high-speed road. Being outside on the shoulder of a freeway is more dangerous than sitting inside.
 2. If you must get out (to put up warning triangles or flares), exit from the passenger side away from traffic.
-3. Place warning triangles or flares 50 to 100 feet behind the car. Triangles are reusable and safer in 
+3. Place warning triangles or flares 50 to 100 feet behind the car. Triangles are reusable and safer in dry conditions. Flares are more visible in rain or fog.
+4. Call for a tow, then text your location to someone who knows you are on the road.
+
 ![tow truck loading car](/images/tire-blew-out-spare-tire-not-safe-to-drive-to-mechanic-towing-cost/mid.jpg)
 *Photo: Pexels*
-dry conditions. Flares are more visible in rain or fog.
-4. Call for a tow, then text your location to someone who knows you are on the road.
 
 If you had a high-speed blowout at highway speeds, also read [blowout on highway at 70 mph: what to do right now](/blowout-on-highway-at-70-mph-what-to-do/) for specific handling advice right after the tire goes.
 

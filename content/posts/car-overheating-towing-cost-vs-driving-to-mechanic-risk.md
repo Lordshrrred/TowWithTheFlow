@@ -50,10 +50,10 @@ Call your tow service, give them your exact location, and stay in the vehicle wi
 
 No. Half a mile of driving on a fully overheated engine can still warp a head or seize a water pump. There is no safe distance once the gauge is in the red.
 
-The one partial exception: if the car cooled down completely, you refilled the coolant reservoir, and the gauge is reading normal, you might nurse it very slowly to a nearby shop while watching the temp gauge the entire time. The instant it starts climbing again, you pull over. This is only reasonable if you genuinely understand the risk and the mechanic is within a mile. If there is any doubt, tow it
+The one partial exception: if the car cooled down completely, you refilled the coolant reservoir, and the gauge is reading normal, you might nurse it very slowly to a nearby shop while watching the temp gauge the entire time. The instant it starts climbing again, you pull over. This is only reasonable if you genuinely understand the risk and the mechanic is within a mile. If there is any doubt, tow it. The cost difference between a short tow and a blown head gasket is not a gamble worth taking.
+
 ![tow truck loading car](/images/car-overheating-towing-cost-vs-driving-to-mechanic-risk/mid.jpg)
 *Photo: Pexels*
-. The cost difference between a short tow and a blown head gasket is not a gamble worth taking.
 
 If your car already won't start after the overheating episode, that is a separate problem covered in detail at [car overheated and now won't start: tow or wait](/car-overheated-and-now-wont-start-tow-or-wait/).
 

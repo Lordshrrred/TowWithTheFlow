@@ -53,10 +53,10 @@ Several things get stacked on top of the mileage charge, and dispatchers do not 
 - **After-hours fee:** Many Portland tow companies add $25 to $50 for calls after 10 p.m. or before 6 a.m.
 - **Highway/freeway response surcharge:** Some operators charge extra for ODOT-required equipment on I-84, I-5, or I-205.
 - **Winching fee:** If your car went off the road, into a ditch, or over a curb, add $75 to $150 for a winch-out before the tow even starts.
-- **Storage fees:** If you cannot reach your mechanic that day, many Portland yards char
+- **Storage fees:** If you cannot reach your mechanic that day, many Portland yards charge $40 to $75 per day starting the following morning.
+
 ![tow truck loading car](/images/towing-cost-in-portland-oregon-per-mile/mid.jpg)
 *Photo: Pexels*
-ge $40 to $75 per day starting the following morning.
 
 If you do not have insurance coverage for towing, every one of these line items comes out of your pocket. See [towing cost Portland Oregon no insurance](/towing-cost-portland-oregon-no-insurance-rates/) for what to expect and how to negotiate.
 

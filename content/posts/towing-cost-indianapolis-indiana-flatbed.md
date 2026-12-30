@@ -52,10 +52,10 @@ Your location at the time of breakdown matters more than most people realize. A 
 
 **Remote industrial areas.** Breakdowns near the southwest side around Kentucky Avenue or near the I-465 and US-40 area can mean a longer deadhead drive for the truck, and some operators charge for that.
 
-**Ti
+**Time of day.** After-hours and overnight calls typically add $50 to $75 to the base rate. If your breakdown happens late, that affects your total significantly. See the full breakdown of [Indianapolis after-hours towing fees](/towing-cost-indianapolis-indiana-after-hours-fee/) before you call.
+
 ![tow truck loading car](/images/towing-cost-indianapolis-indiana-flatbed/mid.jpg)
 *Photo: Pexels*
-me of day.** After-hours and overnight calls typically add $50 to $75 to the base rate. If your breakdown happens late, that affects your total significantly. See the full breakdown of [Indianapolis after-hours towing fees](/towing-cost-indianapolis-indiana-after-hours-fee/) before you call.
 
 ## Will My Insurance Pay for the Flatbed?
 

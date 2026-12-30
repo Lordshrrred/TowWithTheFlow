@@ -44,10 +44,10 @@ A tell-tale sign of a blown head gasket is white smoke from the exhaust combined
 
 ## Can I Add Water to the Radiator and Keep Going?
 
-Only if the engine has fully cooled, you have confirmed a simple low-coolant situation with no other symptoms, and you are close to a shop. Even then, treat it as a temporary fix, not a solution. Use distilled water if you have it. Tap water works in an emergency but leaves m
+Only if the engine has fully cooled, you have confirmed a simple low-coolant situation with no other symptoms, and you are close to a shop. Even then, treat it as a temporary fix, not a solution. Use distilled water if you have it. Tap water works in an emergency but leaves mineral deposits in the cooling system over time.
+
 ![mechanic engine coolant](/images/car-overheating-on-highway-should-i-pull-over-immediately/mid.jpg)
 *Photo: Pexels*
-ineral deposits in the cooling system over time.
 
 Do not unscrew the radiator cap while the engine is still warm. The system is pressurized. The cap will release scalding coolant directly onto your hands and face. Wait until the upper radiator hose feels cool to the touch before carefully opening it with a rag, turning slowly and letting pressure bleed before fully removing it.
 

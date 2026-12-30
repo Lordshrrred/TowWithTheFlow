@@ -44,10 +44,10 @@ Your insurance roadside add-on or a service like AAA can cut that cost to zero o
 
 Stay in the car if you are on a high-speed road or in dense traffic. Getting out on a busy street is more dangerous than the breakdown itself. Turn on your hazard lights the moment you start pulling over, before you fully stop, so traffic has time to react.
 
-If you are on a surface street with a wide sidewalk and foot traffic is nearby, getting out and stepping onto the curb is fine. If you are on an interstate or urban freeway, stay belted in the passenger side of the car and call for help. A car that
+If you are on a surface street with a wide sidewalk and foot traffic is nearby, getting out and stepping onto the curb is fine. If you are on an interstate or urban freeway, stay belted in the passenger side of the car and call for help. A car that gets rear-ended absorbs the impact better than a person standing behind it. Place road flares or a reflective triangle at least 200 feet behind the vehicle if you have them and can do so without stepping into a travel lane. For guidance on exactly which warning device to use, [Emergency Triangle vs Flares: Which Is Safer on the Highway?](/emergency-triangle-vs-flares-which-is-safer-on-highway/) covers the tradeoffs clearly.
+
 ![tow truck loading car](/images/car-overheating-in-traffic-need-emergency-tow/mid.jpg)
 *Photo: Pexels*
- gets rear-ended absorbs the impact better than a person standing behind it. Place road flares or a reflective triangle at least 200 feet behind the vehicle if you have them and can do so without stepping into a travel lane. For guidance on exactly which warning device to use, [Emergency Triangle vs Flares: Which Is Safer on the Highway?](/emergency-triangle-vs-flares-which-is-safer-on-highway/) covers the tradeoffs clearly.
 
 ## Could I Have Prevented This and What Repair Am I Looking At?
 

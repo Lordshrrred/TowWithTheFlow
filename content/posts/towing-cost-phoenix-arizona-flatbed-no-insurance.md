@@ -62,10 +62,10 @@ Most reputable Phoenix tow companies accept cards. If a driver insists on cash o
 
 Also confirm whether your destination shop is currently open. A flatbed driver can drop your car in a shop lot after hours, but some shops won't accept an unattended vehicle. Know this before you dispatch the tow.
 
-If your car was towed after an accident rather than a breakdown, the pricing structure is a bit different. Check [towing cost in Phoenix after an accident](/towing-cost-in-phoenix-arizona-after-accident/) for what insur
+If your car was towed after an accident rather than a breakdown, the pricing structure is a bit different. Check [towing cost in Phoenix after an accident](/towing-cost-in-phoenix-arizona-after-accident/) for what insurers and police-dispatched tows actually charge.
+
 ![tow truck loading car](/images/towing-cost-phoenix-arizona-flatbed-no-insurance/mid.jpg)
 *Photo: Pexels*
-ers and police-dispatched tows actually charge.
 
 ## Is a Flatbed Always Necessary, or Can I Use a Cheaper Wheel-Lift Tow?
 

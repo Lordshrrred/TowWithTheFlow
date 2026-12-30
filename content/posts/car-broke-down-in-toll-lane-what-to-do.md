@@ -49,10 +49,10 @@ Many toll roads also post a help number on signs, on your toll transponder paper
 
 Expect fast action on a blocked lane, but not always a free tow. A stopped vehicle in an active toll lane is a hazard, so patrol units or the toll agency's contractor will often push or tow you to the nearest safe area quickly.
 
-That quick move is often just to get you out of traffic. A full tow to a shop of your choice is a separate decision. Ask the operator what the cost is before you agree, and ask whether the move is covered by the toll agenc
+That quick move is often just to get you out of traffic. A full tow to a shop of your choice is a separate decision. Ask the operator what the cost is before you agree, and ask whether the move is covered by the toll agency or billed to you.
+
 ![mechanic car repair](/images/car-broke-down-in-toll-lane-what-to-do/mid.jpg)
 *Photo: Pexels*
-y or billed to you.
 
 If you can't tell whether the driver is authorized, ask for the company name and confirm with dispatch or your roadside provider before the hook goes on. Waiting times vary a lot with traffic and time of day. For realistic ranges, see [roadside assistance: how long do you have to wait](/roadside-assistance-how-long-do-you-have-to-wait/).
 

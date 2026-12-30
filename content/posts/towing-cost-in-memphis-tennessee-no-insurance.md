@@ -60,12 +60,12 @@ Practical steps:
 
 - **Take photos** of your car's condition and the truck's company name and plate before it leaves.
 - **Confirm the drop-off address** matches what you were quoted.
-- **Don't sig
-![tow truck loading car](/images/towing-cost-in-memphis-tennessee-no-insurance/mid.jpg)
-*Photo: Pexels*
-n a blank or partly filled form.**
+- **Don't sign a blank or partly filled form.**
 - **Pay with a card** so you can dispute a bad charge. Cash leaves you nothing to dispute with.
 - **Get an itemized receipt** listing hook-up, mileage, and any add-ons.
+
+![tow truck loading car](/images/towing-cost-in-memphis-tennessee-no-insurance/mid.jpg)
+*Photo: Pexels*
 
 If you get hit with a bill that doesn't match your quote, you have options. [How to dispute a towing charge if you were overcharged](/how-to-dispute-a-towing-charge-if-overcharged/) walks through it.
 

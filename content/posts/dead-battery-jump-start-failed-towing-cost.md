@@ -46,10 +46,10 @@ If you have AAA, most tiers cover 5 to 100 miles of towing depending on your mem
 
 Stay in the car only if you are off the travel lanes. If you broke down on a highway shoulder, get everyone out of the vehicle and stand behind the guardrail, away from traffic. A car sitting on a shoulder is a real hazard, especially at night or in poor visibility.
 
-Turn on your hazard li
+Turn on your hazard lights immediately and leave them on. If you have road flares or reflective triangles, place them 100 to 200 feet behind the vehicle to give approaching drivers time to react. If you are on an interstate and cannot safely exit the car, stay buckled inside until help arrives. For more on staying safe in this situation, [broken down on a highway at night has specific risks worth knowing](/broken-down-on-highway-at-night-safety-tips-what-to-do/).
+
 ![mechanic checking car battery](/images/dead-battery-jump-start-failed-towing-cost/mid.jpg)
 *Photo: Pexels*
-ghts immediately and leave them on. If you have road flares or reflective triangles, place them 100 to 200 feet behind the vehicle to give approaching drivers time to react. If you are on an interstate and cannot safely exit the car, stay buckled inside until help arrives. For more on staying safe in this situation, [broken down on a highway at night has specific risks worth knowing](/broken-down-on-highway-at-night-safety-tips-what-to-do/).
 
 ## Should You Try Another Jump or Just Call the Tow?
 

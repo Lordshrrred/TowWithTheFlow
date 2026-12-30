@@ -46,10 +46,10 @@ A click or silence is not a fuel problem. It is the battery, a corroded terminal
 
 Check the dash lights. Bright lights with a single loud click suggest a bad starter or solenoid. Dim lights or rapid clicking suggest a weak battery. If the lights go out when you turn the key, the battery or a loose terminal is the likely culprit.
 
-A jump start settles it. If you have no cables, see [how to jump start a car without jumper cables](/jump-s
+A jump start settles it. If you have no cables, see [how to jump start a car without jumper cables](/jump-start-car-without-jumper-cables/). If you are stuck in the lot, [who can help with a dead battery in a parking lot](/car-battery-dead-in-parking-lot-who-can-help/) lists your options.
+
 ![mechanic car engine diagnostic](/images/car-wont-start-after-gas-station-fill-up/mid.jpg)
 *Photo: Pexels*
-tart-car-without-jumper-cables/). If you are stuck in the lot, [who can help with a dead battery in a parking lot](/car-battery-dead-in-parking-lot-who-can-help/) lists your options.
 
 Cold makes everything worse. If the temperature is near freezing, read [why a car won't start in cold weather](/car-wont-start-in-cold-weather-dead-battery-or-something-else/) before you assume the fuel is to blame.
 

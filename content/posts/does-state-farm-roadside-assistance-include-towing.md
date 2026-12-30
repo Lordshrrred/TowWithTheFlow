@@ -51,10 +51,10 @@ If it's an emergency, someone is hurt, or you're in a live lane, call 911 first.
 
 ## What If I Called My Own Tow Truck Already?
 
-State Farm may reimburse you, but only if you have the coverage, and reimbursement rules are stricter than dispatch rules. Keep the itemized receipt, the tow company's name, and the pickup a
+State Farm may reimburse you, but only if you have the coverage, and reimbursement rules are stricter than dispatch rules. Keep the itemized receipt, the tow company's name, and the pickup and drop-off locations.
+
 ![tow truck loading car](/images/does-state-farm-roadside-assistance-include-towing/mid.jpg)
 *Photo: Pexels*
-nd drop-off locations.
 
 Your best move is calling State Farm before the tow truck hooks up. Dispatching through them avoids the paperwork fight. Reimbursement after the fact can be capped or denied depending on your policy terms.
 

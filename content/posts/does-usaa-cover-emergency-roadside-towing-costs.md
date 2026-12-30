@@ -46,10 +46,10 @@ If you're stuck on a freeway at night and need immediate guidance on staying saf
 
 ## What If My Car Was Towed After an Accident, Not a Breakdown?
 
-A tow after an accident is handled differently than a breakdown tow. If another driver hit you and is at fault, their liability insurance should cover your tow, not your own roadside assist
+A tow after an accident is handled differently than a breakdown tow. If another driver hit you and is at fault, their liability insurance should cover your tow, not your own roadside assistance. If the accident was your fault or fault is disputed, your USAA comprehensive or collision coverage kicks in, and towing to the nearest qualified repair facility is typically included as part of the claim.
+
 ![tow truck loading car](/images/does-usaa-cover-emergency-roadside-towing-costs/mid.jpg)
 *Photo: Pexels*
-ance. If the accident was your fault or fault is disputed, your USAA comprehensive or collision coverage kicks in, and towing to the nearest qualified repair facility is typically included as part of the claim.
 
 The key phrase is "nearest qualified repair facility." USAA is not obligated to tow the car to your favorite shop across town. That determination gets made at claim time.
 

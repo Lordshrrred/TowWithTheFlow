@@ -53,10 +53,10 @@ Tow it, do not drive it, in any of these situations:
 
 Driving an overheating engine even a few miles can warp the cylinder head or crack the block. A head gasket replacement on a four-cylinder engine commonly runs $1,500 to $3,000. A seized engine is a complete replacement, often $4,000 to $8,000 or more. A tow costs $75 to $150 for most local hauls. The math is not close. See [car overheating towing cost vs driving to the mechanic](/car-overheating-towing-cost-vs-driving-to-mechanic-risk/) for a fuller breakdown of that risk.
 
-If the smoke was brief, the temp gau
+If the smoke was brief, the temp gauge is normal, and you can identify the source as something minor (a bit of oil dripped on the exhaust after an oil change, for example), you may be okay to drive a short distance to a shop. If there is any doubt at all, tow it.
+
 ![tow truck loading car](/images/car-smoking-under-hood-safe-to-drive-towing/mid.jpg)
 *Photo: Pexels*
-ge is normal, and you can identify the source as something minor (a bit of oil dripped on the exhaust after an oil change, for example), you may be okay to drive a short distance to a shop. If there is any doubt at all, tow it.
 
 ## What Do You Do While You Wait for the Tow Truck?
 

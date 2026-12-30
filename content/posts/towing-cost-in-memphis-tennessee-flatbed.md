@@ -49,10 +49,10 @@ For a full breakdown of standard (non-flatbed) towing rates in the city, see [to
 
 ## Does Insurance or AAA Cover Flatbed Towing in Memphis?
 
-Most comprehensive auto insurance policies include roadside assistance that covers towing, but many cap reimbursement at $50 to $75 per tow. A flatbed in Memphi
+Most comprehensive auto insurance policies include roadside assistance that covers towing, but many cap reimbursement at $50 to $75 per tow. A flatbed in Memphis costs more than that, so you could be paying $50 to $125 out of pocket even with coverage. Call your insurer from the scene, get a reference number, and keep your receipt.
+
 ![tow truck loading car](/images/towing-cost-in-memphis-tennessee-flatbed/mid.jpg)
 *Photo: Pexels*
-s costs more than that, so you could be paying $50 to $125 out of pocket even with coverage. Call your insurer from the scene, get a reference number, and keep your receipt.
 
 AAA standard membership covers up to 5 miles of towing. If you're a Plus or Premier member, coverage extends to 100 or 200 miles. For a flatbed specifically, AAA will dispatch a flatbed if your vehicle requires one, but the mileage limit still applies and anything beyond it is your cost.
 

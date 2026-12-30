@@ -58,13 +58,13 @@ No signal? Try 911 anyway, since it can connect through any available network. T
 
 Keep the baby in the car seat, regulate the cabin temperature, and have a feeding or soothing plan ready. A car seat is the safest place for them even when parked.
 
-- **Cold weather:** Run the engine with the heat only if
-![hazard lights car road](/images/stranded-on-highway-with-baby-what-to-do-roadside-emergency/mid.jpg)
-*Photo: Pexels*
- the car is mechanically sound and nothing is smoking. Otherwise use blankets over the car seat harness, never under it, and never bundle the baby in a thick coat beneath the straps. Bulky layers compress in a crash and loosen the harness.
+- **Cold weather:** Run the engine with the heat only if the car is mechanically sound and nothing is smoking. Otherwise use blankets over the car seat harness, never under it, and never bundle the baby in a thick coat beneath the straps. Bulky layers compress in a crash and loosen the harness.
 - **Hot weather:** Open the windows a few inches if you're parked well off the road, and shade the car seat with a light cloth. An infant can overheat fast in a parked car, so check for flushed skin and unusual sleepiness every few minutes.
 - **Feeding:** Feed in the car seat position if you can. If you're breastfeeding, stay buckled in your own seat belt where possible. Pre-mixed formula and a spare bottle in your bag is the easy fix for next time.
 - **Exhaust:** If you run the engine on a shoulder with snow near the tailpipe, clear it. A blocked exhaust can push carbon monoxide into the cabin.
+
+![hazard lights car road](/images/stranded-on-highway-with-baby-what-to-do-roadside-emergency/mid.jpg)
+*Photo: Pexels*
 
 If your trip happens after dark, the extra risks are covered in [car broke down with kids in the car at night](/car-broke-down-with-kids-in-the-car-at-night-what-to-do/).
 

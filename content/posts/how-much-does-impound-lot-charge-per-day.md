@@ -61,10 +61,10 @@ If the car was towed after a crash or arrest, the lot may refuse release until p
 
 ## How Can I Keep the Daily Charges From Piling Up?
 
-Get there fast and get your documents in order.
+Get there fast and get your documents in order. Every day you wait adds another storage charge, and lots can eventually sell a vehicle at lien auction if fees go unpaid.
+
 ![tow truck road](/images/how-much-does-impound-lot-charge-per-day/mid.jpg)
 *Photo: Pexels*
- Every day you wait adds another storage charge, and lots can eventually sell a vehicle at lien auction if fees go unpaid.
 
 Practical ways to cut the bill:
 

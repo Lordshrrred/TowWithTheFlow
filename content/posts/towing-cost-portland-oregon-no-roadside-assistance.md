@@ -53,10 +53,10 @@ Get to safety first, then call two or three local tow companies and compare quot
 4. **Ask for an ETA.** A cheap quote with a two-hour wait may not be worth it on a shoulder.
 5. **Confirm the destination.** Decide whether you're going to your home, a specific shop, or the nearest one.
 
-If a company
+If a company changes the price at your car door, read [what to do when a tow company charges more than quoted](/tow-company-charged-more-than-quoted-on-phone/).
+
 ![tow truck loading car](/images/towing-cost-portland-oregon-no-roadside-assistance/mid.jpg)
 *Photo: Pexels*
- changes the price at your car door, read [what to do when a tow company charges more than quoted](/tow-company-charged-more-than-quoted-on-phone/).
 
 ## How Can I Pay Less for a Tow in Portland?
 

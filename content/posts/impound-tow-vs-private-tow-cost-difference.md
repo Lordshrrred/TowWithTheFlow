@@ -51,10 +51,10 @@ If you are in a big city, the numbers climb faster. For a real example of how th
 
 ## Can I Avoid the Impound Route and Pay the Cheaper Private Rate?
 
-Sometimes, yes, but only if you act before the car is hooked up or be
+Sometimes, yes, but only if you act before the car is hooked up or before it leaves the property. If your own breakdown is the problem, call your own tow immediately so the car never becomes an impound case.
+
 ![tow truck loading car](/images/impound-tow-vs-private-tow-cost-difference/mid.jpg)
 *Photo: Pexels*
-fore it leaves the property. If your own breakdown is the problem, call your own tow immediately so the car never becomes an impound case.
 
 Do this:
 

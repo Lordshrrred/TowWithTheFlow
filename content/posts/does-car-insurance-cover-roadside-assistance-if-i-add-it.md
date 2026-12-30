@@ -57,10 +57,10 @@ A tip most people miss: the flat tire benefit usually means a tire change, not a
 
 ## How Much Does Roadside Assistance Cost to Add to Car Insurance?
 
-Adding roadside assistance usually costs a few dollars
+Adding roadside assistance usually costs a few dollars a month, often somewhere in the range of $10 to $40 a year depending on the insurer, state, and plan tier. Exact pricing varies, so get a quote from your own insurer rather than trusting an average.
+
 ![tow truck road](/images/does-car-insurance-cover-roadside-assistance-if-i-add-it/mid.jpg)
 *Photo: Pexels*
- a month, often somewhere in the range of $10 to $40 a year depending on the insurer, state, and plan tier. Exact pricing varies, so get a quote from your own insurer rather than trusting an average.
 
 Compare that to paying for a tow cold. A basic tow with no coverage can run well over $100 once hookup and mileage are added, and flatbed or after-hours service costs more. Prices vary a lot by metro, which is why city breakdowns like [towing cost in Phoenix after a breakdown](/towing-cost-in-phoenix-arizona-after-breakdown/) exist.
 

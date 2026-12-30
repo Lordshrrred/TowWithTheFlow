@@ -44,10 +44,10 @@ Call 911 first if you feel threatened, if anyone is injured, or if the car is bl
 
 For a standard breakdown where everyone is safe, call your roadside assistance provider next. AAA, your insurance company's roadside line, or your automaker's roadside program (Ford Roadside, GM Roadside, etc.) are your first options. Give them your exact location, including the highway number and the nearest milepost marker or exit sign. Milepost markers are the small green signs along the highway edge, and they are the fastest way to pinpoint you in the dark.
 
-If you have n
+If you have no cell signal, you have more options than most people realize. Read [what to do when your car breaks down with no cell service on the highway](/car-broke-down-no-cell-service-on-highway-what-to-do/) for specific steps. Highway call boxes still exist along many interstates and are usually marked with blue signs.
+
 ![hazard triangle road safety](/images/car-broke-down-with-kids-in-the-car-at-night-what-to-do/mid.jpg)
 *Photo: Pexels*
-o cell signal, you have more options than most people realize. Read [what to do when your car breaks down with no cell service on the highway](/car-broke-down-no-cell-service-on-highway-what-to-do/) for specific steps. Highway call boxes still exist along many interstates and are usually marked with blue signs.
 
 ## How Do I Keep the Kids Calm and Safe While Waiting?
 

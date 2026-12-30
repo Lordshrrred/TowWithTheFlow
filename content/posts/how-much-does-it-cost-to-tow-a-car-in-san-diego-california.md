@@ -43,10 +43,10 @@ Freeway breakdowns in San Diego almost always cost more. On I-5 near the I-805 i
 
 Rotational tow rates in California are set per county, but San Diego County rates allow for a hook-up fee, per-mile charge, and additional fees for things like a gate fee if the yard closes before you retrieve your car. Storage at a tow yard runs $50 to $75 per day. If you leave your car overnight, that cost stacks fast.
 
-If you're sitting on a highway shoulder and unsure whether to stay with the car, 
+If you're sitting on a highway shoulder and unsure whether to stay with the car, the article on [whether it's safe to wait for a tow on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) has direct guidance on that decision.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-san-diego-california/mid.jpg)
 *Photo: Pexels*
-the article on [whether it's safe to wait for a tow on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) has direct guidance on that decision.
 
 ## What If I Do Not Have Insurance or Roadside Assistance?
 

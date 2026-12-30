@@ -53,11 +53,11 @@ If you are on I-15 near the Tropicana interchange or on US-95 near the Spaghetti
 Once you are safe:
 
 1. Call your insurance company's roadside line first. Many policies include towing, and using it costs you nothing out of pocket.
-2. If you have AAA, call them directly. Their 
+2. If you have AAA, call them directly. Their rate is fixed and they know Strip traffic patterns.
+3. If you are paying out of pocket, get a written or text-message quote for the full amount before you say yes. Ask specifically: hook-up fee, mileage rate, and any after-hours or corridor charges.
+
 ![tow truck loading car](/images/towing-cost-las-vegas-nevada-strip-area-rates/mid.jpg)
 *Photo: Pexels*
-rate is fixed and they know Strip traffic patterns.
-3. If you are paying out of pocket, get a written or text-message quote for the full amount before you say yes. Ask specifically: hook-up fee, mileage rate, and any after-hours or corridor charges.
 
 If heat is a factor, which it is most of the year in Las Vegas, get into an air-conditioned space while you wait. Do not stand in the sun next to a hot car. See [Car Broke Down in Las Vegas Desert Heat: What to Do Right Now](/car-broke-down-in-las-vegas-desert-heat-what-to-do/) for more on managing heat emergencies alongside a breakdown.
 

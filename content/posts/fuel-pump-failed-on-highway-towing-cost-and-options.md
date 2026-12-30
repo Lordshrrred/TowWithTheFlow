@@ -44,10 +44,10 @@ Your fuel pump itself will cost $200 to $600 in parts depending on the make and 
 
 If you have AAA, your membership tier determines how many free tow miles you get. Classic covers 5 miles, Plus covers 100 miles, and Premier covers 200. If your insurer offers roadside assistance, check your policy now while you wait. USAA, State Farm, and GEICO all offer towing coverage as an add-on. [Here is what USAA roadside assistance actually covers](/does-usaa-roadside-assistance-cover-towing-cost/) if you are a member.
 
-If you are paying out of pocket and the tow distance is significant, [knowing what emergency roadside assistance costs without a membership](/how-much-does-emergency-roadside-assistance-cost-without-membership/) can help you decide whether to call a one-time dispatch se
+If you are paying out of pocket and the tow distance is significant, [knowing what emergency roadside assistance costs without a membership](/how-much-does-emergency-roadside-assistance-cost-without-membership/) can help you decide whether to call a one-time dispatch service versus haggling directly with a local tow company.
+
 ![tow truck loading car](/images/fuel-pump-failed-on-highway-towing-cost-and-options/mid.jpg)
 *Photo: Pexels*
-rvice versus haggling directly with a local tow company.
 
 ## Should I Tow to a Dealer or an Independent Shop?
 

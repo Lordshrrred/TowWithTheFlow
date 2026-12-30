@@ -44,10 +44,10 @@ Before you move it at all, check that the hood latch didn't pop. A hood that fli
 
 If the crash happened on a highway and traffic is moving around you, your priority is getting yourself and any passengers away from the vehicle and behind a guardrail or well off the shoulder. A second impact from passing traffic is the most dangerous thing you face right now. The same principle applies after any breakdown: see [Car Stalled in Intersection: What to Do Right Now](/car-stalled-in-intersection-what-to-do-right-now/) for how to handle being stuck in or near moving traffic.
 
-## Who Do I Call and What Should I Tell
+## Who Do I Call and What Should I Tell the Tow Company?
+
 ![mechanic car repair](/images/airbag-deployed-car-still-runs-can-i-drive-it/mid.jpg)
 *Photo: Pexels*
- the Tow Company?
 
 Call 911 first if anyone is injured or if the vehicle is blocking traffic. Then call a tow truck. Tell the dispatcher that the airbags deployed. This matters because the tow operator needs to know if the vehicle has a damaged steering rack (affects how they attach and steer it during loading), if all four wheels roll freely, and whether it needs a flatbed rather than a wheel-lift truck.
 

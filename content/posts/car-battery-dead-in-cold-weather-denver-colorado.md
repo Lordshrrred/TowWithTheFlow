@@ -43,10 +43,10 @@ Denver roadside assistance for a jump start typically runs $50 to $100 without a
 
 ## How Much Does a New Battery Cost If I'm Stuck in Denver?
 
-A replacement battery from an auto parts store like AutoZone or O'Reilly
+A replacement battery from an auto parts store like AutoZone or O'Reilly runs $120 to $250 depending on group size and CCA rating. Most stores will test your battery for free and install a new one in the parking lot at no extra charge. If you're stranded somewhere that a parts store can't reach, a mobile mechanic or roadside service that carries batteries typically charges $180 to $320 installed, which includes a markup on the battery itself.
+
 ![mechanic checking car battery](/images/car-battery-dead-in-cold-weather-denver-colorado/mid.jpg)
 *Photo: Pexels*
- runs $120 to $250 depending on group size and CCA rating. Most stores will test your battery for free and install a new one in the parking lot at no extra charge. If you're stranded somewhere that a parts store can't reach, a mobile mechanic or roadside service that carries batteries typically charges $180 to $320 installed, which includes a markup on the battery itself.
 
 If your vehicle is a newer model that requires battery registration (BMW, Mercedes, some Ford and GM platforms), a standard swap from a parts store may set off warning lights or cause charging system issues. In that case, get it to a shop with a scan tool. Don't let a parts store employee talk you into ignoring the registration step on those vehicles.
 

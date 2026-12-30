@@ -44,10 +44,10 @@ Progressive also tracks how many incidents you file per year. Filing excessive c
 
 You pay the overage directly to the tow company. The tow company does not negotiate with Progressive for you. They charge you, you pay, and then you submit a reimbursement claim to Progressive for whatever your policy covers.
 
-Keep your receipt. Progressive requires documentation to process a claim: the tow company's invoice showing the service date, your name, and the dollar amount. With
+Keep your receipt. Progressive requires documentation to process a claim: the tow company's invoice showing the service date, your name, and the dollar amount. Without that invoice, your reimbursement goes nowhere.
+
 ![tow truck loading car](/images/progressive-insurance-towing-coverage-limit-per-incident/mid.jpg)
 *Photo: Pexels*
-out that invoice, your reimbursement goes nowhere.
 
 If your car is disabled after a covered accident rather than a plain breakdown, the situation is different. Towing related to a collision claim may be covered under your collision or comprehensive coverage instead of your roadside add-on, sometimes with no dollar cap but subject to your deductible. [Your comprehensive coverage may handle the tow cost differently](/does-comprehensive-insurance-cover-towing-cost/) than roadside assistance does. It is worth knowing which coverage applies before you file.
 

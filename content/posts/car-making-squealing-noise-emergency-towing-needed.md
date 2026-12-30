@@ -53,10 +53,10 @@ Once stopped:
 1. Stay in the car with your seatbelt on if you are on a highway. Exit on the passenger side if you must get out.
 2. Place road triangles or flares at least 200 feet behind the vehicle if you have them.
 3. Call roadside assistance or a tow truck. If you have AAA or coverage through your insurer, use that line. If not, call a local tow directly.
-4. Tell the dispatcher exactly what the noise was, what other symptoms appeared, and whether the car is 
+4. Tell the dispatcher exactly what the noise was, what other symptoms appeared, and whether the car is safely off the road.
+
 ![tow truck loading car](/images/car-making-squealing-noise-emergency-towing-needed/mid.jpg)
 *Photo: Pexels*
-safely off the road.
 
 If you are unsure whether your insurance covers the tow, check out [does GEICO cover towing after breakdown](/does-geico-cover-towing-after-breakdown/) or the equivalent for your insurer before you get hit with the bill.
 

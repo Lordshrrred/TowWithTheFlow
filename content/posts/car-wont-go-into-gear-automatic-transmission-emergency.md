@@ -61,10 +61,10 @@ Stop and tow if you notice any of these:
 
 Check the fluid only if your car has a dipstick, with the engine warm, running, and parked level. Fluid should be bright red or pink. Dark brown, black, or a burnt smell means the transmission has been cooking. Many newer cars have sealed transmissions with no dipstick, so don't hunt for one.
 
-If you're stuck on a highway shoulder, get everyone out and away from traffic before doing any of this. See [car died on highway shoulder: is it safe to wait for a tow truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) for how 
+If you're stuck on a highway shoulder, get everyone out and away from traffic before doing any of this. See [car died on highway shoulder: is it safe to wait for a tow truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) for how to stay safe while you wait.
+
 ![roadside emergency equipment](/images/car-wont-go-into-gear-automatic-transmission-emergency/mid.jpg)
 *Photo: Pexels*
-to stay safe while you wait.
 
 ## Do I Need a Flatbed Tow for a Transmission That Won't Shift?
 

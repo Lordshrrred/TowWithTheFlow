@@ -48,10 +48,10 @@ Sometimes, but not the way most people assume. Many credit cards include rental 
 
 Your personal auto policy may also extend to a rental. If you added roadside coverage to it, that can apply, but check whether it covers rentals specifically. Our breakdown of [does my credit card cover roadside assistance towing](/does-my-credit-card-cover-roadside-assistance-towing/) covers what to look for in the fine print.
 
-A common trap: the card benefit often only applies if you decline the re
+A common trap: the card benefit often only applies if you decline the rental company's CDW. Decline it and your card covers collision. Accept it and the card may sit unused.
+
 ![tow truck loading car](/images/does-rental-car-insurance-cover-towing-and-roadside-assistance/mid.jpg)
 *Photo: Pexels*
-ntal company's CDW. Decline it and your card covers collision. Accept it and the card may sit unused.
 
 ## What Does a Rental Tow Cost If Nobody Covers It?
 

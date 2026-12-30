@@ -47,10 +47,10 @@ Once it's cooled, open the hood carefully using a rag or your sleeve on the latc
 - A cracked reservoir or empty overflow tank
 - A radiator cap that's loose, corroded, or shows burn marks
 
-If the coolant reservoir is bone dry and you have a sealed jug of pre-mixed coolant in your trunk, you can add some to the overflow reservoir (not directly to the radiator cap) and check whether the car holds pressure enough to limp to a nearby shop. But this only makes sense if the source of the leak is minor and the nearest shop is less than two miles away. Any serious leak, or any sign of a
+If the coolant reservoir is bone dry and you have a sealed jug of pre-mixed coolant in your trunk, you can add some to the overflow reservoir (not directly to the radiator cap) and check whether the car holds pressure enough to limp to a nearby shop. But this only makes sense if the source of the leak is minor and the nearest shop is less than two miles away. Any serious leak, or any sign of a head gasket issue like milky oil on the dipstick or white tailpipe smoke, means you call a tow truck.
+
 ![tow truck loading car](/images/car-overheating-steam-coming-out-tow-or-drive/mid.jpg)
 *Photo: Pexels*
- head gasket issue like milky oil on the dipstick or white tailpipe smoke, means you call a tow truck.
 
 ## Do I Tow It or Drive It to the Shop?
 

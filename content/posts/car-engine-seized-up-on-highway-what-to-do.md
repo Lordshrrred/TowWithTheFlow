@@ -46,10 +46,10 @@ This is different from a stall caused by a fuel issue or a [fuel pump failure](/
 
 Request a flatbed. When an engine seizes, the transmission is often in park or the drivetrain may be partially locked depending on what failed internally. A wheel-lift truck that drags the drive wheels can damage the transmission, the axle, or what remains of the engine's rotating assembly. A flatbed loads the entire car onto the bed without turning any wheels at all.
 
-Tell the dispatcher exa
+Tell the dispatcher exactly what happened: "The engine seized at highway speed, it will not restart, I need a flatbed." That one sentence gets you the right truck. Towing costs vary by location, but a flatbed for a highway breakdown typically runs $100 to $250 for a local pull. Check what your insurance or roadside assistance covers before you pay out of pocket. For a look at what towing runs in major markets, the [towing cost comparison for Chicago](/towing-cost-in-chicago-illinois-per-mile-rate/) gives a solid benchmark for urban flatbed pricing.
+
 ![hazard lights car road](/images/car-engine-seized-up-on-highway-what-to-do/mid.jpg)
 *Photo: Pexels*
-ctly what happened: "The engine seized at highway speed, it will not restart, I need a flatbed." That one sentence gets you the right truck. Towing costs vary by location, but a flatbed for a highway breakdown typically runs $100 to $250 for a local pull. Check what your insurance or roadside assistance covers before you pay out of pocket. For a look at what towing runs in major markets, the [towing cost comparison for Chicago](/towing-cost-in-chicago-illinois-per-mile-rate/) gives a solid benchmark for urban flatbed pricing.
 
 ## What Is the Repair Going to Cost, and Is the Car Worth Fixing?
 

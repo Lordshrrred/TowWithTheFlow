@@ -55,10 +55,10 @@ The reasons are mechanical, not sales talk:
 
 Check the owner's manual towing section before you call. It will say "flatbed only" if that applies.
 
-## When Is a Wheel Lif
+## When Is a Wheel Lift Tow Okay?
+
 ![tow truck loading car](/images/towing-cost-phoenix-arizona-flatbed-vs-wheel-lift/mid.jpg)
 *Photo: Pexels*
-t Tow Okay?
 
 A wheel lift is fine for a front-wheel-drive or rear-wheel-drive car with a healthy drivetrain, hauled a short distance. Think a dead battery or flat tire on a Civic or Camry, towed a few miles to a shop in Tempe or Mesa.
 

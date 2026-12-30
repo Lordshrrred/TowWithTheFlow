@@ -57,10 +57,10 @@ Get the car as far onto the shoulder as you safely can, turn on your hazards, an
 2. **Call 911 if you're in a travel lane, on a ramp, or in the tunnel approaches.** Places like the I-93 Tobin Bridge approach, the Callahan and Sumner tunnels, and the Mass Pike near the Allston-Brighton tolls leave little room to stop.
 3. **Run the engine in short bursts for heat.** First make sure the tailpipe is clear of snow, because a blocked exhaust lets carbon monoxide leak into the cabin.
 4. **Call your roadside provider first** (AAA, insurer, or credit card benefit), then a private tow if the wait is too long.
-5. **Get the quote in writing or by text** before the driver hooks 
+5. **Get the quote in writing or by text** before the driver hooks up.
+
 ![tow truck loading car](/images/towing-cost-boston-massachusetts-winter/mid.jpg)
 *Photo: Pexels*
-up.
 
 For a full call order, see [what to do if your car breaks down on a Boston highway](/car-broke-down-on-boston-highway-who-to-call/).
 

@@ -42,10 +42,10 @@ If you have no cell service, turn on your hazards, raise your hood, and use the 
 
 ## How Much Will the Tow Cost?
 
-A local tow of 5 to 15 miles typically runs $75 to $150. If you are far from a transmission shop and need a longer haul, expect $3 to $7 per mile beyond the first 5 miles, and sometimes a higher hook-up fee for flatbed service. If you break down on a remote stretch and need more than 50 miles of towing, costs can reach $300 to $500 or more. Check 
+A local tow of 5 to 15 miles typically runs $75 to $150. If you are far from a transmission shop and need a longer haul, expect $3 to $7 per mile beyond the first 5 miles, and sometimes a higher hook-up fee for flatbed service. If you break down on a remote stretch and need more than 50 miles of towing, costs can reach $300 to $500 or more. Check your insurance policy before you pay out of pocket. Many comprehensive policies and add-on roadside assistance plans cover towing, though reimbursement limits vary significantly. See [does insurance cover towing if car breaks down not an accident](/does-insurance-cover-towing-if-car-breaks-down-not-accident/) for a clear breakdown of what most policies actually pay.
+
 ![tow truck loading car](/images/transmission-slipping-on-highway-need-tow/mid.jpg)
 *Photo: Pexels*
-your insurance policy before you pay out of pocket. Many comprehensive policies and add-on roadside assistance plans cover towing, though reimbursement limits vary significantly. See [does insurance cover towing if car breaks down not an accident](/does-insurance-cover-towing-if-car-breaks-down-not-accident/) for a clear breakdown of what most policies actually pay.
 
 For long hauls to a preferred shop, read [how much does a long distance tow truck cost per mile](/how-much-does-a-long-distance-tow-truck-cost-per-mile/) before you commit to a tow company's quote.
 

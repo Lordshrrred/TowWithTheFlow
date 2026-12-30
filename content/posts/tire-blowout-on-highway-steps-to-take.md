@@ -52,14 +52,14 @@ If your spare is also flat, do not try to improvise. Read what to do in [that sp
 
 Turn on your hazard lights the moment you feel the blowout. Keep them on continuously until help arrives. Once stopped on the shoulder, do this in order:
 
-1. Put the car i
-![hazard lights car road](/images/tire-blowout-on-highway-steps-to-take/mid.jpg)
-*Photo: Pexels*
-n park and set the parking brake.
+1. Put the car in park and set the parking brake.
 2. Exit from the passenger side if traffic is to your left.
 3. Get everyone out of the vehicle and move them well behind the guardrail or up the embankment, not behind the car.
 4. Place reflective triangles or flares at least 100 feet behind your vehicle, further on curves or hills.
 5. Call 911 if you are in a dangerous position, or call your roadside assistance provider if you are safely off the road.
+
+![hazard lights car road](/images/tire-blowout-on-highway-steps-to-take/mid.jpg)
+*Photo: Pexels*
 
 If you're unsure who to call and don't have roadside assistance, the guidance in [ran out of gas on highway at night](/ran-out-of-gas-on-highway-at-night-what-to-do/) covers the same phone tree: 911 for danger, state police non-emergency line for a safe but stuck situation, and a private tow company as a last resort.
 

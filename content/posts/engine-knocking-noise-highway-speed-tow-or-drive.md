@@ -44,10 +44,10 @@ You will want a flatbed if possible, especially for front-wheel-drive and all-wh
 
 ## How Much Damage Am I Looking At If I Kept Driving?
 
-If yo
+If you caught it early, you might be looking at a rod bearing replacement, which runs $500 to $1,500 depending on how many bearings are affected and the labor rate in your area. If you drove on it until the engine seized, you are looking at a short block or full engine replacement. That is $3,000 to $8,000 or more for most vehicles, and some turbocharged or performance engines go higher.
+
 ![tow truck loading car](/images/engine-knocking-noise-highway-speed-tow-or-drive/mid.jpg)
 *Photo: Pexels*
-u caught it early, you might be looking at a rod bearing replacement, which runs $500 to $1,500 depending on how many bearings are affected and the labor rate in your area. If you drove on it until the engine seized, you are looking at a short block or full engine replacement. That is $3,000 to $8,000 or more for most vehicles, and some turbocharged or performance engines go higher.
 
 The math is not close. A tow in most cities runs $75 to $200. An engine is 20 to 50 times that cost. The knocking is telling you something is already wrong. Continued driving turns a fixable problem into a totaled engine.
 

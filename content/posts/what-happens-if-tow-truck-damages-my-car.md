@@ -50,10 +50,10 @@ If your car is AWD, electric, or low to the ground, say so on the phone and ask 
 
 ## How Do I File a Claim Against the Tow Company?
 
-Start by contacting the company directly, in writing, within a day or two. Send photos, the invoice, and a repair estimate if you have one. Ask for their insurance carrier and cl
+Start by contacting the company directly, in writing, within a day or two. Send photos, the invoice, and a repair estimate if you have one. Ask for their insurance carrier and claim number.
+
 ![tow truck loading car](/images/what-happens-if-tow-truck-damages-my-car/mid.jpg)
 *Photo: Pexels*
-aim number.
 
 If they cooperate, their insurer sends an adjuster or asks for an estimate. If they stall, deny it, or go silent, escalate:
 

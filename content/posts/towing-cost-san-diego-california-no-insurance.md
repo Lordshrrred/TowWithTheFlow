@@ -51,10 +51,10 @@ Neighborhoods like Pacific Beach, Ocean Beach, and North Park see heavy weekend 
 
 ## Should I Be Worried About Predatory Towing Without Insurance?
 
-Without roadside assistance coverage, you're paying out of pocket, which makes you a target for price gouging, particularly if your car breaks down in a visible spot on a busy road. If an unmarked 
+Without roadside assistance coverage, you're paying out of pocket, which makes you a target for price gouging, particularly if your car breaks down in a visible spot on a busy road. If an unmarked truck shows up at your breakdown without being called, that is a strong red flag. [Here's what's actually going on when a tow truck shows up without being called](/car-accident-tow-truck-showed-up-without-being-called-scam/).
+
 ![tow truck loading car](/images/towing-cost-san-diego-california-no-insurance/mid.jpg)
 *Photo: Pexels*
-truck shows up at your breakdown without being called, that is a strong red flag. [Here's what's actually going on when a tow truck shows up without being called](/car-accident-tow-truck-showed-up-without-being-called-scam/).
 
 California law requires tow operators to give you a written estimate and get your signature before towing. Do not let anyone hook up your car without that. On a freeway, you may feel pressure to decide fast. You still have the right to say no and wait for a company you've verified.
 

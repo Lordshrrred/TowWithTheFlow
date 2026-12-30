@@ -51,10 +51,10 @@ If your car ends up in an impound lot rather than a repair shop, fees can pile u
 
 ## Does It Matter Where the Accident Happened?
 
-State Farm coverage follows your vehicle, not 
+State Farm coverage follows your vehicle, not your geography. A crash in your home state and a crash two states over trigger the same collision coverage. The tow is covered either way.
+
 ![tow truck loading car](/images/does-state-farm-pay-for-towing-after-accident/mid.jpg)
 *Photo: Pexels*
-your geography. A crash in your home state and a crash two states over trigger the same collision coverage. The tow is covered either way.
 
 The practical issue with out-of-state accidents is that tow truck dispatch through State Farm may take longer if you are in a rural area without a nearby network provider. If you are on a remote highway and need to move fast, hire a local tow and save the receipt. State Farm will reimburse reasonable tow costs when a claim is filed. If you are also dealing with a flat or road hazard that contributed to the crash, the process for [car hydroplaned into a ditch](/car-hydroplaned-into-ditch-towing-options/) is similar. Call State Farm first, document everything, get the car to safety.
 

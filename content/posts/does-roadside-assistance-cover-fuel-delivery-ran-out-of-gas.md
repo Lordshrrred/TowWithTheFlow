@@ -49,10 +49,10 @@ If it's dark, read [what to do when you run out of gas on the highway at night](
 
 Expect to pay for the gas even when the visit is covered. The driver usually brings two to five gallons, enough to reach a station. Because delivered fuel is priced above pump rates, budget for a few extra dollars per gallon.
 
-If your plan doesn't cover delivery, you'll pay a service fee on top of the fuel. That fee varies widely by region, time of day, and provider, so ask for the total before you agree. Night and weekend calls cost more, a
+If your plan doesn't cover delivery, you'll pay a service fee on top of the fuel. That fee varies widely by region, time of day, and provider, so ask for the total before you agree. Night and weekend calls cost more, as covered in [emergency towing on weekends](/how-much-does-emergency-towing-cost-on-weekends/).
+
 ![roadside assistance car](/images/does-roadside-assistance-cover-fuel-delivery-ran-out-of-gas/mid.jpg)
 *Photo: Pexels*
-s covered in [emergency towing on weekends](/how-much-does-emergency-towing-cost-on-weekends/).
 
 No membership and no money right now? Fuel delivery from an independent tow company is often cheaper than a tow, and the [no-money tow options guide](/car-broke-down-no-money-for-tow-truck-what-are-my-options/) lists ways to get moving.
 

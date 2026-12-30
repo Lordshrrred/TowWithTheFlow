@@ -52,10 +52,10 @@ Yes, in most cases, if you have the right coverage. Roadside assistance riders t
 
 AAA covers towing to the nearest qualified repair facility. For most Boston locations that is a short haul, which keeps costs low. If you want the car towed farther, like to a specific dealer in the suburbs, you pay the overage.
 
-If you have no coverage at all, you're paying retail out of pocket. See the [Towing Cost in Boston Massachusetts](/towing-cost-boston-m
+If you have no coverage at all, you're paying retail out of pocket. See the [Towing Cost in Boston Massachusetts](/towing-cost-boston-massachusetts/) complete guide for what that looks like broken down by scenario.
+
 ![tow truck loading car](/images/towing-cost-boston-massachusetts-after-breakdown/mid.jpg)
 *Photo: Pexels*
-assachusetts/) complete guide for what that looks like broken down by scenario.
 
 ## Why Is Towing So Expensive in Boston Compared to Other Cities?
 

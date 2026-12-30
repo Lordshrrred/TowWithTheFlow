@@ -54,10 +54,10 @@ Get to the shoulder, turn on your hazards, and call 911 if you can't get fully c
 4. Check 511 (TripCheck is Oregon's road-conditions service) before you sit and wait, so you know if a closure will slow help.
 5. Call a tow company and get the price quote, the arrival estimate, and the truck type before you agree.
 
-If you're stuck on a major
+If you're stuck on a major route, a highway-patrol or ODOT-dispatched tow may be sent instead of your chosen company. Ask who's coming and what they charge.
+
 ![tow truck loading car](/images/towing-cost-in-portland-oregon-per-mile-rate/mid.jpg)
 *Photo: Pexels*
- route, a highway-patrol or ODOT-dispatched tow may be sent instead of your chosen company. Ask who's coming and what they charge.
 
 ## How Do I Avoid Getting Overcharged on a Tow in Portland?
 

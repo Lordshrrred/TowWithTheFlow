@@ -42,10 +42,10 @@ Do not try to stretch that range. Run-flat tires that have been driven flat cann
 
 ## How Much Will a Tow Cost If None of the Other Options Work?
 
-A local tow to a tire shop typically costs $75 to $150 for the first 5 to 10 miles, with per-mile charges of $3 to $7 after that. If you're on a highway far from an exit, the bill can climb quickly. [Long-distance tow costs per mile](https://towwiththeflow.com/how-much-does-a-long-distance-tow-truck-cost-per-mile/) are worth unde
+A local tow to a tire shop typically costs $75 to $150 for the first 5 to 10 miles, with per-mile charges of $3 to $7 after that. If you're on a highway far from an exit, the bill can climb quickly. [Long-distance tow costs per mile](https://towwiththeflow.com/how-much-does-a-long-distance-tow-truck-cost-per-mile/) are worth understanding if you're stranded somewhere rural. Your auto insurance policy's roadside rider, if you have one, may cover the tow entirely or reimburse you up to a set limit.
+
 ![changing tire car](/images/flat-tire-no-spare-what-are-my-options/mid.jpg)
 *Photo: Pexels*
-rstanding if you're stranded somewhere rural. Your auto insurance policy's roadside rider, if you have one, may cover the tow entirely or reimburse you up to a set limit.
 
 A mobile tire service is a middle option between a tow and waiting: a technician brings a tire to your location and mounts it on the spot. Prices vary, but expect $150 to $250 depending on tire size and your location. Search "mobile tire service" plus your city to find local providers. Response times range from 30 minutes to a few hours.
 

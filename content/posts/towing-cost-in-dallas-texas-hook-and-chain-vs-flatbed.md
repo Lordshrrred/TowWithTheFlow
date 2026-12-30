@@ -46,12 +46,12 @@ Several things push the final cost above the quoted rate. Knowing them in advanc
 
 - **After-hours fees:** Tows between 10 p.m. and 6 a.m. in Dallas often carry a $25 to $50 surcharge. Weekend rates can be similar.
 - **Highway service fees:** A breakdown on LBJ Freeway (I-635) or the High Five interchange at I-635 and I-75 may add a $20 to $40 congestion or access fee because the operator has to navigate controlled traffic or tollway lanes.
-- **Winching or recovery:** If your car went int
-![tow truck loading car](/images/towing-cost-in-dallas-texas-hook-and-chain-vs-flatbed/mid.jpg)
-*Photo: Pexels*
-o a ditch off I-30 near Mesquite, that is not a standard tow. Recovery charges run $75 to $150 on top of the tow rate.
+- **Winching or recovery:** If your car went into a ditch off I-30 near Mesquite, that is not a standard tow. Recovery charges run $75 to $150 on top of the tow rate.
 - **Storage:** If the tow yard closes before you can retrieve the car, storage starts at $35 to $65 per day in Dallas.
 - **Mileage overages:** Always ask what the base mileage includes. Some operators quote $95 but only cover the first 3 miles.
+
+![tow truck loading car](/images/towing-cost-in-dallas-texas-hook-and-chain-vs-flatbed/mid.jpg)
+*Photo: Pexels*
 
 For a full breakdown of what Dallas tows cost across different scenarios, see [how much does it cost to tow a car in Dallas Texas](/how-much-does-it-cost-to-tow-a-car-in-dallas-texas/).
 

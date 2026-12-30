@@ -57,10 +57,10 @@ Clear sand from in front of and behind each drive wheel, and from under the car 
 
 Start in the lowest gear with the lightest throttle. If you have a manual, use second gear to reduce wheelspin. If you have traction control, turn it off, because it cuts power exactly when you need momentum.
 
-Don't try to pus
+Don't try to push a car that's resting on its frame or differential. If the underbody is on the sand, you need a pull, not a push.
+
 ![tow truck loading car](/images/car-stuck-in-sand-beach-towing-cost/mid.jpg)
 *Photo: Pexels*
-h a car that's resting on its frame or differential. If the underbody is on the sand, you need a pull, not a push.
 
 ## Who Should I Call for a Car Stuck in Sand?
 

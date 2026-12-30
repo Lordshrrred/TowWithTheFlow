@@ -44,10 +44,10 @@ Call a tow truck to the exact location where you stopped. Give the dispatcher yo
 
 A standard flatbed or wheel-lift tow to a shop is the right call here. The car does not need any special equipment for towing unless you also suspect drivetrain damage from sustained high-RPM operation before you could get it stopped.
 
-If you have [roadside assistance through USAA](/usaa-towing-coverage-how-much-does-it-pay/) or another insurer, call them first. Most policies cover the full tow to the nearest qualified
+If you have [roadside assistance through USAA](/usaa-towing-coverage-how-much-does-it-pay/) or another insurer, call them first. Most policies cover the full tow to the nearest qualified shop. If you are paying out of pocket, a local tow typically runs $75 to $150 for the first five miles, then $3 to $5 per mile after that.
+
 ![tow truck loading car](/images/car-accelerator-stuck-emergency-towing-protocol/mid.jpg)
 *Photo: Pexels*
- shop. If you are paying out of pocket, a local tow typically runs $75 to $150 for the first five miles, then $3 to $5 per mile after that.
 
 Turn on your hazard lights, put out a warning triangle or flares if you have them, and wait in a safe location away from the vehicle if you are on a high-speed road.
 

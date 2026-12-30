@@ -49,10 +49,10 @@ If the rim looks intact and the tire just deflated without major shredding, a ro
 
 ## How Much Is This Tow Going to Cost Me?
 
-A local freeway tow runs roughly $75 to $150 for the first 5 miles, with a hook-up fee plus a per-mile charge after 
+A local freeway tow runs roughly $75 to $150 for the first 5 miles, with a hook-up fee plus a per-mile charge after that. Flatbed service, which is what you want for a vehicle with possible suspension or rim damage, costs a bit more than a wheel-lift tow. If your insurance includes roadside assistance or you have AAA, this tow is likely covered or heavily discounted.
+
 ![changing tire car](/images/tire-blew-out-on-freeway-car-wont-move-who-do-i-call/mid.jpg)
 *Photo: Pexels*
-that. Flatbed service, which is what you want for a vehicle with possible suspension or rim damage, costs a bit more than a wheel-lift tow. If your insurance includes roadside assistance or you have AAA, this tow is likely covered or heavily discounted.
 
 Check your insurance app or card before you pay out of pocket. Many drivers have roadside coverage they forget about until they need it. If you have no coverage and cost is a concern, [how much does roadside assistance cost without a membership](/how-much-does-roadside-assistance-cost-without-a-membership/) breaks down your pay-per-use options.
 

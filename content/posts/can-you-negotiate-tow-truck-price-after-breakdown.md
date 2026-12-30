@@ -42,10 +42,10 @@ After-hours fees are real but often padded. If your breakdown happens at 9 p.m. 
 
 ## What If the Price Seems Like a Scam or Way Too High?
 
-Refuse to sign anything until you see an itemized invoice. If the driver is being aggressive or won't give you a written quote, that's a red flag worth taking seriously. Predatory towing does happen, and it's more common near accident scenes where operators show up uninvited. [If a tow truck appeared at your breakdown without being called](/car-accident-tow-truck-showed-up-without-being-ca
+Refuse to sign anything until you see an itemized invoice. If the driver is being aggressive or won't give you a written quote, that's a red flag worth taking seriously. Predatory towing does happen, and it's more common near accident scenes where operators show up uninvited. [If a tow truck appeared at your breakdown without being called](/car-accident-tow-truck-showed-up-without-being-called-scam/), that's a different situation with its own risks.
+
 ![tow truck loading car](/images/can-you-negotiate-tow-truck-price-after-breakdown/mid.jpg)
 *Photo: Pexels*
-lled-scam/), that's a different situation with its own risks.
 
 You have the right to call a different tow company at any point before loading. You can also call your state's consumer protection office or file a complaint with your state's motor carrier authority if you believe the rate is unlawfully high. Some states, including California and Texas, cap maximum tow rates by regulation. Knowing this before the conversation gives you real standing.
 

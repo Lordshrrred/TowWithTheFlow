@@ -44,10 +44,10 @@ Call roadside assistance first, not a tow truck. Your insurer's app, AAA, or wha
 
 If you don't have any coverage, call a local roadside service company directly and tell them it's a parking garage. Lead with that detail because they need to know what equipment to send. A tech showing up with a flatbed to a 6-foot-clearance garage is a wasted trip for everyone.
 
-While you wait: leave your hazard lights off to preserve whatever battery power remains for the jump. Find the garage attendant or management office. Some urban parking garages, especially downtown structures, keep portable jump packs on site or can ca
+While you wait: leave your hazard lights off to preserve whatever battery power remains for the jump. Find the garage attendant or management office. Some urban parking garages, especially downtown structures, keep portable jump packs on site or can call a preferred vendor faster than you can.
+
 ![mechanic checking car battery](/images/car-battery-dead-in-parking-garage-towing-cost/mid.jpg)
 *Photo: Pexels*
-ll a preferred vendor faster than you can.
 
 For broader context on what you're covered for, [does State Farm roadside assistance cover towing](/does-state-farm-roadside-assistance-cover-towing/) breaks down how most major insurers handle exactly this kind of call.
 

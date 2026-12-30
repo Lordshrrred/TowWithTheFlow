@@ -40,10 +40,10 @@ If you genuinely have no spare and no roadside coverage, check out [Flat Tire on
 
 A local tow from a freeway shoulder to the nearest tire shop typically runs $75 to $125 for the first 5 miles, with a per-mile rate of $3 to $7 after that. Flatbed service costs more than a wheel-lift, and some operators charge a hookup fee on top of the mileage rate. If it's after midnight or on a holiday, expect a 20-30% premium.
 
-If your insurance includes roadside assistance, the tow may be fully covered or cost you nothing out of pocket, though some policies cap reimbursement at a set dollar amount rather than covering unlimited distance. Check what you have before you need it. [Liberty Mutual Roadside Assistance Towing Coverage Limits](/liberty-mutual-roadside-assistance-towing-coverage-limits/) breaks down how that cap system works if you're trying 
+If your insurance includes roadside assistance, the tow may be fully covered or cost you nothing out of pocket, though some policies cap reimbursement at a set dollar amount rather than covering unlimited distance. Check what you have before you need it. [Liberty Mutual Roadside Assistance Towing Coverage Limits](/liberty-mutual-roadside-assistance-towing-coverage-limits/) breaks down how that cap system works if you're trying to figure out what you're actually covered for right now.
+
 ![tow truck loading car](/images/flat-tire-on-freeway-who-to-call-tow-truck/mid.jpg)
 *Photo: Pexels*
-to figure out what you're actually covered for right now.
 
 ## What Do I Do Right Now to Stay Safe Until Help Arrives?
 

@@ -57,10 +57,10 @@ Give the dispatcher precise details:
 
 If you're not sure whether coverage applies, see [who to call when your car breaks down on a Denver highway](/car-broke-down-on-highway-in-denver-who-to-call/) and the [full Denver highway breakdown guide](/car-broke-down-on-highway-in-denver-what-to-do/).
 
-## How Long W
+## How Long Will a Tow Truck Take on I-70 in Denver?
+
 ![mechanic car repair](/images/car-broke-down-on-i-70-denver-what-to-do/mid.jpg)
 *Photo: Pexels*
-ill a Tow Truck Take on I-70 in Denver?
 
 Expect 30 to 60 minutes in normal conditions. Rush hour, snow, or a crash nearby can push that past an hour. Private tow trucks can't always stop on certain highway segments, so if you're in a high-risk spot, state or local authorities may direct who tows you.
 

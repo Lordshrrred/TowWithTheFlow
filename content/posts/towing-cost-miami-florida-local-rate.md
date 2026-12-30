@@ -58,10 +58,10 @@ The Palmetto Expressway (SR-826) and the Dolphin Expressway (SR-836) interchange
 
 Ask for a flatbed if your car has all-wheel drive, is low to the ground, or has been in an accident. Flatbeds cost $20 to $40 more in Miami but prevent drivetrain damage on AWD vehicles and protect bumpers on low-profile cars.
 
-Wheel-lift trucks are fine for standard rear-wheel and front-wheel-drive cars and get dispatched faster because there are more of them on the road. If you ar
+Wheel-lift trucks are fine for standard rear-wheel and front-wheel-drive cars and get dispatched faster because there are more of them on the road. If you are just moving a dead battery situation or a car that stalled on the 826, a wheel-lift is fine and gets you back on track quicker. If your car is smoking or has been in a collision, request a flatbed. [If your car is smoking, read this before the truck arrives](/car-smoking-hood-tow-truck-miami/).
+
 ![tow truck loading car](/images/towing-cost-miami-florida-local-rate/mid.jpg)
 *Photo: Pexels*
-e just moving a dead battery situation or a car that stalled on the 826, a wheel-lift is fine and gets you back on track quicker. If your car is smoking or has been in a collision, request a flatbed. [If your car is smoking, read this before the truck arrives](/car-smoking-hood-tow-truck-miami/).
 
 ---
 

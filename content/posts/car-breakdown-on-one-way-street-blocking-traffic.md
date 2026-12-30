@@ -53,10 +53,10 @@ If you have AAA, your insurer's roadside app, or a service like OnStar, use it i
 
 ## What If My Car Simply Will Not Roll at All?
 
-A seized engine
+A seized engine, locked-up brakes, or a broken axle can make a car completely unmovable without equipment. If pushing fails after a real attempt, stop and wait for the tow. Trying to drag a car with a locked wheel destroys the tire and can damage the rotor and caliper further.
+
 ![mechanic car repair](/images/car-breakdown-on-one-way-street-blocking-traffic/mid.jpg)
 *Photo: Pexels*
-, locked-up brakes, or a broken axle can make a car completely unmovable without equipment. If pushing fails after a real attempt, stop and wait for the tow. Trying to drag a car with a locked wheel destroys the tire and can damage the rotor and caliper further.
 
 A flatbed tow truck is the right call here. A wheel-lift truck cannot safely drag a vehicle with a seized or broken drivetrain component. When you call, say explicitly: "The car cannot roll. I need a flatbed." If there is any chance the axle snapped, see [car axle broke while driving: can it be towed](/car-axle-broke-while-driving-can-it-be-towed/) before agreeing to any tow method. A broken axle towed incorrectly can cause additional drivetrain damage that adds to your repair bill.
 

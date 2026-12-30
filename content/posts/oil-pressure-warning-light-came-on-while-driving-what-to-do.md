@@ -52,10 +52,10 @@ If the light stays on, flickers, or you hear ticking, knocking, or rattling from
 
 A flickering light at idle that clears when you rev the engine often points to worn bearings or a weak oil pump. A failing oil pressure sending unit can also trigger a false alarm, but you can't tell the difference by looking. A mechanic with a mechanical gauge can. Until then, treat it as real.
 
-## When Should 
+## When Should I Call a Tow Truck Instead of Driving?
+
 ![mechanic checking oil dipstick](/images/oil-pressure-warning-light-came-on-while-driving-what-to-do/mid.jpg)
 *Photo: Pexels*
-I Call a Tow Truck Instead of Driving?
 
 Call a tow if the oil level is fine, the light stays on after a top-off, you hear engine noise, or you see a significant leak.
 

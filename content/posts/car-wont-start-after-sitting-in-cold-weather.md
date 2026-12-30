@@ -56,10 +56,10 @@ Yes, and here are the other cold-weather culprits worth knowing.
 
 **Fuel system issues.** Moisture in your fuel tank can freeze in the fuel lines when temps drop hard. If the engine cranks normally but won't fire and the battery is fine, a bottle of fuel-line antifreeze (isopropyl alcohol based, products like HEET in the yellow bottle) added to the tank can clear a frozen line. This is more common in older vehicles and diesels.
 
-**Diesel gelling.** Diesel fuel can partially solidify in temperatures below around 10 to 15 degrees Fahrenheit. If you drive a diesel and it won't start in extreme cold, standard j
+**Diesel gelling.** Diesel fuel can partially solidify in temperatures below around 10 to 15 degrees Fahrenheit. If you drive a diesel and it won't start in extreme cold, standard jump starting won't help. You need anti-gel additive or a heated environment.
+
 ![car jump start cold weather](/images/car-wont-start-after-sitting-in-cold-weather/mid.jpg)
 *Photo: Pexels*
-ump starting won't help. You need anti-gel additive or a heated environment.
 
 **Flooded engine.** If you cranked repeatedly before reading this, you may have flooded the engine with raw fuel. Hold the throttle to the floor and crank for 10 seconds. That clears excess fuel. Then release and try a normal start.
 

@@ -47,10 +47,10 @@ If the tow will run over, you have two options: pay the overage, or have the tru
 
 ## What If I'm Not a AAA Member but the Car's Owner Is?
 
-Coverage follows the member, so the owner can c
+Coverage follows the member, so the owner can call it in, but only if they are physically with the car or your club allows it. Many clubs require the member to be present as driver or passenger. If the owner isn't there, the dispatcher may refuse the service call or ask the owner to authorize it by phone.
+
 ![tow truck loading car](/images/does-aaa-cover-towing-if-car-is-not-registered-in-my-name/mid.jpg)
 *Photo: Pexels*
-all it in, but only if they are physically with the car or your club allows it. Many clubs require the member to be present as driver or passenger. If the owner isn't there, the dispatcher may refuse the service call or ask the owner to authorize it by phone.
 
 If you're stuck alone in the owner's car and you're not a member, call the owner right now. Ask them to phone AAA, confirm the service is allowed, and give the dispatcher your location. Some clubs let the member add you as an associate for a fee, which is worth knowing if you borrow cars often.
 

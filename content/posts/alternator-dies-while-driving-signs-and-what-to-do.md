@@ -44,10 +44,10 @@ If your car dies in traffic rather than on a shoulder, that is a different emerg
 
 ## Do I Need a Tow, or Can I Drive Home on the Battery?
 
-You need a tow. Driving home on battery alone is a gamble that almost always ends badly, often on a busy road at night when the headlights cut out with no warning. The only time a short drive is reasonable is if you are already on a side street within two or three blocks of a safe destination and your battery warning light just came on. Even then, turn off everything electrical and do not stop 
+You need a tow. Driving home on battery alone is a gamble that almost always ends badly, often on a busy road at night when the headlights cut out with no warning. The only time a short drive is reasonable is if you are already on a side street within two or three blocks of a safe destination and your battery warning light just came on. Even then, turn off everything electrical and do not stop the engine.
+
 ![mechanic car engine](/images/alternator-dies-while-driving-signs-and-what-to-do/mid.jpg)
 *Photo: Pexels*
-the engine.
 
 For anything longer than that, call a tow truck. Once at the shop, a mechanic will load-test the alternator and battery separately. Alternators typically run $150 to $350 for the part alone, plus one to two hours of labor. Some vehicles, like certain BMW and Audi models with smart charging systems, require the new alternator to be registered to the car's ECU, which adds diagnostic time and cost. If the battery was deeply discharged during the failure, it may need replacement too, since deep discharge shortens battery lifespan significantly.
 

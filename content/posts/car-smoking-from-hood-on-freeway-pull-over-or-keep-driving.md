@@ -45,10 +45,10 @@ Turn the engine off, turn your hazard lights on, and stay in the car with your s
 
 Wait at least 15 minutes before opening the hood. A pressurized coolant system that is overheated can spray boiling coolant the moment you pop the latch, causing serious burns. Never remove the radiator cap on a hot engine.
 
-Once you open the hood and the smoke has cleared, look for obvious signs: a burst coolant hose, oil pooled on the exhaust manifold, or a melted belt. If you see a burst hose and have water in the car, you can top off the coolant reservoir and drive slowly to the next exit, but only if the temperature gauge drops and stays normal. If it climbs again, stop immediat
+Once you open the hood and the smoke has cleared, look for obvious signs: a burst coolant hose, oil pooled on the exhaust manifold, or a melted belt. If you see a burst hose and have water in the car, you can top off the coolant reservoir and drive slowly to the next exit, but only if the temperature gauge drops and stays normal. If it climbs again, stop immediately. A [serpentine belt failure](/serpentine-belt-snapped-while-driving-can-i-tow-or-drive/) can also cause rapid overheating if it drives the water pump, so check whether that belt is still intact.
+
 ![mechanic car repair](/images/car-smoking-from-hood-on-freeway-pull-over-or-keep-driving/mid.jpg)
 *Photo: Pexels*
-ely. A [serpentine belt failure](/serpentine-belt-snapped-while-driving-can-i-tow-or-drive/) can also cause rapid overheating if it drives the water pump, so check whether that belt is still intact.
 
 Put out your emergency triangles or flares behind the vehicle if you have them. For guidance on which to use on a high-speed freeway, [emergency triangle vs flares](/emergency-triangle-vs-flares-which-is-safer-on-highway/) breaks down the tradeoffs clearly.
 

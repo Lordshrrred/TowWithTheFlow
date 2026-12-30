@@ -42,10 +42,10 @@ Once stopped: hazards on, engine off if it is safe to do so, and if you have eme
 
 ## Will Roadside Assistance Cover a Flat Tire If I Have No Spare?
 
-Most roadside assistance plans cover tire service, but what they actually do varies. AAA will bring a spare if you have one or tow you to a tire shop if you do not. Manufacturer programs often do t
+Most roadside assistance plans cover tire service, but what they actually do varies. AAA will bring a spare if you have one or tow you to a tire shop if you do not. Manufacturer programs often do the same. Credit card roadside assistance typically dispatches a service truck and covers the labor, not the cost of a new tire.
+
 ![changing tire car](/images/flat-tire-on-freeway-no-spare-tire-options/mid.jpg)
 *Photo: Pexels*
-he same. Credit card roadside assistance typically dispatches a service truck and covers the labor, not the cost of a new tire.
 
 If you have State Farm or USAA, your roadside add-on almost certainly covers a tow to the nearest tire shop. [Does USAA Roadside Assistance Cover Towing Cost](/does-usaa-roadside-assistance-cover-towing-cost/) breaks down exactly what that looks like. Read your policy before assuming a new tire is included because it usually is not.
 

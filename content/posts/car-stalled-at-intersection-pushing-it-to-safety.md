@@ -53,10 +53,10 @@ Put the shifter in Neutral, release the parking brake, and have the driver steer
 
 Do not push a hybrid or electric vehicle without checking the owner's manual. Many require a specific neutral or tow mode, and pushing them with the drive system engaged can damage the motor.
 
-## What If I Can't Move the Car or Traffi
+## What If I Can't Move the Car or Traffic Is Too Heavy?
+
 ![mechanic car engine](/images/car-stalled-at-intersection-pushing-it-to-safety/mid.jpg)
 *Photo: Pexels*
-c Is Too Heavy?
 
 Stay inside with your seatbelt on and call 911 if the car is blocking an active lane. It is safer to sit in a stopped car than to stand in an intersection, and dispatch can send an officer to control traffic while you wait for a tow.
 

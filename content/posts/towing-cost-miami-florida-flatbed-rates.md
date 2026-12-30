@@ -51,10 +51,10 @@ Flatbed costs more, full stop. A wheel-lift tow for the same 10-mile Miami haul 
 
 Wheel-lift trucks are fine for most front-wheel-drive sedans with no drivetrain or suspension damage. The two rear wheels stay on the ground and spin freely. The problem is that on a vehicle with damage, or on an AWD car where you cannot disengage the rear driveline, spinning those wheels causes additional damage to the transfer case or transmission. That repair bill will far exceed the $40 you saved by skipping the flatbed.
 
-In Miami, flatbeds are also the standard request for luxury and exotic vehicles, which are common in Brickell, Coconut Grove, and Coral Gables. Any shop handling a Porsche, Tesla, or BMW will te
+In Miami, flatbeds are also the standard request for luxury and exotic vehicles, which are common in Brickell, Coconut Grove, and Coral Gables. Any shop handling a Porsche, Tesla, or BMW will tell you the same thing.
+
 ![tow truck loading car](/images/towing-cost-miami-florida-flatbed-rates/mid.jpg)
 *Photo: Pexels*
-ll you the same thing.
 
 ## Does Insurance or AAA Cover Flatbed Towing in Miami?
 

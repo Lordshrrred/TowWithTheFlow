@@ -57,11 +57,11 @@ A few things to manage while you wait:
 - Run the heat in short cycles if you're worried about fuel. Do not run the engine continuously without confirming the tailpipe is clear of snow.
 - Keep one window cracked slightly to allow fresh air circulation.
 - If you have road flares or reflective triangles, place them behind your vehicle only if you can do so without entering a travel lane.
-- If it's dark, turn on your interior dome light. It makes your car more visible from a distanc
+- If it's dark, turn on your interior dome light. It makes your car more visible from a distance.
+- On mountain routes west of C-470, cell service can be spotty. If your call drops, try texting. Messages often go through when voice calls won't.
+
 ![tow truck loading car](/images/car-stuck-in-snow-ditch-denver-how-to-get-towed/mid.jpg)
 *Photo: Pexels*
-e.
-- On mountain routes west of C-470, cell service can be spotty. If your call drops, try texting. Messages often go through when voice calls won't.
 
 For general guidance on staying visible and safe at the roadside, [How to Stay Safe Broken Down on Highway at Night](/how-to-stay-safe-broken-down-on-highway-at-night/) covers this in more detail.
 

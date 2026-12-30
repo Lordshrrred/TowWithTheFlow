@@ -57,10 +57,10 @@ Get to the right shoulder or the nearest exit before the engine dies, because a 
 
 If you're stuck on a narrow shoulder, a bridge, or in a live lane, call 911 first. See [what to do if your car breaks down on a bridge](/car-broke-down-on-bridge-what-to-do-safety-steps/) or [in the left lane of the highway](/car-broke-down-in-left-lane-of-highway-what-to-do/) for specific safety steps.
 
-## Can I Just Jump-Star
+## Can I Just Jump-Start the Car and Keep Going?
+
 ![car electrical system](/images/alternator-died-while-driving-symptoms-what-happens-next/mid.jpg)
 *Photo: Pexels*
-t the Car and Keep Going?
 
 A jump-start will get you moving, but it won't fix the problem. If the alternator is dead, the jump only restores the battery's charge temporarily, and the car will die again within minutes to a few miles once the jump energy is used up.
 

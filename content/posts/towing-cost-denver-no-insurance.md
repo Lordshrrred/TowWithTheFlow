@@ -52,10 +52,10 @@ On a highway, the Colorado State Patrol may call a rotation tow company for you.
 
 Yes. Night and bad weather are the two biggest price jumpers in Denver. A tow that costs $100 at 2 p.m. can quote at $175 to $250 at 2 a.m. or during a snow event, partly because demand spikes and drivers are stretched thin.
 
-Snow adds another layer. If you slid off a side street in Park Hill or into a ditch off C-470 in the foothills, you may need a recovery or winch-out on top of the tow. That's billed separately, often by the hour. Read [Denver night towing costs](/towing-cost-in-denver-colorado-at-night/) and [tow costs during a snow emergency](/tow-truck-cost-d
+Snow adds another layer. If you slid off a side street in Park Hill or into a ditch off C-470 in the foothills, you may need a recovery or winch-out on top of the tow. That's billed separately, often by the hour. Read [Denver night towing costs](/towing-cost-in-denver-colorado-at-night/) and [tow costs during a snow emergency](/tow-truck-cost-denver-snow-emergency/) before you call.
+
 ![tow truck loading car](/images/towing-cost-denver-no-insurance/mid.jpg)
 *Photo: Pexels*
-enver-snow-emergency/) before you call.
 
 One real tip: if your car is safe and legally parked, and it's late, waiting until morning for a non-emergency tow can cut the bill noticeably. Only do this if you're off the road and warm.
 

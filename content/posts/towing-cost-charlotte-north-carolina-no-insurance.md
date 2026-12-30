@@ -47,10 +47,10 @@ Then do these three things before calling anyone:
 
 1. **Call at least two tow companies** and ask for the total price including hookup fee and mileage to your destination. Get the quote verbally before they dispatch.
 2. **Know your destination address.** Saying "just take it somewhere nearby" lets a driver rack up mileage. Name the specific shop or your home address.
-3. **Confirm payment method.*
+3. **Confirm payment method.** Most Charlotte tow companies accept debit cards at the truck. Some require cash. Ask before they roll.
+
 ![tow truck loading car](/images/towing-cost-charlotte-north-carolina-no-insurance/mid.jpg)
 *Photo: Pexels*
-* Most Charlotte tow companies accept debit cards at the truck. Some require cash. Ask before they roll.
 
 If you are stuck in a lane on I-85 or I-277 and cannot safely move the car, call 911. NCDOT's HELP trucks also patrol major Charlotte interstates and can push your car to a safer spot at no charge, though they do not tow to a shop.
 

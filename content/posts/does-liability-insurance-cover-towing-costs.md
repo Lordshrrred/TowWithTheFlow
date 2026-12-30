@@ -40,10 +40,10 @@ If you're unsure what you're carrying, call the member services number on your i
 
 You have three realistic options. First, AAA. If you have a membership, call them. AAA Classic members get up to 5 miles of free towing per call; Premier members get up to 200 miles. [How far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/) depends entirely on your membership tier.
 
-Second, check your credit card. Some Visa Signature and certain Mastercard World cards include roadside dispatch as a cardholder benefit. Coverage varies and some only dispatch the truck without paying the bill. [Credit card roadside assistance coverage](/does-credit-card-roadside-assistance-cover-towing-cost
+Second, check your credit card. Some Visa Signature and certain Mastercard World cards include roadside dispatch as a cardholder benefit. Coverage varies and some only dispatch the truck without paying the bill. [Credit card roadside assistance coverage](/does-credit-card-roadside-assistance-cover-towing-cost/) is inconsistent enough that you need to verify before you rely on it.
+
 ![tow truck loading car](/images/does-liability-insurance-cover-towing-costs/mid.jpg)
 *Photo: Pexels*
-/) is inconsistent enough that you need to verify before you rely on it.
 
 Third, pay out of pocket and negotiate. A local tow for the first 5 to 10 miles typically runs $75 to $125. Long-distance tows are charged per mile, usually $3 to $7 per mile beyond the base distance. If you end up disputing the charge after the fact, [here's how to dispute a towing charge](/how-to-dispute-a-towing-charge-after-roadside-emergency/) through the right channels.
 

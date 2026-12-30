@@ -51,10 +51,10 @@ Once it's cool, you can check where it failed. The upper radiator hose, the big 
 
 A temporary fix can work in narrow cases. If the tear is near the end of the hose and there's enough slack, you can cut off the damaged section, reattach the hose, and refill with water or coolant. If the split is mid-hose or you have no tools or coolant, don't try it. A bad patch fails again and leaves you with the same cooked engine.
 
-Self-fusing silicone tape can seal a pinhole leak, but it won't hold under
+Self-fusing silicone tape can seal a pinhole leak, but it won't hold under pressure on a fully burst hose.
+
 ![mechanic car repair](/images/radiator-hose-burst-while-driving-can-i-drive-to-shop/mid.jpg)
 *Photo: Pexels*
- pressure on a fully burst hose.
 
 ## How Much Does It Cost to Tow and Fix a Burst Radiator Hose?
 

@@ -42,10 +42,10 @@ If it cranks but won't fire, the battery is probably fine and something else is 
 
 Stay with your car, but crack a window and leave the garage door to a stairwell propped or memorized. Parking garages have poor ventilation and unpredictable foot traffic. Do not run your engine in a closed garage even briefly to "warm it up" once you get a jump. Carbon monoxide builds faster than most people expect in enclosed concrete structures.
 
-If you're alone, uncomfortable, or it's late, move to the garage lobby or a nearby building entrance and give the service driver your ex
+If you're alone, uncomfortable, or it's late, move to the garage lobby or a nearby building entrance and give the service driver your exact level and space number. You can meet them at the entrance and walk them back. Your safety is more important than being present at the car the whole time.
+
 ![mechanic car engine diagnostic](/images/car-wont-start-in-parking-garage-who-to-call/mid.jpg)
 *Photo: Pexels*
-act level and space number. You can meet them at the entrance and walk them back. Your safety is more important than being present at the car the whole time.
 
 ## How Long Will a Tow or Jump Start Take to Arrive, and What Will It Cost?
 

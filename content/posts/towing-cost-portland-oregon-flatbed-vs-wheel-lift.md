@@ -53,10 +53,10 @@ For a full breakdown of what Portland tow trucks charge across situations, see [
 
 ## Does Rain or Road Conditions Change the Price or the Truck I Get?
 
-Rain does not automatically raise the price, but it does change the situation in ways that can. Portland sees consistent rain from October through April, and wet roads mean more accidents, more traffic on t
+Rain does not automatically raise the price, but it does change the situation in ways that can. Portland sees consistent rain from October through April, and wet roads mean more accidents, more traffic on the Burnside Bridge and the I-5/I-405 interchange, and longer response times. Some operators add a congestion or hazard fee during major weather events, usually $20 to $40.
+
 ![tow truck loading car](/images/towing-cost-portland-oregon-flatbed-vs-wheel-lift/mid.jpg)
 *Photo: Pexels*
-he Burnside Bridge and the I-5/I-405 interchange, and longer response times. Some operators add a congestion or hazard fee during major weather events, usually $20 to $40.
 
 Wet conditions also affect which truck is safest to use. On a steep street in Northwest Portland or on the Terwilliger curves on Highway 10, a wheel lift on a wet slope creates real risk if the vehicle is not secured correctly. An experienced driver will often opt for a flatbed in those spots even if your car does not technically require one, and they are right to do so.
 

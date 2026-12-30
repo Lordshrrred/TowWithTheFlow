@@ -48,10 +48,10 @@ When you call, say these words clearly: "All wheel drive, flatbed only." Then as
 
 If a wheel-lift truck arrives, you have two options. Refuse the tow and have them send a flatbed, or have the driver confirm in writing that your car will be loaded with all four wheels off the ground. Do not accept "just a few miles, it's fine." Short distance does not protect the drivetrain. Damage can start within a mile or two.
 
-Flatbeds cost more than wheel-lift tows, but it's cheap insurance against a repair bill many times larger. For local pricing context, see [how to know if your car needs a flatbed tow](/how-to-know-if-my-car
+Flatbeds cost more than wheel-lift tows, but it's cheap insurance against a repair bill many times larger. For local pricing context, see [how to know if your car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/).
+
 ![tow truck loading car](/images/towing-a-car-with-all-wheel-drive-damage-risks/mid.jpg)
 *Photo: Pexels*
--needs-a-flatbed-tow/).
 
 ## What If the Car Is Stuck in Park or the Wheels Won't Roll?
 

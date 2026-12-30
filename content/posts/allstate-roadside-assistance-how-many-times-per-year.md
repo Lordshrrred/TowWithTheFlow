@@ -42,10 +42,10 @@ Services covered under the standard rider include towing (usually to the nearest
 
 You pay out of pocket, and the bill can be significant. A basic local tow in most metros runs $75 to $150 for the first five miles, with per-mile charges after that. A flatbed tow across town can run $200 to $350 with no coverage in place.
 
-Your options at that point: pay the tow company directly, call your credit card's roadside benefit (Visa Signature and many Mastercards carry one), or contact a third-party service like AAA if you have a membership. Some mechanics also send mobile repair vans for simple fixes like dead batteries or flat tires, which can be cheaper than a full tow if your problem is straightforward. For more on what out-of-pocket roadside help ac
+Your options at that point: pay the tow company directly, call your credit card's roadside benefit (Visa Signature and many Mastercards carry one), or contact a third-party service like AAA if you have a membership. Some mechanics also send mobile repair vans for simple fixes like dead batteries or flat tires, which can be cheaper than a full tow if your problem is straightforward. For more on what out-of-pocket roadside help actually costs, see [roadside assistance without insurance membership cost](/roadside-assistance-without-insurance-membership-cost/).
+
 ![roadside assistance car](/images/allstate-roadside-assistance-how-many-times-per-year/mid.jpg)
 *Photo: Pexels*
-tually costs, see [roadside assistance without insurance membership cost](/roadside-assistance-without-insurance-membership-cost/).
 
 If you find yourself burning through roadside calls regularly, it is worth pricing the Allstate Motor Club separately, or comparing it against an AAA membership, before your next policy renewal.
 

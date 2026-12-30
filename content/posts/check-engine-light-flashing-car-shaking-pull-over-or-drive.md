@@ -53,10 +53,10 @@ The common causes, roughly in order of likelihood:
 - **A vacuum leak** from a cracked intake hose.
 - **Low compression** from a worn valve or, in worse cases, a [blown head gasket](/blown-head-gasket-symptoms-should-i-tow-or-drive/).
 
-You can't diagnose this on the roadside, and you shouldn't try. A shop reads the stored misfire codes (P0300 for random misfires, P0301 through P0308 for a specific cylinder) with a scan tool and finds the cause in minutes. A bad coil is often a $100 to $300 repai
+You can't diagnose this on the roadside, and you shouldn't try. A shop reads the stored misfire codes (P0300 for random misfires, P0301 through P0308 for a specific cylinder) with a scan tool and finds the cause in minutes. A bad coil is often a $100 to $300 repair. A ruined catalytic converter is the expensive part, which is exactly why you stop driving.
+
 ![mechanic obd scanner](/images/check-engine-light-flashing-car-shaking-pull-over-or-drive/mid.jpg)
 *Photo: Pexels*
-r. A ruined catalytic converter is the expensive part, which is exactly why you stop driving.
 
 ## Can I Drive a Short Distance to a Safe Spot or Shop?
 

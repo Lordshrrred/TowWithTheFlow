@@ -48,10 +48,10 @@ The distance depends on your tier, and it's a hard cap, not a suggestion. Classi
 
 Past your included miles, you pay the towing company's per-mile rate for the extra distance. A practical tip: tell the dispatcher your destination before the truck arrives, and pick a shop within your free range. Towing to a body shop 40 miles away can turn a free tow into a real bill.
 
-If the damage is severe, towing to a body shop you choose, rather than the tow company's lot, also keeps the car from sitting where storage fees start. For the mileage question across pr
+If the damage is severe, towing to a body shop you choose, rather than the tow company's lot, also keeps the car from sitting where storage fees start. For the mileage question across providers, see [How Far Will Insurance Tow My Car for Free?](/how-far-will-insurance-tow-my-car-for-free/)
+
 ![tow truck loading car](/images/does-aaa-cover-towing-after-an-at-fault-accident/mid.jpg)
 *Photo: Pexels*
-oviders, see [How Far Will Insurance Tow My Car for Free?](/how-far-will-insurance-tow-my-car-for-free/)
 
 ## What Won't AAA Pay for After an At-Fault Accident?
 

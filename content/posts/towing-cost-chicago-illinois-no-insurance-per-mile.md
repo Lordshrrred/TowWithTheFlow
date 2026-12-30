@@ -55,12 +55,12 @@ Get safe first, then call two or three tow companies and compare quotes. If you'
 Then:
 
 1. **Know your exact location.** Use the nearest exit, mile marker, or cross street. Dispatchers price by distance, so a vague location means a vague quote.
-2. **Call at least two companies.** Ask for the hookup fee, per-mile rate, and total to yo
-![tow truck loading car](/images/towing-cost-chicago-illinois-no-insurance-per-mile/mid.jpg)
-*Photo: Pexels*
-ur drop-off in dollars.
+2. **Call at least two companies.** Ask for the hookup fee, per-mile rate, and total to your drop-off in dollars.
 3. **Ask about payment.** Many drivers will want card or cash at drop-off. Confirm before they arrive.
 4. **Get the quote in writing.** A text message counts. If the driver shows up and changes the number, you can refuse and call someone else.
+
+![tow truck loading car](/images/towing-cost-chicago-illinois-no-insurance-per-mile/mid.jpg)
+*Photo: Pexels*
 
 On expressways, Illinois State Police may direct a rotation tow, where you don't choose the company. Our guide on [what to do if your car breaks down on a Chicago expressway](/car-broke-down-on-chicago-expressway-what-to-do/) explains how that works.
 

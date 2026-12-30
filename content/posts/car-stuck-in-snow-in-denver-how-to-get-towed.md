@@ -53,12 +53,12 @@ A basic snow recovery in Denver typically runs $100 to $250, and a full tow on t
 Several things push the price up:
 
 - **Storm surge pricing.** Demand during a heavy snowfall lets companies charge more.
-- **Winching.** If the car is o
-![tow truck loading car](/images/car-stuck-in-snow-in-denver-how-to-get-towed/mid.jpg)
-*Photo: Pexels*
-ff the road or in a drift, expect a separate recovery or winch fee.
+- **Winching.** If the car is off the road or in a drift, expect a separate recovery or winch fee.
 - **Time of day.** Night and holiday calls cost more. See [towing cost in Denver at night](/towing-cost-in-denver-colorado-at-night/).
 - **Distance.** Mileage fees kick in after the first few miles.
+
+![tow truck loading car](/images/car-stuck-in-snow-in-denver-how-to-get-towed/mid.jpg)
+*Photo: Pexels*
 
 Ask for the total before the truck rolls: "What's the all-in price including recovery and the tow?" For a full breakdown, read [tow truck cost in Denver during a snow emergency](/tow-truck-cost-denver-snow-emergency/) and [towing cost in Denver without insurance](/towing-cost-in-denver-colorado-without-insurance/).
 

@@ -59,12 +59,12 @@ Right now, no, the cause doesn't matter. Get safe first. But once you're on the 
 Common causes and what they look like:
 
 - **Road debris or puncture:** You'll see a nail, screw, or chunk of metal embedded in the sidewall or tread.
-- **Underinflation over time:** The sidewall shows a characteristic horizontal tear near the rim. Running low pr
-![hazard lights car road](/images/tire-blowout-on-highway-what-to-do/mid.jpg)
-*Photo: Pexels*
-essure generates heat that destroys the internal structure.
+- **Underinflation over time:** The sidewall shows a characteristic horizontal tear near the rim. Running low pressure generates heat that destroys the internal structure.
 - **Overloading:** Usually shows as catastrophic sidewall failure on the rear tires of trucks or SUVs carrying heavy loads.
 - **Impact damage:** A pothole strike can crack or separate the internal belts. [Hitting a pothole and hearing new noises](/car-hit-pothole-now-making-noise-should-i-drive-it/) is a warning sign that often comes before a blowout.
+
+![hazard lights car road](/images/tire-blowout-on-highway-what-to-do/mid.jpg)
+*Photo: Pexels*
 
 If the rim is bent or the bead is damaged, the spare won't seat correctly and you'll need a tow regardless.
 

@@ -56,10 +56,10 @@ Any active leak plus a no-start means tow, not jump. A jump start fixes a weak b
 
 If the car clicks but doesn't turn over and there's no puddle, that's a battery or starter problem. See [car won't start clicking sound](/car-wont-start-clicking-sound-need-tow-or-jump-start/). If it cranks but never fires and you see fluid, assume the leak caused it until a mechanic proves otherwise.
 
-One tell worth knowing: an oil leak that dropped the level low can trigger the oil pressure light before the engine quits. If you saw that light come on before this happened, read [oil pressure warning light came on](/oil-pressure-warning-light-came-on-do-i-pull-over-immediately/). If the engine seized, the car may need to go on a flatbed, covere
+One tell worth knowing: an oil leak that dropped the level low can trigger the oil pressure light before the engine quits. If you saw that light come on before this happened, read [oil pressure warning light came on](/oil-pressure-warning-light-came-on-do-i-pull-over-immediately/). If the engine seized, the car may need to go on a flatbed, covered in [car engine seized up](/car-engine-seized-up-can-it-be-towed-safely/).
+
 ![tow truck loading car](/images/car-leaking-fluid-and-wont-start-emergency-tow/mid.jpg)
 *Photo: Pexels*
-d in [car engine seized up](/car-engine-seized-up-can-it-be-towed-safely/).
 
 ## What Should I Tell the Tow Dispatcher?
 

@@ -63,10 +63,10 @@ Ask these five questions on the phone:
 4. Are there after-hours, fuel, or mileage-to-pickup surcharges?
 5. Do you accept cards, or is it cash only?
 
-Get the quote by text if you can. Then confirm the driver's company name matches the truck that shows up. If a truck arrives that you didn't call, don't let them hook up. Unsol
+Get the quote by text if you can. Then confirm the driver's company name matches the truck that shows up. If a truck arrives that you didn't call, don't let them hook up. Unsolicited "courtesy" trucks near wrecks on Houston freeways are a known problem, and some charge steep rates.
+
 ![tow truck loading car](/images/towing-cost-in-houston-texas-per-mile/mid.jpg)
 *Photo: Pexels*
-icited "courtesy" trucks near wrecks on Houston freeways are a known problem, and some charge steep rates.
 
 ## How Can I Pay Less for a Houston Tow?
 

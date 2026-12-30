@@ -63,10 +63,10 @@ Our page on [who to call when your car breaks down in Detroit](/car-broke-down-i
 
 ## How Do I Avoid Getting Overcharged on a Detroit Tow?
 
-Ask for the all-in price on the phone and get it repeated before the driver 
+Ask for the all-in price on the phone and get it repeated before the driver hooks up. The classic problem is a low quoted hook-up fee that balloons with mileage, "after-hours" fees, and storage charges.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-detroit-michigan/mid.jpg)
 *Photo: Pexels*
-hooks up. The classic problem is a low quoted hook-up fee that balloons with mileage, "after-hours" fees, and storage charges.
 
 Ask these exact questions:
 - What is the total price to [your shop or address]?

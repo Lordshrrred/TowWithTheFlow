@@ -64,10 +64,10 @@ Several things shorten that distance:
 
 Drive to the nearest tire shop, not your favorite one across town. Keep it slow, avoid potholes, and skip sharp turns.
 
-One catch: many shops do not stock your exact run flat size, especially on BMW, Mini, and some Lexus models. Call ahead and confirm they have it, or you'll drive 40 miles to a shop that sends you hom
+One catch: many shops do not stock your exact run flat size, especially on BMW, Mini, and some Lexus models. Call ahead and confirm they have it, or you'll drive 40 miles to a shop that sends you home.
+
 ![changing tire car](/images/run-flat-tire-blew-out-can-i-drive-on-it/mid.jpg)
 *Photo: Pexels*
-e.
 
 ## Should I Just Call a Tow Instead?
 

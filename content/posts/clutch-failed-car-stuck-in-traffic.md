@@ -49,10 +49,10 @@ Never push a car on an active highway lane at speed or on a downgrade. If a help
 
 ## Should I Call a Tow Truck or Try to Drive It to a Shop?
 
-Call the tow. A failed clutch means the car cannot reliably start in gear, stop smoothly, or protect the transmission. Driving it on starter-assisted starts can wreck the starter motor and flywheel, turning a clutch job into a bigg
+Call the tow. A failed clutch means the car cannot reliably start in gear, stop smoothly, or protect the transmission. Driving it on starter-assisted starts can wreck the starter motor and flywheel, turning a clutch job into a bigger repair.
+
 ![mechanic car repair](/images/clutch-failed-car-stuck-in-traffic/mid.jpg)
 *Photo: Pexels*
-er repair.
 
 Ask for a **flatbed**, not a hook-and-chain or wheel-lift truck. With a manual transmission that has no working clutch, a flatbed keeps the drivetrain from turning while the car moves. For front-wheel-drive cars, a wheel-lift on the front wheels is usually fine, but for all-wheel-drive vehicles a flatbed is the safe choice. See [towing an all-wheel-drive car and the damage risks](/towing-a-car-with-all-wheel-drive-damage-risks/).
 

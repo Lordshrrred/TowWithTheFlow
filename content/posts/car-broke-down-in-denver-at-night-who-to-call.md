@@ -45,10 +45,10 @@ For detailed wait time expectations, see [Tow Truck Response Time Denver Colorad
 
 ## How Much Will a Tow Cost Me at Night?
 
-Expect to pay a $75 to $100 hook-up fee plus $3 to $5 per mile at night in Denver. After-hours calls typically add $25 to $50 on top of standard daytime rates. A 5-mile tow from downtown to a shop near Cherry Creek or Congress Park will run roughly $90 to $130. A longer haul, say from I-70 and Havana out to Lakewood or Englewood, can h
+Expect to pay a $75 to $100 hook-up fee plus $3 to $5 per mile at night in Denver. After-hours calls typically add $25 to $50 on top of standard daytime rates. A 5-mile tow from downtown to a shop near Cherry Creek or Congress Park will run roughly $90 to $130. A longer haul, say from I-70 and Havana out to Lakewood or Englewood, can hit $150 to $200.
+
 ![hazard triangle road safety](/images/car-broke-down-in-denver-at-night-who-to-call/mid.jpg)
 *Photo: Pexels*
-it $150 to $200.
 
 Full after-hours pricing breakdown is covered in [Towing Cost in Denver Colorado at Night](/towing-cost-in-denver-colorado-at-night/).
 

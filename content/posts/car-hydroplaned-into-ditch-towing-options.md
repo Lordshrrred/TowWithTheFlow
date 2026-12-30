@@ -47,10 +47,10 @@ If you have AAA or a similar membership, call them first. Standard AAA Classic c
 
 ## Is the Car Safe to Drive After Being Pulled Out?
 
-Probably not, and you should assume it isn't until a mechanic says otherwise. A ditch impact, even at low speed, can bend a control arm, crack a tie rod, puncture a tire sidewall, or shift the subframe. These don't always
+Probably not, and you should assume it isn't until a mechanic says otherwise. A ditch impact, even at low speed, can bend a control arm, crack a tie rod, puncture a tire sidewall, or shift the subframe. These don't always make obvious noise right away.
+
 ![tow truck loading car](/images/car-hydroplaned-into-ditch-towing-options/mid.jpg)
 *Photo: Pexels*
- make obvious noise right away.
 
 Walk around the car after it's pulled out. Look for:
 

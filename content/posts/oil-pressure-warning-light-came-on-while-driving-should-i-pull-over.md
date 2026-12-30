@@ -56,10 +56,10 @@ If you add oil and the light stays off after restart, you can drive to a shop at
 
 ## Can I Drive to a Mechanic With the Oil Light On?
 
-No, not if the light is red and stays on, or comes back after you added oil
+No, not if the light is red and stays on, or comes back after you added oil. Driving with confirmed low pressure risks a spun bearing, which often means a full engine replacement. Towing is cheaper.
+
 ![mechanic checking oil dipstick](/images/oil-pressure-warning-light-came-on-while-driving-should-i-pull-over/mid.jpg)
 *Photo: Pexels*
-. Driving with confirmed low pressure risks a spun bearing, which often means a full engine replacement. Towing is cheaper.
 
 The exception is a short, careful drive after you topped off a clearly low engine and the light stays out. Even then, go straight to a shop, keep the revs low, and stop at the first sign of knocking, ticking, or the light returning.
 

@@ -36,10 +36,10 @@ If you ended up out of pocket because your policy didn't cover what you expected
 
 Most roadside assistance riders cap the tow benefit at $50 to $100 per incident, which may not cover a long tow. A standard local tow of 5 to 10 miles typically runs $75 to $150. If your car broke down 40 miles from the nearest shop, a flatbed tow can run $250 to $400 or more, and your policy may only cover the first $75. You pay the difference. State Farm's roadside add-on, for example, covers actual towing costs up to a set dollar limit per disablement. Read the exact limit on your policy. Checking [State Farm roadside assistance dollar limit towing](/state-farm-roadside-assistance-dollar-limit-towing/) gives you a real-world look at how those caps play out. If you carry Allstate, their per-incident structure works differently. See [Allstate roadside assistance how many times per year](/allstate-roadside-assistance-how-many-times-per-year/) to understand how they count and cap usage.
 
-## What If I Don't Have Ro
+## What If I Don't Have Roadside Coverage and My Car Can't Be Driven?
+
 ![tow truck loading car](/images/does-insurance-cover-towing-if-car-is-not-driveable/mid.jpg)
 *Photo: Pexels*
-adside Coverage and My Car Can't Be Driven?
 
 You have three options. Pay out of pocket, which is straightforward but can sting. Join AAA before you need it next time. Or use a credit card benefit if your card includes roadside. Right now, if you are stuck, call a local tow company directly and pay with whatever you have. Most tow companies accept credit cards. If money is genuinely tight and you have no roadside coverage at all, check out [roadside assistance without insurance membership cost](/roadside-assistance-without-insurance-membership-cost/) for what pay-as-you-go or membership options cost so you can compare before you commit.
 

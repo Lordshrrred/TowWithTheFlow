@@ -59,10 +59,10 @@ Cell signal is often weak inside concrete structures. If you can't get a signal,
 
 ## Is It Safe to Wait for a Tow Inside a Parking Garage?
 
-Yes, with a few ground rules. Parking garages are generally safer than waiting on a highway shoulder, but they have their own risks. Carbon monoxide is t
+Yes, with a few ground rules. Parking garages are generally safer than waiting on a highway shoulder, but they have their own risks. Carbon monoxide is the main one. Do not run your engine for heat or to charge your phone. Ventilation in garages is minimal, and exhaust fumes build up fast.
+
 ![mechanic car engine diagnostic](/images/car-wont-start-in-parking-garage-what-to-do/mid.jpg)
 *Photo: Pexels*
-he main one. Do not run your engine for heat or to charge your phone. Ventilation in garages is minimal, and exhaust fumes build up fast.
 
 Keep your hazard lights on to alert drivers. If your car is blocking a lane or a turn, get out and stay near the vehicle but not between it and moving traffic. Position yourself at the front corner of your car, visible to approaching drivers.
 

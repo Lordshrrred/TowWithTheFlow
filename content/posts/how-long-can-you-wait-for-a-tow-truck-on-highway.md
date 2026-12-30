@@ -57,10 +57,10 @@ Then escalate in this order:
 - **Highway patrol or state police:** On interstates they can log your location and check on you. Use 911 if you feel unsafe, and the non-emergency line otherwise. Many states also run service patrols that assist on busy corridors. Check your state DOT's traffic app or dial 511 for road conditions and local help.
 - **Your insurer or AAA:** Ask them to escalate. They often have a priority line to local operators.
 
-Full playbook here: [tow truck taking too long, your options right now](/
+Full playbook here: [tow truck taking too long, your options right now](/tow-truck-taking-too-long-what-are-my-options-roadside/).
+
 ![tow truck loading car](/images/how-long-can-you-wait-for-a-tow-truck-on-highway/mid.jpg)
 *Photo: Pexels*
-tow-truck-taking-too-long-what-are-my-options-roadside/).
 
 ## What Should I Tell Dispatch So the Truck Finds Me Faster?
 

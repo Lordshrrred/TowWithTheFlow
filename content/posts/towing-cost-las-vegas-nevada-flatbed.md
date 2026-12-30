@@ -60,10 +60,10 @@ Nevada requires tow operators to hold proper licensing, so asking for the compan
 
 ## Does the Time and Place Change What I'll Pay?
 
-Yes. Night calls and resort-area pickups cost noticeably more than a dayti
+Yes. Night calls and resort-area pickups cost noticeably more than a daytime tow from a neighborhood street.
+
 ![tow truck loading car](/images/towing-cost-las-vegas-nevada-flatbed/mid.jpg)
 *Photo: Pexels*
-me tow from a neighborhood street.
 
 A breakdown at 1 a.m. near the Strip, with Las Vegas Boulevard backed up and few legal places to stop, often carries an after-hours surcharge. Pickups from a casino garage or lot can add fees because of tight clearances and property rules. Our breakdowns are covered in detail in [Strip area towing rates](/towing-cost-las-vegas-nevada-strip-area-rates/) and [casino parking lot towing costs](/towing-cost-las-vegas-nevada-casino-parking-lot/).
 

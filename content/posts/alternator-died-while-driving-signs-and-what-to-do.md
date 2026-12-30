@@ -58,10 +58,10 @@ Once stopped:
 1. Hazards on, parking brake set, car in park.
 2. Stay buckled in if you are on a busy interstate. Passengers should exit on the side away from traffic only if the shoulder is wide and safe.
 3. Call for help before the phone battery dies. See [what to do if your car breaks down on the highway at night alone](/what-to-do-if-car-breaks-down-on-highway-at-night-alone/) if it is dark.
-4. If you have no signal, re
+4. If you have no signal, read [car broke down with no cell service on highway](/car-broke-down-no-cell-service-on-highway-what-to-do/).
+
 ![car electrical system](/images/alternator-died-while-driving-signs-and-what-to-do/mid.jpg)
 *Photo: Pexels*
-ad [car broke down with no cell service on highway](/car-broke-down-no-cell-service-on-highway-what-to-do/).
 
 Do not try a jump start and drive on. A jump gets the engine running, but a dead alternator will not recharge the battery, so the car dies again within minutes. A jump only makes sense to move a few hundred feet to a safer spot.
 

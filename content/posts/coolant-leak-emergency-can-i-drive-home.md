@@ -49,12 +49,12 @@ Yes, the source matters. Common coolant leak points include:
 
 - **Radiator hose connections.** The upper and lower radiator hoses connect with clamps that loosen over time. A loose clamp drips slowly and can often hold long enough for a short drive if the gauge stays cool.
 - **The radiator itself.** A cracked or corroded radiator can lose fluid fast. Plastic end tanks on modern aluminum radiators crack from age and heat cycling.
-- **The water pump.** A weeping water pump seal drips from a small drain hole near the center of the pump. If the pump is also making a grinding or whining noise, the bearing is failing and the 
-![roadside emergency equipment](/images/coolant-leak-emergency-can-i-drive-home/mid.jpg)
-*Photo: Pexels*
-pump can seize without much warning.
+- **The water pump.** A weeping water pump seal drips from a small drain hole near the center of the pump. If the pump is also making a grinding or whining noise, the bearing is failing and the pump can seize without much warning.
 - **The thermostat housing.** A cracked housing or bad gasket usually leaks at the top of the engine near where the upper hose connects. Often slow.
 - **A blown head gasket.** This is the worst case. Signs include white smoke from the exhaust, milky oil on the dipstick, or bubbles in the coolant reservoir. If you see any of these, do not drive the car at all. Read more about [whether you can drive with a blown head gasket or need a tow](/blown-head-gasket-can-i-drive-to-mechanic-or-need-tow/).
+
+![roadside emergency equipment](/images/coolant-leak-emergency-can-i-drive-home/mid.jpg)
+*Photo: Pexels*
 
 ## What If I Have No Choice and Have to Drive a Short Distance?
 

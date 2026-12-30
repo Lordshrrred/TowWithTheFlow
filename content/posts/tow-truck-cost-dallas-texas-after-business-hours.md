@@ -56,10 +56,10 @@ AAA members are covered around the clock with no after-hours surcharge billed to
 
 ## Is It Safe to Wait for a Tow Truck on a Dallas Highway at Night?
 
-Get off the roadway immediately. Dallas highways at night, especially I-30 near the Canyon, I-35E through Oak Cliff, and US-75 (Central Expressway) thro
+Get off the roadway immediately. Dallas highways at night, especially I-30 near the Canyon, I-35E through Oak Cliff, and US-75 (Central Expressway) through Knox-Henderson, carry fast-moving traffic even in the early morning hours.
+
 ![tow truck loading car](/images/tow-truck-cost-dallas-texas-after-business-hours/mid.jpg)
 *Photo: Pexels*
-ugh Knox-Henderson, carry fast-moving traffic even in the early morning hours.
 
 Do this in order:
 

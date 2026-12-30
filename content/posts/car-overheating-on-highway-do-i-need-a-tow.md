@@ -44,10 +44,10 @@ Call your roadside assistance provider or a tow company. If you have no phone, r
 
 ## What Will a Tow Cost Me for an Overheating Breakdown on the Highway?
 
-A local tow of 5 to 10 miles typically runs $75 to $125. If the nearest shop that can handle a cooling system repair is 30 or 40 miles away, expect $150 to $300 or more depending on your state and the tow co
+A local tow of 5 to 10 miles typically runs $75 to $125. If the nearest shop that can handle a cooling system repair is 30 or 40 miles away, expect $150 to $300 or more depending on your state and the tow company's rate. Most charge a hook-up fee of $50 to $75 plus a per-mile rate that averages $3 to $5 per mile after the first few.
+
 ![tow truck loading car](/images/car-overheating-on-highway-do-i-need-a-tow/mid.jpg)
 *Photo: Pexels*
-mpany's rate. Most charge a hook-up fee of $50 to $75 plus a per-mile rate that averages $3 to $5 per mile after the first few.
 
 If you have roadside assistance through your insurance, AAA, or a credit card, this tow is likely covered up to a mileage limit. Check your plan before you call a random tow truck off Google, because out-of-network tows on a highway can run higher than the standard rate and your reimbursement cap may not cover the full amount.
 

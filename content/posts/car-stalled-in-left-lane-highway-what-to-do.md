@@ -52,10 +52,10 @@ Once the car is out of the live lane and you're safe, then call your tow provide
 
 ## Why Did My Car Stall, and Will It Happen Again?
 
-Most highway 
+Most highway stalls come from one of a few failures, and the symptoms right before the stall tell you which. Think back to the last 30 seconds.
+
 ![hazard lights car road](/images/car-stalled-in-left-lane-highway-what-to-do/mid.jpg)
 *Photo: Pexels*
-stalls come from one of a few failures, and the symptoms right before the stall tell you which. Think back to the last 30 seconds.
 
 - **Sputtering, power loss, then dead:** likely fuel delivery. A failing fuel pump is the classic cause. See [fuel pump failure on the highway](/fuel-pump-failure-car-stopped-on-highway/) and [car sputtering and losing power](/car-sputtering-and-losing-power-on-highway-what-to-do/).
 - **Dash lights dim, then everything cuts out:** the alternator quit and the battery drained. See [alternator died while driving](/alternator-died-while-driving-symptoms-what-happens-next/).

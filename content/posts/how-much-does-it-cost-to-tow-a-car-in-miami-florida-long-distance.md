@@ -56,11 +56,11 @@ Ask these exact questions:
 1. What is the total price to my destination, including hook-up, mileage, tolls, and fuel surcharge?
 2. Will you send a flatbed, and is that included?
 3. What is the dispatch fee if I cancel?
-4. Do you carry cargo and liability insurance for
+4. Do you carry cargo and liability insurance for my car in transit?
+5. What is the estimated arrival time?
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-miami-florida-long-distance/mid.jpg)
 *Photo: Pexels*
- my car in transit?
-5. What is the estimated arrival time?
 
 Get the quote by text or email if you can. Do not hand over keys until the driver confirms the price matches. If you are stuck on a Miami highway, stay out of the vehicle on the shoulder side when it is safe, and read [how long you can wait for a tow truck on the highway](/how-long-can-you-wait-for-a-tow-truck-on-highway/) before accepting a vague ETA.
 

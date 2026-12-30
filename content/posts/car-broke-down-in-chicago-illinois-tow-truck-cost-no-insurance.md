@@ -55,10 +55,10 @@ To avoid city impound, move your car off any street within a reasonable window. 
 
 Yes, a few legitimate options can cut the bill.
 
-AAA membership costs around $60 to $100 per year and covers tows up t
+AAA membership costs around $60 to $100 per year and covers tows up to 5 to 7 miles at no per-call charge depending on your tier. You cannot sign up mid-breakdown and use it immediately, but if you are a passenger in a friend's AAA-covered vehicle, their membership may cover the tow. For a full comparison of what AAA actually saves you versus paying out of pocket in Chicago, see [AAA vs Non-AAA Tow Truck Costs in Chicago](/tow-truck-cost-aaa-vs-non-aaa-chicago/).
+
 ![tow truck loading car](/images/car-broke-down-in-chicago-illinois-tow-truck-cost-no-insurance/mid.jpg)
 *Photo: Pexels*
-o 5 to 7 miles at no per-call charge depending on your tier. You cannot sign up mid-breakdown and use it immediately, but if you are a passenger in a friend's AAA-covered vehicle, their membership may cover the tow. For a full comparison of what AAA actually saves you versus paying out of pocket in Chicago, see [AAA vs Non-AAA Tow Truck Costs in Chicago](/tow-truck-cost-aaa-vs-non-aaa-chicago/).
 
 Other options:
 

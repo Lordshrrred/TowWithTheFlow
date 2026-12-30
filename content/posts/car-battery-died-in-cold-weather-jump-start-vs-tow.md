@@ -45,10 +45,10 @@ You'll also want to call a tow instead of jumping if:
 - The car needed a jump two or more times this same winter
 - Temps are well below zero and you're sitting somewhere exposed and unsafe
 
-That last point matters. If you're
+That last point matters. If you're on a highway shoulder in a winter storm, get safe first. [Breaking down on a highway at night in winter](https://towwiththeflow.com/broken-down-on-highway-at-night-safety-tips-what-to-do/) is a different problem than a dead battery in a parking lot. Call for help and stay in the car with hazards on.
+
 ![mechanic checking car battery](/images/car-battery-died-in-cold-weather-jump-start-vs-tow/mid.jpg)
 *Photo: Pexels*
- on a highway shoulder in a winter storm, get safe first. [Breaking down on a highway at night in winter](https://towwiththeflow.com/broken-down-on-highway-at-night-safety-tips-what-to-do/) is a different problem than a dead battery in a parking lot. Call for help and stay in the car with hazards on.
 
 ## What Will It Cost If I Need a Tow Instead?
 

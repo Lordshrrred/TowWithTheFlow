@@ -50,10 +50,10 @@ A few things that push the cost up: after-hours dispatch (nights, weekends, holi
 
 It depends entirely on what coverage you carry. Liability-only insurance covers damage you cause to other people and their property. It does not cover your tow, your engine, or anything else that happened to your car.
 
-Here is what actu
+Here is what actually helps:
+
 ![tow truck loading car](/images/engine-seized-while-driving-towing-cost-insurance/mid.jpg)
 *Photo: Pexels*
-ally helps:
 
 - **Roadside assistance rider:** Many insurers sell this as a cheap add-on. It typically covers the tow to the nearest repair facility, with a dollar cap (often $50 to $100) or a mileage cap. Check your declarations page right now.
 - **Comprehensive coverage:** Covers non-collision damage, but a seized engine from oil starvation or mechanical failure is generally excluded. Comprehensive covers theft, weather, and collision with animals.

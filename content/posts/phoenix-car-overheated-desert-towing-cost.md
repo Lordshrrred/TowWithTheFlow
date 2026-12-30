@@ -54,10 +54,10 @@ Not reliably. Water or coolant only helps if the engine has cooled for at least 
 
 Here's the test. If the needle climbs back toward red within a mile or two after refilling, stop. Driving an engine in that condition can warp the cylinder head or blow the head gasket. Those repairs run into the thousands, while the tow is a few hundred dollars.
 
-If you do add fluid, use a rag over the cap, and only after the engine is cool to the touch. In an emergency, plain water works short term. Plan to flush the system afterw
+If you do add fluid, use a rag over the cap, and only after the engine is cool to the touch. In an emergency, plain water works short term. Plan to flush the system afterward.
+
 ![tow truck loading car](/images/phoenix-car-overheated-desert-towing-cost/mid.jpg)
 *Photo: Pexels*
-ard.
 
 ## Is It Safe to Wait for a Tow in Phoenix Heat?
 

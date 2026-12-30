@@ -42,10 +42,10 @@ Get completely off the road, onto a shoulder or parking lot, before you stop. Do
 
 Turn on your hazard lights the moment you decide to pull over. If you have reflective triangles or road flares, set them out at least 100 feet behind the vehicle. At night or on a high-speed road, stay out of the car if possible and get behind a guardrail or barrier. Call your tow first, then your insurance company or roadside assistance to verify coverage. If you broke down on a highway or freeway, staying inside the vehicle with your seatbelt on is sometimes safer than standing outside in traffic. Use your judgment based on shoulder width and traffic speed.
 
-If you are on a highway at night, [Broken Down on Highway at Night](/broken-down-on-highway-at-night-safety-tips-what-to-do/) covers your safe
+If you are on a highway at night, [Broken Down on Highway at Night](/broken-down-on-highway-at-night-safety-tips-what-to-do/) covers your safety options in detail.
+
 ![tow truck loading car](/images/car-thermostat-stuck-open-overheating-tow-needed/mid.jpg)
 *Photo: Pexels*
-ty options in detail.
 
 ## What Will the Tow and Repair Cost Me?
 

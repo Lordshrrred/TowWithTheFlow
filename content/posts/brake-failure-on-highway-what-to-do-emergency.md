@@ -48,10 +48,10 @@ Do not turn the ignition off. You need power steering. Shutting the engine off o
 
 No. Once stopped, turn on hazards if they are not already on, exit from the side away from traffic, and move well behind the guardrail or up an embankment. A stopped vehicle on a live highway lane or close to it is at serious risk of being struck from behind. This is especially true at night or in low-visibility conditions.
 
-Call 911 immediately after you are clear of the car. They will dispatch highway patrol and can alert nearby traffic management. If you have no signal, use the techniques covered in [how to signal for help if your car breaks down and you have no 
+Call 911 immediately after you are clear of the car. They will dispatch highway patrol and can alert nearby traffic management. If you have no signal, use the techniques covered in [how to signal for help if your car breaks down and you have no phone](/how-to-signal-for-help-car-breaks-down-no-phone/) to flag down help. Once the car is safely positioned and you have made contact with emergency services, arrange a tow. A vehicle with brake failure cannot be driven to a shop.
+
 ![hazard lights car road](/images/brake-failure-on-highway-what-to-do-emergency/mid.jpg)
 *Photo: Pexels*
-phone](/how-to-signal-for-help-car-breaks-down-no-phone/) to flag down help. Once the car is safely positioned and you have made contact with emergency services, arrange a tow. A vehicle with brake failure cannot be driven to a shop.
 
 For guidance on staying safe while waiting roadside, see [how to stay safe broken down on a highway at night](/how-to-stay-safe-broken-down-on-highway-at-night/).
 

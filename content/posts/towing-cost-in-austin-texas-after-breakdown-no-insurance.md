@@ -57,10 +57,10 @@ Avoid leaving the car at a random lot. Storage fees start the day it arrives and
 
 ## Is It Safe to Wait on the Highway While I Sort This Out?
 
-Waiting bes
+Waiting beside live traffic is the most dangerous part of any breakdown. On fast roads like MoPac (Loop 1), US-290 near Oak Hill, or SH-130, get fully off the roadway, turn on hazards, and exit the vehicle from the side away from traffic if you can safely do so. Stand well behind a guardrail, not beside the car.
+
 ![tow truck loading car](/images/towing-cost-in-austin-texas-after-breakdown-no-insurance/mid.jpg)
 *Photo: Pexels*
-ide live traffic is the most dangerous part of any breakdown. On fast roads like MoPac (Loop 1), US-290 near Oak Hill, or SH-130, get fully off the roadway, turn on hazards, and exit the vehicle from the side away from traffic if you can safely do so. Stand well behind a guardrail, not beside the car.
 
 If you are on a congested stretch of I-35, your safest move may be to stay put with your seatbelt on and call for help rather than walking along the shoulder. Judge it by traffic speed and shoulder width. If a tow is going to take a while, [this guide on waiting safely for a truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) covers what to do, and [if your tow is running late](/tow-truck-taking-too-long-what-are-my-options-roadside/), your options are covered there too.
 

@@ -56,10 +56,10 @@ Do this every time:
 4. Photograph your car before it's hooked up, including any existing damage.
 5. Don't sign a blank or incomplete work order.
 
-If a company quotes a low number on the phone and the driver shows up with a bigger one, you have options. Read [what to do when a tow company charges more t
+If a company quotes a low number on the phone and the driver shows up with a bigger one, you have options. Read [what to do when a tow company charges more than quoted](/tow-company-charged-more-than-quoted-on-phone/) before you hand over money. Never let anyone hold your car hostage without an itemized bill.
+
 ![tow truck loading car](/images/tow-truck-cost-los-angeles-california-no-insurance/mid.jpg)
 *Photo: Pexels*
-han quoted](/tow-company-charged-more-than-quoted-on-phone/) before you hand over money. Never let anyone hold your car hostage without an itemized bill.
 
 ## Can I Pay for a Tow Without Roadside Assistance or Insurance?
 

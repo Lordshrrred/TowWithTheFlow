@@ -54,12 +54,12 @@ Turn the engine off. Do not keep it running to "see if it smooths out." You have
 Do this:
 
 1. Hazard lights on before you even stop fully.
-2. Get as far right as po
-![mechanic car repair](/images/car-engine-misfiring-on-freeway-pull-over-or-keep-driving/mid.jpg)
-*Photo: Pexels*
-ssible, ideally past the white fog line onto a paved shoulder.
+2. Get as far right as possible, ideally past the white fog line onto a paved shoulder.
 3. If you have them, set road flares or reflective triangles 50 to 100 feet behind the car.
 4. Call your roadside assistance provider or a tow. A misfiring car needs a diagnostic scan (OBD-II codes P0300 through P0308 cover cylinder-specific misfires) before it is safe to drive again.
+
+![mechanic car repair](/images/car-engine-misfiring-on-freeway-pull-over-or-keep-driving/mid.jpg)
+*Photo: Pexels*
 
 Do not attempt to diagnose spark plugs or coils on the shoulder of a freeway. That is a job for a parking lot or shop.
 

@@ -49,10 +49,10 @@ If you don't have the manual, check these:
 
 Yes, and for most breakdowns that's the right call. A flatbed puts the whole car on the bed so nothing rolls, nothing drags, and nothing stresses the drivetrain. The tradeoff is price and availability: flatbeds can cost a bit more per mile and sometimes take longer to dispatch. For the real price gap in one market, see [flatbed vs wheel lift in Phoenix](/towing-cost-phoenix-arizona-flatbed-vs-wheel-lift/).
 
-If you're paying out of pocket, wheel-lift can be fine for a short tow 
+If you're paying out of pocket, wheel-lift can be fine for a short tow of a front-wheel-drive car that rolls freely. If you're covered by a plan, check your limits first. Some plans cap towing distance but don't care which truck shows up.
+
 ![tow truck loading car](/images/how-to-know-if-my-car-needs-a-flatbed-tow/mid.jpg)
 *Photo: Pexels*
-of a front-wheel-drive car that rolls freely. If you're covered by a plan, check your limits first. Some plans cap towing distance but don't care which truck shows up.
 
 ## What Should I Tell the Tow Dispatcher?
 

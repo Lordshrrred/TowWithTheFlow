@@ -38,10 +38,10 @@ A blown head gasket is one of the most common causes of sudden heavy steam on th
 
 You need a tow. Letting the engine cool for 30 minutes is not the same as fixing whatever caused the smoke. If a hose burst, it is still burst. If the head gasket is blown, it is still blown. Driving a car that just smoked heavily is how a $400 hose repair becomes a $4,000 engine replacement.
 
-The only exception is if you can visually confirm the smoke was from something minor and completely external, like a plastic bag melting on the exhaust or a small amount of coolant that dripped onto a hot engine block from a loose cap you immediately tightened. If you cannot confirm that with certainty, do not drive it. Call a tow. The cost of a tow is alm
+The only exception is if you can visually confirm the smoke was from something minor and completely external, like a plastic bag melting on the exhaust or a small amount of coolant that dripped onto a hot engine block from a loose cap you immediately tightened. If you cannot confirm that with certainty, do not drive it. Call a tow. The cost of a tow is almost always less than the cost of the damage you will cause by driving a sick engine. For more on that math, [here is a straight comparison of towing cost versus the risk of driving an overheating car.](/car-overheating-towing-cost-vs-driving-to-mechanic-risk/)
+
 ![mechanic car repair](/images/car-smoking-under-hood-on-side-of-road-what-to-do/mid.jpg)
 *Photo: Pexels*
-ost always less than the cost of the damage you will cause by driving a sick engine. For more on that math, [here is a straight comparison of towing cost versus the risk of driving an overheating car.](/car-overheating-towing-cost-vs-driving-to-mechanic-risk/)
 
 ## How Do I Call for Help From the Side of the Road?
 

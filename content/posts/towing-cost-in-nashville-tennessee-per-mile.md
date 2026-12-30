@@ -52,10 +52,10 @@ Get the total in writing or by text before the driver touches your car. Then con
 3. Whether mileage starts at the company yard or at your car
 4. Whether any storage, after-hours, or highway fees apply
 
-Pick your destination before the truck arrives. Towing to a shop you 
+Pick your destination before the truck arrives. Towing to a shop you choose costs you only the miles to that shop. Towing to the company's own lot can mean a second tow later, and storage fees start fast. If your car dies on a busy road, your safety comes first: hazards on, get everyone out on the passenger side away from traffic, and call 911 if you cannot move off the roadway.
+
 ![tow truck loading car](/images/towing-cost-in-nashville-tennessee-per-mile/mid.jpg)
 *Photo: Pexels*
-choose costs you only the miles to that shop. Towing to the company's own lot can mean a second tow later, and storage fees start fast. If your car dies on a busy road, your safety comes first: hazards on, get everyone out on the passenger side away from traffic, and call 911 if you cannot move off the roadway.
 
 A flatbed costs more but protects all-wheel-drive vehicles, low cars, and anything with transmission trouble. If you need that setup, check [Nashville flatbed rates](/towing-cost-nashville-tennessee-flatbed-rates/) before you agree.
 

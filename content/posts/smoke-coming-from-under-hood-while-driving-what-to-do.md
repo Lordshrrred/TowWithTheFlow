@@ -51,10 +51,10 @@ Do not try to diagnose it yourself on a busy shoulder. Knowing the color helps y
 
 Only if there are no flames and the smoke has slowed down or stopped after sitting for five to ten minutes. Even then, stand to the side when you pop the latch, not directly in front of the hood. Pressurized coolant systems can release scalding steam when the seal breaks.
 
-Never open the radiator cap when the engine is hot. The cooling system on most cars runs at 15 to 16 PSI. Opening that cap while it is hot can spray 200-degree coolant directly at your face. If y
+Never open the radiator cap when the engine is hot. The cooling system on most cars runs at 15 to 16 PSI. Opening that cap while it is hot can spray 200-degree coolant directly at your face. If you want to check the coolant level, wait until the engine is fully cold, which usually means at least 30 to 45 minutes after shutting it off.
+
 ![mechanic car repair](/images/smoke-coming-from-under-hood-while-driving-what-to-do/mid.jpg)
 *Photo: Pexels*
-ou want to check the coolant level, wait until the engine is fully cold, which usually means at least 30 to 45 minutes after shutting it off.
 
 If you see an obvious disconnected hose or a puddle of coolant or oil under the car, note it and tell the tow company. Do not attempt to reconnect hoses or add fluids on a hot engine.
 

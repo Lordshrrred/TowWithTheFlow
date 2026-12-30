@@ -46,10 +46,10 @@ Most roadside assistance policies cover towing regardless of why your car can't 
 
 The limit matters. Basic roadside plans often cap towing at 5 to 15 miles. If your car needs to go to a specialty shop 40 miles away, you pay the overage. Check your policy's per-incident mileage cap before you call a tow truck, because you can often direct the truck to a closer lot first and arrange a second tow later.
 
-One thing roadside assistance does not typically do: cover storage f
+One thing roadside assistance does not typically do: cover storage fees or car rental while your accident claim is being sorted. That falls under rental reimbursement coverage, which is a separate optional add-on.
+
 ![tow truck loading car](/images/car-accident-towing-fee-who-pays-insurance/mid.jpg)
 *Photo: Pexels*
-ees or car rental while your accident claim is being sorted. That falls under rental reimbursement coverage, which is a separate optional add-on.
 
 For specifics on what State Farm covers in accident towing scenarios, [this post on State Farm towing after an accident](/does-state-farm-pay-for-towing-after-accident/) is worth a read.
 

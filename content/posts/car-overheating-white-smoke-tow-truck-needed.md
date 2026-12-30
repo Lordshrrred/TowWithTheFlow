@@ -44,10 +44,10 @@ If you are unsure whether your situation truly demands a tow, read [car overheat
 
 No. With white smoke and an overheating temperature gauge, you are already past the point where short-distance driving is a calculated risk. Driving even a mile or two with an engine that has lost coolant integrity can seize the engine completely.
 
-A seized engine means the pistons weld themselves to the cylinder walls from heat. Repair cost for that outcome starts around $3,000 to $5,000 for a remanufactured engine swap, and that assumes the block itself is not cracked. If you want a direct comparison of towing cost versus the risk of driving it, [car overheating towing cost vs driving to the mechanic](/car-overheating-towing-cos
+A seized engine means the pistons weld themselves to the cylinder walls from heat. Repair cost for that outcome starts around $3,000 to $5,000 for a remanufactured engine swap, and that assumes the block itself is not cracked. If you want a direct comparison of towing cost versus the risk of driving it, [car overheating towing cost vs driving to the mechanic](/car-overheating-towing-cost-vs-driving-to-mechanic-risk/) lays out the numbers plainly.
+
 ![tow truck loading car](/images/car-overheating-white-smoke-tow-truck-needed/mid.jpg)
 *Photo: Pexels*
-t-vs-driving-to-mechanic-risk/) lays out the numbers plainly.
 
 The tow truck is cheaper. Call it.
 

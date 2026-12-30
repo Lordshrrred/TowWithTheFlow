@@ -44,10 +44,10 @@ If the battery is the cause, yes, often. A jump start or a portable lithium jump
 
 If the starter has failed, you are not fixing that roadside. The starter on most modern vehicles requires removing heat shields, exhaust components, or intake hardware to access. On some engines, like a transverse-mounted V6, it can be buried deep in the valley between the cylinder banks. You need a shop and a tow.
 
-One temporary trick that sometimes works with a mechanical starter failure: tap the starter body firmly with a hammer or heavy tool while someone else turns the key. The starter has brushes inside that wear down and can lose contact with the armature. A solid tap can temporarily restore contact. This works maybe once or twice before the starter fails completely, but it can get you off the road and to a safer loc
+One temporary trick that sometimes works with a mechanical starter failure: tap the starter body firmly with a hammer or heavy tool while someone else turns the key. The starter has brushes inside that wear down and can lose contact with the armature. A solid tap can temporarily restore contact. This works maybe once or twice before the starter fails completely, but it can get you off the road and to a safer location.
+
 ![mechanic car engine diagnostic](/images/car-wont-start-clicks-once-and-nothing-else/mid.jpg)
 *Photo: Pexels*
-ation.
 
 ## Do I Need a Tow, or Can I Get This Jump Started and Drive?
 

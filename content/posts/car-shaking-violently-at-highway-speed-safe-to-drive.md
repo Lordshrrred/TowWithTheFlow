@@ -52,10 +52,10 @@ Get off the highway now. Here is the sequence:
 5. Set up warning triangles or flares behind the car. At a minimum, 100 feet back on a highway. For guidance on which to use, check [Emergency Triangle vs Flares: Which Is Safer on the Highway?](/emergency-triangle-vs-flares-which-is-safer-on-highway/)
 6. Call for a tow. Do not try to nurse the car to a shop at highway speed with violent shaking.
 
-If you are not sure whether you can make it to the next exit safely,
+If you are not sure whether you can make it to the next exit safely, stay on the shoulder. A tow is cheaper than a crash.
+
 ![hazard lights car road](/images/car-shaking-violently-at-highway-speed-safe-to-drive/mid.jpg)
 *Photo: Pexels*
- stay on the shoulder. A tow is cheaper than a crash.
 
 ## Can I Drive It Slowly to a Shop Instead of Calling a Tow?
 

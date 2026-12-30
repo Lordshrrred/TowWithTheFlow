@@ -50,10 +50,10 @@ Do not attempt to restart the car and "limp" it to a shop. You have already seen
 
 The most common causes of a simultaneous flashing check engine light and noticeable shaking are: a failed ignition coil, a fouled or cracked spark plug, a bad fuel injector, or a failing mass airflow sensor. Ignition coils and spark plugs are the most frequent culprits by a wide margin.
 
-On a four-cylinder engine, losing one cylinder means 25 percent of your power output is gone and the engine shakes visibly. On a V6 or V8 it is less dramatic but still dangerous to th
+On a four-cylinder engine, losing one cylinder means 25 percent of your power output is gone and the engine shakes visibly. On a V6 or V8 it is less dramatic but still dangerous to the exhaust system. When the shop pulls the codes, they will likely see a P0300-series code. P0301 means cylinder 1 misfired, P0302 means cylinder 2, and so on. That code points the technician directly at the problem cylinder, which keeps the diagnostic time short.
+
 ![mechanic obd scanner](/images/check-engine-light-flashing-car-shaking-pull-over-now/mid.jpg)
 *Photo: Pexels*
-e exhaust system. When the shop pulls the codes, they will likely see a P0300-series code. P0301 means cylinder 1 misfired, P0302 means cylinder 2, and so on. That code points the technician directly at the problem cylinder, which keeps the diagnostic time short.
 
 If the shaking is severe and the car also feels like it lost significant power, or you smell something burning, there may be a secondary issue like an engine running lean due to a vacuum leak or a failing fuel pump. A [fuel pump failure on the highway](/fuel-pump-failed-on-highway-signs-and-next-steps-2/) can produce similar symptoms and also requires a tow.
 

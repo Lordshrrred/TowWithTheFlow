@@ -50,10 +50,10 @@ For a full look at how after-hours timing changes your bill, [towing cost in pho
 
 Get the total cost confirmed before the truck hooks up your vehicle. Under Arizona law, tow companies called by police or a public agency are regulated differently from those you call yourself, but when you call directly, the rate is negotiated between you and the company. That means it varies and some companies are not shy about charging premium rates to a stranded driver who doesn't ask.
 
-A fair Phoenix towing company will tell you the hook-up fee, the per-m
+A fair Phoenix towing company will tell you the hook-up fee, the per-mile rate, and the estimated total in one sentence. If a driver shows up and says they can't quote until they see the car, that's a yellow flag. If they refuse to give a number at all, call someone else.
+
 ![tow truck loading car](/images/towing-cost-in-phoenix-arizona-per-mile/mid.jpg)
 *Photo: Pexels*
-ile rate, and the estimated total in one sentence. If a driver shows up and says they can't quote until they see the car, that's a yellow flag. If they refuse to give a number at all, call someone else.
 
 The loop freeways around Phoenix, particularly the Loop 202 South Mountain Freeway and the Loop 101 near Scottsdale Road, see heavy tow truck traffic, which means more companies competing for the same calls. More competition generally means more reasonable rates if you shop for even 60 seconds before booking.
 

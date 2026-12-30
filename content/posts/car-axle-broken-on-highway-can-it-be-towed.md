@@ -53,10 +53,10 @@ Get the car out of traffic lanes if it will still roll, and stay off the road. S
 
 If you stopped in the median instead, read [what to do when your car breaks down on an interstate median](/car-broke-down-on-interstate-median-what-to-do/). Medians are a different kind of dangerous.
 
-One actionable tip: take a photo of the wheel and the underside if you can do it safe
+One actionable tip: take a photo of the wheel and the underside if you can do it safely. A shop and your insurer will want to see the failure, and tow drivers sometimes move the car before anyone documents it.
+
 ![tow truck loading car](/images/car-axle-broken-on-highway-can-it-be-towed/mid.jpg)
 *Photo: Pexels*
-ly. A shop and your insurer will want to see the failure, and tow drivers sometimes move the car before anyone documents it.
 
 ## Can I Drive It a Short Distance to Get Off the Highway?
 

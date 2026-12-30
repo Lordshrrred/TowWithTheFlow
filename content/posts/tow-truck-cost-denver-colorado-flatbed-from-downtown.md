@@ -52,10 +52,10 @@ After dark or on a weekend, expect a surcharge. The [after-hours Denver towing b
 
 ## How Do I Avoid Getting Overcharged?
 
-Ask for a total price before the driver touches your car. Don't ac
+Ask for a total price before the driver touches your car. Don't accept "we'll figure it out when we get there."
+
 ![tow truck loading car](/images/tow-truck-cost-denver-colorado-flatbed-from-downtown/mid.jpg)
 *Photo: Pexels*
-cept "we'll figure it out when we get there."
 
 Use this script when you call:
 

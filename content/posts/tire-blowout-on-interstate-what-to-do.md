@@ -58,10 +58,10 @@ If you're on a narrow shoulder with fast traffic, staying inside with your seatb
 
 ## Can I Change the Tire Myself on the Interstate?
 
-Only if you're on a wide, stable shoulder, hav
+Only if you're on a wide, stable shoulder, have a working spare and jack, and feel comfortable doing it. For most people on a busy interstate, calling for help is the smarter move.
+
 ![changing tire car](/images/tire-blowout-on-interstate-what-to-do/mid.jpg)
 *Photo: Pexels*
-e a working spare and jack, and feel comfortable doing it. For most people on a busy interstate, calling for help is the smarter move.
 
 Changing a tire a few feet from 70 mph traffic is genuinely dangerous. If the shoulder is narrow, the ground is soft, or you're on a slope, don't try it.
 

@@ -57,10 +57,10 @@ If you're safely off the road in the ditch:
 
 At night, a car in a ditch on a dark rural highway is nearly invisible to other drivers. If you have road flares or reflective triangles, place them 100 to 200 feet behind your vehicle. For more on staying safe while you wait, [how long can you wait on the side of a highway for a tow](/how-long-can-you-wait-on-side-of-highway-for-tow/) covers what to expect during the wait.
 
-## Can You Get the Car Out Without Cal
+## Can You Get the Car Out Without Calling a Tow Truck?
+
 ![tow truck loading car](/images/car-stuck-in-snow-ditch-tow-truck-cost/mid.jpg)
 *Photo: Pexels*
-ling a Tow Truck?
 
 Sometimes yes, but be honest with yourself before you try. If the car is on flat ground, the wheels are still on snow rather than ice, and the front or back hasn't dropped into a real ditch, you have options.
 

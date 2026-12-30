@@ -57,11 +57,11 @@ When you call, ask these questions:
 
 1. What is the total out-the-door price to [destination]?
 2. Does that include hookup, mileage, and any after-hours fee?
-3. Is the truck a flatbed or wheel-lift,
+3. Is the truck a flatbed or wheel-lift, and does my car need a flatbed?
+4. What is the payment method? (Some drivers want cash or card only.)
+
 ![tow truck loading car](/images/towing-cost-in-charlotte-north-carolina-average-price/mid.jpg)
 *Photo: Pexels*
- and does my car need a flatbed?
-4. What is the payment method? (Some drivers want cash or card only.)
 
 Be careful with unsolicited trucks. If you break down on I-77 or I-85 and a tow truck shows up that you never called, don't let them hook up without a price. Legitimate help comes when you call. If you've already been charged too much, read [how to dispute a towing charge](/how-to-dispute-a-towing-charge-if-overcharged/).
 

@@ -49,10 +49,10 @@ If you're considering whether a roadside membership would have covered this, [AA
 
 ## Are There Ways to Reduce the Cost When I Have No Insurance?
 
-You have a few real options. First, call at least two companies and ask for the rate sheet before 
+You have a few real options. First, call at least two companies and ask for the rate sheet before they roll. Oregon does not cap tow rates by state law for private calls (it's different for police-dispatched tows), so rates vary. Getting two quotes takes five minutes and can save $30 to $50.
+
 ![tow truck loading car](/images/towing-cost-portland-oregon-no-insurance-rates/mid.jpg)
 *Photo: Pexels*
-they roll. Oregon does not cap tow rates by state law for private calls (it's different for police-dispatched tows), so rates vary. Getting two quotes takes five minutes and can save $30 to $50.
 
 Second, ask specifically whether they charge a fuel surcharge, a weekend rate, or a "difficult access" fee. On I-84 near the Columbia Gorge section, or anywhere off the shoulder on a narrow on-ramp, those extra charges are real.
 

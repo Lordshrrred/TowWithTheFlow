@@ -51,10 +51,10 @@ Keep every receipt. If you pay a tow driver out of pocket, get an itemized invoi
 
 ## What If I Only Have Liability Coverage?
 
-Liability-only policies generally do not pay to tow or repair your own car. Liability covers damage you cause to others, not damage to your vehicle. If that's all you carry, GEICO won't typically pay for your tow unless
+Liability-only policies generally do not pay to tow or repair your own car. Liability covers damage you cause to others, not damage to your vehicle. If that's all you carry, GEICO won't typically pay for your tow unless you added Emergency Road Service separately.
+
 ![tow truck loading car](/images/does-geico-roadside-assistance-cover-towing-after-accident/mid.jpg)
 *Photo: Pexels*
- you added Emergency Road Service separately.
 
 Even then, ERS is usually written for mechanical breakdowns and may limit towing distance or dollar amount after a collision. Read our guide on [whether liability-only insurance covers towing](/does-liability-only-insurance-cover-towing/) for the full picture.
 

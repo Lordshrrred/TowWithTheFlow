@@ -53,10 +53,10 @@ Yes. Manhattan is usually the most expensive pickup and drop-off, and which high
 
 A breakdown on the FDR Drive or the Brooklyn-Queens Expressway (BQE) near the Brooklyn Bridge exits can mean long waits and tight working conditions, and dispatchers price accordingly. The Cross Bronx Expressway near the Harlem River crossings is another slow, congested spot where tow trucks struggle to reach you. On the Long Island Expressway near the Queens-Midtown Tunnel approach, tolls to cross into Manhattan get added to your bill.
 
-Garage and street jobs in Manhattan cost more in labor and time. For specifics,
+Garage and street jobs in Manhattan cost more in labor and time. For specifics, see [towing cost New York City Manhattan](/towing-cost-new-york-city-manhattan/).
+
 ![tow truck loading car](/images/flatbed-tow-cost-new-york-city/mid.jpg)
 *Photo: Pexels*
- see [towing cost New York City Manhattan](/towing-cost-new-york-city-manhattan/).
 
 ## How Do I Avoid Getting Overcharged on a Flatbed Tow?
 

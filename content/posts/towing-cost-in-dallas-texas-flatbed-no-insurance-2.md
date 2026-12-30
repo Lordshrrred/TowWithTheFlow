@@ -47,10 +47,10 @@ For a full rundown on who to call and in what order when you are stuck on a Dall
 
 ## Can I Negotiate the Price or Get It Reduced Without Insurance?
 
-You can negotiate before the truck hooks up. Once your car is on the flatbed, the driver holds all the leverage. Before hookup, tell the dispatcher you are paying cash and ask if there is a cash rate. So
+You can negotiate before the truck hooks up. Once your car is on the flatbed, the driver holds all the leverage. Before hookup, tell the dispatcher you are paying cash and ask if there is a cash rate. Some independent operators in Dallas will knock $20 to $30 off for cash payment, since it saves them processing fees and paperwork.
+
 ![tow truck loading car](/images/towing-cost-in-dallas-texas-flatbed-no-insurance-2/mid.jpg)
 *Photo: Pexels*
-me independent operators in Dallas will knock $20 to $30 off for cash payment, since it saves them processing fees and paperwork.
 
 If the quote feels high, ask the driver directly what the hookup fee and mileage rate are, written separately. Bundled quotes hide where the money is going. Splitting it out lets you spot inflated mileage charges. A company quoting $6 or $7 per mile for a local Dallas tow is overcharging. The normal range is $3 to $5 per mile.
 

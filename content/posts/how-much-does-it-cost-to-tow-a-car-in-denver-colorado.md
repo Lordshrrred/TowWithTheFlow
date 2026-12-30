@@ -47,10 +47,10 @@ It depends on your policy, but many drivers don't check until they're already st
 
 AAA covers towing up to 5 miles on the Classic plan, 100 miles on Plus, and 200 miles on Premier. If your car breaks down near the I-225 and Parker Road interchange and your shop is in Centennial, do the math before you assume it's covered.
 
-Some credit cards include roadside assistance as a benefit. Chase Sapphire and certa
+Some credit cards include roadside assistance as a benefit. Chase Sapphire and certain Visa Signature cards offer it, but the reimbursement cap is usually $50 to $100, meaning you pay upfront and file later. Check your card benefits before you're in this situation.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-denver-colorado/mid.jpg)
 *Photo: Pexels*
-in Visa Signature cards offer it, but the reimbursement cap is usually $50 to $100, meaning you pay upfront and file later. Check your card benefits before you're in this situation.
 
 For a full breakdown of what roadside coverage costs in Denver, including whether it's worth buying before you need it, see [how much does roadside assistance cost in Denver Colorado](/how-much-does-roadside-assistance-cost-denver-colorado/).
 

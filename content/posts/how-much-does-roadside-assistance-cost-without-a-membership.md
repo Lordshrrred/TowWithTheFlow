@@ -42,10 +42,10 @@ Your credit card may also cover you at no extra cost. Some Visa Signature, certa
 
 ## How Much More Do You Pay Without a Membership Compared to Having One?
 
-The math adds up fast. AAA Classic membership runs around $60 to $70 per year. A single tow without any coverage can cost $100 to $200 or more. One breakdown and you have already spent more than a year's worth of AAA dues. [Comparing AAA membership cost to paying for a single tow](/how-much-does-aaa-membership-cost-compared-to-paying-for-tow/) makes this concrete: most drivers break even
+The math adds up fast. AAA Classic membership runs around $60 to $70 per year. A single tow without any coverage can cost $100 to $200 or more. One breakdown and you have already spent more than a year's worth of AAA dues. [Comparing AAA membership cost to paying for a single tow](/how-much-does-aaa-membership-cost-compared-to-paying-for-tow/) makes this concrete: most drivers break even after just one incident.
+
 ![tow truck road](/images/how-much-does-roadside-assistance-cost-without-a-membership/mid.jpg)
 *Photo: Pexels*
- after just one incident.
 
 That said, if your insurance already includes roadside, buying a separate membership on top of it is probably redundant. The question to ask is not "membership or no membership" but "what coverage do I already have that I am not using."
 

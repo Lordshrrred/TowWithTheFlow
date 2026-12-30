@@ -38,10 +38,10 @@ Using the override once to move the car out of a dangerous spot is fine. Do not 
 
 ## What Does It Cost to Fix a Car That Won't Shift Out of Park?
 
-A brake light switch replacement runs $75 to $150 at most shops, including parts and labor. The BTSI solenoid itself costs $30 to $80 for the part, but labor to access and replace it ranges from $100 to $200 depending on how buried it is in the center console. If your shift cable is broken, expect $150 to $300 for parts and labor. None of these are cheap-out repairs. If the car will not move at all, you will also need a tow on top of the repair bill. A standard local tow typic
+A brake light switch replacement runs $75 to $150 at most shops, including parts and labor. The BTSI solenoid itself costs $30 to $80 for the part, but labor to access and replace it ranges from $100 to $200 depending on how buried it is in the center console. If your shift cable is broken, expect $150 to $300 for parts and labor. None of these are cheap-out repairs. If the car will not move at all, you will also need a tow on top of the repair bill. A standard local tow typically runs $75 to $150 for the first few miles. For a fuller picture of what a tow will set you back, see [what towing costs in Denver, Colorado](/towing-cost-in-denver-colorado-flatbed-rate/) or check rates for your area.
+
 ![tow truck loading car](/images/car-wont-shift-out-of-park-tow-needed/mid.jpg)
 *Photo: Pexels*
-ally runs $75 to $150 for the first few miles. For a fuller picture of what a tow will set you back, see [what towing costs in Denver, Colorado](/towing-cost-in-denver-colorado-flatbed-rate/) or check rates for your area.
 
 ## When Do I Just Call a Tow Truck?
 

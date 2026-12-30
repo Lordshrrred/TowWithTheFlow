@@ -62,10 +62,10 @@ Your credit card may also help. See [whether your credit card covers roadside as
 
 ## What Should I Do Before I Pay a Tow Driver?
 
-Call your warranty roadside line before you call anyon
+Call your warranty roadside line before you call anyone else. Many programs will not reimburse a tow you arranged yourself, or they cap the refund well below what you paid.
+
 ![tow truck loading car](/images/does-car-warranty-cover-towing-cost-breakdown/mid.jpg)
 *Photo: Pexels*
-e else. Many programs will not reimburse a tow you arranged yourself, or they cap the refund well below what you paid.
 
 The order that protects your money:
 

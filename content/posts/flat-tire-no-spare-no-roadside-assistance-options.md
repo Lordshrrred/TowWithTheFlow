@@ -48,10 +48,10 @@ If you are on a rural highway with no cell service, stay with the car and flag d
 
 ## What If I Cannot Afford a Tow Right Now?
 
-Most tow companies will take a credit or debit card at the scene. If you genuinely cannot pay on the spot, ask t
+Most tow companies will take a credit or debit card at the scene. If you genuinely cannot pay on the spot, ask the driver before they hook up. Some companies will allow payment arrangements, but not all. You are not legally obligated to accept a tow you did not authorize. Do not let a truck hook up before you agree on a price and confirm you can pay. For a full breakdown of what happens if payment is a problem, see [what happens if I can't pay the tow truck driver](/what-happens-if-i-cant-pay-the-tow-truck-driver/).
+
 ![changing tire car](/images/flat-tire-no-spare-no-roadside-assistance-options/mid.jpg)
 *Photo: Pexels*
-he driver before they hook up. Some companies will allow payment arrangements, but not all. You are not legally obligated to accept a tow you did not authorize. Do not let a truck hook up before you agree on a price and confirm you can pay. For a full breakdown of what happens if payment is a problem, see [what happens if I can't pay the tow truck driver](/what-happens-if-i-cant-pay-the-tow-truck-driver/).
 
 State highway patrols in many states will dispatch a free or low-cost assist vehicle if you are stranded on a state highway. In California this is the Freeway Service Patrol. In Texas it is the Highway Emergency Response Operator (HERO) program. Call 511 to reach your state's road condition line, or ask the 911 dispatcher whether a highway assist program covers your location.
 

@@ -42,10 +42,10 @@ Always confirm the tow operator has flatbed experience with EVs. The tow points 
 
 A flatbed tow for an EV runs $150 to $300 for a local tow under 20 miles, and $4 to $8 per mile beyond that. EVs are heavy. A Tesla Model Y weighs around 4,400 lbs, a Rivian R1T pushes past 7,000 lbs. Some tow companies charge a heavy-vehicle surcharge because standard flatbeds are rated for lighter loads. Ask about weight limits when you call.
 
-If your roadside plan covers the tow, confirm the destination is an approved EV service location. Some insurance roadside add-ons will pay for a tow to the nearest repair facility but dispute claims when the nearest facility is 80
+If your roadside plan covers the tow, confirm the destination is an approved EV service location. Some insurance roadside add-ons will pay for a tow to the nearest repair facility but dispute claims when the nearest facility is 80 miles away because the driver needed a Tesla Service Center specifically. Get confirmation in writing or by text before the truck moves. For a broader look at what roadside coverage actually pays out, see [does insurance cover towing if car is not driveable](/does-insurance-cover-towing-if-car-is-not-driveable/).
+
 ![tow truck loading car](/images/electric-vehicle-ran-out-of-charge-on-highway-tow-or-charge/mid.jpg)
 *Photo: Pexels*
- miles away because the driver needed a Tesla Service Center specifically. Get confirmation in writing or by text before the truck moves. For a broader look at what roadside coverage actually pays out, see [does insurance cover towing if car is not driveable](/does-insurance-cover-towing-if-car-is-not-driveable/).
 
 ## Is It Safe to Stay in the Car While I Wait?
 

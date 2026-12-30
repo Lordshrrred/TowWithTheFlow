@@ -50,10 +50,10 @@ Storage is the one that bites. If your car lands at an impound-style lot, daily 
 
 ## Will My Auto Insurance Cover the Tow Instead?
 
-Possibly. If you carry collision coverage, your insurer may reimburse a reasonable tow and storage after an at-fault or not-at-fault claim, depending on your policy. Some poli
+Possibly. If you carry collision coverage, your insurer may reimburse a reasonable tow and storage after an at-fault or not-at-fault claim, depending on your policy. Some policies also include towing as part of the claim itself.
+
 ![tow truck loading car](/images/does-aaa-cover-towing-cost-after-accident-or-only-breakdowns/mid.jpg)
 *Photo: Pexels*
-cies also include towing as part of the claim itself.
 
 Between AAA and your insurer, use AAA for the actual hookup if the car is disabled and you want fast, predictable service, then ask your insurer afterward about reimbursing any out-of-pocket mileage or storage. If you caused the crash, read [does my car insurance cover towing if I cause the accident](/does-my-car-insurance-cover-towing-if-i-cause-the-accident/). For pricing context if you skip membership, check [towing cost in Las Vegas after an accident](/towing-cost-in-las-vegas-nevada-after-accident/) as one example of what accident tows run in a big metro.
 

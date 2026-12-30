@@ -46,10 +46,10 @@ If you have been noticing oil spots under the car in your driveway, the warning 
 
 ## Can I Drive the Car After the Light Goes Off?
 
-Not without a diagnosis first. If you restart the engine and the light goes off, t
+Not without a diagnosis first. If you restart the engine and the light goes off, that does not mean the problem resolved itself. Oil pump failures can be intermittent early on, and a pressure drop that recovers temporarily will eventually become permanent. If the light came on, turned off, and came back on again during the same trip, treat that as a serious warning.
+
 ![mechanic checking oil dipstick](/images/oil-pressure-light-came-on-while-driving-pull-over-or-keep-going/mid.jpg)
 *Photo: Pexels*
-hat does not mean the problem resolved itself. Oil pump failures can be intermittent early on, and a pressure drop that recovers temporarily will eventually become permanent. If the light came on, turned off, and came back on again during the same trip, treat that as a serious warning.
 
 If the light went on, you pulled over, added a quart of oil, and the level was genuinely low, you may be able to drive a short distance to a repair shop with the light off. Watch the gauge or light the entire time. Any flicker means you shut down again immediately. The moment your engine seizes, you are looking at a repair bill that can exceed the value of most used cars, and you will need a tow regardless. Speaking of which, if it comes to that, our article on [engine seized while driving: towing cost and what to do](/engine-seized-while-driving-towing-cost/) covers exactly what happens next.
 

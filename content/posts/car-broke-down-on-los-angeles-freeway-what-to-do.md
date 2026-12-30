@@ -53,10 +53,10 @@ If it is outside peak hours, or if you need a tow to a shop rather than just off
 
 - **AAA:** If you are a member, this is your call. Response times in LA vary, but on the 405 near the Getty or on the 101 near the Cahuenga Pass, waits can run 45 to 90 minutes during peak hours.
 - **Your insurance roadside assistance:** Check your policy before you need it. Many carriers cover a tow.
-- **Private tow truck:** If you are paying out of pocket, expect a hook-up fee plus a per-mile charge. For specifics on what that will run you, see [how much it costs to tow a car in Los Angeles](/how-much-does-
+- **Private tow truck:** If you are paying out of pocket, expect a hook-up fee plus a per-mile charge. For specifics on what that will run you, see [how much it costs to tow a car in Los Angeles](/how-much-does-it-cost-to-tow-a-car-in-los-angeles/).
+
 ![mechanic car repair](/images/car-broke-down-on-los-angeles-freeway-what-to-do/mid.jpg)
 *Photo: Pexels*
-it-cost-to-tow-a-car-in-los-angeles/).
 
 For more detail on exactly who to call and in what order, [this LA-specific breakdown](/who-do-i-call-if-my-car-breaks-down-on-a-freeway-in-los-angeles/) covers the options clearly.
 

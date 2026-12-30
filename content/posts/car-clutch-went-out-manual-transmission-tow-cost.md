@@ -44,11 +44,11 @@ Once you are safely stopped:
 
 1. Call a tow truck. Give them your exact location, car make and model, and tell them it is a manual transmission with a failed clutch so they bring the right equipment.
 2. Check your insurance policy or roadside assistance app. Many policies through State Farm, GEICO, USAA, and AAA cover towing, sometimes for free up to a set distance.
-3. Contact your mechanic before the tow arri
+3. Contact your mechanic before the tow arrives to confirm they can take the car today or have you use a drop box.
+4. If you are on an active highway or interstate, call 511 (your state's road condition and traffic service) or 911 if you cannot safely exit the lane of traffic.
+
 ![tow truck loading car](/images/car-clutch-went-out-manual-transmission-tow-cost/mid.jpg)
 *Photo: Pexels*
-ves to confirm they can take the car today or have you use a drop box.
-4. If you are on an active highway or interstate, call 511 (your state's road condition and traffic service) or 911 if you cannot safely exit the lane of traffic.
 
 Clutch repairs typically run $500 to $1,500 for parts and labor depending on the car. A Subaru WRX or Honda Civic clutch job is on the lower end. A truck or performance vehicle clutch can push past $1,200 easily. Get a quote before authorizing work.
 

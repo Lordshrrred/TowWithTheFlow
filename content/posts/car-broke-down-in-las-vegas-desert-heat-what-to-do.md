@@ -43,10 +43,10 @@ Stay out of the car, stay hydrated, and stay visible. If you have a safety trian
 
 If you're broken down on a surface street in the valley, like Sahara Avenue, Boulder Highway, or Flamingo Road near the airport corridor, you have more options. Convenience stores, casino properties, and gas stations are never more than a few blocks away. Walk to one if the tow wait is going to be long and you have no water. Do not attempt to walk along the interstate shoulder.
 
-Tell the tow company your exact location. Use a highway marker post number if you can see one. On I-15, these green mile markers are spaced every mile. Give them the direction of travel (northbound or southbound) and the nearest major interchange. That cuts response time significantly. For what to expect on towing costs once help arrives, see the [Las Vegas towing cost breakdown](/towing-cost-in-las-vegas-nevada-after-breakdown/) for current ra
+Tell the tow company your exact location. Use a highway marker post number if you can see one. On I-15, these green mile markers are spaced every mile. Give them the direction of travel (northbound or southbound) and the nearest major interchange. That cuts response time significantly. For what to expect on towing costs once help arrives, see the [Las Vegas towing cost breakdown](/towing-cost-in-las-vegas-nevada-after-breakdown/) for current rates.
+
 ![mechanic car repair](/images/car-broke-down-in-las-vegas-desert-heat-what-to-do/mid.jpg)
 *Photo: Pexels*
-tes.
 
 ## What If My Car Overheated and I Don't Know If It's Totaled?
 

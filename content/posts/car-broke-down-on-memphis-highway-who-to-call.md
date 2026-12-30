@@ -45,10 +45,10 @@ For a full breakdown of what Memphis towing actually costs, check [Towing Cost i
 
 ## What If I'm Stuck at Night or in a Dangerous Spot on the Highway?
 
-Call 911 without hesitation if you feel unsafe. The stretch of I-240 that cuts through South Memphis, and US-78 (Lamar Avenue) heading toward the airport, see high traffic 
+Call 911 without hesitation if you feel unsafe. The stretch of I-240 that cuts through South Memphis, and US-78 (Lamar Avenue) heading toward the airport, see high traffic volumes at all hours. If your car has stopped in a way that partially blocks a lane, that is an emergency call situation, not a "wait and see."
+
 ![hazard lights car road](/images/car-broke-down-on-memphis-highway-who-to-call/mid.jpg)
 *Photo: Pexels*
-volumes at all hours. If your car has stopped in a way that partially blocks a lane, that is an emergency call situation, not a "wait and see."
 
 At night, stay visible. Keep hazards running. If your battery is failing and you are worried about losing power to the lights, turn on the interior dome light and keep the hazard switch engaged for as long as the battery holds. Do not stand behind your vehicle. If you have kids in the car, getting them behind a guardrail or well off the road surface is the priority before anything else. [Car Broke Down on Interstate at Night: What to Do Right Now](/car-broke-down-on-interstate-at-night-what-to-do/) covers nighttime protocol in detail.
 

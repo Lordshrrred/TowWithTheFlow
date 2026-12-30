@@ -57,10 +57,10 @@ Surcharges and special conditions stack on top of the base rate, and Chicago has
 - **Tight spots.** Underground garages on Lower Wacker or in the Loop may add a labor charge.
 - **Nights and Sundays.** Expect a premium.
 
-One practical tip: if you're stuck in a high-surge window and the car is safe where it is, tell the dispatcher you can wait. Pric
+One practical tip: if you're stuck in a high-surge window and the car is safe where it is, tell the dispatcher you can wait. Prices can drop once the rush clears.
+
 ![tow truck loading car](/images/towing-cost-in-chicago-illinois-per-mile/mid.jpg)
 *Photo: Pexels*
-es can drop once the rush clears.
 
 ## How Do I Avoid Getting Overcharged on a Chicago Tow?
 

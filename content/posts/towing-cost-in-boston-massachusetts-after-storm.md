@@ -53,10 +53,10 @@ Storm waits commonly run one to several hours, because every operator is slammed
 
 Do not accept "20 minutes" and then sit. Ask for a real ETA and the truck's location. If the company can't give you a number, call a second one. You're allowed to cancel and rebook.
 
-If you're stuck on a highway shoulder, waiting safely matters more than speed. Read [whether it's safe to wait for a tow on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) and keep your seatbelt on, hazards flashing, and a charged phone. If the wait drags on, [here are your options when a tow truck is taking too long](/tow-tr
+If you're stuck on a highway shoulder, waiting safely matters more than speed. Read [whether it's safe to wait for a tow on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) and keep your seatbelt on, hazards flashing, and a charged phone. If the wait drags on, [here are your options when a tow truck is taking too long](/tow-truck-taking-too-long-what-are-my-options-roadside/).
+
 ![tow truck loading car](/images/towing-cost-in-boston-massachusetts-after-storm/mid.jpg)
 *Photo: Pexels*
-uck-taking-too-long-what-are-my-options-roadside/).
 
 ## Can My Car Get Towed From the Street During a Snow Emergency?
 

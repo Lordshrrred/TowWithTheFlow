@@ -58,10 +58,10 @@ If your breakdown involves something mechanical, like a [serpentine belt that sn
 
 You are paying a premium for instant access with no prior commitment. A AAA Classic membership costs roughly $60 to $80 per year and covers multiple service calls. One pay-per-use tow can cost as much as the entire annual membership fee. That math only works in your favor if you break down rarely.
 
-The provider also has no guarantee of your repeat bu
+The provider also has no guarantee of your repeat business, so they price single calls to cover their risk and dispatch cost in full. A membership program, by contrast, spreads that cost across thousands of members who never call at all.
+
 ![tow truck road](/images/how-much-does-emergency-roadside-assistance-cost-without-membership/mid.jpg)
 *Photo: Pexels*
-siness, so they price single calls to cover their risk and dispatch cost in full. A membership program, by contrast, spreads that cost across thousands of members who never call at all.
 
 That said, signing up for AAA or a similar program while you are already broken down does not help you right now. Some services specifically exclude calls made within 24 to 72 hours of joining. Read the fine print before paying a membership fee thinking it will cover your current situation.
 

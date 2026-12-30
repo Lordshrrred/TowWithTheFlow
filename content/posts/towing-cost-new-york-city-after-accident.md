@@ -53,10 +53,10 @@ AAA members: your membership covers towing to the nearest service facility, but 
 
 Get off the roadway first. On the FDR Drive, the BQE, or the Cross Bronx Expressway, standing near a damaged vehicle on the shoulder is genuinely dangerous. Move yourself and any passengers to the guardrail side, away from traffic.
 
-Then do these things i
+Then do these things in order:
+
 ![tow truck loading car](/images/towing-cost-new-york-city-after-accident/mid.jpg)
 *Photo: Pexels*
-n order:
 
 1. Call 911 if anyone is injured. Call for police if there is significant damage or a dispute.
 2. Document everything with your phone: damage to both cars, license plates, the other driver's insurance card, and the position of the vehicles.

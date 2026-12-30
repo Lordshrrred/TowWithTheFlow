@@ -45,14 +45,14 @@ The question of which type you actually need is worth checking before you call. 
 
 Several real-world factors add to the base price:
 
-- **After-hours and weekend rates.** Most Dallas tow companies charge 15% to 25% more after 6 p.m. and on weekends. A $130 daytime tow becomes $155 to $160 at midnight. More on that in the post covering [tow truck cost in Dallas Texas after business hours](/tow-truck-cost-dallas-
-![tow truck loading car](/images/towing-cost-in-dallas-texas-flatbed-tow-truck/mid.jpg)
-*Photo: Pexels*
-texas-after-business-hours/).
+- **After-hours and weekend rates.** Most Dallas tow companies charge 15% to 25% more after 6 p.m. and on weekends. A $130 daytime tow becomes $155 to $160 at midnight. More on that in the post covering [tow truck cost in Dallas Texas after business hours](/tow-truck-cost-dallas-texas-after-business-hours/).
 - **Extra rigging.** If the car needs to be winched from a curb, ditch, or parking structure, add $50 to $100.
 - **Long wait or heavy traffic.** Some companies charge a standby fee if the driver arrives and has to wait in traffic or for police clearance on a busy stretch like the Stemmons Freeway (I-35E north of downtown).
 - **Storage.** If the truck takes the car to an impound lot instead of your chosen shop, daily storage fees in Dallas run $35 to $60 per day. Specify your destination when you call.
 - **No insurance.** If you are paying completely out of pocket, see [towing cost in Dallas Texas flatbed no insurance](/towing-cost-in-dallas-texas-flatbed-no-insurance/) for what to expect and how to negotiate.
+
+![tow truck loading car](/images/towing-cost-in-dallas-texas-flatbed-tow-truck/mid.jpg)
+*Photo: Pexels*
 
 Always ask for the total estimated cost before they hook up the car. Get it confirmed verbally, and if something feels off, ask them to break down the hook-up fee, mileage rate, and any add-ons separately.
 

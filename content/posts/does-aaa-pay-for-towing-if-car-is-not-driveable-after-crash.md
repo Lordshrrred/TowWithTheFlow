@@ -40,10 +40,10 @@ Yes, it counts as one of your four annual service calls regardless of the reason
 
 If police respond to the accident, they may also dispatch a rotation tow, which is a tow company selected by the department from a pre-approved list. You are not required to accept that tow in most states. You can request your own provider or use AAA instead. However, if the car is blocking traffic and police order it moved immediately, you may not have time to choose. If you end up using a police-dispatched tow, that bill will not go through AAA at all.
 
-## What If My Car Gets Towed to a Lot In
+## What If My Car Gets Towed to a Lot Instead of a Shop?
+
 ![tow truck loading car](/images/does-aaa-pay-for-towing-if-car-is-not-driveable-after-crash/mid.jpg)
 *Photo: Pexels*
-stead of a Shop?
 
 This happens often after serious crashes, especially if police clear the scene quickly. The car goes to an impound or tow yard, not a repair facility. AAA does not typically handle the second tow from the lot to a shop as part of the same service call. That second tow is a separate call and a separate charge, or it comes out of your remaining annual service calls.
 

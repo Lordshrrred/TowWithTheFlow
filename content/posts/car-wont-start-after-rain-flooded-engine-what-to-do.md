@@ -46,10 +46,10 @@ If you are on a flooded road and water is still rising, do not stay in or near t
 
 A local tow for a flooded-engine situation typically runs $75 to $150 for the first five miles, with per-mile charges after that averaging $3 to $5.
 
-Repair costs are where the range ge
+Repair costs are where the range gets wide. If the engine is hydrolocked but the mechanic catches it before you cranked it repeatedly, they may be able to remove the spark plugs, clear the cylinders, replace the air filter and any soaked components, and get you back on the road for a few hundred dollars. If connecting rods are bent, you are looking at an engine rebuild or replacement, which commonly runs $3,000 to $8,000 or more depending on the vehicle. A 2019 Toyota Camry 4-cylinder engine replacement, parts and labor, typically falls in the $4,000 to $6,000 range at an independent shop.
+
 ![mechanic car engine diagnostic](/images/car-wont-start-after-rain-flooded-engine-what-to-do/mid.jpg)
 *Photo: Pexels*
-ts wide. If the engine is hydrolocked but the mechanic catches it before you cranked it repeatedly, they may be able to remove the spark plugs, clear the cylinders, replace the air filter and any soaked components, and get you back on the road for a few hundred dollars. If connecting rods are bent, you are looking at an engine rebuild or replacement, which commonly runs $3,000 to $8,000 or more depending on the vehicle. A 2019 Toyota Camry 4-cylinder engine replacement, parts and labor, typically falls in the $4,000 to $6,000 range at an independent shop.
 
 Check your insurance policy. Comprehensive coverage, not collision, is what covers flood and water damage. If you do not carry comprehensive, this repair comes out of pocket. For a breakdown of how towing costs interact with your insurance, [Progressive insurance towing coverage](/progressive-insurance-covers-towing-how-much/) is worth a look before your next renewal.
 

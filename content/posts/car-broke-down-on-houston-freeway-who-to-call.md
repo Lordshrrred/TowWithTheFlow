@@ -46,10 +46,10 @@ Most Houston tow companies charge a hookup fee of $75 to $100, then $3 to $5 per
 
 Flatbed tows cost more than wheel-lift, and if your car has AWD or a low front end, you may need a flatbed whether you want one or not. [Towing Cost in Houston Texas: What You'll Pay and What to Do](/towing-cost-houston-texas/) has a full breakdown of what drives the price up or down.
 
-If you were in an accident, the tow cost situation changes. The at-fault driver's insurance may cover it, but you'll often pay out of p
+If you were in an accident, the tow cost situation changes. The at-fault driver's insurance may cover it, but you'll often pay out of pocket first and get reimbursed. [Car Accident on Freeway in Houston: Towing Cost and Who Pays](/car-accident-freeway-houston-towing-cost-who-pays/) covers that scenario directly.
+
 ![mechanic car repair](/images/car-broke-down-on-houston-freeway-who-to-call/mid.jpg)
 *Photo: Pexels*
-ocket first and get reimbursed. [Car Accident on Freeway in Houston: Towing Cost and Who Pays](/car-accident-freeway-houston-towing-cost-who-pays/) covers that scenario directly.
 
 ## What If I Have No Cell Signal on the Houston Freeway?
 

@@ -61,12 +61,12 @@ What works:
 
 What does not work:
 
-- **Sidewal
-![hazard lights car road](/images/flat-tire-on-highway-no-spare-what-are-my-options/mid.jpg)
-*Photo: Pexels*
-l damage.** A bulge, gash, or tear in the sidewall is not repairable. Don't drive on it.
+- **Sidewall damage.** A bulge, gash, or tear in the sidewall is not repairable. Don't drive on it.
 - **A blowout with the tire shredded off the rim.** Nothing to plug.
 - **Run-flat tires with a hole.** They can be driven a limited distance, but only under the manufacturer's speed and range limits. See [whether you can drive on a blown run-flat tire](/run-flat-tire-blew-out-can-i-drive-on-it/).
+
+![hazard lights car road](/images/flat-tire-on-highway-no-spare-what-are-my-options/mid.jpg)
+*Photo: Pexels*
 
 If you're not certain the damage is a small tread puncture, assume it isn't and call for a tow.
 

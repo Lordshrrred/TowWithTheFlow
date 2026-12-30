@@ -43,10 +43,10 @@ Pull up your declarations page right now. Look for "towing and labor," "roadside
 
 Call your insurer before you authorize a tow, even if you only have two minutes. Get the claim number started. That claim number tells the tow operator who is paying, and it protects you if a predatory tower tries to hold your car for inflated storage fees later.
 
-If police are on scene, they may dispatch a contracted tow company. You can often request a specific shop if you act quickly. Do not sign anything that gives the tow co
+If police are on scene, they may dispatch a contracted tow company. You can often request a specific shop if you act quickly. Do not sign anything that gives the tow company a lien on your vehicle or authorizes open-ended storage. If you need to dispute charges later, the process is documented in detail at [how to dispute a towing charge after a roadside emergency](/how-to-dispute-a-towing-charge-after-roadside-emergency/).
+
 ![tow truck loading car](/images/does-comprehensive-insurance-cover-towing-after-accident/mid.jpg)
 *Photo: Pexels*
-mpany a lien on your vehicle or authorizes open-ended storage. If you need to dispute charges later, the process is documented in detail at [how to dispute a towing charge after a roadside emergency](/how-to-dispute-a-towing-charge-after-roadside-emergency/).
 
 Photograph the damage before the car is moved. Note the tow company name, driver name, truck number, and destination address. You will need all of this for your claim.
 

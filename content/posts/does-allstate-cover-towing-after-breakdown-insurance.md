@@ -50,13 +50,13 @@ A practical move: tell the dispatcher your preferred repair shop before the truc
 
 Roadside plans typically bundle several services, and a tow is often unnecessary. Depending on your plan, that can include:
 
-- Jump-starts for
-![tow truck loading car](/images/does-allstate-cover-towing-after-breakdown-insurance/mid.jpg)
-*Photo: Pexels*
- a dead battery
+- Jump-starts for a dead battery
 - Flat tire changes using your spare
 - Fuel delivery when you run out of gas
 - Lockout service
+
+![tow truck loading car](/images/does-allstate-cover-towing-after-breakdown-insurance/mid.jpg)
+*Photo: Pexels*
 
 A dead battery is the most common false alarm. If the engine cranks slowly or clicks, a jump may fix it on the spot with no tow at all. Check [Does Roadside Assistance Cover a Dead Battery Jumpstart?](/does-roadside-assistance-cover-dead-battery-jumpstart/) before you assume you need a flatbed.
 

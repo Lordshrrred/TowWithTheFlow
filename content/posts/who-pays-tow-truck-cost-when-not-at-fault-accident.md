@@ -51,15 +51,15 @@ This is exactly why [having roadside assistance or towing coverage on your own p
 
 Do these things before the tow truck leaves.
 
-- Cal
-![tow truck loading car](/images/who-pays-tow-truck-cost-when-not-at-fault-accident/mid.jpg)
-*Photo: Pexels*
-l 911 and get a police report. Without one, fault disputes get messy.
+- Call 911 and get a police report. Without one, fault disputes get messy.
 - Photograph the damage to both vehicles, their positions, any skid marks, and the street signs at the intersection.
 - Get the at-fault driver's name, license number, insurance company, and policy number. Photograph their insurance card.
 - Get contact info from any witnesses.
 - Note the tow company name, driver name, and truck number before you sign the release form.
 - Ask the tow driver where your car is going and get the storage lot's address and phone number.
+
+![tow truck loading car](/images/who-pays-tow-truck-cost-when-not-at-fault-accident/mid.jpg)
+*Photo: Pexels*
 
 Do not let anyone pressure you into signing paperwork that waives your right to reimbursement or directs the tow payment to a third party.
 

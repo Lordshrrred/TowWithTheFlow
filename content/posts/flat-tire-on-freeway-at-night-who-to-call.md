@@ -38,10 +38,10 @@ The one exception: if you are completely off the road on a wide, flat shoulder w
 
 Get your car as far right as physically possible, ideally completely off the paved surface and onto the dirt or grass. Turn on your hazard lights the moment the tire goes flat. Do not get out and stand next to the car on the traffic side.
 
-Once stopped, stay inside with your seatbelt fastened. A car that looks parked is still a target for distracted drivers, and being inside gives you some protection if someone clips you. If you have road flares or reflective triangles, place them 100 to 300 feet behind your car. Flares are visible from further away at night. For a detailed comparison, see [emergency triangle vs flares: which is safer on the highway](/emergency-triangle-v
+Once stopped, stay inside with your seatbelt fastened. A car that looks parked is still a target for distracted drivers, and being inside gives you some protection if someone clips you. If you have road flares or reflective triangles, place them 100 to 300 feet behind your car. Flares are visible from further away at night. For a detailed comparison, see [emergency triangle vs flares: which is safer on the highway](/emergency-triangle-vs-flares-which-is-safer-on-highway/).
+
 ![changing tire car](/images/flat-tire-on-freeway-at-night-who-to-call/mid.jpg)
 *Photo: Pexels*
-s-flares-which-is-safer-on-highway/).
 
 Keep your phone charged, your doors locked, and the windows mostly up. If a stranger pulls over and offers to help, you can accept verbal guidance or ask them to call 911, but you don't have to roll down your window or exit the vehicle.
 

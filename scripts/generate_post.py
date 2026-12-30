@@ -28,6 +28,7 @@ from clusters import assign_cluster
 from assign_clusters import set_cluster_field
 import drafts
 import source_first
+from image_placement import insert_at_break
 
 # Load .env from repo root
 ROOT = Path(__file__).parent.parent
@@ -357,7 +358,7 @@ def add_images_to_post(content: str, slug: str) -> str:
             fm_end = content.find('---', 3) + 3
             body = content[fm_end:]
             mid_point = len(body) // 2
-            content = content[:fm_end + mid_point] + mid_md + content[fm_end + mid_point:]
+            content = insert_at_break(content, fm_end + mid_point, mid_md)
 
     # Insert bottom image before the end (just before last ## or at end)
     if bottom_ok:

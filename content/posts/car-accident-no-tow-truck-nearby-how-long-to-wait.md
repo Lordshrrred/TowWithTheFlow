@@ -47,10 +47,10 @@ On a busy highway, usually no. Vehicles hit stopped cars on shoulders far more t
 
 If you are on a low-speed street or in a parking lot, staying inside with doors locked is fine. In extreme cold or heat, a running engine with working hazards can be reasonable, but only if the engine is not damaged and there is no fuel smell.
 
-Don't set up cones or flares in live lanes unless police are present. Our guide on [staying safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) covers positioning in more detai
+Don't set up cones or flares in live lanes unless police are present. Our guide on [staying safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) covers positioning in more detail.
+
 ![tow truck loading car](/images/car-accident-no-tow-truck-nearby-how-long-to-wait/mid.jpg)
 *Photo: Pexels*
-l.
 
 ## What If the Police Are Already There and the Tow Still Hasn't Shown Up?
 

@@ -54,12 +54,12 @@ Use that wait time well. Run the engine in short intervals to stay warm rather t
 Sometimes, yes. If your tires have any traction at all, try these in order:
 
 - **Rock the car.** Shift between drive and reverse in short bursts. Let the car's momentum build slightly in each direction before switching. Don't rev hard.
-- **Clear around the tires.** A shovel, 
-![car jump start cold weather](/images/car-stuck-in-snow-denver-no-aaa-what-to-do/mid.jpg)
-*Photo: Pexels*
-a floor mat, even a piece of cardboard under the drive wheels can give you enough grip to move.
+- **Clear around the tires.** A shovel, a floor mat, even a piece of cardboard under the drive wheels can give you enough grip to move.
 - **Lower your tire pressure slightly.** Dropping to around 20 PSI increases the contact patch. You'll need to re-inflate afterward.
 - **Traction aids.** If you carry sand, kitty litter, or traction boards, now's the time.
+
+![car jump start cold weather](/images/car-stuck-in-snow-denver-no-aaa-what-to-do/mid.jpg)
+*Photo: Pexels*
 
 If the car is hung up on its undercarriage, meaning the frame is resting on a snow berm with the tires not making proper contact with the ground, no amount of rocking will help. You need a tow. Don't keep trying; you'll overheat your transmission.
 

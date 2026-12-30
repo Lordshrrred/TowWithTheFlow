@@ -54,10 +54,10 @@ Here is the process:
 4. Release the clutch quickly. The engine should catch.
 5. Keep the clutch in after it starts, or rev gently to keep it alive, and drive for at least 20 to 30 minutes.
 
-Steer, but don't ask a helper to push from the front or stand where the car could roll onto them. If you're on a slope near traffic, don't try this. Some newer manuals with push-button ignition or anti-theft immobilizers won't cooperat
+Steer, but don't ask a helper to push from the front or stand where the car could roll onto them. If you're on a slope near traffic, don't try this. Some newer manuals with push-button ignition or anti-theft immobilizers won't cooperate either.
+
 ![mechanic car engine diagnostic](/images/jump-start-car-without-jumper-cables/mid.jpg)
 *Photo: Pexels*
-e either.
 
 ## What Else Can I Do If I Have No Cables and No Jump Pack?
 

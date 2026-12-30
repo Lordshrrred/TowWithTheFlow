@@ -45,10 +45,10 @@ While you wait: leave your hazard lights off to preserve whatever battery reserv
 
 ## What Is This Going to Cost Me?
 
-A mobile jump-start in Denver runs $50 to $100 for most providers if you are paying out of pocket. If your battery is completely shot and needs an on-site replacement, expect $150 to $250 depending on battery group size. A group 35 battery (common in Honda, Toyota, and Subaru models) usually
+A mobile jump-start in Denver runs $50 to $100 for most providers if you are paying out of pocket. If your battery is completely shot and needs an on-site replacement, expect $150 to $250 depending on battery group size. A group 35 battery (common in Honda, Toyota, and Subaru models) usually runs on the lower end; a group 49 or H8 for larger vehicles costs more.
+
 ![mechanic checking car battery](/images/dead-battery-in-parking-garage-denver-who-to-call/mid.jpg)
 *Photo: Pexels*
- runs on the lower end; a group 49 or H8 for larger vehicles costs more.
 
 If you have roadside assistance through your insurer or AAA, a jump-start is typically covered with no out-of-pocket cost. Battery replacement may be covered at a discount or as a separate service call. [Roadside assistance costs in Denver](/how-much-does-roadside-assistance-cost-denver-colorado/) vary by plan, so check your coverage before you call so you know whether to use your plan or pay direct.
 

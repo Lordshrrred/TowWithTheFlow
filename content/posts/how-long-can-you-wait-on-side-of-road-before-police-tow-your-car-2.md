@@ -44,12 +44,12 @@ While you wait:
 
 - Turn on hazard lights immediately and leave them on.
 - Set out road flares or reflective triangles if you have them.
-- Call 911 if you feel unsafe at any point. 
-![tow truck loading car](/images/how-long-can-you-wait-on-side-of-road-before-police-tow-your-car-2/mid.jpg)
-*Photo: Pexels*
-Troopers can stage near your vehicle while you wait.
+- Call 911 if you feel unsafe at any point. Troopers can stage near your vehicle while you wait.
 - Do not attempt mechanical repairs in a live shoulder lane. Even a tire change on an interstate shoulder has killed experienced drivers.
 - If kids are in the car, get them out and behind the barrier. See [what to do if your car breaks down with kids in the car at night](/car-broke-down-with-kids-in-the-car-at-night-what-to-do/) for a full walkthrough.
+
+![tow truck loading car](/images/how-long-can-you-wait-on-side-of-road-before-police-tow-your-car-2/mid.jpg)
+*Photo: Pexels*
 
 Keep your tow company's number on the screen and monitor the ETA. If the wait exceeds 90 minutes and conditions are unsafe, call 911 and ask the dispatcher to expedite a highway patrol escort or contact the tow company on your behalf.
 

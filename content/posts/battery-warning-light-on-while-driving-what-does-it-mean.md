@@ -43,13 +43,13 @@ A newer car with lots of electronic systems, automatic braking, lane assist, and
 Get off the road before the car makes that decision for you. Here is the order of operations:
 
 1. Signal, check mirrors, move to the right lane immediately.
-2. Turn off all non-essential electrical loads (A/C, radio, rear defrost, s
-![mechanic checking car battery](/images/battery-warning-light-on-while-driving-what-does-it-mean/mid.jpg)
-*Photo: Pexels*
-eat heaters).
+2. Turn off all non-essential electrical loads (A/C, radio, rear defrost, seat heaters).
 3. Aim for the nearest exit, gas station, or parking lot. Do not assume you can make it home.
 4. Avoid restarting the engine if you stall and pull over. Every restart drains a big chunk of remaining charge.
 5. Once safely stopped, call a mechanic or tow service. Do not try to jump-start and drive on, the jump-start will not fix the alternator and you will stall again, possibly in a worse spot.
+
+![mechanic checking car battery](/images/battery-warning-light-on-while-driving-what-does-it-mean/mid.jpg)
+*Photo: Pexels*
 
 If you are on an interstate with no close exit, pull fully onto the right shoulder, turn on hazard lights, and call for a tow from there. The [Alternator Dies While Driving: Signs and What to Do Right Now](/alternator-dies-while-driving-signs-and-what-to-do/) article walks through the stalling scenario specifically.
 

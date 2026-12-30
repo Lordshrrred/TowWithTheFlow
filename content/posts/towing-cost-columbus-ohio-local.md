@@ -44,10 +44,10 @@ Your best moves without coverage: call at least two companies before committing,
 
 Predatory towing does happen in Columbus, especially after accidents on I-270 or near Ohio State University on game days when traffic is dense and drivers are distracted. A tow truck that arrives at your breakdown without being called, called a "bandit tow" or "slamming," can legally charge you in most cases once they hook your vehicle.
 
-Do not let an uncalled driver hook your car until you confirm the rate in writing. If you called 911 for an accident, Columbus Police Dispatch works from a rotation list of licensed tow companies. A truck that shows 
+Do not let an uncalled driver hook your car until you confirm the rate in writing. If you called 911 for an accident, Columbus Police Dispatch works from a rotation list of licensed tow companies. A truck that shows up on its own is not on that list. You can ask the driver directly which company sent them and what the rate is before they touch your vehicle. If the answer is vague, wait for the rotation truck. For the full picture on how to handle a tow truck that showed up uninvited, read [Tow Truck Showed Up at Your Accident Without Being Called: What's Actually Happening](/car-accident-tow-truck-showed-up-without-being-called-scam/).
+
 ![tow truck loading car](/images/towing-cost-columbus-ohio-local/mid.jpg)
 *Photo: Pexels*
-up on its own is not on that list. You can ask the driver directly which company sent them and what the rate is before they touch your vehicle. If the answer is vague, wait for the rotation truck. For the full picture on how to handle a tow truck that showed up uninvited, read [Tow Truck Showed Up at Your Accident Without Being Called: What's Actually Happening](/car-accident-tow-truck-showed-up-without-being-called-scam/).
 
 ## Can I Negotiate the Price After My Car Is Already Hooked?
 

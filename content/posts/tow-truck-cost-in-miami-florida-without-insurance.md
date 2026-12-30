@@ -48,10 +48,10 @@ Where you break down in Miami changes your bill. Here's a realistic look at comm
 - **US-1 through Coral Gables or South Miami:** Shorter hauls, but daytime traffic can inflate the time-based portion of your bill.
 - **Biscayne Boulevard north of downtown:** Popular area for tows, decent company availability, more competitive pricing.
 
-Distance from a shop or storage lot also matters. If the nea
+Distance from a shop or storage lot also matters. If the nearest open shop is in Doral and you broke down in Homestead, that's a 30-plus mile haul and your bill will reflect it.
+
 ![tow truck loading car](/images/tow-truck-cost-in-miami-florida-without-insurance/mid.jpg)
 *Photo: Pexels*
-rest open shop is in Doral and you broke down in Homestead, that's a 30-plus mile haul and your bill will reflect it.
 
 ## How Do I Avoid Getting Overcharged When I Have No Insurance Backup?
 

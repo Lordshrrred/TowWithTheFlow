@@ -49,10 +49,10 @@ If a tow truck damages your vehicle during the move, [the rules on who pays in C
 
 ## What Do I Do First When My Car Is Undriveable on a Chicago Highway?
 
-Get
+Get off the travel lane immediately if you can move the car at all. On I-90/94 or I-290, the shoulder is narrow and traffic moves fast, so turn on your hazards, exit the vehicle from the passenger side if possible, and move behind the guardrail. Do not stand between your car and oncoming traffic.
+
 ![tow truck loading car](/images/towing-cost-in-chicago-illinois-after-accident/mid.jpg)
 *Photo: Pexels*
- off the travel lane immediately if you can move the car at all. On I-90/94 or I-290, the shoulder is narrow and traffic moves fast, so turn on your hazards, exit the vehicle from the passenger side if possible, and move behind the guardrail. Do not stand between your car and oncoming traffic.
 
 Call 911 if anyone is injured. Illinois State Police cover the interstates, Chicago PD covers city streets. The 311 app is not for accident response. Once you're safe and police are notified, call your insurance company or AAA before agreeing to any tow. IDOT operates free Emergency Traffic Patrol trucks on some Chicago-area expressways during peak hours, so a patrol truck may already be on the way.
 

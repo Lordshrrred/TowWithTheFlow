@@ -46,10 +46,10 @@ Call a tow truck. Give them your exact location including mile markers or cross 
 
 ## What Will This Repair Cost Me, and Does Insurance Cover the Tow?
 
-The tow itself will typically run $75 to $150 for 
+The tow itself will typically run $75 to $150 for a local haul under 10 miles. Longer distances cost more, around $3 to $5 per mile beyond the base distance depending on your area.
+
 ![tow truck loading car](/images/engine-light-flashing-car-shaking-tow-immediately/mid.jpg)
 *Photo: Pexels*
-a local haul under 10 miles. Longer distances cost more, around $3 to $5 per mile beyond the base distance depending on your area.
 
 The repair cost depends entirely on what caused the misfire. A single ignition coil swap is roughly $150 to $300 parts and labor. All four or six coils plus spark plugs runs $400 to $800. A head gasket job starts around $1,200 and can reach $2,500 on many engines. A destroyed catalytic converter adds another $800 to $2,500 on top of whatever caused the misfire.
 

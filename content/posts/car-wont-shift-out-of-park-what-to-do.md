@@ -51,10 +51,10 @@ If you get the car into gear using the override and it drives normally, you can 
 
 That said, do not ignore it. The underlying cause, whether a dead brake light switch, a bad solenoid, or a fuse, needs to be diagnosed and fixed. A brake light switch that isn't working means drivers behind you have no brake light warning, which is a real hazard on any highway. Get it looked at the same day if possible.
 
-If the override doesn't work, or if the car shifts into Neutral but won't start, you're likely dealing with a battery or electrical issue beyond just the interlock. At that point, a tow makes more sense than troubleshooting on the side of the road. If the car is stuck in a parking structure or tight space, see the guidance on [getting towed out of a parking garage](/car-broke-down-in-parking-gara
+If the override doesn't work, or if the car shifts into Neutral but won't start, you're likely dealing with a battery or electrical issue beyond just the interlock. At that point, a tow makes more sense than troubleshooting on the side of the road. If the car is stuck in a parking structure or tight space, see the guidance on [getting towed out of a parking garage](/car-broke-down-in-parking-garage-how-to-get-towed-out/).
+
 ![mechanic car repair](/images/car-wont-shift-out-of-park-what-to-do/mid.jpg)
 *Photo: Pexels*
-ge-how-to-get-towed-out/).
 
 ## What Does It Cost to Fix a Car That's Stuck in Park?
 

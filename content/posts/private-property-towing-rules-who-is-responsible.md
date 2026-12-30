@@ -53,10 +53,10 @@ Don't sign anything that waives your right to dispute. If the yard demands payme
 
 Many states and cities cap private property tow rates, and a tow company that exceeds the cap is charging you illegally. The cap, where one exists, usually covers the base hook-up fee, a per-day storage rate, and an after-hours release fee.
 
-Where no cap exists, charges still have to be reasonable and disclosed. Expect to see a base fee, mileage past a set distance, daily stor
+Where no cap exists, charges still have to be reasonable and disclosed. Expect to see a base fee, mileage past a set distance, daily storage that starts the moment the car hits the yard, and sometimes an administrative fee.
+
 ![tow truck loading car](/images/private-property-towing-rules-who-is-responsible/mid.jpg)
 *Photo: Pexels*
-age that starts the moment the car hits the yard, and sometimes an administrative fee.
 
 Check these before you pay:
 

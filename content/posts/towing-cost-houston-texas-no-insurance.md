@@ -56,10 +56,10 @@ Be wary of unsolicited trucks that pull up beside your car on the freeway. Some 
 
 Rates climb after dark and on weekends. Check [what a tow costs at night in Houston](/how-much-does-a-tow-truck-cost-in-houston-texas-at-night/) before you call at 2 a.m.
 
-## Should I Get a Flatbed or a Hook Tow Without In
+## Should I Get a Flatbed or a Hook Tow Without Insurance?
+
 ![tow truck loading car](/images/towing-cost-houston-texas-no-insurance/mid.jpg)
 *Photo: Pexels*
-surance?
 
 Get a flatbed if your car is all-wheel drive, low to the ground, or has transmission trouble. A flatbed usually costs $25 to $75 more than a hook tow but protects the drivetrain.
 

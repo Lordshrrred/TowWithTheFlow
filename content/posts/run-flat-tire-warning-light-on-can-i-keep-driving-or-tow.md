@@ -59,10 +59,10 @@ Call a tow if any of these apply:
 - You are more than 50 miles from any tire shop
 - Your car has no TPMS readout and you cannot tell how long the pressure has been gone
 - The car is pulling sharply or handling feels unstable
-- You are on a highway and cannot safely hold 50 mph or below without blocking tr
+- You are on a highway and cannot safely hold 50 mph or below without blocking traffic
+
 ![tow truck loading car](/images/run-flat-tire-warning-light-on-can-i-keep-driving-or-tow/mid.jpg)
 *Photo: Pexels*
-affic
 
 On an open freeway, driving 50 mph in a 70 mph zone is a real hazard to yourself and other drivers. If you cannot get right safely, call a tow. A flatbed is the right call for a run flat with a zero-pressure reading or any visible damage since a wheel-lift truck can stress the tire further dragging it. If you are unsure whether you need a flatbed, [here is how to tell which type of tow truck fits your situation](/how-do-i-know-if-my-car-needs-a-flatbed-tow/).
 

@@ -39,10 +39,10 @@ Comprehensive and collision coverage typically reimburse towing, but check wheth
 
 It matters more than most people realize. When Denver Police or Colorado State Patrol dispatch a tow after an accident on a public road, they use the rotation list managed by the city and state. You do not get to pick the company. Rotation-list tow trucks in Denver often charge at or above the high end of standard rates, and some storage lots in the metro, particularly those near the I-70 and Peoria Street corridor in Aurora, charge $50 to $75 per day in storage fees that start accruing immediately.
 
-If the accident is minor and the car is drivable, or if you can safely call your own tow company before police dispatch one, do it. You keep control of the destination and the price. If police have already called it in, get 
+If the accident is minor and the car is drivable, or if you can safely call your own tow company before police dispatch one, do it. You keep control of the destination and the price. If police have already called it in, get the tow company's name, the driver's name, the dispatch number on the paperwork, and the destination address before the truck pulls away.
+
 ![tow truck loading car](/images/towing-cost-denver-colorado-after-accident/mid.jpg)
 *Photo: Pexels*
-the tow company's name, the driver's name, the dispatch number on the paperwork, and the destination address before the truck pulls away.
 
 ## What Should I Do at the Scene Before the Tow Truck Arrives?
 

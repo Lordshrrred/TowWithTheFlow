@@ -42,10 +42,10 @@ If you do not have one, you cannot get one fast enough in an emergency, but this
 
 ## When Should I Just Call a Tow Instead of Getting a Jump?
 
-Call a tow if the battery is more than four or five years old and has died before, because a jump will get you started but the battery will likely die again before you reach a shop. Also call a tow if the battery warning light came on while driving before the car died, because that points to a failing alternator draining the battery, not a one-time discharge. A jump in that situation buys 
+Call a tow if the battery is more than four or five years old and has died before, because a jump will get you started but the battery will likely die again before you reach a shop. Also call a tow if the battery warning light came on while driving before the car died, because that points to a failing alternator draining the battery, not a one-time discharge. A jump in that situation buys you maybe 20 minutes of driving before everything cuts out again. You could get stranded somewhere worse. Read more about that scenario in our guide to [alternator dies while driving: signs and what to do](/alternator-dies-while-driving-signs-and-what-to-do/).
+
 ![mechanic checking car battery](/images/dead-battery-no-jumper-cables-options/mid.jpg)
 *Photo: Pexels*
-you maybe 20 minutes of driving before everything cuts out again. You could get stranded somewhere worse. Read more about that scenario in our guide to [alternator dies while driving: signs and what to do](/alternator-dies-while-driving-signs-and-what-to-do/).
 
 If you are on a highway shoulder at night, do not stand outside waiting for a good samaritan with cables. Get to safety and call for help. [Broken down on a highway at night](/broken-down-on-highway-at-night-safety-tips-what-to-do/) is a different level of risk than a dead battery in a parking lot.
 

@@ -57,10 +57,10 @@ If you carry coolant or water:
 1. Wait until the upper radiator hose is no longer too hot to squeeze by hand and the temp gauge reads cold.
 2. Use a thick rag over the radiator cap or coolant reservoir cap and turn it slowly. Steam can burn you badly.
 3. Add a 50/50 coolant mix if you have it. Plain water works in an emergency.
-4. Start the car and watch the gauge. If it climbs again, shut it of
+4. Start the car and watch the gauge. If it climbs again, shut it off and call a tow.
+
 ![tow truck loading car](/images/car-overheating-on-highway-in-phoenix-arizona-tow-cost/mid.jpg)
 *Photo: Pexels*
-f and call a tow.
 
 Look under the car for a puddle. Fluid pouring out means a split hose, a bad water pump, or a radiator leak, and you aren't driving anywhere. A sweet smell and white steam from the hood point the same direction. If you see heavy smoke instead of steam, read [smoke coming from under the hood](/smoke-coming-from-under-hood-while-driving-what-to-do/).
 

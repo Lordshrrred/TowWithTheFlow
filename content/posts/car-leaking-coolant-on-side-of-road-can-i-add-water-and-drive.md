@@ -58,10 +58,10 @@ A slow leak drips and lets you drive a short distance. A fast leak streams, spra
 | White steam from the hood | Active overheating | Shut it off, wait, then tow |
 | Milky oil or white exhaust smoke | Possible head gasket failure | Tow, do not drive |
 
-A sweet, syrupy smell confirms it is coolant. If you also smell burning, read [this guide on burning smells after driving](/car-making-burning-smell-after-driving-should-i-pull-over/) before you move t
+A sweet, syrupy smell confirms it is coolant. If you also smell burning, read [this guide on burning smells after driving](/car-making-burning-smell-after-driving-should-i-pull-over/) before you move the car.
+
 ![mechanic car repair](/images/car-leaking-coolant-on-side-of-road-can-i-add-water-and-drive/mid.jpg)
 *Photo: Pexels*
-he car.
 
 ## What Happens If I Keep Driving With the Temperature Gauge Rising?
 

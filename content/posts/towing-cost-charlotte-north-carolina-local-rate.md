@@ -51,10 +51,10 @@ If your car quits on I-277 (the inner beltway) at 1 AM on a Saturday, you are al
 
 It depends on your policy, but most roadside assistance plans cover at least a basic local tow. State Farm, GEICO, and AAA all offer roadside coverage, though towing distance limits vary significantly by plan. AAA Classic covers 5 miles; AAA Plus covers 100 miles. That difference matters a lot if you need to reach a specific dealership or specialty shop across town.
 
-If you are relying on your au
+If you are relying on your auto insurance's roadside rider, check the dollar cap before you call. Some plans cap coverage at $50 to $75, which barely covers the hook-up fee on a flatbed tow. Knowing your limit ahead of time prevents a surprise bill at the drop-off. For details on how coverage limits work, see [GEICO Roadside Assistance Towing Distance Limit: What You're Actually Covered For](/geico-roadside-assistance-towing-distance-limit/).
+
 ![tow truck loading car](/images/towing-cost-charlotte-north-carolina-local-rate/mid.jpg)
 *Photo: Pexels*
-to insurance's roadside rider, check the dollar cap before you call. Some plans cap coverage at $50 to $75, which barely covers the hook-up fee on a flatbed tow. Knowing your limit ahead of time prevents a surprise bill at the drop-off. For details on how coverage limits work, see [GEICO Roadside Assistance Towing Distance Limit: What You're Actually Covered For](/geico-roadside-assistance-towing-distance-limit/).
 
 If you have no coverage at all, you are paying full price out of pocket. See the per-mile breakdown for Charlotte at [Towing Cost in Charlotte North Carolina Per Mile: What You'll Pay Right Now](/towing-cost-charlotte-north-carolina-per-mile/) so you can calculate the cost before you agree to anything.
 

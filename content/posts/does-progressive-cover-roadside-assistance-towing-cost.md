@@ -43,10 +43,10 @@ If you have to pay on the spot because you're stranded in an unsafe spot at nigh
 
 ## What Does a Tow Cost If Progressive Won't Pay?
 
-Expect roughly $75 to $150 for a local hookup and short tow, plus a per-mile c
+Expect roughly $75 to $150 for a local hookup and short tow, plus a per-mile charge after the first few miles. Flatbeds, nights, weekends, and highway recoveries push the price higher. Get the full price quoted before the driver hooks up.
+
 ![tow truck loading car](/images/does-progressive-cover-roadside-assistance-towing-cost/mid.jpg)
 *Photo: Pexels*
-harge after the first few miles. Flatbeds, nights, weekends, and highway recoveries push the price higher. Get the full price quoted before the driver hooks up.
 
 Some situations aren't covered even with the add-on:
 

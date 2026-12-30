@@ -53,10 +53,10 @@ One tip that saves money: ask, "Is that the total including mileage and fees?" T
 
 You can pick your own tow company unless police order a specific one after an accident. If you break down on a freeway like I-71 or SR-315 and a trooper or officer arrives, the tow may be a rotation call. Ask whether you have the right to choose, and where the car is being taken.
 
-Never accept a tow from a truck 
+Never accept a tow from a truck that just shows up uninvited. Stranded drivers get targeted by predatory operators who quote low and bill high, or who tow to a lot that charges steep storage fees.
+
 ![tow truck loading car](/images/towing-cost-in-columbus-ohio-near-me/mid.jpg)
 *Photo: Pexels*
-that just shows up uninvited. Stranded drivers get targeted by predatory operators who quote low and bill high, or who tow to a lot that charges steep storage fees.
 
 Before you agree to anything, get these in writing or by text:
 

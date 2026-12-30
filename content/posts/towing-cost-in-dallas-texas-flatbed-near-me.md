@@ -52,10 +52,10 @@ Time of day, location, and distance push the bill up. The three biggest add-ons 
 - **Distance:** Crossing the metroplex, say from Mesquite to Frisco via the Dallas North Tollway, can double or triple a local tow price.
 - **Winching or recovery:** If your car is in a ditch, a parking structure, or off the road, expect extra labor charges.
 
-Ask for an out-the-door total, not ju
+Ask for an out-the-door total, not just the base rate.
+
 ![tow truck loading car](/images/towing-cost-in-dallas-texas-flatbed-near-me/mid.jpg)
 *Photo: Pexels*
-st the base rate.
 
 ## How Do I Find a Flatbed Near Me Without Getting Overcharged?
 

@@ -56,10 +56,10 @@ Here's how to narrow it down fast:
 - **Brake lights don't work when you press the pedal:** Have a bystander check, or look at the reflection in a shop window. A bad brake light switch is a cheap part, often under $30, but it keeps the interlock locked.
 - **Dash is dim, clicking, or dead:** Your battery is the problem. See [car won't start with a clicking sound](/car-wont-start-clicking-sound-need-tow-or-jump-start/) for the jump-or-tow decision.
 - **Parked on a steep slope:** The weight of the car is pressing hard on the park pawl. Rolling slightly or shifting weight sometimes frees it.
-- **Shifter feels loose or mushy:** A broken shift cable or linkage. The release slot may get it mo
+- **Shifter feels loose or mushy:** A broken shift cable or linkage. The release slot may get it moving, but the car needs a shop.
+
 ![mechanic car repair](/images/car-wont-shift-out-of-park-on-busy-street/mid.jpg)
 *Photo: Pexels*
-ving, but the car needs a shop.
 
 If the car won't go into any gear even after it starts, read [car won't go into gear automatic transmission emergency](/car-wont-go-into-gear-automatic-transmission-emergency/).
 

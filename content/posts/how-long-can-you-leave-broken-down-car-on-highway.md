@@ -40,10 +40,10 @@ If you broke down because of a mechanical failure like a [fuel pump failure on t
 
 Get off the highway. If you can get your car fully onto the shoulder, do it, then get everyone out of the vehicle and behind the guardrail or up the embankment, well away from traffic. Standing next to a disabled car on a 65 mph highway is one of the most dangerous places you can be. Drivers distracted by looking at your car drift toward the shoulder constantly. This is sometimes called the moth effect, and it kills people.
 
-Turn on your hazard lights the moment you stop. If you have road flares or reflective triangles, place them 100 to 300 feet behind the car on the shoulder. At night, this is not optional. A dark car on a dark shoulder is nearly invisible to oncoming traffic. See more on handling a nighttime 
+Turn on your hazard lights the moment you stop. If you have road flares or reflective triangles, place them 100 to 300 feet behind the car on the shoulder. At night, this is not optional. A dark car on a dark shoulder is nearly invisible to oncoming traffic. See more on handling a nighttime breakdown safely at [broken down on highway at night](/broken-down-on-highway-at-night-safety-tips-what-to-do/).
+
 ![hazard lights car road](/images/how-long-can-you-leave-broken-down-car-on-highway/mid.jpg)
 *Photo: Pexels*
-breakdown safely at [broken down on highway at night](/broken-down-on-highway-at-night-safety-tips-what-to-do/).
 
 Do not sit in the driver's seat waiting. If someone rear-ends your car while you are sitting in it, the outcome is far worse than standing behind the guardrail.
 

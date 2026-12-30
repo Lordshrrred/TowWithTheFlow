@@ -50,10 +50,10 @@ Call a tow company directly or call 911 and let dispatch coordinate. CDOT operat
 
 For a private tow, [expect a response time of 30 to 60 minutes on Denver highways](/tow-truck-response-time-denver-colorado/) depending on traffic and time of day. A local tow to a shop runs roughly $75 to $150 for the first few miles, with a per-mile rate after that. If your car needs a flatbed, which it likely does if the drivetrain is seized or a wheel is damaged, [flatbed rates in Denver typically run higher](/towing-cost-in-denver-colorado-flatbed-rate/) than a standard wheel-lift.
 
-If you have AAA or your insurance includes roadside assistanc
+If you have AAA or your insurance includes roadside assistance, call them first. They dispatch from their own network and the call is on record, which matters for reimbursement.
+
 ![hazard lights car road](/images/car-broke-down-on-highway-in-denver-what-to-do/mid.jpg)
 *Photo: Pexels*
-e, call them first. They dispatch from their own network and the call is on record, which matters for reimbursement.
 
 ## Is It Safe to Wait Inside My Car on a Denver Highway Shoulder?
 

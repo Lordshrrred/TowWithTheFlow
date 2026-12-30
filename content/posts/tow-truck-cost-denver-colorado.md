@@ -53,10 +53,10 @@ Ask for the all-in price and get it before the truck leaves the curb. Cover thes
 4. What payment do you accept? (Some drivers want card or cash on the spot.)
 5. Do you tow to my chosen shop, or only to your own lot?
 
-Tell the dispatcher your exact location: the highway, the nearest exit or cross street, and which d
+Tell the dispatcher your exact location: the highway, the nearest exit or cross street, and which direction you're facing. Vague locations cause delays and billing arguments.
+
 ![tow truck loading car](/images/tow-truck-cost-denver-colorado/mid.jpg)
 *Photo: Pexels*
-irection you're facing. Vague locations cause delays and billing arguments.
 
 If the quote seems high, you can push back. [Can you negotiate a tow truck price?](/can-you-negotiate-tow-truck-price/) breaks down what works.
 

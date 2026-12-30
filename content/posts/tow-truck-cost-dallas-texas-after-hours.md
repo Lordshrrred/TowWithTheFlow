@@ -57,10 +57,10 @@ Late-night calls on weekends tend to be the most expensive. Friday and Saturday 
 
 The same logic is behind the daytime/nighttime gap covered in [tow truck cost in Dallas after business hours](/tow-truck-cost-dallas-texas-after-business-hours/), and you can compare it with the city's [standard local tow pricing](/tow-truck-cost-in-dallas-texas-local-tow/).
 
-## What Should I Ask Before Agreeing to an After-Hours
+## What Should I Ask Before Agreeing to an After-Hours Tow?
+
 ![tow truck loading car](/images/tow-truck-cost-dallas-texas-after-hours/mid.jpg)
 *Photo: Pexels*
- Tow?
 
 Ask for the total out-the-door price, not just the hook-up fee. Then confirm the details that usually inflate the bill after the fact.
 

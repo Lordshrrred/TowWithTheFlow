@@ -60,10 +60,10 @@ Keep headlights on if it's dark. Being invisible is a bigger risk than saving a 
 
 Drive steady. Avoid hard braking and don't sit at red lights if you can avoid it, because idling pulls charge but gives you no distance. Stay off the highway if a surface route works.
 
-## When Should I Stop and Call a Tow Instea
+## When Should I Stop and Call a Tow Instead?
+
 ![car electrical system](/images/alternator-died-while-driving-can-i-make-it-home/mid.jpg)
 *Photo: Pexels*
-d?
 
 Call for a tow if home is more than about 10 to 15 minutes away, you're on a highway, it's nighttime or raining, or you notice the steering getting heavy. Pushing it is how a $400 repair turns into a stalled car in a live lane.
 

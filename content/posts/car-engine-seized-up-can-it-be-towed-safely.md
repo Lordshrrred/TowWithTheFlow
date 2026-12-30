@@ -50,12 +50,12 @@ Then work through this list:
 1. **Shut the ignition off** and leave it off.
 2. **Turn on hazards** and, if it's dark, any interior light that helps you be seen.
 3. **Get everyone out and away from traffic** if you're on a highway shoulder. Stand behind the guardrail if one exists, not beside the car. [Waiting safely on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) covers the details.
-4. **Don't open the hood right away** if you saw smoke or the temperature gauge was maxed out. Wait for 
-![tow truck loading car](/images/car-engine-seized-up-can-it-be-towed-safely/mid.jpg)
-*Photo: Pexels*
-it to cool.
+4. **Don't open the hood right away** if you saw smoke or the temperature gauge was maxed out. Wait for it to cool.
 5. **Check the dipstick once it cools.** Bone dry or sludgy oil confirms what likely happened, and it's useful for any warranty or repair conversation.
 6. **Take photos** of the dash, the dipstick, and anything leaking.
+
+![tow truck loading car](/images/car-engine-seized-up-can-it-be-towed-safely/mid.jpg)
+*Photo: Pexels*
 
 If you have no signal, [this guide covers breaking down with no phone](/what-to-do-if-car-breaks-down-with-no-phone/).
 

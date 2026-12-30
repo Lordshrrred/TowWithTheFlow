@@ -39,10 +39,10 @@ If your roadside plan covers it, your out-of-pocket is zero or a small copay. If
 
 In most of the Denver metro, a local locksmith arrives in 20 to 40 minutes. If you're on I-25 near the Colorado Boulevard exit or along the I-70 corridor heading into the mountains, expect the longer end of that range during peak traffic. Rush hour on I-25 through downtown or around the I-25/I-70 interchange (the stack) can add 15 to 20 minutes to any response.
 
-If you're stranded on the highway itself, not in a parking lot or neighborhood, get your hazard lights on and stay inside the car with your seatbelt on while you wait. If you're on a highway sho
+If you're stranded on the highway itself, not in a parking lot or neighborhood, get your hazard lights on and stay inside the car with your seatbelt on while you wait. If you're on a highway shoulder, that is the right call. Only step out if you can get fully clear of traffic behind a guardrail. DPD or CDOT will stop if they notice a car sitting on the shoulder, so don't be surprised if a cruiser or CDOT truck pulls up before the locksmith does.
+
 ![mechanic car repair](/images/locked-keys-in-car-denver-who-to-call/mid.jpg)
 *Photo: Pexels*
-ulder, that is the right call. Only step out if you can get fully clear of traffic behind a guardrail. DPD or CDOT will stop if they notice a car sitting on the shoulder, so don't be surprised if a cruiser or CDOT truck pulls up before the locksmith does.
 
 ## Is It Safe to Wait for a Locksmith Alone, Especially at Night?
 

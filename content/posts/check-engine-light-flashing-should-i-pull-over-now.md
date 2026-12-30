@@ -40,10 +40,10 @@ While you wait for the tow, do not run the engine to keep the heat or AC on. If 
 
 ## Where Should I Pull Over and How Do I Stay Safe?
 
-Get as far right as possible, past the fog line and onto the shoulder if you are on a highway. Turn on your hazard lights the moment you decide to pull over, not after you stop. If you have road flares or reflective triangles, place them 100 to 300 feet behind the car. Stay out of the vehicle if you are on a high-speed road and there is a barrier or guardrail you can
+Get as far right as possible, past the fog line and onto the shoulder if you are on a highway. Turn on your hazard lights the moment you decide to pull over, not after you stop. If you have road flares or reflective triangles, place them 100 to 300 feet behind the car. Stay out of the vehicle if you are on a high-speed road and there is a barrier or guardrail you can stand behind. If you are on a surface street, pull into a parking lot or side street. Sitting in a stopped car on the shoulder of an interstate is genuinely dangerous. Get out and get behind the barrier if one is available.
+
 ![mechanic obd scanner](/images/check-engine-light-flashing-should-i-pull-over-now/mid.jpg)
 *Photo: Pexels*
- stand behind. If you are on a surface street, pull into a parking lot or side street. Sitting in a stopped car on the shoulder of an interstate is genuinely dangerous. Get out and get behind the barrier if one is available.
 
 If you break down at night, keep your dome light on so rescuers and other drivers can see you are in the car. [Car Broke Down on Highway at Night](/car-broke-down-on-highway-at-night-safety-tips/) covers the full safety protocol for that situation.
 

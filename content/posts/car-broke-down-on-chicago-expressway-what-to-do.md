@@ -54,10 +54,10 @@ If it is a weekend, rates can be higher. Check [towing cost in Chicago Illinois 
 
 Do not use a tow service that shows up unsolicited without you calling them. On major Chicago expressways, predatory tow operators sometimes follow police scanners. You are not required to use any tow truck that shows up uninvited.
 
-## What If My Car Is Smoking, Overhea
+## What If My Car Is Smoking, Overheating, or Leaking Fluid on the Expressway?
+
 ![mechanic car repair](/images/car-broke-down-on-chicago-expressway-what-to-do/mid.jpg)
 *Photo: Pexels*
-ting, or Leaking Fluid on the Expressway?
 
 Stop driving immediately if you see smoke from the hood, the temperature gauge is pegged, or you smell burning coolant. Driving an overheating engine even a half mile further on the Kennedy can turn a $300 repair into a $4,000 blown head gasket.
 

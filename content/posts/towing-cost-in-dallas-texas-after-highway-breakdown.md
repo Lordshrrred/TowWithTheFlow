@@ -39,10 +39,10 @@ If you break down near the I-635 and US-75 interchange, which is one of the dens
 
 You pay out of pocket and negotiate before the truck hooks up. Get the total price confirmed in writing (a text message works) before you agree to anything. Without insurance or AAA, you have no protection from inflated rates, and some operators take advantage of that.
 
-Private-pay tows in Dallas without any coverage run $125 to $250 for most highway breakdowns within city limits. Long hauls, anything over 20 miles, jump significantly, sometimes $300 or more. If cash is tight, ask whether the shop or driver accepts cards, and ask specifically if there are any storage fees if the car sits at their lot overnight. Storage fees in Dallas typically run $35 to $65 per day and start accruing fast. For a detailed breakdown of what to expect paying out of pocket, see [Towing Cost Dallas Texas No Insurance Fl
+Private-pay tows in Dallas without any coverage run $125 to $250 for most highway breakdowns within city limits. Long hauls, anything over 20 miles, jump significantly, sometimes $300 or more. If cash is tight, ask whether the shop or driver accepts cards, and ask specifically if there are any storage fees if the car sits at their lot overnight. Storage fees in Dallas typically run $35 to $65 per day and start accruing fast. For a detailed breakdown of what to expect paying out of pocket, see [Towing Cost Dallas Texas No Insurance Flatbed: What You'll Pay Right Now](/towing-cost-in-dallas-texas-flatbed-no-insurance-2/).
+
 ![tow truck loading car](/images/towing-cost-in-dallas-texas-after-highway-breakdown/mid.jpg)
 *Photo: Pexels*
-atbed: What You'll Pay Right Now](/towing-cost-in-dallas-texas-flatbed-no-insurance-2/).
 
 ## Is It Safe to Wait on the Shoulder of a Dallas Highway for a Tow?
 

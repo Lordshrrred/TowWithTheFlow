@@ -44,10 +44,10 @@ For anything you are unsure about, a mobile mechanic service like YourMechanic o
 
 ## How Much Will a Tow Cost from a Remote Location?
 
-Expect to pay significantly more than a local tow. A standard local tow in a metro area runs $75 to $150. From a remote location, the tow company has to drive out to you and back, so you are paying fo
+Expect to pay significantly more than a local tow. A standard local tow in a metro area runs $75 to $150. From a remote location, the tow company has to drive out to you and back, so you are paying for all that dead mileage. A tow from 40 miles out on a rural highway can easily run $300 to $600. If the nearest shop is in a small town with limited services, the truck may need to haul your car to a city with the right parts, and long-distance towing is billed per mile, typically $3 to $7 per mile on top of a hook-up fee.
+
 ![mechanic car repair](/images/car-broke-down-on-road-trip-middle-of-nowhere-what-to-do/mid.jpg)
 *Photo: Pexels*
-r all that dead mileage. A tow from 40 miles out on a rural highway can easily run $300 to $600. If the nearest shop is in a small town with limited services, the truck may need to haul your car to a city with the right parts, and long-distance towing is billed per mile, typically $3 to $7 per mile on top of a hook-up fee.
 
 Check your coverage right now while you are waiting. AAA Premier covers up to 200 miles of towing per incident. [State Farm's roadside assistance has a dollar limit on towing](/state-farm-roadside-assistance-dollar-limit-towing/) that may not cover the full bill in a remote scenario. If you are paying out of pocket, [roadside assistance memberships](/roadside-assistance-without-insurance-membership-cost/) sold on the spot through some providers can still be activated in an emergency and used immediately, so it is worth a five-minute call before authorizing a $500 tow.
 

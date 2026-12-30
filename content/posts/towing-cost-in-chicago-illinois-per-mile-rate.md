@@ -43,12 +43,12 @@ Several things push your final bill above the base mileage rate:
 
 - **After-hours and overnight:** Most companies add $50 to $75 for calls between roughly 10 p.m. and 6 a.m.
 - **Winter conditions:** Snow-covered roads, icy ramps, and vehicles stuck in snowbanks trigger surcharges. A car buried near an expressway entrance in Bridgeport or South Shore can add $50 to $100 for extraction before the mileage even starts. See [Chicago winter towing costs](/towing-cost-in-chicago-illinois-winter-emergency/) for specific numbers.
-- **Vehicle size and weight:** Pickup trucks, SUVs, and vans typically cost 10 to 
-![tow truck loading car](/images/towing-cost-in-chicago-illinois-per-mile-rate/mid.jpg)
-*Photo: Pexels*
-20 percent more to tow than a standard sedan.
+- **Vehicle size and weight:** Pickup trucks, SUVs, and vans typically cost 10 to 20 percent more to tow than a standard sedan.
 - **Storage fees:** If your car goes to a lot instead of a shop, Chicago impound and private storage lots charge daily fees. This starts the moment the vehicle is dropped.
 - **Tolls:** I-90/94 has active tolling. Some operators pass toll costs through to the customer.
+
+![tow truck loading car](/images/towing-cost-in-chicago-illinois-per-mile-rate/mid.jpg)
+*Photo: Pexels*
 
 Always ask the dispatcher to confirm the per-mile rate, the hook-up fee, any after-hours charge, and whether tolls are included. Get it verbally confirmed before the truck rolls, and ask for a receipt that itemizes each charge.
 

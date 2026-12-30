@@ -44,10 +44,10 @@ Stay visible from inside the car. If someone stops, crack the window to talk. Yo
 
 Stay in the car unless it is on fire or you are in immediate danger from traffic. This is not a comfort preference, it is a safety statistic. Pedestrians on highway shoulders are struck and killed far more often than occupants of parked vehicles on the shoulder. Keep your seatbelt on while you wait. If a vehicle drifts toward you and a collision looks unavoidable, bail out the passenger side away from traffic.
 
-At night, the risk increases. Keep interior lights off so your eyes stay adjusted to the dark a
+At night, the risk increases. Keep interior lights off so your eyes stay adjusted to the dark and so you can see approaching headlights clearly. Leave hazards running even if you worry about the battery. A dead battery is a much smaller problem than being hit by a car that did not see you. Read more on staying safe in this situation in [how to stay safe broken down on a highway at night](/how-to-stay-safe-broken-down-on-highway-at-night/).
+
 ![hazard lights car road](/images/car-broke-down-no-cell-service-on-highway-what-to-do/mid.jpg)
 *Photo: Pexels*
-nd so you can see approaching headlights clearly. Leave hazards running even if you worry about the battery. A dead battery is a much smaller problem than being hit by a car that did not see you. Read more on staying safe in this situation in [how to stay safe broken down on a highway at night](/how-to-stay-safe-broken-down-on-highway-at-night/).
 
 ## How Long Until Someone Finds Me If I Stay Put?
 

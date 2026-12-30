@@ -57,10 +57,10 @@ One detail worth knowing: accident scenes on controlled-access highways often in
 
 You can often negotiate, and it is worth trying. The rate is not regulated the way a taxi fare is in most states. The best time to push back is before they hook up your vehicle. Once the car is on the truck, your leverage disappears.
 
-Ask specifically: "What is your hook-up fee, and what is your pe
+Ask specifically: "What is your hook-up fee, and what is your per-mile rate?" Get both numbers out loud. If the quote sounds high, ask if they have a flat rate for a local tow. Many companies have a flat-rate option for short distances that is cheaper than the hook-up-plus-mileage math.
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-without-insurance/mid.jpg)
 *Photo: Pexels*
-r-mile rate?" Get both numbers out loud. If the quote sounds high, ask if they have a flat rate for a local tow. Many companies have a flat-rate option for short distances that is cheaper than the hook-up-plus-mileage math.
 
 Paying cash sometimes gets you a small discount. It is not guaranteed, but it costs nothing to ask. [More detail on what actually works when negotiating a tow price is covered here.](/can-you-negotiate-tow-truck-price-after-breakdown/)
 

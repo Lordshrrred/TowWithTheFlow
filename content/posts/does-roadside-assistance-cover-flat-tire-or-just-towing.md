@@ -54,10 +54,10 @@ Other limits to know:
 
 ## What Should I Do Right Now With a Flat Tire?
 
-Get the car out of traffic first, then call. A flat is a fix-
+Get the car out of traffic first, then call. A flat is a fix-it-later problem, and your safety is the priority.
+
 ![tow truck loading car](/images/does-roadside-assistance-cover-flat-tire-or-just-towing/mid.jpg)
 *Photo: Pexels*
-it-later problem, and your safety is the priority.
 
 1. Pull as far right as possible and put your hazards on. If you're on a divided highway, drive slowly on the rim to the next exit rather than stopping in a live lane. A wrecked rim is cheaper than a collision.
 2. Stay out of the car if you're on a busy shoulder, standing well away from traffic and behind the guardrail when you can.

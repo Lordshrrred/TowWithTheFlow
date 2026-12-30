@@ -59,10 +59,10 @@ Ask for the total out-the-door price, not just the hookup fee. Then ask these be
 
 Write down the quote, the driver's name, and the company name. If the final bill jumps, [a tow company that charged more than quoted](/tow-company-charged-more-than-quoted-on-phone/) gives you the steps to push back.
 
-Be careful with trucks that show up unrequested at a crash or breakdown scene. In Chicago, unsolicited tow operators working a stalled car on an expressway ramp or near the Loop are a known problem. If you 
+Be careful with trucks that show up unrequested at a crash or breakdown scene. In Chicago, unsolicited tow operators working a stalled car on an expressway ramp or near the Loop are a known problem. If you didn't call them, you can decline.
+
 ![tow truck loading car](/images/towing-cost-chicago-illinois-no-insurance/mid.jpg)
 *Photo: Pexels*
-didn't call them, you can decline.
 
 ## Where Should I Tow My Car to Keep the Bill Low?
 

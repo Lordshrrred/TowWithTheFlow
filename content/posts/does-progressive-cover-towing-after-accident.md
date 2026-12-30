@@ -49,10 +49,10 @@ One real tip: if a police-called tow company shows up, you generally still have 
 
 If the other driver was at fault, their liability insurance should ultimately pay for your tow, but you may need to front the money or use your own coverage first.
 
-Their insurer owes you reasonable towing and storage as part of your property damage claim. In practice, adjusters move slowly, and the tow company wants payment when your car is released. Many drivers pay first, keep the receipt, and get reimbursed
+Their insurer owes you reasonable towing and storage as part of your property damage claim. In practice, adjusters move slowly, and the tow company wants payment when your car is released. Many drivers pay first, keep the receipt, and get reimbursed. Or you can run it through your own collision coverage and let Progressive recover the money from the other insurer, a process called subrogation. If it works out, you also get your deductible back.
+
 ![tow truck loading car](/images/does-progressive-cover-towing-after-accident/mid.jpg)
 *Photo: Pexels*
-. Or you can run it through your own collision coverage and let Progressive recover the money from the other insurer, a process called subrogation. If it works out, you also get your deductible back.
 
 We cover this scenario in depth in [who pays for towing after a car accident that wasn't your fault](/who-pays-for-towing-after-a-car-accident-not-my-fault/).
 

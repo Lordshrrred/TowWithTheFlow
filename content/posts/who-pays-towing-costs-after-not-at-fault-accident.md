@@ -42,10 +42,10 @@ To use this route you need either collision coverage or, if the tow connects to 
 
 One common sticking point: storage fees. Tow yards charge daily storage, sometimes $50 to $100 per day. Get your car out of storage as fast as possible, because insurers will dispute storage fees that pile up while you wait. Liability insurers in particular often cap reimbursement at a few days of storage even when their own slow claims process caused the delay.
 
-If you have USAA, AAA, or another membership-based roadside plan, check whether it covers accident tows separately from your auto policy. The answer varies by plan. [Does AAA Pa
+If you have USAA, AAA, or another membership-based roadside plan, check whether it covers accident tows separately from your auto policy. The answer varies by plan. [Does AAA Pay for Towing If Car Is Not Driveable After Crash](/does-aaa-pay-for-towing-if-car-is-not-driveable-after-crash/) breaks that down in detail.
+
 ![tow truck loading car](/images/who-pays-towing-costs-after-not-at-fault-accident/mid.jpg)
 *Photo: Pexels*
-y for Towing If Car Is Not Driveable After Crash](/does-aaa-pay-for-towing-if-car-is-not-driveable-after-crash/) breaks that down in detail.
 
 ## How Much Should the Tow Actually Cost, and Will Insurance Cover All of It?
 

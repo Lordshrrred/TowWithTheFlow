@@ -47,12 +47,12 @@ Practical moves that actually save money:
 
 1. **Call three companies, not one.** Ask for the total price, not the hook-up fee. Get it in a text or email if you can.
 2. **Tow to a nearby independent shop or your driveway,** not the dealer across town. Ask the shop if they offer a free or discounted tow with repair.
-3. **Avoid nights and weekends if the car is safe where it is.** After-hours rates are real. See [what weekend emergency towing costs](/how-much-does-emergency-towing-cost-
-![tow truck loading car](/images/car-broke-down-no-money-for-tow-truck-what-are-my-options/mid.jpg)
-*Photo: Pexels*
-on-weekends/).
+3. **Avoid nights and weekends if the car is safe where it is.** After-hours rates are real. See [what weekend emergency towing costs](/how-much-does-emergency-towing-cost-on-weekends/).
 4. **Ask about a payment plan or card payment.** Many small operators will take a partial payment now and the rest later, but only if you ask before the truck loads your car. Get the terms in writing.
 5. **Confirm every fee before the hook goes on.** If a bill comes in higher than quoted, you can fight it. Here's [how to dispute a towing charge](/how-to-dispute-a-towing-charge-if-overcharged/).
+
+![tow truck loading car](/images/car-broke-down-no-money-for-tow-truck-what-are-my-options/mid.jpg)
+*Photo: Pexels*
 
 ## What Are My Non-Towing Options?
 

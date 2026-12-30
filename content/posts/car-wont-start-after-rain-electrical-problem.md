@@ -44,10 +44,10 @@ Avoid cranking the engine repeatedly. Each long crank attempt drains the battery
 
 A dead click when you turn the key points to the battery or the connection between the battery and starter. A rapid series of clicks, sometimes called the click of death, usually means the battery has enough charge to energize the solenoid but not enough to spin the starter motor under load. If the interior lights dim badly when you try to start, that confirms a weak battery.
 
-If you get normal cranking speed but the engine won't fire, the battery is fine and the issue is in the ignition circuit: spark, fuel, or a wet sensor confusing the ECU. Rain-soaked cr
+If you get normal cranking speed but the engine won't fire, the battery is fine and the issue is in the ignition circuit: spark, fuel, or a wet sensor confusing the ECU. Rain-soaked crankshaft position sensor connectors can send bad signals to the ECU and prevent the engine from starting even though everything else is fine. That connector sits low on the engine block on most four-cylinder engines, exactly where splash water collects.
+
 ![mechanic car engine diagnostic](/images/car-wont-start-after-rain-electrical-problem/mid.jpg)
 *Photo: Pexels*
-ankshaft position sensor connectors can send bad signals to the ECU and prevent the engine from starting even though everything else is fine. That connector sits low on the engine block on most four-cylinder engines, exactly where splash water collects.
 
 If jump-starting the car gets it running, your battery took a moisture-related hit and likely needs testing. A battery that fails after one rainstorm was already marginal. The [car alternator dying while driving](/car-alternator-died-while-driving-tow-needed/) is a related failure to rule out if the car starts but keeps dying shortly after.
 

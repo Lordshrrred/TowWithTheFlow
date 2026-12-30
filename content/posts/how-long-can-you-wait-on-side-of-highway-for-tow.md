@@ -44,10 +44,10 @@ Leave your hazard lights running, and if you have road flares or reflective tria
 
 Yes, on most U.S. interstate highways an abandoned or disabled vehicle can be cited or towed by authorities if it sits on the shoulder for more than 24 hours, and in some states that window is as short as a few hours during peak traffic. In practice, a trooper or highway patrol officer will often stop to check on you within the first 20 to 30 minutes on a busy corridor. They can call for help and will sometimes tell you your vehicle needs to move faster than your tow is arriving.
 
-Do not ignore a trooper who tells you to vacate the area. They can arrange an emergency tow from a contracted rotation service, which may cost more than your preferred shop's truck, but your safety and clearing the shoulder legally matters more. Some states use HELP truck programs (Highway Emergency Local Patrol) that patrol interstates specifically to as
+Do not ignore a trooper who tells you to vacate the area. They can arrange an emergency tow from a contracted rotation service, which may cost more than your preferred shop's truck, but your safety and clearing the shoulder legally matters more. Some states use HELP truck programs (Highway Emergency Local Patrol) that patrol interstates specifically to assist stranded drivers, often at no charge for a quick push to safety.
+
 ![tow truck loading car](/images/how-long-can-you-wait-on-side-of-highway-for-tow/mid.jpg)
 *Photo: Pexels*
-sist stranded drivers, often at no charge for a quick push to safety.
 
 ## What Do I Do If My Tow Truck Is Taking Way Too Long?
 

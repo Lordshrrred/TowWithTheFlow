@@ -46,10 +46,10 @@ You have a few real options, and none of them require you to just sit there.
 
 Call your auto insurance company first. Even if your policy only reimburses instead of dispatching, getting confirmation that you'll be reimbursed may let you negotiate a credit card hold with the tow operator instead of immediate payment. Most companies will work with you if you're upfront.
 
-If you have no coverage and no cash, ask the tow company if they can drop your car at the nearest reputable shop or storage facility. Paying for a 10-mile tow to a local mechanic is far cheaper than 100 miles, and it gets your car off the highway shou
+If you have no coverage and no cash, ask the tow company if they can drop your car at the nearest reputable shop or storage facility. Paying for a 10-mile tow to a local mechanic is far cheaper than 100 miles, and it gets your car off the highway shoulder, which is the immediate priority. From a shop, you can arrange the second leg of the tow on your own terms.
+
 ![tow truck loading car](/images/how-much-to-tow-car-100-miles-interstate/mid.jpg)
 *Photo: Pexels*
-lder, which is the immediate priority. From a shop, you can arrange the second leg of the tow on your own terms.
 
 If money is the actual barrier and your car isn't blocking traffic, some states allow you to call 511 (the national traveler information line) for guidance on non-emergency roadside resources. It varies by state.
 

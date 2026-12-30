@@ -60,10 +60,10 @@ Do this in order:
 4. Call 911 if you're in a live lane or feel unsafe. Florida's 511 service reports road conditions and traffic.
 5. Call your roadside provider or a tow company and ask for a flatbed by name.
 
-Highway breakdowns often bring Florida Highway Patrol and the state's Road Rangers, who can help wi
+Highway breakdowns often bring Florida Highway Patrol and the state's Road Rangers, who can help with fuel, a jump, or a tire. They may not tow. If the car won't move, you still need a flatbed.
+
 ![tow truck loading car](/images/towing-cost-miami-florida-flatbed/mid.jpg)
 *Photo: Pexels*
-th fuel, a jump, or a tire. They may not tow. If the car won't move, you still need a flatbed.
 
 ## How Do I Avoid Getting Overcharged on a Miami Flatbed Tow?
 

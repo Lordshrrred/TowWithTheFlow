@@ -59,10 +59,10 @@ A few things stack on top of the base rate:
 
 During a storm, wait times stretch and prices climb together. If your car is stuck rather than dead, read [how to get towed when your car is stuck in snow in Denver](/car-stuck-in-snow-in-denver-how-to-get-towed/). For late-night calls, [after-hours towing costs in Denver](/towing-cost-denver-colorado-after-hours/) covers what to expect.
 
-## How Do I Avoid Getting Overc
+## How Do I Avoid Getting Overcharged on a Flatbed Tow?
+
 ![tow truck loading car](/images/how-much-does-a-flatbed-tow-cost-in-denver/mid.jpg)
 *Photo: Pexels*
-harged on a Flatbed Tow?
 
 Get a total out-the-door price before the driver touches your car, and get it in a text or on the phone with the dispatcher. That one habit prevents most overcharging.
 

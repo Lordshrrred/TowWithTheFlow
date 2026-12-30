@@ -57,10 +57,10 @@ Then do this:
 1. **Stay out of the car if the shoulder is narrow.** Stand well behind the guardrail when one is available.
 2. **Call 911 if you feel unsafe** or traffic is passing very close. For road conditions, 511 and the TDOT SmartWay app help you see what's ahead.
 3. **Call roadside assistance first if you have it.** Your insurer or AAA may cover the tow, which can drop your cost to zero. See [how far insurance will tow your car](/how-far-will-insurance-tow-my-car-after-a-breakdown/).
-4. **Give the dispatcher an exact location.** Use the nearest exit number or mile marker. Say which direction you're 
+4. **Give the dispatcher an exact location.** Use the nearest exit number or mile marker. Say which direction you're headed.
+
 ![tow truck loading car](/images/towing-cost-in-nashville-tennessee-flatbed/mid.jpg)
 *Photo: Pexels*
-headed.
 
 Interstate breakdowns can also trigger higher rates because of the risk to the driver. Ask about it up front.
 

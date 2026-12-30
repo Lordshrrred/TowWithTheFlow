@@ -58,11 +58,11 @@ Because breakdowns spike while the number of trucks stays the same. Phoenix summ
 A few things stack up on you:
 
 - **Longer wait.** Afternoon dispatch in July can run well past an hour. Winter mornings are far shorter.
-- **Higher quotes.** Some companies price up when they're busy. Others hold steady. You w
+- **Higher quotes.** Some companies price up when they're busy. Others hold steady. You won't know until you ask.
+- **Surge-style pricing by app.** Tow-hailing apps can swing prices more than a local company quoting by phone.
+
 ![tow truck loading car](/images/towing-cost-phoenix-arizona-heat/mid.jpg)
 *Photo: Pexels*
-on't know until you ask.
-- **Surge-style pricing by app.** Tow-hailing apps can swing prices more than a local company quoting by phone.
 
 Common heat failures that end in a tow: a split upper radiator hose, a failed water pump, a seized A/C compressor clutch, and a battery that finally gave up. A battery issue might only need a jump. See [car won't start after sitting in heat](/car-wont-start-after-sitting-in-heat-phoenix-arizona/) before assuming you need a tow.
 

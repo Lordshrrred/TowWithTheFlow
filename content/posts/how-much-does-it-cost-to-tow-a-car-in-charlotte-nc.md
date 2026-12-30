@@ -54,10 +54,10 @@ Get safe first, then call for a quote. Here's the order:
 2. **Exit the car if the shoulder is narrow.** Stand behind the guardrail, upwind and away from lanes. On a busy highway, passengers should leave the vehicle too.
 3. **Call roadside assistance first if you have it.** Your insurer or AAA may cover the tow entirely. Check before paying out of pocket.
 4. **If you're calling a company directly,** get a total price, not just a hookup fee. Ask: "What's the all-in cost to tow from [your location] to [destination], including flatbed and any fees?"
-5. **Get the quote in a text** if poss
+5. **Get the quote in a text** if possible, so the number can't change at the curb.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-charlotte-nc/mid.jpg)
 *Photo: Pexels*
-ible, so the number can't change at the curb.
 
 If you have an actual emergency, like a blocked lane or smoke from the engine, call 911. Highway responders can also clear a hazard faster than you can wait for a private truck.
 

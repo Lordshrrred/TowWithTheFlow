@@ -44,10 +44,10 @@ For a full picture of who pays what when towing follows an accident, the [Car Ac
 
 ## Will Filing a Towing Claim Raise My Rate?
 
-Filing an accident claim can affect your rate, bu
+Filing an accident claim can affect your rate, but the tow itself is not the trigger. The at-fault accident is. GEICO typically counts the accident against your record when calculating your next renewal premium, not the individual line items within the claim. If you were not at fault and GEICO recovers from the other driver's insurer through subrogation, the impact on your rate is generally lower.
+
 ![tow truck loading car](/images/does-geico-cover-towing-after-an-accident/mid.jpg)
 *Photo: Pexels*
-t the tow itself is not the trigger. The at-fault accident is. GEICO typically counts the accident against your record when calculating your next renewal premium, not the individual line items within the claim. If you were not at fault and GEICO recovers from the other driver's insurer through subrogation, the impact on your rate is generally lower.
 
 If the accident is minor and your vehicle is drivable, some drivers choose to pay the tow out of pocket to avoid filing a claim entirely. That decision only makes sense if the total repair cost is close to your deductible. A $2,000 repair with a $1,000 deductible and a likely rate increase may cost you more than just paying cash. Run the numbers before you decide.
 

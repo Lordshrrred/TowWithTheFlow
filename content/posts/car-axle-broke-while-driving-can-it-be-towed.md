@@ -36,10 +36,10 @@ If your car has all-wheel drive, a flatbed is even more critical. AWD systems ca
 
 ## Is It Safe to Wait in the Car, or Should You Get Out?
 
-Stay inside if you are on a high-speed road and there is no safe shoulder space away from traffic. Get out and move away from the car if you are on a surface street, parking lot, or you have a wide, paved shoulder with a barrier between you and traffic. The broken axle itself is not going to make the car explode or catch fire. The danger is other vehicles hitting yours while it is stopped in or near a lane. Turn on your hazards the moment you stop, and if you have road flares or reflective trian
+Stay inside if you are on a high-speed road and there is no safe shoulder space away from traffic. Get out and move away from the car if you are on a surface street, parking lot, or you have a wide, paved shoulder with a barrier between you and traffic. The broken axle itself is not going to make the car explode or catch fire. The danger is other vehicles hitting yours while it is stopped in or near a lane. Turn on your hazards the moment you stop, and if you have road flares or reflective triangles, deploy them behind the car.
+
 ![tow truck loading car](/images/car-axle-broke-while-driving-can-it-be-towed/mid.jpg)
 *Photo: Pexels*
-gles, deploy them behind the car.
 
 For more on managing a sudden breakdown stop safely, the steps in [car stalled in intersection: how to stay safe](/car-stalled-in-intersection-how-to-stay-safe/) apply directly here.
 

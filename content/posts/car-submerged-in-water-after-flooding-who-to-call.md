@@ -40,10 +40,10 @@ For a full look at what you might pay out of pocket if coverage is limited, see 
 
 ## What Damage Does Submersion Actually Cause, and Does It Matter for Recovery Decisions?
 
-Yes, it matters significantly. If the water line stayed below the bottom of the doors, the engine and electrical systems may have escaped the worst of it. If water reached the seat cushions or dashboard, assume the electrical system is compromised. If the car was fully submerged, you are almost certainly looking at a total loss. The specific damage mechanic techs watch for: 
+Yes, it matters significantly. If the water line stayed below the bottom of the doors, the engine and electrical systems may have escaped the worst of it. If water reached the seat cushions or dashboard, assume the electrical system is compromised. If the car was fully submerged, you are almost certainly looking at a total loss. The specific damage mechanic techs watch for: hydrolocked cylinders (water entered the combustion chamber, engine cannot turn over), saturated wiring harnesses, a water-contaminated transmission, and mold already beginning in the carpet and headliner. Starting a hydrolocked engine bends or breaks connecting rods immediately, turning a potentially repairable situation into a scrap heap. That is why leaving the key alone is the single most important thing you can do.
+
 ![mechanic car repair](/images/car-submerged-in-water-after-flooding-who-to-call/mid.jpg)
 *Photo: Pexels*
-hydrolocked cylinders (water entered the combustion chamber, engine cannot turn over), saturated wiring harnesses, a water-contaminated transmission, and mold already beginning in the carpet and headliner. Starting a hydrolocked engine bends or breaks connecting rods immediately, turning a potentially repairable situation into a scrap heap. That is why leaving the key alone is the single most important thing you can do.
 
 If your car has sat in water and is now being recovered but still won't start, [this breakdown of what to do when your car won't start after rain](/car-wont-start-after-rain-what-to-do/) covers the diagnostic steps a shop will walk through.
 

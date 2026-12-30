@@ -40,10 +40,10 @@ One important detail: storage fees at an impound lot pile up fast, sometimes $40
 
 File the claim with your own insurer first and let them chase the at-fault insurer through subrogation. You should not be paying a deductible for towing caused by someone else's negligence, but some insurers require it up front and refund it once fault is confirmed. Ask your adjuster directly whether the deductible will be waived for a clear liability claim.
 
-If the other driver's insurer denies or drags out the claim, you have options. File a complaint with your state's department of insurance. In states like California, insurers have a legal ob
+If the other driver's insurer denies or drags out the claim, you have options. File a complaint with your state's department of insurance. In states like California, insurers have a legal obligation to acknowledge claims within 15 days and accept or deny within 40 days. Keep records of every call and email. Small claims court is a legitimate path if the tow bill is the only dispute and the amount is under your state's limit.
+
 ![tow truck loading car](/images/tow-truck-cost-after-accident-not-my-fault-who-pays/mid.jpg)
 *Photo: Pexels*
-ligation to acknowledge claims within 15 days and accept or deny within 40 days. Keep records of every call and email. Small claims court is a legitimate path if the tow bill is the only dispute and the amount is under your state's limit.
 
 For context on what to expect from your own policy, [what State Farm roadside assistance covers for towing](/does-state-farm-roadside-assistance-cover-towing/) gives a clear picture of how a major insurer handles towing claims, which mirrors how most large carriers approach it.
 

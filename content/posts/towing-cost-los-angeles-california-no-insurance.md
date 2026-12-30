@@ -39,10 +39,10 @@ After-hours calls, roughly 10 PM to 6 AM, typically add $25 to $75 to the base r
 
 Get a verbal quote with a total dollar amount before you agree to anything. Ask specifically: "What is the hook-up fee, what is the per-mile rate, and what will the total be to tow to [your destination]?" If a dispatcher refuses to give you a number, call a different company.
 
-A few things that protect you in California specifically. The California Highway Patrol has a rotation list of approved tow companies for freeway breakdowns, and those companies are required to post their rates. If a CHP officer dispatches a tow for you, you can ask to see the posted rate sheet. You are also legally allowed to refuse service if the truck hasn't hooked up yet. Once the hook is on and wheels are off the groun
+A few things that protect you in California specifically. The California Highway Patrol has a rotation list of approved tow companies for freeway breakdowns, and those companies are required to post their rates. If a CHP officer dispatches a tow for you, you can ask to see the posted rate sheet. You are also legally allowed to refuse service if the truck hasn't hooked up yet. Once the hook is on and wheels are off the ground, you may owe a partial fee in some contracts, so confirm the price before any physical contact with your vehicle.
+
 ![tow truck loading car](/images/towing-cost-los-angeles-california-no-insurance/mid.jpg)
 *Photo: Pexels*
-d, you may owe a partial fee in some contracts, so confirm the price before any physical contact with your vehicle.
 
 Avoid paying cash if you can. Pay by card and get a written receipt with the company name, license number, and itemized charges. This matters if you need to dispute the bill later.
 

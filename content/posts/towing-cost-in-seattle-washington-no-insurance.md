@@ -59,13 +59,13 @@ Get the total in writing or by text before the truck leaves the yard, and never 
 
 Watch for these:
 
-- **A truck that shows up before you called anyone.** Unsolicited trucks 
-![tow truck loading car](/images/towing-cost-in-seattle-washington-no-insurance/mid.jpg)
-*Photo: Pexels*
-on a highway shoulder are a red flag. Only use a company you contacted or one dispatched through 911.
+- **A truck that shows up before you called anyone.** Unsolicited trucks on a highway shoulder are a red flag. Only use a company you contacted or one dispatched through 911.
 - **A vague price.** Ask for hook-up, per-mile rate, and any surcharges.
 - **Storage fees.** If the tow goes to a yard instead of your mechanic, daily storage can pile up fast. Ask where the car is going and what storage costs.
 - **Cash-only demands with no receipt.** Get an itemized receipt every time.
+
+![tow truck loading car](/images/towing-cost-in-seattle-washington-no-insurance/mid.jpg)
+*Photo: Pexels*
 
 Choose the destination yourself. Towing it straight to your mechanic or home usually costs less than a tow to a yard followed by a second tow later.
 

@@ -51,10 +51,10 @@ The cautious answer is to call a tow. If you are unsure you can turn the wheel q
 
 Common causes include these four:
 
-**Low or no fluid.** A slow leak in the high-pressure line or the rack itself drains the reservoir. The pump whines and then stops assisting. Check the fluid level first, it takes 30 seconds
+**Low or no fluid.** A slow leak in the high-pressure line or the rack itself drains the reservoir. The pump whines and then stops assisting. Check the fluid level first, it takes 30 seconds.
+
 ![mechanic car repair](/images/power-steering-went-out-while-driving-is-it-safe-to-drive/mid.jpg)
 *Photo: Pexels*
-.
 
 **Broken serpentine belt.** The same belt that drives your alternator usually drives the power steering pump. If it snaps, everything goes at once. You will hear a loud slap or squeal right before the wheel goes heavy.
 

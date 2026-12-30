@@ -42,10 +42,10 @@ A non-renewal is not the same as a cancellation mid-term. State Farm gives you n
 
 ## What's the Smartest Way to Use State Farm Roadside Without Burning Through Claims?
 
-S
+Save the calls for situations where you genuinely need them. Dead battery that won't jump, flat with no spare, locked out with no backup key: those are the right uses. For predictable situations, handle them yourself first. A quality portable jump starter (the NOCO Boost Plus GB40 is a reliable, widely available option) costs around $70 and eliminates the need to call for a jump-start at all. If your car has a history of cold-weather starting problems, a jump starter is cheaper than a pattern of claims. [Here's more on what to do when a cold-weather dead battery won't jump](/car-battery-died-in-cold-weather-jump-start-vs-tow/).
+
 ![roadside assistance car](/images/state-farm-roadside-assistance-how-many-times-per-year/mid.jpg)
 *Photo: Pexels*
-ave the calls for situations where you genuinely need them. Dead battery that won't jump, flat with no spare, locked out with no backup key: those are the right uses. For predictable situations, handle them yourself first. A quality portable jump starter (the NOCO Boost Plus GB40 is a reliable, widely available option) costs around $70 and eliminates the need to call for a jump-start at all. If your car has a history of cold-weather starting problems, a jump starter is cheaper than a pattern of claims. [Here's more on what to do when a cold-weather dead battery won't jump](/car-battery-died-in-cold-weather-jump-start-vs-tow/).
 
 Also, if you have a breakdown that needs a tow, know that your Emergency Road Service coverage is separate from any towing coverage under your comprehensive or collision policy. [Understanding which coverage applies affects who you call and what you pay](/does-insurance-cover-towing-if-car-breaks-down-not-accident/).
 

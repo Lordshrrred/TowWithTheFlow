@@ -46,10 +46,10 @@ Highway patrol in states with high freeway traffic, like California, Texas, and 
 
 It goes to an impound lot, not a mechanic of your choice. Once it is impounded, you owe a tow fee, daily storage fees, and in some states an administrative or police processing fee. Daily storage at an impound lot typically runs $35 to $75 per day, and fees start accruing the day it arrives. Waiting a week to retrieve it can cost more than a short-distance tow would have.
 
-You also have a window to claim it befor
+You also have a window to claim it before the state can begin the process of declaring it abandoned property and disposing of it. That window varies by state but is typically 15 to 30 days. Miss it and you may lose the vehicle entirely or owe more than it is worth.
+
 ![tow truck loading car](/images/how-long-can-you-wait-on-side-of-road-before-police-tow-your-car/mid.jpg)
 *Photo: Pexels*
-e the state can begin the process of declaring it abandoned property and disposing of it. That window varies by state but is typically 15 to 30 days. Miss it and you may lose the vehicle entirely or owe more than it is worth.
 
 If you are stuck and unsure how to handle the tow itself, read through [how to stay safe waiting for a tow truck on the highway](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) before you leave the vehicle. And if the breakdown happened at night, [what to do if your car breaks down on the highway at night alone](/what-to-do-if-car-breaks-down-on-highway-at-night-alone/) covers the safety side in detail.
 

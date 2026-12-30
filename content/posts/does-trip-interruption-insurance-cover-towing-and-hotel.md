@@ -58,15 +58,15 @@ Practical tip: call the benefit line before booking the hotel. Many plans requir
 
 Get the car moved safely first, then protect your claim.
 
-1. **Get safe.
-![tow truck loading car](/images/does-trip-interruption-insurance-cover-towing-and-hotel/mid.jpg)
-*Photo: Pexels*
-** If you're on a shoulder, stay out of the car on the traffic side or well off the road. If it's an emergency, call 911.
+1. **Get safe.** If you're on a shoulder, stay out of the car on the traffic side or well off the road. If it's an emergency, call 911.
 2. **Call your roadside provider for the tow.** Ask whether the towing benefit and trip interruption benefit are separate claims.
 3. **Ask the tow driver for an itemized invoice.** It should show pickup location, destination, mileage, and total. Your claim depends on it.
 4. **Get the repair shop's diagnosis in writing.** You need the cause of the failure and an estimated repair time.
 5. **Call the benefit line before booking lodging.** Ask for a claim number and the nightly cap.
 6. **Photograph everything and save every receipt.** Hotel folio, meals, taxi or rideshare, rental car.
+
+![tow truck loading car](/images/does-trip-interruption-insurance-cover-towing-and-hotel/mid.jpg)
+*Photo: Pexels*
 
 If you already paid for the tow yourself, reimbursement is sometimes still possible. See [whether AAA pays back towing costs when you already called a tow truck](/does-aaa-pay-back-towing-costs-if-i-already-called-a-tow-truck/).
 

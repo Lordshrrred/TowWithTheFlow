@@ -50,10 +50,10 @@ On a highway, stay inside the car with your seatbelt on. This is the consistent 
 
 On a quiet surface street or a parking lot, standing near the front of your car is fine. You are visible, and the traffic risk is lower.
 
-If you have a baby or young child in the car and the temperature is extreme, heat or cold becomes the bigger danger. [Knowing when to leave the car versus wait it out](/how-to-stay-safe-waiting-for-tow-truck
+If you have a baby or young child in the car and the temperature is extreme, heat or cold becomes the bigger danger. [Knowing when to leave the car versus wait it out](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) depends heavily on your specific situation.
+
 ![mechanic car repair](/images/how-to-signal-for-help-car-breaks-down-no-phone/mid.jpg)
 *Photo: Pexels*
--on-highway/) depends heavily on your specific situation.
 
 ## What Else Can I Use from Inside My Car to Signal for Help?
 

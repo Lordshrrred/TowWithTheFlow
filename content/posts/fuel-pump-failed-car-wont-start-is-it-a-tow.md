@@ -42,10 +42,10 @@ A mobile mechanic with the right pump in stock can do the job at your location, 
 
 It depends entirely on where you are. If you are in a parking lot or a residential street, stay with the car, turn on your hazard lights, and wait inside or nearby.
 
-If you are on a highway shoulder or an interstate, distance yourself from traffic. Get behind a guardrail if one is available. A stopped car on a highway shoulder is a serious hazard. Do not stand between your car and moving traffic at any point. Put out road flares or reflective triangles if you have them, at least 200 feet behind the vehic
+If you are on a highway shoulder or an interstate, distance yourself from traffic. Get behind a guardrail if one is available. A stopped car on a highway shoulder is a serious hazard. Do not stand between your car and moving traffic at any point. Put out road flares or reflective triangles if you have them, at least 200 feet behind the vehicle.
+
 ![tow truck loading car](/images/fuel-pump-failed-car-wont-start-is-it-a-tow/mid.jpg)
 *Photo: Pexels*
-le.
 
 If you have kids in the car during a breakdown, the calculus changes. [Car broke down with kids in the car](/car-broke-down-with-kids-in-car-safety-steps/) covers the specific steps for that situation.
 

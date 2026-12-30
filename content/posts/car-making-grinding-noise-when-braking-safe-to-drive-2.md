@@ -56,11 +56,11 @@ Steps in order:
 
 1. Signal and move to the right lane, then exit the highway or turn onto a slower street.
 2. Test your brakes gently at low speed. If the pedal sinks low or the car pulls hard to one side, stop and call for a tow.
-3. If braking sti
+3. If braking still feels controlled, drive slowly and directly to a shop or a safe stopping point.
+4. Do not drive it home and park it "until the weekend." That is how a $300 repair becomes a $700 repair.
+
 ![car wheel brake inspection](/images/car-making-grinding-noise-when-braking-safe-to-drive-2/mid.jpg)
 *Photo: Pexels*
-ll feels controlled, drive slowly and directly to a shop or a safe stopping point.
-4. Do not drive it home and park it "until the weekend." That is how a $300 repair becomes a $700 repair.
 
 If the car is undrivable, a tow is the right call. Check whether your insurance includes roadside assistance before paying out of pocket. If you need to understand what a tow will cost you, [here is a breakdown of what tow trucks cost without insurance](/how-much-does-a-tow-truck-cost-with-no-insurance/).
 

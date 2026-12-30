@@ -53,10 +53,10 @@ Do not drive again if:
 - You see coolant actively dripping or pooling under the car
 - The oil looks milky or frothy on the dipstick (that is a head gasket warning sign)
 
-If any of those are true, the car needs a tow. Driving further will make the repair cost much worse. See also [Car Radiator Leak: Can I Drive to the Mechanic?](/car-
+If any of those are true, the car needs a tow. Driving further will make the repair cost much worse. See also [Car Radiator Leak: Can I Drive to the Mechanic?](/car-radiator-leak-can-i-drive-to-mechanic/) for help making that call.
+
 ![mechanic engine coolant](/images/car-overheating-on-highway-should-i-pull-over-now/mid.jpg)
 *Photo: Pexels*
-radiator-leak-can-i-drive-to-mechanic/) for help making that call.
 
 ## How Do I Wait Safely Once I'm on the Shoulder?
 

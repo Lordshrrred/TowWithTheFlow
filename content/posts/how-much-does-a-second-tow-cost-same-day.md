@@ -42,10 +42,10 @@ The bigger problem is some insurers have a rule against same-day repeat calls fo
 
 ## How Can I Avoid Paying for Two Tows in One Day?
 
-Get the destination right the first time. The most common reason for a second same-day 
+Get the destination right the first time. The most common reason for a second same-day tow is that the car gets dropped at a shop that turns out to be closed, full, or unable to handle the repair. Before the first truck even hooks up, call the destination shop and confirm they can accept your car today. If they cannot, change the drop location while the driver is still on scene. Moving the destination before the tow starts costs nothing. Moving it after costs you a full second call.
+
 ![tow truck loading car](/images/how-much-does-a-second-tow-cost-same-day/mid.jpg)
 *Photo: Pexels*
-tow is that the car gets dropped at a shop that turns out to be closed, full, or unable to handle the repair. Before the first truck even hooks up, call the destination shop and confirm they can accept your car today. If they cannot, change the drop location while the driver is still on scene. Moving the destination before the tow starts costs nothing. Moving it after costs you a full second call.
 
 If your first tow went to a dealership and you want the car at an independent shop instead, you are looking at a second full charge. That scenario comes up often, and the math on it is worth knowing before you make that call. See [towing a car from a dealership to a mechanic: what it costs](/towing-car-from-dealership-to-mechanic-cost/) for what to expect.
 

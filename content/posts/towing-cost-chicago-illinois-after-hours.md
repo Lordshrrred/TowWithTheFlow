@@ -52,10 +52,10 @@ Expect to pay at the high end of the range, because expressway breakdowns on the
 
 That last point matters. On many Chicago-area expressways, police can send an assigned tow company when your car is blocking a lane or sitting in a hazard spot. You still have rights and options, but the fastest path is not always the cheapest one. If you're stranded, the steps in [what to do when your car breaks down on a Chicago expressway](/car-broke-down-on-chicago-expressway-what-to-do/) come first: hazards on, get as far right as you safely can, stay buckled in or get well clear of traffic, and call 911 if you're in a live lane.
 
-Do not stand betw
+Do not stand between your car and moving traffic on the Dan Ryan at 2 a.m. Money can be recovered. You can't recover from that.
+
 ![tow truck loading car](/images/towing-cost-chicago-illinois-after-hours/mid.jpg)
 *Photo: Pexels*
-een your car and moving traffic on the Dan Ryan at 2 a.m. Money can be recovered. You can't recover from that.
 
 ## Does Winter Make After-Hours Towing More Expensive in Chicago?
 

@@ -57,12 +57,12 @@ For a general look at when to stay put versus move, see our guide on [what to do
 Only if no train is near and the car can move within seconds. If the car is stalled but in neutral, pushing it clear with help is reasonable when the crossing is empty and quiet. Otherwise, leave it.
 
 Specific mechanical situations:
-- **Manual transmission:** Put it in first gear and turn the key. The starter motor can pull the car forward a few feet, often enough to clear the rails. Do this only with n
-![mechanic car engine](/images/car-stalled-on-railroad-tracks-what-to-do/mid.jpg)
-*Photo: Pexels*
-o train in sight.
+- **Manual transmission:** Put it in first gear and turn the key. The starter motor can pull the car forward a few feet, often enough to clear the rails. Do this only with no train in sight.
 - **Automatic transmission:** Shift to neutral and push, or have someone steer while others push. Don't hold the shifter in park.
 - **Low-clearance cars:** Sedans with low undercarriages can high-center on raised crossings, with the frame hung up on the rails. A stalled engine isn't always the problem. Don't keep revving it. Get out.
+
+![mechanic car engine](/images/car-stalled-on-railroad-tracks-what-to-do/mid.jpg)
+*Photo: Pexels*
 
 If you stall, make one attempt at restarting only if you can see in both directions and no signals are active. If it doesn't catch immediately, get out.
 

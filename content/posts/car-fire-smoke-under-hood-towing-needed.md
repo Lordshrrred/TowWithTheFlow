@@ -54,10 +54,10 @@ If you have roadside assistance through your insurance or AAA, this is exactly t
 
 The most common sources are an oil leak dripping onto the exhaust manifold, a blown coolant hose spraying onto hot engine parts, a slipping serpentine belt generating friction smoke, or an electrical short in the wiring harness. An oil or coolant source usually produces white or gray smoke with a distinctive smell, burnt oil or sweet coolant. Electrical fires produce a sharp, acrid smell and often dark smoke.
 
-Non
+None of these are drive-it-home situations. A blown coolant hose leads to an overheated and potentially seized engine within minutes if you keep driving. A burning oil leak can ignite surrounding components. A wiring fire is unpredictable and fast. If you have seen white smoke with your car running hot before, read about [car overheating white smoke](/car-overheating-white-smoke-tow-truck-needed/) for more on what that combination usually means mechanically.
+
 ![tow truck loading car](/images/car-fire-smoke-under-hood-towing-needed/mid.jpg)
 *Photo: Pexels*
-e of these are drive-it-home situations. A blown coolant hose leads to an overheated and potentially seized engine within minutes if you keep driving. A burning oil leak can ignite surrounding components. A wiring fire is unpredictable and fast. If you have seen white smoke with your car running hot before, read about [car overheating white smoke](/car-overheating-white-smoke-tow-truck-needed/) for more on what that combination usually means mechanically.
 
 The cause changes what the repair will be, but it does not change what you do at the roadside: stop, get out, call for help.
 

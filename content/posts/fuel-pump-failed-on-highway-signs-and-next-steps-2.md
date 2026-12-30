@@ -49,10 +49,10 @@ Have the car flatbedded if possible. Fuel pump replacement requires dropping the
 
 ## How Much Does Fuel Pump Replacement Actually Cost?
 
-The part and labor typically run between $400 and $900 at an independent shop. Dealer pricing can push past $1,000. The wide range comes down to where the pump is mounted. On most fuel-injected cars built after the mid-1980s, 
+The part and labor typically run between $400 and $900 at an independent shop. Dealer pricing can push past $1,000. The wide range comes down to where the pump is mounted. On most fuel-injected cars built after the mid-1980s, the pump is submerged inside the fuel tank, which means the tank has to come down to access it. That adds labor time. On some older carbureted engines, the pump mounts externally on the engine block and is much cheaper and faster to swap.
+
 ![hazard lights car road](/images/fuel-pump-failed-on-highway-signs-and-next-steps-2/mid.jpg)
 *Photo: Pexels*
-the pump is submerged inside the fuel tank, which means the tank has to come down to access it. That adds labor time. On some older carbureted engines, the pump mounts externally on the engine block and is much cheaper and faster to swap.
 
 If your shop quotes you a price, ask specifically whether the fuel strainer and filter are included. Replacing those at the same time while the tank is already out is cheap insurance against doing this job twice.
 

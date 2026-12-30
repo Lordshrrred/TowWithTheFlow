@@ -52,10 +52,10 @@ If you break down on the 405 near the Getty Center or on the 10 near the La Cien
 
 Yes, and it hits two ways. Some companies charge a traffic surcharge during peak hours, and even those that don't will factor longer drive times into their estimates or dispatch fees.
 
-On the 101 through Hollywood or the I-10/I-405 interchange at 5:30 p.m., a tow truck that normally reaches you in 30 minutes might take 75 minutes. That extended wait does not reduce your bill. Some operators in LA do charge an explicit rush-hour premium ranging from $20 to $50. The [towing cost during Los Angeles rush hour traffic](/towing-cost-los-angeles-rush
+On the 101 through Hollywood or the I-10/I-405 interchange at 5:30 p.m., a tow truck that normally reaches you in 30 minutes might take 75 minutes. That extended wait does not reduce your bill. Some operators in LA do charge an explicit rush-hour premium ranging from $20 to $50. The [towing cost during Los Angeles rush hour traffic](/towing-cost-los-angeles-rush-hour-traffic/) page covers this in full, including which hours trigger it.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-los-angeles/mid.jpg)
 *Photo: Pexels*
--hour-traffic/) page covers this in full, including which hours trigger it.
 
 Practical tip: if you're broken down on a surface street and can safely wait, calling slightly before or after peak hours (before 7 a.m. or after 7 p.m.) can sometimes get you a faster truck and avoid that surcharge.
 

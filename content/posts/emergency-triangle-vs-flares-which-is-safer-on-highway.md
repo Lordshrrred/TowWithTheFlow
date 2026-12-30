@@ -42,10 +42,10 @@ If you're dealing with something serious under the hood, check out [Car Smoking 
 
 Weather matters. In heavy rain, dense fog, or blowing snow, a flare's active burn cuts through conditions that reduce reflectivity. A wet triangle still reflects, but a film of water on the reflective surface cuts its range significantly. If you are on a rural two-lane highway in a rainstorm with no shoulder lighting and traffic coming at 60 mph, a burning flare is more likely to catch a driver's eye in time.
 
-That said, LED emergency triangles have largely closed this gap. Newer units like the Wagan Tech LED Road Flares include built-in LEDs with a blinking mode that is visible in rain without any combustion risk. If you are replacing old passive triangles, upgrade to LED versions. They give you most of the visibility benefit of a real flare without the fire risk or the
+That said, LED emergency triangles have largely closed this gap. Newer units like the Wagan Tech LED Road Flares include built-in LEDs with a blinking mode that is visible in rain without any combustion risk. If you are replacing old passive triangles, upgrade to LED versions. They give you most of the visibility benefit of a real flare without the fire risk or the burn timer.
+
 ![hazard lights car road](/images/emergency-triangle-vs-flares-which-is-safer-on-highway/mid.jpg)
 *Photo: Pexels*
- burn timer.
 
 For a car broken down on a flat tire with no spare, placement of warning devices is your first job before you call anyone. See [Flat Tire on Highway No Spare: What to Do Right Now](/flat-tire-on-highway-no-spare-what-to-do/) for the full sequence.
 

@@ -54,10 +54,10 @@ Rule out the easy stuff first. Check the gas gauge, since a stuck gauge fools pe
 
 No, a failed pump means a tow, with one narrow exception. On many older cars, a firm smack on the bottom of the fuel tank with a rubber mallet can jolt a sticking pump motor awake for one more start. Don't try this on the highway shoulder with traffic whizzing past. It's a driveway trick, not a roadside one.
 
-Do not keep cranking. Grinding the starter over and over drains the battery and does nothing for a d
+Do not keep cranking. Grinding the starter over and over drains the battery and does nothing for a dead pump. Cranking a car that's low on fuel can also overheat the pump you're trying to save.
+
 ![hazard lights car road](/images/fuel-pump-failure-car-stopped-on-highway/mid.jpg)
 *Photo: Pexels*
-ead pump. Cranking a car that's low on fuel can also overheat the pump you're trying to save.
 
 If the pump fuse or relay is the problem, a fix is possible but not practical roadside. You'd need the owner's manual to find the fuse box, a spare fuse, and a safe place to work. On a live highway, that's not worth the risk. Call a tow.
 

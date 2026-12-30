@@ -46,10 +46,10 @@ If you do not have a membership, search "gas delivery roadside" or "emergency fu
 
 If you have roadside coverage through your car insurance, check whether there is a dollar cap on what they will pay before you call. [State Farm Roadside Assistance Dollar Limit Towing](/state-farm-roadside-assistance-dollar-limit-towing/) covers how those limits work and what comes out of your pocket when they fall short.
 
-Give the dispatcher your exact location. Use your phone's GPS coordinates if you are not sure of the mile marker. On most interstates, mile markers are posted on small green signs every tenth of a mile. Reading that number out loud to dispatch gets help to you faster than descr
+Give the dispatcher your exact location. Use your phone's GPS coordinates if you are not sure of the mile marker. On most interstates, mile markers are posted on small green signs every tenth of a mile. Reading that number out loud to dispatch gets help to you faster than describing a vague stretch of highway.
+
 ![hazard lights car road](/images/ran-out-of-gas-on-highway-at-night-what-to-do/mid.jpg)
 *Photo: Pexels*
-ibing a vague stretch of highway.
 
 ## What Does Emergency Gas Delivery Cost Without a Membership?
 

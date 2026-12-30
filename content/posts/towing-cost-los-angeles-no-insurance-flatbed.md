@@ -43,10 +43,10 @@ After-hours and weekend calls cost more, usually 20 to 35 percent above standard
 
 If you can safely wait until morning, it can save you real money. If your car is disabled on a freeway shoulder, do not wait. The safety risk is not worth the savings. For freeway-specific cost context, check [Towing Cost Los Angeles Freeway Breakdown](/towing-cost-los-angeles-freeway-breakdown/).
 
-## How Do You Avoid Getting Overcharged 
+## How Do You Avoid Getting Overcharged When You Have No Insurance?
+
 ![tow truck loading car](/images/towing-cost-los-angeles-no-insurance-flatbed/mid.jpg)
 *Photo: Pexels*
-When You Have No Insurance?
 
 Get the price confirmed in writing or text before the truck moves. Unscrupulous operators bank on stressed drivers agreeing verbally, then presenting a higher invoice. Ask three specific questions: What is the hook-up fee? What is the per-mile rate? Are there any additional fees for my location or vehicle type?
 

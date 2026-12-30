@@ -56,10 +56,10 @@ Insist on a flatbed if your car is all-wheel drive, four-wheel drive, a low-clea
 
 ## How Do I Get Towed Out of State Without Getting Overcharged?
 
-Get the full price in writing (text or email) before the driver touches your car, and confirm it is a total, not just
+Get the full price in writing (text or email) before the driver touches your car, and confirm it is a total, not just a per-mile rate. Long-distance tows are where surprise bills happen, because "per mile" sounds cheap until it is multiplied by 270.
+
 ![tow truck loading car](/images/towing-cost-in-las-vegas-nevada-flatbed-out-of-state/mid.jpg)
 *Photo: Pexels*
- a per-mile rate. Long-distance tows are where surprise bills happen, because "per mile" sounds cheap until it is multiplied by 270.
 
 Do this in order:
 

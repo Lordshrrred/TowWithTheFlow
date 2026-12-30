@@ -57,11 +57,11 @@ A few more protections:
 
 - Florida law requires tow operators to give you a written price estimate on request. Use that right.
 - Do not sign a blank or partially blank authorization form.
-- Take
+- Take a photo of the odometer reading at pickup and drop-off if you are paying per mile and you want to verify the math.
+- If your car was in an accident, read [tow truck cost in Miami Florida after accident](/tow-truck-cost-in-miami-florida-after-accident/) before you authorize anything. Accident scenes bring predatory towing operators who show up uninvited.
+
 ![tow truck loading car](/images/towing-cost-miami-florida-no-insurance-rates/mid.jpg)
 *Photo: Pexels*
- a photo of the odometer reading at pickup and drop-off if you are paying per mile and you want to verify the math.
-- If your car was in an accident, read [tow truck cost in Miami Florida after accident](/tow-truck-cost-in-miami-florida-after-accident/) before you authorize anything. Accident scenes bring predatory towing operators who show up uninvited.
 
 If you broke down during hurricane season, surge pricing is real. That topic has its own dedicated breakdown at [towing cost in Miami Florida hurricane season](/towing-cost-miami-florida-hurricane-season/).
 

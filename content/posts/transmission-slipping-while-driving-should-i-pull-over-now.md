@@ -49,10 +49,10 @@ If you are on a highway and the nearest exit is a mile away, that is a reasonabl
 
 Get fully off the road. Pulling two feet onto the shoulder of an interstate is not enough. Get the car as far from the travel lane as possible, past the fog line and ideally past the rumble strip. Turn on your hazard lights immediately. If you have road flares or reflective triangles, place them 50 to 100 feet behind your vehicle.
 
-Turn the engine off. Running the engine while the transmission is slipping keeps fluid circulating through already-stressed compone
+Turn the engine off. Running the engine while the transmission is slipping keeps fluid circulating through already-stressed components and generates more heat. If you are in a location where it is safe to wait outside the vehicle, stand behind the guardrail, not next to the car door. For nighttime breakdowns specifically, [staying visible and away from the traffic lane is critical](/how-to-stay-safe-broken-down-on-highway-at-night/).
+
 ![mechanic car repair](/images/transmission-slipping-while-driving-should-i-pull-over-now/mid.jpg)
 *Photo: Pexels*
-nts and generates more heat. If you are in a location where it is safe to wait outside the vehicle, stand behind the guardrail, not next to the car door. For nighttime breakdowns specifically, [staying visible and away from the traffic lane is critical](/how-to-stay-safe-broken-down-on-highway-at-night/).
 
 Call a tow. Do not try a transmission fluid top-off on the shoulder as a fix. Low fluid can cause slipping, but if the transmission is slipping badly, you do not know whether low fluid is the cause or a symptom of a leak, and adding fluid on the roadside does not address the underlying damage.
 

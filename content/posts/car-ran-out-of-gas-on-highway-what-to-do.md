@@ -52,10 +52,10 @@ Do not call a friend to meet you on the highway shoulder with a gas can. That cr
 
 ## Do I Actually Need a Tow, or Just Fuel Delivery?
 
-You just need fuel delivery in almost ev
+You just need fuel delivery in almost every case. Running completely dry does not damage most modern gasoline engines. Once you get a gallon or two in the tank, the car will start. Crank it, let it run for 30 seconds to build fuel pressure, and you are good to go.
+
 ![hazard lights car road](/images/car-ran-out-of-gas-on-highway-what-to-do/mid.jpg)
 *Photo: Pexels*
-ery case. Running completely dry does not damage most modern gasoline engines. Once you get a gallon or two in the tank, the car will start. Crank it, let it run for 30 seconds to build fuel pressure, and you are good to go.
 
 There are two exceptions. If your car has been running on fumes for a long time and you hear abnormal noises after refueling, your fuel pump may have overheated or ingested debris from the bottom of the tank. If the engine cranks but will not fire after you add fuel, a failed fuel pump is a real possibility. In that case, [here is how to tell if your fuel pump failed on the highway and what comes next](/fuel-pump-failed-on-highway-signs-and-next-steps/).
 

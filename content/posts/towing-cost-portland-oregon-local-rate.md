@@ -45,10 +45,10 @@ If you're on the Burnside Bridge or near the Steel Bridge during peak traffic, r
 
 You pay the driver directly, usually at the time of service. Most Portland tow operators accept credit cards, but some independent operators are cash-preferred, so ask before they hook up.
 
-No insurance doesn't mean you have no options. AAA membership covers a set number of tow miles per incident. Some credit cards include roadside assistance that reimburses you after the fact. If you're in that situation right now, our [Portland towing cost without insurance guide](/towing-cost-portland-oregon-no-insurance-rates/) has a step-by-step on what to do and what to ask the dispatcher before you agr
+No insurance doesn't mean you have no options. AAA membership covers a set number of tow miles per incident. Some credit cards include roadside assistance that reimburses you after the fact. If you're in that situation right now, our [Portland towing cost without insurance guide](/towing-cost-portland-oregon-no-insurance-rates/) has a step-by-step on what to do and what to ask the dispatcher before you agree to anything.
+
 ![tow truck loading car](/images/towing-cost-portland-oregon-local-rate/mid.jpg)
 *Photo: Pexels*
-ee to anything.
 
 One thing worth knowing: if the tow truck showed up at your location without you calling them, treat that carefully. Portland has had issues with predatory towing around accident scenes. You are not obligated to use a truck that appeared uninvited.
 

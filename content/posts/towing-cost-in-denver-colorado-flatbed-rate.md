@@ -48,10 +48,10 @@ One practical tip: tell the dispatcher upfront that you need a flatbed and give 
 
 ## What Extras Show Up on the Final Flatbed Bill?
 
-The base rate and mileage are just the start. Here are the add-
+The base rate and mileage are just the start. Here are the add-ons that legitimately appear on Denver flatbed invoices:
+
 ![tow truck loading car](/images/towing-cost-in-denver-colorado-flatbed-rate/mid.jpg)
 *Photo: Pexels*
-ons that legitimately appear on Denver flatbed invoices:
 
 - **After-hours fee:** $25 to $75 for calls placed between 10 PM and 6 AM
 - **Highway or accident scene access fee:** $25 to $50 when the driver has to work in active traffic lanes

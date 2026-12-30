@@ -51,10 +51,10 @@ So treat the drive as a one-way trip to a repair shop, not daily transportation.
 
 ## What Should I Do Right After Finding It's Stolen?
 
-Call the police and file a report first, then your insurance company. You
+Call the police and file a report first, then your insurance company. You need the police report for the claim, and a stolen converter is generally covered under comprehensive coverage, not collision. Take photos of the cut pipe from underneath before anything gets moved.
+
 ![mechanic car repair](/images/catalytic-converter-gone-can-i-still-drive-the-car/mid.jpg)
 *Photo: Pexels*
- need the police report for the claim, and a stolen converter is generally covered under comprehensive coverage, not collision. Take photos of the cut pipe from underneath before anything gets moved.
 
 Then decide drive or tow. If your insurance includes roadside assistance, the tow may already be covered. [How far insurance will tow your car after a breakdown](/how-far-will-insurance-tow-my-car-after-a-breakdown/) depends on your plan, and [what roadside assistance does and doesn't cover](/does-car-insurance-cover-roadside-assistance-if-i-add-it/) is worth knowing before you pay out of pocket.
 

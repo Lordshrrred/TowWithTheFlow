@@ -52,10 +52,10 @@ Get to a safe spot first, then call for a tow before you start comparing prices.
 
 Washington State's 511 service and the WSDOT traffic app show closures and incidents. Check them if you are stuck near the Alaskan Way Viaduct replacement area or the SR 99 tunnel approaches. If you are in the tunnel itself, read [car died in tunnel: what do I do](/car-died-in-tunnel-what-do-i-do/).
 
-#
+## How Can I Avoid Overpaying for a Tow in Seattle?
+
 ![tow truck loading car](/images/towing-cost-in-seattle-washington-after-breakdown/mid.jpg)
 *Photo: Pexels*
-# How Can I Avoid Overpaying for a Tow in Seattle?
 
 Call before you accept anyone, and never take a tow from an unsolicited driver who shows up at your car. Predatory tow operators do circle breakdowns on busy freeways.
 

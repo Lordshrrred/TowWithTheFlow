@@ -46,10 +46,10 @@ Call the shop before the tow truck arrives. Confirm they are open, that they wor
 
 If your car overheated before it died, read up on [what to do when a car overheats and won't start](/car-wont-start-after-overheating-do-i-need-tow/) before you authorize any repairs, because the damage assessment matters before you commit money.
 
-## How Do I Handle Being Stu
+## How Do I Handle Being Stuck Overnight or for Multiple Days?
+
 ![mechanic car repair](/images/car-broke-down-on-road-trip-in-unfamiliar-city-what-to-do/mid.jpg)
 *Photo: Pexels*
-ck Overnight or for Multiple Days?
 
 Book accommodation close to the shop, not close to where you broke down. You want to be able to walk over or get a quick rideshare to check on the car, talk to the mechanic face to face, and approve any work in person.
 

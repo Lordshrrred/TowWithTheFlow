@@ -50,10 +50,10 @@ File through your regional AAA club's website, app, or member services line. Mos
 
 If the truck hasn't hooked up yet and you are safe, call AAA first. That is the cleanest path because AAA pays the provider directly and you owe nothing up to your limit. If a driver has already arrived, loaded your car, or you're in a dangerous spot, let the tow happen and claim it back later.
 
-Don't stay in danger to protect a reimbursement. On a highway shoulder or in a live lane, safety beats the paperwork. If you're unsure whether you're in
+Don't stay in danger to protect a reimbursement. On a highway shoulder or in a live lane, safety beats the paperwork. If you're unsure whether you're in a safe spot, see [what to do if your car breaks down in the left lane](/car-broke-down-in-left-lane-of-highway-what-to-do/).
+
 ![tow truck loading car](/images/does-aaa-pay-back-towing-costs-if-i-already-called-a-tow-truck/mid.jpg)
 *Photo: Pexels*
- a safe spot, see [what to do if your car breaks down in the left lane](/car-broke-down-in-left-lane-of-highway-what-to-do/).
 
 Before you agree to a tow, ask the driver for the total price in writing or by text. Roadside overcharging is common, and AAA will only reimburse up to what it would have paid anyway. You eat the difference.
 

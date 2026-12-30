@@ -42,10 +42,10 @@ Your roadside assistance provider is the right first call: AAA, your insurance c
 
 If you have none of those, search "mobile locksmith" plus your highway or nearest exit. Be specific: "locksmith near Exit 47 on I-40" will get you someone who can actually reach you. Avoid services that quote vague prices over the phone and only give you a firm number once they arrive. That is a common upcharge tactic. Get a total price confirmed before you say yes to dispatch.
 
-Do not call 911 unless you or a passenger is in genuine danger fr
+Do not call 911 unless you or a passenger is in genuine danger from heat, a medical issue, or a safety emergency. A highway patrol officer can sometimes call for assistance, but dispatching emergency services for a lockout ties up resources and may result in an unnecessary impound call if they deem your car a road hazard.
+
 ![tow truck road](/images/locked-keys-in-car-on-highway-roadside-help-cost/mid.jpg)
 *Photo: Pexels*
-om heat, a medical issue, or a safety emergency. A highway patrol officer can sometimes call for assistance, but dispatching emergency services for a lockout ties up resources and may result in an unnecessary impound call if they deem your car a road hazard.
 
 If you are stuck somewhere remote with no cell signal, use your car's built-in SOS button if it has one. GM vehicles with OnStar, for example, have a physical button on the overhead console that connects you directly to an advisor who can dispatch help even with a weak signal.
 

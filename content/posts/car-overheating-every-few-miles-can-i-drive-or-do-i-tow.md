@@ -51,10 +51,10 @@ The cooling system is failing to move or shed heat, and it fails the same way ev
 - **Failing water pump:** Coolant isn't circulating. You may hear a whine or see a drip from the pump weep hole.
 - **Blown head gasket:** Overheating plus white exhaust smoke, milky oil on the dipstick, or bubbles in the coolant. See [blown head gasket symptoms](/blown-head-gasket-symptoms-should-i-tow-or-drive/).
 
-If coolant is pouring out f
+If coolant is pouring out fast, the answer is already settled. Read [coolant leaking fast: can you drive to the nearest mechanic](/coolant-leaking-fast-can-i-drive-to-nearest-mechanic/) and [radiator hose burst while driving](/radiator-hose-burst-while-driving-can-i-drive-to-shop/).
+
 ![tow truck loading car](/images/car-overheating-every-few-miles-can-i-drive-or-do-i-tow/mid.jpg)
 *Photo: Pexels*
-ast, the answer is already settled. Read [coolant leaking fast: can you drive to the nearest mechanic](/coolant-leaking-fast-can-i-drive-to-nearest-mechanic/) and [radiator hose burst while driving](/radiator-hose-burst-while-driving-can-i-drive-to-shop/).
 
 ## When Is It Actually Okay to Limp It to a Shop?
 

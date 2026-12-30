@@ -53,10 +53,10 @@ Call your provider first, confirm the per-tow limit, and ask specifically whethe
 
 ## How Do I Avoid Getting Overcharged for a Night Tow in Denver?
 
-Ask for the total price before the truck moves your car. That's the single most effective move. Colorado does not cap private tow rates for consensual tows, meaning
+Ask for the total price before the truck moves your car. That's the single most effective move. Colorado does not cap private tow rates for consensual tows, meaning a company you call yourself can charge whatever the market bears. Once the car is hooked and moving, your leverage is gone.
+
 ![tow truck loading car](/images/towing-cost-in-denver-colorado-at-night/mid.jpg)
 *Photo: Pexels*
- a company you call yourself can charge whatever the market bears. Once the car is hooked and moving, your leverage is gone.
 
 Before you confirm, ask these specific questions:
 

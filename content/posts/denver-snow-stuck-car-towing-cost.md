@@ -57,10 +57,10 @@ Stay in the car, call for help, and do not keep spinning your wheels. Digging yo
 4. **Call 911 if you're on a live highway lane,** in a ditch with traffic nearby, or feeling unsafe. Otherwise call a tow company.
 5. **Stay put until the truck arrives.** If you're on a shoulder, read [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
 
-Not sure who to call? [Who to call when you're stuck in Denver snow](/car-stuck-in-s
+Not sure who to call? [Who to call when you're stuck in Denver snow](/car-stuck-in-snow-denver-who-to-call-towing-cost/) walks through the options.
+
 ![tow truck loading car](/images/denver-snow-stuck-car-towing-cost/mid.jpg)
 *Photo: Pexels*
-now-denver-who-to-call-towing-cost/) walks through the options.
 
 ## How Do I Avoid Getting Overcharged by a Snow Tow?
 

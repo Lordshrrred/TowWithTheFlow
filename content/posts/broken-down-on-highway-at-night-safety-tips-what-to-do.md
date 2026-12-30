@@ -61,10 +61,10 @@ Do not rely on other drivers to see you. Assume they cannot, and set up your war
 
 Call 911 if you are in a lane of traffic, on a bridge, in a tunnel, on a curve where visibility is poor, or if anyone is injured. Dispatchers can send highway patrol to block traffic while you wait.
 
-If you are safely on the shoulder, your next call is your roadside assistance provider. AAA, your insuran
+If you are safely on the shoulder, your next call is your roadside assistance provider. AAA, your insurance company's roadside line, or a direct tow company all work. When you call, give them:
+
 ![hazard lights car road](/images/broken-down-on-highway-at-night-safety-tips-what-to-do/mid.jpg)
 *Photo: Pexels*
-ce company's roadside line, or a direct tow company all work. When you call, give them:
 
 - The highway number and direction you were traveling (e.g., "southbound I-40")
 - The last mile marker or exit sign you passed

@@ -42,10 +42,10 @@ If money is genuinely tight, ask the dispatcher upfront whether they offer any p
 
 Yes, two worth knowing about. First, AAA. A basic AAA Classic membership costs around $60 to $75 per year and covers up to 5 miles of towing per call, with four calls per year. If you broke down today and you're not a member, you can join right now on your phone and use the benefit within the hour in most cases, though some plans have a waiting period for the first use. Check the membership terms before you count on it.
 
-Second, your credit card. Certain Visa Signature, Chase Sapphire, and similar cards include roadside assistance as a cardholder benefit. The coverage varies, but some will re
+Second, your credit card. Certain Visa Signature, Chase Sapphire, and similar cards include roadside assistance as a cardholder benefit. The coverage varies, but some will reimburse $50 to $100 per tow. Worth a 60-second check of your card benefits while you're waiting.
+
 ![tow truck loading car](/images/towing-cost-indianapolis-indiana-no-insurance/mid.jpg)
 *Photo: Pexels*
-imburse $50 to $100 per tow. Worth a 60-second check of your card benefits while you're waiting.
 
 If you are uninsured and driving regularly in Indianapolis, adding [roadside assistance through a membership like AAA](/aaa-membership-worth-it-single-tow-cost-comparison/) is worth doing before you need it. One tow pays for the annual membership twice over.
 

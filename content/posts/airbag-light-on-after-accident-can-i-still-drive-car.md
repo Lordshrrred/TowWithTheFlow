@@ -56,10 +56,10 @@ Often yes, but it depends on fault and your coverage. Collision coverage typical
 
 If the other driver caused it, their liability insurance should cover your damage, including SRS repair. Here's how towing coverage works when you caused it: [does car insurance cover towing if I cause the accident](/does-my-car-insurance-cover-towing-if-i-cause-the-accident/).
 
-Photograph the dash with the light on, plus any damage, be
+Photograph the dash with the light on, plus any damage, before the car moves. That light is evidence the crash affected the safety system, and it supports adding SRS repair to the claim.
+
 ![mechanic car repair](/images/airbag-light-on-after-accident-can-i-still-drive-car/mid.jpg)
 *Photo: Pexels*
-fore the car moves. That light is evidence the crash affected the safety system, and it supports adding SRS repair to the claim.
 
 ## How Much Does It Cost to Fix an Airbag Light After a Crash?
 

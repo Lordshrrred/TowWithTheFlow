@@ -47,10 +47,10 @@ On a freeway, the tow often comes from the California Highway Patrol rotation, a
 
 If you call a company yourself, or use AAA or your insurance roadside coverage, you pick the truck and negotiate the price. Be careful about trucks that pull up unrequested. Unsolicited "helpful" tow drivers near a breakdown are a known problem, and they may quote high or vague numbers once your car is hooked up.
 
-Not sure who to call? See [who to call if your car breaks down on a freeway in Los Angeles](/who-do-i-call-if-my-car-breaks-down-o
+Not sure who to call? See [who to call if your car breaks down on a freeway in Los Angeles](/who-do-i-call-if-my-car-breaks-down-on-a-freeway-in-los-angeles/).
+
 ![tow truck loading car](/images/towing-cost-in-los-angeles-california-after-breakdown/mid.jpg)
 *Photo: Pexels*
-n-a-freeway-in-los-angeles/).
 
 ## How Do I Avoid Getting Overcharged on a Tow?
 

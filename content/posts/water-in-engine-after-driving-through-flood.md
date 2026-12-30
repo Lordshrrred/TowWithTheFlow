@@ -51,10 +51,10 @@ Get yourself out of danger first, then protect the car. Flood water can rise fas
 5. **Disconnect the battery** only if you can reach it from dry ground and know how. Otherwise skip it. Safety beats saving the electronics.
 6. **Photograph the water line** on the car, the surrounding flooding, and the dash. Your insurance company will want it.
 
-Tell t
+Tell the tow dispatcher plainly that the vehicle was in flood water and must not be started. Ask for a flatbed. Pulling a flooded car on its drive wheels can damage the transmission, and an all-wheel-drive car should never be dragged. See [towing a car with all wheel drive](/towing-a-car-with-all-wheel-drive-damage-risks/) for why.
+
 ![mechanic car repair](/images/water-in-engine-after-driving-through-flood/mid.jpg)
 *Photo: Pexels*
-he tow dispatcher plainly that the vehicle was in flood water and must not be started. Ask for a flatbed. Pulling a flooded car on its drive wheels can damage the transmission, and an all-wheel-drive car should never be dragged. See [towing a car with all wheel drive](/towing-a-car-with-all-wheel-drive-damage-risks/) for why.
 
 ## How Much Does It Cost to Fix Water in the Engine?
 

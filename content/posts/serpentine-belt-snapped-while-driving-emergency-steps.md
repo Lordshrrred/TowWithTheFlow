@@ -44,10 +44,10 @@ Do not let anyone talk you into nursing it down the road. Even a quarter mile ca
 
 ## How Do I Get a Tow and Who Should I Call?
 
-Call your roadside assistance provider first. AAA, State Farm, and GEICO all cover towing after a breakdown. If you are unsure what your plan covers, check [GEICO Roadside Assistance Towing Distance Limit: What You're Actually Covered For](/ge
+Call your roadside assistance provider first. AAA, State Farm, and GEICO all cover towing after a breakdown. If you are unsure what your plan covers, check [GEICO Roadside Assistance Towing Distance Limit: What You're Actually Covered For](/geico-roadside-assistance-towing-distance-limit/) or [State Farm Roadside Assistance vs AAA: Which Is Better?](/state-farm-roadside-assistance-vs-aaa-which-is-better/) before you dial a private tow company.
+
 ![roadside emergency equipment](/images/serpentine-belt-snapped-while-driving-emergency-steps/mid.jpg)
 *Photo: Pexels*
-ico-roadside-assistance-towing-distance-limit/) or [State Farm Roadside Assistance vs AAA: Which Is Better?](/state-farm-roadside-assistance-vs-aaa-which-is-better/) before you dial a private tow company.
 
 If you are paying out of pocket, a local tow typically runs $75 to $150 for the first five miles, with per-mile charges after that. Tell the dispatcher the car is not driveable and needs to go to a mechanic, not back home, unless your mechanic makes house calls. Give them your exact location, including the highway name, exit number, or nearest milepost marker. That detail alone cuts wait time significantly.
 

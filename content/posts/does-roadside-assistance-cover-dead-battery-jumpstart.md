@@ -51,10 +51,10 @@ Also not covered: jumps for vehicles not tied to your plan, and calls beyond you
 
 ## What If the Jumpstart Doesn't Work?
 
-If the car starts and dies again quickly, or
+If the car starts and dies again quickly, or won't start at all after a jump, the problem is probably not just a drained battery. Two common causes:
+
 ![mechanic checking car battery](/images/does-roadside-assistance-cover-dead-battery-jumpstart/mid.jpg)
 *Photo: Pexels*
- won't start at all after a jump, the problem is probably not just a drained battery. Two common causes:
 
 - **Failed alternator.** The battery gets a charge from the jump, then drains because the alternator isn't recharging it. Dimming headlights while running is the tell. See [alternator died while driving: symptoms and what happens next](/alternator-died-while-driving-symptoms-what-happens-next/).
 - **Bad starter or corroded terminals.** A white or green crust on the battery posts blocks current. A driver can sometimes clean it on the spot.

@@ -43,10 +43,10 @@ Other cost drivers:
 
 ## Is It Safe to Wait for a Tow on Phoenix Freeways?
 
-Get out of the vehicle and behind the guardrail immediately if you are on a freeway shoulder. Do not stand between your car and traffic. Phoenix freeways, especially the I-10, US-60 (the Superstition Freeway), and the Loop 101, have high-speed traffic that does not slow down for breakdowns. The Arizona Department of Public Safety runs the HELP Program, which patrols major Phoenix-area freeways and can assist or at least call a tow
+Get out of the vehicle and behind the guardrail immediately if you are on a freeway shoulder. Do not stand between your car and traffic. Phoenix freeways, especially the I-10, US-60 (the Superstition Freeway), and the Loop 101, have high-speed traffic that does not slow down for breakdowns. The Arizona Department of Public Safety runs the HELP Program, which patrols major Phoenix-area freeways and can assist or at least call a tow for you at no immediate charge for the assist itself. You can also dial 511 for Arizona road condition info.
+
 ![tow truck loading car](/images/towing-cost-in-phoenix-arizona-no-insurance/mid.jpg)
 *Photo: Pexels*
- for you at no immediate charge for the assist itself. You can also dial 511 for Arizona road condition info.
 
 If you are on a surface street and the car is out of traffic, leaving it in place while you wait is usually fine. Do turn on hazard lights regardless. During Phoenix summers, heat is a genuine medical risk while waiting, so find shade if you are not in an air-conditioned space.
 

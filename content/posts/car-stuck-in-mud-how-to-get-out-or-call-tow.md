@@ -60,10 +60,10 @@ Call a tow if any of the following are true:
 - You have no traction material and no one to pull you out.
 - You are in a remote area with limited phone signal and conditions are worsening (rising water, incoming rain).
 
-A standard tow truck may not be the right call for a mud recovery. Many towing companies carry a winch, but deep mud and off-road situations sometimes require a dedicated recovery service with a heavy-duty winch and ground anchors. When you call, describe exactly where you are, how deep the vehicle is, and whether 
+A standard tow truck may not be the right call for a mud recovery. Many towing companies carry a winch, but deep mud and off-road situations sometimes require a dedicated recovery service with a heavy-duty winch and ground anchors. When you call, describe exactly where you are, how deep the vehicle is, and whether the frame is in contact with the ground. That tells the dispatcher what equipment to send.
+
 ![tow truck loading car](/images/car-stuck-in-mud-how-to-get-out-or-call-tow/mid.jpg)
 *Photo: Pexels*
-the frame is in contact with the ground. That tells the dispatcher what equipment to send.
 
 Roadside assistance plans like AAA often cover basic winch-outs, but coverage limits vary. Check your plan before you assume it is included. If you are weighing your coverage options, this breakdown of [State Farm Roadside Assistance vs AAA](/state-farm-roadside-assistance-vs-aaa-which-is-better/) is worth a look.
 

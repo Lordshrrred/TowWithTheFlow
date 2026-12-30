@@ -48,10 +48,10 @@ If you are dealing with a more serious mechanical failure like a seized engine, 
 
 ## How Much Will a Tow Off a Toll Road Cost?
 
-If you are paying out
+If you are paying out of pocket, expect a hook-up fee of $75 to $125 plus a per-mile charge of $3 to $7. A 10-mile tow to the nearest exit with a repair shop could run $100 to $195. On express toll roads in metro areas, the nearest exit with services may only be a mile or two away. On longer rural toll corridors, you could be looking at 10 to 20 miles before you hit a town with a shop, which pushes the bill higher.
+
 ![mechanic car repair](/images/car-died-on-toll-road-who-to-call/mid.jpg)
 *Photo: Pexels*
- of pocket, expect a hook-up fee of $75 to $125 plus a per-mile charge of $3 to $7. A 10-mile tow to the nearest exit with a repair shop could run $100 to $195. On express toll roads in metro areas, the nearest exit with services may only be a mile or two away. On longer rural toll corridors, you could be looking at 10 to 20 miles before you hit a town with a shop, which pushes the bill higher.
 
 Check whether your auto insurance policy includes roadside assistance before you call a private company. GEICO, State Farm, and USAA all offer towing reimbursement under their roadside packages. If you have coverage, you may owe nothing out of pocket. [Does GEICO cover towing after breakdown](/does-geico-cover-towing-after-breakdown/) and [does USAA cover emergency roadside towing costs](/does-usaa-cover-emergency-roadside-towing-costs/) both have the details on what those plans actually pay.
 

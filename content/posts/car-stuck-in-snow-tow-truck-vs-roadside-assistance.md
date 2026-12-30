@@ -46,10 +46,10 @@ If there was a collision involved, even a low-speed slide into a curb, towing co
 
 ## How Much Will Either Option Cost If I Pay Out of Pocket?
 
-A winch-out or basic snow extraction through a roadside service runs $50 to $150 without coverage. A full tow truck call-out starts around $75 to $125 for the hook-up fee alone, then adds $3 to $7 per mile depending on the region. A local 
+A winch-out or basic snow extraction through a roadside service runs $50 to $150 without coverage. A full tow truck call-out starts around $75 to $125 for the hook-up fee alone, then adds $3 to $7 per mile depending on the region. A local tow of 5 miles might run $100 to $160 total. A tow from a rural highway to the nearest town can climb to $300 or more.
+
 ![tow truck loading car](/images/car-stuck-in-snow-tow-truck-vs-roadside-assistance/mid.jpg)
 *Photo: Pexels*
-tow of 5 miles might run $100 to $160 total. A tow from a rural highway to the nearest town can climb to $300 or more.
 
 If you are paying cash, call at least two providers before committing. Prices vary significantly based on whether the company specializes in heavy recovery or standard towing. A heavy-duty wrecker sent for a basic wheel-lift job will bill at the higher rate regardless.
 

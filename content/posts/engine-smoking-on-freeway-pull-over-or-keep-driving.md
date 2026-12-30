@@ -52,10 +52,10 @@ Once stopped:
 2. Shut the engine off.
 3. Get everyone out of the car on the passenger side, away from traffic.
 4. Move at least 50 feet behind the vehicle on the guardrail side.
-5. Do not op
+5. Do not open the hood if you see heavy smoke or flames. A fresh air supply can turn smoldering into open fire.
+
 ![mechanic car repair](/images/engine-smoking-on-freeway-pull-over-or-keep-driving/mid.jpg)
 *Photo: Pexels*
-en the hood if you see heavy smoke or flames. A fresh air supply can turn smoldering into open fire.
 
 ## Do I Need a Tow, or Can I Let It Cool Down and Drive Again?
 

@@ -42,10 +42,10 @@ If your car is in a parking garage, the process is the same but finding another 
 
 If the jump start works and the car dies again within a day or two, the battery is failing and needs replacement, typically $120 to $200 installed at an auto parts store or shop. Batteries in cold climates commonly last three to five years before cold weather exposes their weakness. If your battery is over four years old, replace it. Do not wait for a second failure.
 
-If the jump start does nothing and the engine cranks normally but will not fire, check these in order: a clogged fuel filter, a failing fuel pump, or a flooded engine if you have been cranking repeatedly. A flo
+If the jump start does nothing and the engine cranks normally but will not fire, check these in order: a clogged fuel filter, a failing fuel pump, or a flooded engine if you have been cranking repeatedly. A flooded engine on a gasoline car can sometimes be cleared by holding the accelerator to the floor while cranking for about 10 seconds. This opens the throttle wide and lets excess fuel clear the cylinders. Do not try this on a diesel.
+
 ![car jump start cold weather](/images/car-wont-start-after-sitting-in-cold-what-to-do/mid.jpg)
 *Photo: Pexels*
-oded engine on a gasoline car can sometimes be cleared by holding the accelerator to the floor while cranking for about 10 seconds. This opens the throttle wide and lets excess fuel clear the cylinders. Do not try this on a diesel.
 
 If there is total silence when you turn the key, check the main fuse box first before assuming the battery or starter is dead. A blown fusible link will cause exactly that symptom and costs almost nothing to fix.
 

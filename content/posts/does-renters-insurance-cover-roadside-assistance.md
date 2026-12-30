@@ -54,10 +54,10 @@ Auto insurance add-ons, auto clubs, credit cards, and manufacturer warranties ar
 | Credit card | Dispatch, sometimes reimbursement | Often pay first, claim later |
 | Manufacturer warranty | Tow to dealer, basic service | Time and mileage limits, dealer-only tows |
 
-If you carry insurance with a company like State Farm, the add-on has its own limits. [Does State Farm roadside assistance have mileage li
+If you carry insurance with a company like State Farm, the add-on has its own limits. [Does State Farm roadside assistance have mileage limits](/does-state-farm-roadside-assistance-have-mileage-limits/) explains how those caps work. If you're on liability-only, you likely have no tow benefit at all: [does liability only insurance cover towing](/does-liability-only-insurance-cover-towing/).
+
 ![tow truck road](/images/does-renters-insurance-cover-roadside-assistance/mid.jpg)
 *Photo: Pexels*
-mits](/does-state-farm-roadside-assistance-have-mileage-limits/) explains how those caps work. If you're on liability-only, you likely have no tow benefit at all: [does liability only insurance cover towing](/does-liability-only-insurance-cover-towing/).
 
 ## Can I Bundle Renters and Auto Insurance to Get Roadside Coverage?
 

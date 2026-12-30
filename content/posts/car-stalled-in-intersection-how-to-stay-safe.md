@@ -48,10 +48,10 @@ Call 911 if the intersection is a high-speed or high-volume one, like a signal-c
 
 ## What's Actually Causing the Stall and Does It Matter Right Now?
 
-It doesn't matter in the moment. Your only job right now is getting out of traffic. Common culprits include a failed fuel pump, a dead battery, a faulty crankshaft position sensor (which kills the ignition signal), or
+It doesn't matter in the moment. Your only job right now is getting out of traffic. Common culprits include a failed fuel pump, a dead battery, a faulty crankshaft position sensor (which kills the ignition signal), or a stalled engine from overheating. None of those get diagnosed or fixed at an intersection.
+
 ![mechanic car engine](/images/car-stalled-in-intersection-how-to-stay-safe/mid.jpg)
 *Photo: Pexels*
- a stalled engine from overheating. None of those get diagnosed or fixed at an intersection.
 
 Once you're safe, one restart attempt is worth trying: turn the key off completely, wait 10 seconds, then try again. Some stalls from a brief electrical fault or vapor lock in the fuel line will restart once. If it doesn't catch on the second try, stop cranking. Repeated cranking drains the battery you'll need for hazard lights and can flood the engine.
 

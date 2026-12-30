@@ -50,11 +50,11 @@ Check the battery terminals and try a jump start, in that order. Both take a few
 
 1. **Inspect the terminals.** Pop the hood and look for white or blue-green crust on the battery posts. Wiggle each cable clamp. If one moves, tighten it with a wrench. That alone can fix it.
 2. **Try a jump start.** If the lights dim or the car clicks, connect jumper cables to a good battery. Connect positive to positive, then negative from the donor battery to bare metal on your engine block, not the dead battery's negative post. Let the donor car run a few minutes before you try starting.
-3. **Don't crank repeatedly.** Ten seconds at a time, then wait a minute. Overcrank
+3. **Don't crank repeatedly.** Ten seconds at a time, then wait a minute. Overcranking a car with a wet ignition system floods the engine and can overheat the starter.
+4. **Give it time.** If it cranks normally but won't catch, wait 10 to 15 minutes with the hood open. Moisture on ignition parts often evaporates. Spraying a water-displacing product on exposed plug wires or the coil connections helps on older cars.
+
 ![mechanic checking car battery](/images/car-wont-start-after-rain-dead-battery-or-something-else/mid.jpg)
 *Photo: Pexels*
-ing a car with a wet ignition system floods the engine and can overheat the starter.
-4. **Give it time.** If it cranks normally but won't catch, wait 10 to 15 minutes with the hood open. Moisture on ignition parts often evaporates. Spraying a water-displacing product on exposed plug wires or the coil connections helps on older cars.
 
 If you're stuck in a lot, [here's who can help with a dead battery right now](/car-battery-dead-in-parking-lot-who-can-help/).
 

@@ -63,10 +63,10 @@ If cost is a concern on a weekend call, check out this breakdown of [cheapest to
 
 ## Does AAA Actually Save Me Money on Chicago Towing?
 
-Yes, for members, AAA covers towing up to 5 miles (Basi
+Yes, for members, AAA covers towing up to 5 miles (Basic) or 100 miles (Plus/Premier) with no out-of-pocket cost per call, up to a set number of calls per year. In Chicago where a basic local tow runs $100 to $175, that's real savings on a single breakdown. The catch is you have to already be a member before the breakdown happens.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-chicago-illinois/mid.jpg)
 *Photo: Pexels*
-c) or 100 miles (Plus/Premier) with no out-of-pocket cost per call, up to a set number of calls per year. In Chicago where a basic local tow runs $100 to $175, that's real savings on a single breakdown. The catch is you have to already be a member before the breakdown happens.
 
 Non-AAA members calling private companies in Chicago can still get reasonable rates, but you need to ask for the total quote, not just the hookup fee. Some companies quote $65 to hook up and then hit you with per-mile charges that double the bill. For a full comparison of what AAA covers versus what you pay out of pocket in Chicago, see [AAA vs Non-AAA tow truck costs in Chicago](/tow-truck-cost-aaa-vs-non-aaa-chicago/).
 

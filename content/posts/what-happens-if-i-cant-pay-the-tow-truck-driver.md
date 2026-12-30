@@ -41,10 +41,10 @@ You have more options than you think, even at the roadside. Run through this lis
 - **Call your insurance company.** If you have roadside assistance through your insurer, they can often pay the driver directly or reimburse you. [Progressive](/progressive-insurance-towing-coverage-how-much-will-they-pay/) and [State Farm](/state-farm-roadside-assistance-towing-coverage-limit/) both handle direct billing in many cases.
 - **Call a family member or friend.** Have someone send money digitally in the next five minutes while the driver waits.
 - **AAA.** If you're a member, the tow is covered with no cash transaction at the scene at all.
-- **Negotiate a partial payment now, balance later.** Some independent operators will work with you, especially for a short local tow. It is not guaranteed, but it costs nothing to ask. [Ne
+- **Negotiate a partial payment now, balance later.** Some independent operators will work with you, especially for a short local tow. It is not guaranteed, but it costs nothing to ask. [Negotiating after a breakdown](/can-you-negotiate-tow-truck-price-after-breakdown/) is more common than most drivers realize.
+
 ![tow truck loading car](/images/what-happens-if-i-cant-pay-the-tow-truck-driver/mid.jpg)
 *Photo: Pexels*
-gotiating after a breakdown](/can-you-negotiate-tow-truck-price-after-breakdown/) is more common than most drivers realize.
 
 If none of those work, be upfront with the driver. Do not disappear, do not argue. Tell them your situation and ask if they have a payment arrangement option. Many small operators would rather get paid in full tomorrow than deal with a lien sale.
 

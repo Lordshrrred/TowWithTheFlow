@@ -44,10 +44,10 @@ You pay the difference at the scene or on your card when billed by the provider.
 
 Before you call your card's roadside number, consider whether you have other coverage stacked behind it. Your auto insurance policy may include roadside or towing coverage, and some policies specifically cover breakdowns unrelated to accidents. [Your auto insurance may already cover the tow](/does-insurance-cover-towing-if-car-breaks-down-not-accident/), which could eliminate the gap entirely. If you have both, the insurance coverage often has higher limits and covers longer tows.
 
-If you're comparing options in a stressful moment, pull up your insurance app or card ben
+If you're comparing options in a stressful moment, pull up your insurance app or card benefits portal side by side. The card with roadside dispatch might get a truck to you faster, while your insurance reimburses the cost after the fact.
+
 ![tow truck loading car](/images/does-credit-card-roadside-assistance-cover-towing-cost/mid.jpg)
 *Photo: Pexels*
-efits portal side by side. The card with roadside dispatch might get a truck to you faster, while your insurance reimburses the cost after the fact.
 
 ## Is Credit Card Roadside Assistance Worth Using Over AAA or My Insurance?
 

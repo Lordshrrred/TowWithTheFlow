@@ -51,10 +51,10 @@ Give your exact location using mile markers, the nearest exit name, or your phon
 
 ## Can I Walk to a Gas Station, or Should I Stay Put?
 
-Stay put. Walking along a freeway shoulder is one of the most dangerous things you can do. Pedestrians on interstate shoulders are struck and killed every year, and the risk is not worth shaving time off your wait. The nearest
+Stay put. Walking along a freeway shoulder is one of the most dangerous things you can do. Pedestrians on interstate shoulders are struck and killed every year, and the risk is not worth shaving time off your wait. The nearest exit may look close on a map but can be a mile or more on foot along a live highway.
+
 ![mechanic car repair](/images/ran-out-of-gas-on-freeway-what-to-do/mid.jpg)
 *Photo: Pexels*
- exit may look close on a map but can be a mile or more on foot along a live highway.
 
 The one exception: if you are physically safe, have a companion with you, the exit is visibly close, and you can access a frontage road or path completely off the highway, that is a judgment call. But if you are alone, it is dark, or there is any doubt, call for help and wait.
 

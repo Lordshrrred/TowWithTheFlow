@@ -51,10 +51,10 @@ Once the tunnel is clear and your car is out, then call your roadside provider. 
 
 ## Why Do Cars Die in Tunnels, and Is It Dangerous?
 
-Most tunnel stalls are ordinary breakdowns that happen to o
+Most tunnel stalls are ordinary breakdowns that happen to occur underground. The tunnel itself rarely causes the failure. The danger is the location: no shoulder, limited visibility, and fumes that build up when engines idle in a closed space.
+
 ![mechanic car repair](/images/car-died-in-tunnel-what-do-i-do/mid.jpg)
 *Photo: Pexels*
-ccur underground. The tunnel itself rarely causes the failure. The danger is the location: no shoulder, limited visibility, and fumes that build up when engines idle in a closed space.
 
 The common culprits:
 

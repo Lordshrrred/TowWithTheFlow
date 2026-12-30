@@ -44,10 +44,10 @@ If you have AAA, your membership tier determines how many free miles you get: Cl
 
 Breaking down on I-95, SR-836, or the Florida Turnpike near Miami adds layers to the bill. Florida's Road Ranger program provides free push-to-safety service on some limited-access highways, so if a Road Ranger truck finds you first, that part costs nothing. However, once your car needs to go to a shop, a private tow company takes over and the meter starts.
 
-Highway tows in Miami also sometimes involve a police-dispatched rotation tow, where the responding officer calls whichever company is next on the county's list. These companies are permitted to charge within county-set rate 
+Highway tows in Miami also sometimes involve a police-dispatched rotation tow, where the responding officer calls whichever company is next on the county's list. These companies are permitted to charge within county-set rate caps, but those caps still allow for significant fees. After an accident, costs layer on top of each other quickly. The breakdown of what that looks like is covered in detail at [Tow Truck Cost in Miami Florida After Accident: What You'll Pay Right Now](/tow-truck-cost-in-miami-florida-after-accident/).
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-miami-florida/mid.jpg)
 *Photo: Pexels*
-caps, but those caps still allow for significant fees. After an accident, costs layer on top of each other quickly. The breakdown of what that looks like is covered in detail at [Tow Truck Cost in Miami Florida After Accident: What You'll Pay Right Now](/tow-truck-cost-in-miami-florida-after-accident/).
 
 ## Is There Anything That Makes Miami Towing More Expensive Than Other Cities?
 

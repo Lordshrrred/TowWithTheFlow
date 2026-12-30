@@ -50,9 +50,9 @@ If a jump fails, the battery is dead past recovery, the alternator is bad, or yo
 ## Will Walmart Tow My Car If It's Sitting in the Lot?
 
 Walmart generally won't call a tow truck on your car within the first few hours. They are aware parking lots have breakdowns. That said, Walmart is private property and they have the right to tow any vehicle at any time, and local towing contractors monitor some high-volume lots regularly.
+
 ![mechanic car engine diagnostic](/images/car-wont-start-in-walmart-parking-lot-what-to-do/mid.jpg)
 *Photo: Pexels*
-
 
 Do not leave your car overnight without telling the store. Go inside, speak to the manager on duty, explain your situation, and ask for a few hours' grace. Get the manager's name. Most will accommodate you. If you need to come back the next day with a tow truck, leaving without notifying the store is a gamble you don't want to take.
 

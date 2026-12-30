@@ -58,10 +58,10 @@ If it is night, staying with the car is almost always the right call on a highwa
 
 Be brief and specific. Tell them your exact location first: the road name or highway number, the direction you were traveling, and the nearest landmark, exit number, or mile marker sign you can see. Then say what happened to the car. Then give your name.
 
-If a passing motorist stops, ask them to call 911 or the state highway patrol and give them your location. You do not need a tow number ri
+If a passing motorist stops, ask them to call 911 or the state highway patrol and give them your location. You do not need a tow number right away. A law enforcement officer can radio for a tow and stay with you until it arrives.
+
 ![mechanic car repair](/images/what-to-do-if-car-breaks-down-with-no-phone/mid.jpg)
 *Photo: Pexels*
-ght away. A law enforcement officer can radio for a tow and stay with you until it arrives.
 
 If you reach a business phone, call 911 first. In most states, highway patrol dispatch can connect you to roadside assistance or directly notify a contract tow company for that stretch of road. [Knowing how long a tow truck typically takes to arrive](/how-long-does-it-take-for-a-tow-truck-to-arrive/) can help you set realistic expectations while you wait.
 

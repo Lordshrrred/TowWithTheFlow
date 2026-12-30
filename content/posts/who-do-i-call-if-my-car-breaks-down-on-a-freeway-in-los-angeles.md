@@ -45,10 +45,10 @@ If you have no roadside plan, you can call a private tow directly. Response time
 
 ## Is It Safe to Stay in My Car While Waiting on an LA Freeway?
 
-No. Get out of the car on the passenger side and move behind the guardrail if there is one. California Highway Patrol and Caltrans both advise that staying inside a stopped vehicle on the shoulder is one of the most dangerous positions on a freeway.
+No. Get out of the car on the passenger side and move behind the guardrail if there is one. California Highway Patrol and Caltrans both advise that staying inside a stopped vehicle on the shoulder is one of the most dangerous positions on a freeway. Secondary collisions, where another driver drifts onto the shoulder and hits a stopped car, happen regularly on high-speed corridors like the 101 through the Cahuenga Pass and the 110 near the Harbor Gateway.
+
 ![mechanic car repair](/images/who-do-i-call-if-my-car-breaks-down-on-a-freeway-in-los-angeles/mid.jpg)
 *Photo: Pexels*
- Secondary collisions, where another driver drifts onto the shoulder and hits a stopped car, happen regularly on high-speed corridors like the 101 through the Cahuenga Pass and the 110 near the Harbor Gateway.
 
 Turn on your hazard lights the moment you feel the car failing. Once stopped, keep them on. If you have road flares or reflective triangles, deploy them at least 50 feet behind the vehicle. Stay on the other side of the guardrail, face oncoming traffic, and keep your phone visible so you can wave down FSP or emergency vehicles.
 

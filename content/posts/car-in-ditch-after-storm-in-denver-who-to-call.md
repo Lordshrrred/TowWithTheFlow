@@ -36,10 +36,10 @@ You may still need a tow even after the car is back on the road. Walk around the
 
 ## How Do I Stay Safe While I Wait for Help on a Denver Road After a Storm?
 
-Stay inside the car with your seatbelt buckled. After a storm, roads are still slick, visibility is low, and standing outside makes you a target for another driver who loses control. Turn on your hazard lights immediately. If you have road flares or reflective triangles, deploy them only if you can do it without stepping into a travel lane. On high-speed roads like E-470 or US-36 near Broomfield, do not g
+Stay inside the car with your seatbelt buckled. After a storm, roads are still slick, visibility is low, and standing outside makes you a target for another driver who loses control. Turn on your hazard lights immediately. If you have road flares or reflective triangles, deploy them only if you can do it without stepping into a travel lane. On high-speed roads like E-470 or US-36 near Broomfield, do not get out at all. If your car is stable and off the travel lane, you're safer inside than standing in the cold. For a full breakdown of how to handle waiting safely, read [how to stay safe waiting for a tow truck on the highway](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
+
 ![mechanic car repair](/images/car-in-ditch-after-storm-in-denver-who-to-call/mid.jpg)
 *Photo: Pexels*
-et out at all. If your car is stable and off the travel lane, you're safer inside than standing in the cold. For a full breakdown of how to handle waiting safely, read [how to stay safe waiting for a tow truck on the highway](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 
 ## Will My Insurance Cover Ditch Recovery After a Denver Storm?
 

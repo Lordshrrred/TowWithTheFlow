@@ -51,10 +51,10 @@ For a direct comparison of what flatbed versus wheel-lift costs in Seattle, see 
 
 Seattle's geography adds real cost pressure that other flat cities don't have. Bridges and tunnels complicate routing. The Alaskan Way Viaduct replacement tunnel, the SR-99 tolled section, and the Montlake interchange near UW are all spots where drivers getting towed out-of-direction face longer haul distances because the tow truck can't simply backtrack.
 
-If your car is on the West Seattle Bridge, the driver may have to route south to I-5 and back up depending on which direction the shops are. That adds miles. Bridg
+If your car is on the West Seattle Bridge, the driver may have to route south to I-5 and back up depending on which direction the shops are. That adds miles. Bridge tolls on SR-520 are also billed by some companies as a pass-through charge, so ask about that upfront. For more detail on how tolls affect your bill, check [Towing Cost Seattle Washington Bridge Tolls](/towing-cost-seattle-washington-bridge-tolls/).
+
 ![tow truck loading car](/images/towing-cost-seattle-washington-flatbed/mid.jpg)
 *Photo: Pexels*
-e tolls on SR-520 are also billed by some companies as a pass-through charge, so ask about that upfront. For more detail on how tolls affect your bill, check [Towing Cost Seattle Washington Bridge Tolls](/towing-cost-seattle-washington-bridge-tolls/).
 
 Neighborhoods with steep grades, like Queen Anne Hill, First Hill, and the Magnolia area, can also add a difficulty fee of $15 to $30 if the driver has to winch or reposition to load safely.
 

@@ -59,11 +59,11 @@ Your best options are your personal auto insurance add-on, a paid membership, or
 | Option | Typical cost | Notes |
 |---|---|---|
 | Insurance roadside add-on | Often a few dollars a month | Check whether it excludes commercial use. Some insurers deny claims if you were driving for a rideshare. |
-| Auto club membership | Annual fee, tiered by tow distance | Confirm t
+| Auto club membership | Annual fee, tiered by tow distance | Confirm the plan covers a vehicle used for rideshare. |
+| Pay-per-use tow | Varies by city and mileage | No commitment, but you pay the full bill. |
+
 ![roadside assistance car](/images/does-lyft-or-uber-offer-roadside-assistance-to-drivers/mid.jpg)
 *Photo: Pexels*
-he plan covers a vehicle used for rideshare. |
-| Pay-per-use tow | Varies by city and mileage | No commitment, but you pay the full bill. |
 
 The catch is the commercial-use exclusion. Many personal roadside plans only cover private use, and a few have denied rideshare drivers. Before you buy, ask directly: "Do you cover a car used for Uber or Lyft?" Get the answer in writing if you can. If you want to understand what a plan actually covers, [does roadside assistance cover a flat tire or just towing](/does-roadside-assistance-cover-flat-tire-or-just-towing/) breaks down the usual limits, and [how many times per year you can use GEICO roadside assistance](/geico-roadside-assistance-how-many-times-per-year/) shows how usage caps work.
 

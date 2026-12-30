@@ -47,10 +47,10 @@ For a detailed look at how one major insurer handles this, see [how much Progres
 
 Pull up your declarations page. It's the summary sheet at the front of your policy documents, usually one or two pages long. Look for any line that says "Roadside Assistance," "Towing and Labor," or "Emergency Road Service." If it's listed with a premium next to it, you have it. If it's not there, you don't.
 
-If you can't find your declarations page, log into your insurer's app or website. Most major carriers show your active coverages on the policy summary screen. You can also call your insurer's main claims or customer service line. Do not rely on a vag
+If you can't find your declarations page, log into your insurer's app or website. Most major carriers show your active coverages on the policy summary screen. You can also call your insurer's main claims or customer service line. Do not rely on a vague memory of what you selected when you bought the policy.
+
 ![tow truck loading car](/images/does-comprehensive-insurance-cover-towing-cost/mid.jpg)
 *Photo: Pexels*
-ue memory of what you selected when you bought the policy.
 
 One specific thing to check: the per-incident limit. Some towing endorsements cap reimbursement at $50 or $75. A flatbed tow 20 miles to a shop can run $125 to $175 in most metro areas, so you may still owe the difference.
 

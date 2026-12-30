@@ -48,10 +48,10 @@ Sometimes. On many Los Angeles freeways, the Freeway Service Patrol (FSP), a Cal
 
 If a CHP officer arrives, they may call a rotation tow company to move your car. That tow is not free, and you generally have the right to ask for a different tow company or have your own provider come, if that's safe and practical. Ask the officer. Don't assume you have no say.
 
-If you're stuck on a freeway right now, read [what to d
+If you're stuck on a freeway right now, read [what to do if your car breaks down on a Los Angeles freeway](/car-broke-down-on-los-angeles-freeway-what-to-do/) first.
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-los-angeles-california/mid.jpg)
 *Photo: Pexels*
-o if your car breaks down on a Los Angeles freeway](/car-broke-down-on-los-angeles-freeway-what-to-do/) first.
 
 ## How Do I Avoid Getting Overcharged on a Tow?
 

@@ -36,10 +36,10 @@ Tell them directly: "I did not call you and I am not authorizing a tow." That is
 
 ## What Happens If I Already Signed Something or Let Them Tow My Car?
 
-Act fast. Get the full company name, truck number, and the name of the yard where your car went. Contact your insurance company immediately and tell them what happened. If the final bill is wildly inflated, that is called predatory or price-gouging towing, and most states have a consumer protection office or a public utilities commission that handles complaints. Your insurance adjuster has seen this before and can often negotiate the bill down or dispute it directly. Do not pay in cash on the spot without a fully itemized written invoice, because cash payments are nearly impossible to dispute later. If you believe a crime was committed, file a report with local police and your state attorney general's con
+Act fast. Get the full company name, truck number, and the name of the yard where your car went. Contact your insurance company immediately and tell them what happened. If the final bill is wildly inflated, that is called predatory or price-gouging towing, and most states have a consumer protection office or a public utilities commission that handles complaints. Your insurance adjuster has seen this before and can often negotiate the bill down or dispute it directly. Do not pay in cash on the spot without a fully itemized written invoice, because cash payments are nearly impossible to dispute later. If you believe a crime was committed, file a report with local police and your state attorney general's consumer protection division.
+
 ![tow truck loading car](/images/car-accident-tow-truck-showed-up-without-being-called-scam/mid.jpg)
 *Photo: Pexels*
-sumer protection division.
 
 If you do need to understand what your insurer will actually cover for a tow after an accident, [Progressive Insurance towing coverage](/progressive-insurance-towing-coverage-how-much-will-they-pay/) and [GEICO's towing distance limits](/geico-roadside-assistance-towing-distance-limit/) are worth checking before your next call to your insurer.
 

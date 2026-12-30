@@ -50,10 +50,10 @@ A few other ways to lower the bill:
 
 If the bill feels inflated after the fact, [negotiating the tow truck price is sometimes possible](/can-you-negotiate-tow-truck-price-after-breakdown/) and worth understanding before you sign anything.
 
-## What If I Was in an 
+## What If I Was in an Accident and Have No Insurance?
+
 ![tow truck loading car](/images/towing-cost-columbus-ohio-no-insurance/mid.jpg)
 *Photo: Pexels*
-Accident and Have No Insurance?
 
 If another driver caused the accident, their liability insurance is supposed to cover your tow regardless of your own coverage status. Do not let anyone at the scene pressure you into using a specific tow company before you know who's at fault.
 

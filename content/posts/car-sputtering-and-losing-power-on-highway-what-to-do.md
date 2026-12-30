@@ -55,10 +55,10 @@ You can try one restart once you're safely stopped on the shoulder, but don't co
 
 If it restarts, treat it as a short window, not a fix. Drive directly to the nearest exit and a safe place, not the next town. If it won't restart after a couple of tries, stop cranking. Repeated cranking can flood the engine and drain the battery you'll need for hazards.
 
-Check the obvious first. A quick look at the fuel gauge matters, since a stuck gauge sometimes reads a quarter tank whe
+Check the obvious first. A quick look at the fuel gauge matters, since a stuck gauge sometimes reads a quarter tank when you're nearly empty. If you've simply run dry, see [what to do when you're out of gas on the highway at night](/out-of-gas-on-highway-at-night-who-to-call/) and whether [roadside assistance covers fuel delivery](/does-roadside-assistance-cover-fuel-delivery-ran-out-of-gas/).
+
 ![hazard lights car road](/images/car-sputtering-and-losing-power-on-highway-what-to-do/mid.jpg)
 *Photo: Pexels*
-n you're nearly empty. If you've simply run dry, see [what to do when you're out of gas on the highway at night](/out-of-gas-on-highway-at-night-who-to-call/) and whether [roadside assistance covers fuel delivery](/does-roadside-assistance-cover-fuel-delivery-ran-out-of-gas/).
 
 ## When Should I Call a Tow Instead of Limping Home?
 

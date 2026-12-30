@@ -50,13 +50,13 @@ Low or burnt transmission fluid is the number one cause. Automatic transmissions
 
 Other causes:
 
-- **Worn clutch packs or bands** (automatic): These are internal components
-![hazard lights car road](/images/transmission-slipping-on-highway-is-it-safe-to-drive/mid.jpg)
-*Photo: Pexels*
- that clamp onto drum assemblies to hold a gear. When they wear, they cannot hold under load, especially at highway speeds where torque demands are highest.
+- **Worn clutch packs or bands** (automatic): These are internal components that clamp onto drum assemblies to hold a gear. When they wear, they cannot hold under load, especially at highway speeds where torque demands are highest.
 - **Worn clutch disc** (manual): The friction material on the disc wears down over time. A clutch that slips at highway speed is near the end of its life.
 - **Solenoid failure**: The shift solenoids in an automatic transmission are small electro-hydraulic valves that control fluid flow. A stuck or failed solenoid prevents proper pressure from reaching the right clutch pack at the right time.
 - **Torque converter issues**: A failing torque converter lockup clutch can feel identical to gear slipping, especially at steady highway cruising speeds between 40 and 65 mph.
+
+![hazard lights car road](/images/transmission-slipping-on-highway-is-it-safe-to-drive/mid.jpg)
+*Photo: Pexels*
 
 ## How Much Will Transmission Repairs Cost After This?
 

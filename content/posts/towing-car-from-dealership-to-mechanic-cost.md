@@ -50,10 +50,10 @@ Credit cards with roadside assistance benefits, like certain Chase Sapphire or V
 
 ## How Do I Get the Best Price on This Tow?
 
-Call at least two tow companies and ask for a quote with the hookup fee and per-mile rate stated separately. Some companies advertise low hookup fees but charge $8 per mile. Others charge a higher hookup fee but $3 per mile, which wins on a
+Call at least two tow companies and ask for a quote with the hookup fee and per-mile rate stated separately. Some companies advertise low hookup fees but charge $8 per mile. Others charge a higher hookup fee but $3 per mile, which wins on anything over 15 miles.
+
 ![tow truck loading car](/images/towing-car-from-dealership-to-mechanic-cost/mid.jpg)
 *Photo: Pexels*
-nything over 15 miles.
 
 Flatbed tows cost more than wheel-lift tows. If your car runs and steers but just won't start, a wheel-lift is usually fine. If the steering is locked, the transmission is seized, or the car is all-wheel drive, insist on a flatbed. Dragging an AWD vehicle on a wheel-lift can destroy the rear differential.
 

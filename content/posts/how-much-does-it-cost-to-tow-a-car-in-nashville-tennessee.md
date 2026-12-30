@@ -45,10 +45,10 @@ Without insurance or a membership like AAA, you pay out of pocket at whatever ra
 
 If you have roadside assistance through your insurer, call them first. Most policies cover a fixed dollar amount, often $50 to $100, not the full bill. You pay the difference. Progressive and State Farm both cap towing reimbursement, so know your limit before you assume you're fully covered.
 
-AAA covers up to 5 miles free at the basic tier. If your shop is further than
+AAA covers up to 5 miles free at the basic tier. If your shop is further than that, you pay per mile beyond the covered distance.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-nashville-tennessee/mid.jpg)
 *Photo: Pexels*
- that, you pay per mile beyond the covered distance.
 
 ## Is There Anything That Can Make the Bill Jump Unexpectedly?
 

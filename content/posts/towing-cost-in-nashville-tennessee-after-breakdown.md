@@ -53,10 +53,10 @@ One genuinely useful move: some credit cards include roadside dispatch as a bene
 
 ## Is It Safe to Stay With My Car on a Nashville Highway While I Wait?
 
-Get off the roadway immediately. This is 
+Get off the roadway immediately. This is not optional. Nashville's highway system carries heavy freight traffic, especially on I-24 through the Antioch corridor and on I-65 near the Harding Place exit. A car on the right shoulder is already in a dangerous spot. Stay behind the guardrail if one is present, move up the embankment if you can, and put as much distance between yourself and moving traffic as possible.
+
 ![tow truck loading car](/images/towing-cost-in-nashville-tennessee-after-breakdown/mid.jpg)
 *Photo: Pexels*
-not optional. Nashville's highway system carries heavy freight traffic, especially on I-24 through the Antioch corridor and on I-65 near the Harding Place exit. A car on the right shoulder is already in a dangerous spot. Stay behind the guardrail if one is present, move up the embankment if you can, and put as much distance between yourself and moving traffic as possible.
 
 Turn your hazard lights on the moment you stop. If you have road flares or reflective triangles, place them at least 200 feet behind the vehicle. If it is dark or raining, do not stand behind the car waiting. For a full breakdown of safe waiting protocol, [how to stay safe waiting for a tow truck on the highway](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) covers every step.
 

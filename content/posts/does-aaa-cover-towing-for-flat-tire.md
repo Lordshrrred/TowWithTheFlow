@@ -42,10 +42,10 @@ This is one of the more common flat-tire scenarios people don't plan for. Run-fl
 
 ## Does AAA Cover Flat Tire Towing on a Freeway or Highway?
 
-Yes, AAA will respond to a flat on any road including interstates, but response times on high-traffic highways can run longer than a neighborhood call. If you're on a freeway, turn on your hazard lights immediately, get
+Yes, AAA will respond to a flat on any road including interstates, but response times on high-traffic highways can run longer than a neighborhood call. If you're on a freeway, turn on your hazard lights immediately, get as far onto the right shoulder as possible, and stay behind the guardrail if there is one. Do not stand between your car and moving traffic while waiting.
+
 ![tow truck loading car](/images/does-aaa-cover-towing-for-flat-tire/mid.jpg)
 *Photo: Pexels*
- as far onto the right shoulder as possible, and stay behind the guardrail if there is one. Do not stand between your car and moving traffic while waiting.
 
 When you call AAA, give them the highway number, your direction of travel, and the nearest mile marker or exit. On an interstate, that detail cuts dispatch time because they can route the right contractor to your exact location. For more on staying safe during the wait, read [how to stay safe waiting for a tow truck on the highway](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 

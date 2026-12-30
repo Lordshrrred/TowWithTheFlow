@@ -44,10 +44,10 @@ Anything above your covered limit comes out of your pocket. A long-distance tow,
 
 Yes, it matters for how smoothly the process goes. If you called USAA's roadside assistance line first, they dispatched the tow and paid the provider directly. No reimbursement needed on your end.
 
-The reimbursement process only applies when you arranged and paid for the tow yourself without going through USAA dispatch first. That is completely allowed, but USAA will scrutinize the invoice more carefully to make sure the service matches what the ro
+The reimbursement process only applies when you arranged and paid for the tow yourself without going through USAA dispatch first. That is completely allowed, but USAA will scrutinize the invoice more carefully to make sure the service matches what the roadside benefit covers. Emergency situations happen fast, and USAA understands that. Just document everything.
+
 ![tow truck loading car](/images/usaa-roadside-assistance-towing-reimbursement-process/mid.jpg)
 *Photo: Pexels*
-adside benefit covers. Emergency situations happen fast, and USAA understands that. Just document everything.
 
 Also worth knowing: how many times you can use roadside assistance in a policy period affects your standing. If you have questions about claim limits, this article covers it directly: [USAA Roadside Assistance Towing Coverage: How Many Times Can You Use It?](/usaa-roadside-assistance-towing-coverage-how-many-times/)
 

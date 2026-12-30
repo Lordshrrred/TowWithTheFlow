@@ -49,11 +49,11 @@ After 30 minutes or more, check the coolant reservoir (the translucent plastic t
 
 - **Low or empty reservoir:** You likely have a leak. Look for green, orange, or pink puddles under the car.
 - **Split radiator hose:** A hose that's collapsed, bulging, or sprayed coolant along the engine bay.
-- **Broken serpentine belt:** 
+- **Broken serpentine belt:** If the belt that drives the water pump is shredded or missing, the pump stopped circulating coolant. You'll usually also lose power steering and the battery light will come on.
+- **Fan not spinning:** If the radiator fan never kicked on in traffic, the fan motor, relay, or fuse may be dead.
+
 ![mechanic engine coolant](/images/car-overheating-on-highway-what-to-do-now/mid.jpg)
 *Photo: Pexels*
-If the belt that drives the water pump is shredded or missing, the pump stopped circulating coolant. You'll usually also lose power steering and the battery light will come on.
-- **Fan not spinning:** If the radiator fan never kicked on in traffic, the fan motor, relay, or fuse may be dead.
 
 If the reservoir is low and you have coolant or plain water in the trunk, you can top it off slowly with the engine off. Plain water is a temporary fix only. If it drains right back out or you see a steady leak, don't drive.
 

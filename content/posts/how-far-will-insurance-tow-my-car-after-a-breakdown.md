@@ -50,10 +50,10 @@ Calling a random tow company yourself usually means you pay upfront and file for
 
 You pay the difference, usually per mile past the cap. Tow rates vary widely by region, so the overage can run from a few dollars to several dollars per mile. Check local pricing, like [towing cost in Columbus Ohio per mile](/towing-cost-in-columbus-ohio-per-mile/) or [towing cost in Chicago Illinois per mile](/towing-cost-in-chicago-illinois-per-mile/), to see how fast overage adds up.
 
-A practical move: ask the dispatcher whether your insurer will cover the tow to a close
+A practical move: ask the dispatcher whether your insurer will cover the tow to a closer shop, and have that shop hold the car. You can transfer it to your preferred mechanic later, though that may mean a second tow bill, so compare the cost of both options.
+
 ![tow truck loading car](/images/how-far-will-insurance-tow-my-car-after-a-breakdown/mid.jpg)
 *Photo: Pexels*
-r shop, and have that shop hold the car. You can transfer it to your preferred mechanic later, though that may mean a second tow bill, so compare the cost of both options.
 
 Do not let the driver pick the destination for you. Some drivers take cars to affiliated lots, and storage fees start the next day.
 

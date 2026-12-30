@@ -42,10 +42,10 @@ Yes. Your best options in order of cost:
 
 ## How Does This Compare to What AAA Actually Costs?
 
-AAA Classic membership runs about $60 to $80 per year depending on your region. That gets you one free tow up to 5 miles per incident (up to 4 incidents annually) plus free jump starts, lockout service, and gas delivery. If you need a t
+AAA Classic membership runs about $60 to $80 per year depending on your region. That gets you one free tow up to 5 miles per incident (up to 4 incidents annually) plus free jump starts, lockout service, and gas delivery. If you need a tow even once without coverage, you've likely already spent more than a year of AAA dues. The [AAA membership cost comparison](/aaa-membership-worth-it-single-tow-cost-comparison/) breaks this math out clearly if you want to run the numbers for your situation.
+
 ![tow truck road](/images/how-much-does-roadside-assistance-cost-without-aaa/mid.jpg)
 *Photo: Pexels*
-ow even once without coverage, you've likely already spent more than a year of AAA dues. The [AAA membership cost comparison](/aaa-membership-worth-it-single-tow-cost-comparison/) breaks this math out clearly if you want to run the numbers for your situation.
 
 The catch with AAA: you have to already be a member when the breakdown happens. You cannot sign up during a breakdown and use it immediately. Classic membership also has wait time penalties for new members. If you're broke down right now, AAA is not your answer unless you're already a member.
 

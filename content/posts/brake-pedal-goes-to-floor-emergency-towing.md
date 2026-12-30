@@ -57,10 +57,10 @@ Even if the pedal feels like it has a little pressure, that can disappear comple
 
 Call for a flatbed tow. A flatbed is strongly preferred over a wheel-lift because four-wheel-down towing requires the car's brakes to work on the tow dolly. A flatbed loads the car completely off the ground and removes that requirement entirely.
 
-## How Much Will Towing Cost for
+## How Much Will Towing Cost for Brake Failure?
+
 ![tow truck loading car](/images/brake-pedal-goes-to-floor-emergency-towing/mid.jpg)
 *Photo: Pexels*
- Brake Failure?
 
 A local tow within 5 to 10 miles typically runs $75 to $125 for the base hookup fee plus $3 to $5 per mile after that. If you need a flatbed specifically (which you should request here), expect the higher end of that range. Longer hauls cost more: a 50-mile tow can run $200 to $350 depending on region and provider.
 

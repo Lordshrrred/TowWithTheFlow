@@ -50,11 +50,11 @@ Get the car as far off the road as you safely can, turn on your hazards, and cal
 1. **On a freeway (I-5, I-8, I-15, I-805, SR-163, SR-52):** Pull onto the right shoulder, exit the car on the passenger side, and stand well away from traffic. San Diego freeways are fast and crowded, so the shoulder is not a safe place to sit inside the car.
 2. **Check your coverage first.** AAA, your insurance, or even your credit card or new-car warranty may include free towing. A call that takes two minutes can save you $150.
 3. **Get a total price in writing.** Ask for the hookup fee, the per-mile rate, whether mileage is included, and any surcharges. A text message is enough.
-4. **Confirm the destination.** Know e
+4. **Confirm the destination.** Know exactly which shop or address you're going to before the truck leaves.
+5. **Photograph the car** before it's loaded, so any damage dispute has evidence.
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-san-diego-california/mid.jpg)
 *Photo: Pexels*
-xactly which shop or address you're going to before the truck leaves.
-5. **Photograph the car** before it's loaded, so any damage dispute has evidence.
 
 If you don't know a company's rates, call two. Quotes for the same tow can differ by $50 or more.
 

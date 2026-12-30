@@ -44,10 +44,10 @@ Usually yes, if you have roadside assistance on your policy. Comprehensive auto 
 
 AAA members get a set number of free tows per year based on membership tier. Classic membership covers up to five miles free per tow. If your shop is six miles away, you pay the overage. It is worth knowing your tier before you assume you are fully covered.
 
-If you have no insur
+If you have no insurance coverage on the tow, you are paying out of pocket. In Nashville, that is a realistic $100 to $200 for a typical local breakdown. See [Does Insurance Cover Towing If Car Is Not Driveable](/does-insurance-cover-towing-if-car-is-not-driveable/) for a full breakdown of what policies actually pay.
+
 ![tow truck loading car](/images/towing-cost-in-nashville-tennessee-local-tow/mid.jpg)
 *Photo: Pexels*
-ance coverage on the tow, you are paying out of pocket. In Nashville, that is a realistic $100 to $200 for a typical local breakdown. See [Does Insurance Cover Towing If Car Is Not Driveable](/does-insurance-cover-towing-if-car-is-not-driveable/) for a full breakdown of what policies actually pay.
 
 ## What Should I Do Right Now If I'm Stuck on a Nashville Highway?
 

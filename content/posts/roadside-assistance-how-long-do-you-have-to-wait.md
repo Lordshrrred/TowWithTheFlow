@@ -57,10 +57,10 @@ If the quote is unacceptable, you can call a local towing company directly and p
 
 ## What Should I Do While I'm Waiting?
 
-Get yourself safe first, because the wait is the dangerous part. Hazard lights on, then move the car as far onto the shoulder as you can, wheels turned aw
+Get yourself safe first, because the wait is the dangerous part. Hazard lights on, then move the car as far onto the shoulder as you can, wheels turned away from traffic.
+
 ![roadside assistance car](/images/roadside-assistance-how-long-do-you-have-to-wait/mid.jpg)
 *Photo: Pexels*
-ay from traffic.
 
 On a highway, the safest place is usually outside the car, behind the guardrail, upwind and well away from the lane. Staying inside makes sense only if you can't get clear of traffic, such as on a bridge or a narrow shoulder. In that case keep your seatbelt on and hazards flashing.
 

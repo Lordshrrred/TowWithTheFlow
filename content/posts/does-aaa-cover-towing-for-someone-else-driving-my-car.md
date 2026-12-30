@@ -43,10 +43,10 @@ Keep the driver's phone charged and the call going until the truck arrives.
 
 Pay for a private tow and file for reimbursement later, because waiting on a bad shoulder costs more than the tow does. A local tow typically runs a flat hook-up fee plus a per-mile charge, and the exact rate depends on your city and time of day. If you are weighing options, [what a tow costs without roadside assistance](/how-much-does-emergency-towing-cost-on-weekends/) is worth a quick look, especially at night or on a weekend.
 
-Before the driver hands over a card, have them get a written quote with the destination, hook-up fee, and per-mile rate. They should take photos of the car before it is loaded. If anything gets damaged, you will want that record, and the steps in [what happens if a tow truck damages my car](/what-hap
+Before the driver hands over a card, have them get a written quote with the destination, hook-up fee, and per-mile rate. They should take photos of the car before it is loaded. If anything gets damaged, you will want that record, and the steps in [what happens if a tow truck damages my car](/what-happens-if-tow-truck-damages-my-car/) will matter.
+
 ![tow truck loading car](/images/does-aaa-cover-towing-for-someone-else-driving-my-car/mid.jpg)
 *Photo: Pexels*
-pens-if-tow-truck-damages-my-car/) will matter.
 
 Then call AAA afterward. Some clubs reimburse member-related claims up to a set limit if you submit the receipt, though a non-member driver may not qualify. Ask before you assume.
 

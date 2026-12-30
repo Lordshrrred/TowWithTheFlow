@@ -46,10 +46,10 @@ Turn on your hazard lights immediately, before you do anything else with your ha
 
 Aim for the right shoulder and keep the wheel steady. Do not make sudden lane changes. If you need to cross lanes, do it gradually and only when you have a gap. At 65 mph you are covering about 95 feet per second, so every second of clear road matters.
 
-Once you stop, stay in the car if you are on a live highway lane. Turn off the engine now, leave the hazards running, and call 911. If you are on the shoulder with room to exit on the passenger side, get the guardrail between you and 
+Once you stop, stay in the car if you are on a live highway lane. Turn off the engine now, leave the hazards running, and call 911. If you are on the shoulder with room to exit on the passenger side, get the guardrail between you and traffic and stay there. Setting up warning triangles or flares 100 to 300 feet behind the car gives following drivers reaction time. For guidance on which to use, see [Emergency Triangle vs Flares: Which Is Safer on the Highway?](/emergency-triangle-vs-flares-which-is-safer-on-highway/)
+
 ![hazard lights car road](/images/brake-failure-on-highway-what-to-do/mid.jpg)
 *Photo: Pexels*
-traffic and stay there. Setting up warning triangles or flares 100 to 300 feet behind the car gives following drivers reaction time. For guidance on which to use, see [Emergency Triangle vs Flares: Which Is Safer on the Highway?](/emergency-triangle-vs-flares-which-is-safer-on-highway/)
 
 ## What Caused This and Will the Car Need a Tow?
 

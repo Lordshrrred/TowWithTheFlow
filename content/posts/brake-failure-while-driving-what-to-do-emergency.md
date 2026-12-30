@@ -53,10 +53,10 @@ Most sudden brake failures trace back to a few causes, and knowing which one hit
 - **Air in the lines.** Often from a recent repair. The pedal feels spongy before it fails.
 - **Worn-out pads.** A metal-on-metal grinding noise for weeks beforehand is the classic warning most people ignore.
 
-If you smelled burning, saw smoke from a wheel, or noticed a red brake warning light, tell you
+If you smelled burning, saw smoke from a wheel, or noticed a red brake warning light, tell your tow driver and shop. It narrows the diagnosis fast.
+
 ![roadside emergency equipment](/images/brake-failure-while-driving-what-to-do-emergency/mid.jpg)
 *Photo: Pexels*
-r tow driver and shop. It narrows the diagnosis fast.
 
 ## Is It Safe to Drive After the Brakes Come Back?
 

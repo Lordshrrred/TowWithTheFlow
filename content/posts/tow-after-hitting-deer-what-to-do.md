@@ -54,10 +54,10 @@ Then work through this:
 2. **Get a report number** if an officer comes. Insurers often want it.
 3. **Don't move the deer** or take it home without checking local law. In many states you need a permit to keep roadkill.
 4. **Call your insurer or roadside provider.** If you have a membership, check your limits first. [How far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/) depends on your plan tier.
-5. **Wait somewhere safe.** If you're on a highway shoulder, [here's how to stay sa
+5. **Wait somewhere safe.** If you're on a highway shoulder, [here's how to stay safe waiting for a tow truck](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
+
 ![tow truck loading car](/images/tow-after-hitting-deer-what-to-do/mid.jpg)
 *Photo: Pexels*
-fe waiting for a tow truck](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
 
 Tell the tow operator exactly what's damaged. If the front end is crushed, they may need a flatbed rather than a hook-and-chain tow. That matters for all-wheel-drive vehicles especially. See [towing a car with all wheel drive and the damage risks](/towing-a-car-with-all-wheel-drive-damage-risks/).
 

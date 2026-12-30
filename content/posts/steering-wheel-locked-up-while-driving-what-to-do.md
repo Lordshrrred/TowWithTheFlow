@@ -48,10 +48,10 @@ If your power steering went out but the wheel still turns with effort, you may b
 
 ## Can I Try to Fix This on the Side of the Road or Do I Need a Tow?
 
-You need a tow. Steering is a safety-critical system. The only roadside check worth doing
+You need a tow. Steering is a safety-critical system. The only roadside check worth doing is a quick look under the hood once stopped: if you see a snapped belt lying on the ground or fluid visibly empty in the power steering reservoir, you know the general category of the problem. But neither of those is a roadside repair. Refilling power steering fluid temporarily might restore some function, but if the pump ran dry and cavitated for any length of time, the internals may already be damaged.
+
 ![mechanic car repair](/images/steering-wheel-locked-up-while-driving-what-to-do/mid.jpg)
 *Photo: Pexels*
- is a quick look under the hood once stopped: if you see a snapped belt lying on the ground or fluid visibly empty in the power steering reservoir, you know the general category of the problem. But neither of those is a roadside repair. Refilling power steering fluid temporarily might restore some function, but if the pump ran dry and cavitated for any length of time, the internals may already be damaged.
 
 Do not try to drive home, even a short distance. If the steering fails again at 40 mph on a surface road, the outcome is worse than waiting for a flatbed. A flatbed is the right call here because towing with a locked or compromised steering rack using a wheel-lift truck can damage the rack further. [Know what a tow will cost out of pocket](/how-much-does-a-tow-truck-cost-without-insurance/) before you call so you are not caught off guard.
 

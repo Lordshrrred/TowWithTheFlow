@@ -54,10 +54,10 @@ If the flat happened on a fast road and changing it looks unsafe, read [flat tir
 
 ## Does a Donut Spare Affect Braking, Handling, and My Car's Drivetrain?
 
-Yes. A donut is small
+Yes. A donut is smaller than your other tires, so it spins faster to cover the same distance. On a front-wheel-drive car with the donut up front, that can confuse the traction control and stability systems and cause steering to pull. On an all-wheel-drive car, the mismatch can strain the center differential or transfer case because the system sees one wheel turning at a different rate than the rest.
+
 ![changing tire car](/images/how-long-can-you-drive-on-a-spare-donut-tire-before-it-fails/mid.jpg)
 *Photo: Pexels*
-er than your other tires, so it spins faster to cover the same distance. On a front-wheel-drive car with the donut up front, that can confuse the traction control and stability systems and cause steering to pull. On an all-wheel-drive car, the mismatch can strain the center differential or transfer case because the system sees one wheel turning at a different rate than the rest.
 
 If you have AWD, don't treat the 50-mile rating casually. Use the donut only to get to a shop, and keep the distance as short as you can. If you'd rather not drive on it at all, the safer move is to call for a flatbed. [Towing a car with all wheel drive: damage risks](/towing-a-car-with-all-wheel-drive-damage-risks/) explains why drivetrain damage matters here, and [how to know if my car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/) helps you decide.
 

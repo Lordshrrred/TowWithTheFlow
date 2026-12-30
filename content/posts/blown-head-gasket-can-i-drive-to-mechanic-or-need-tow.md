@@ -42,10 +42,10 @@ Turn the engine off and leave it off. Do not restart it to "check" anything or t
 
 Call for a tow, not a jump start or roadside fluid service. Tell the dispatcher you suspect a head gasket failure and that the engine has been overheating. A flatbed tow truck is the correct call here because it keeps all four wheels off the ground and eliminates any chance of the engine being bumped into running even briefly. If you need help figuring out who to call first, [this breakdown on what to do when your car dies on the interstate](/car-died-on-interstate-who-do-i-call-first/) covers that process clearly.
 
-Do
+Do not add water or coolant to a hot engine. Let it sit. Do not open the radiator cap. Pressurized coolant at 200+ degrees will cause severe burns.
+
 ![tow truck loading car](/images/blown-head-gasket-can-i-drive-to-mechanic-or-need-tow/mid.jpg)
 *Photo: Pexels*
- not add water or coolant to a hot engine. Let it sit. Do not open the radiator cap. Pressurized coolant at 200+ degrees will cause severe burns.
 
 ## Is There Any Situation Where Driving It Is Acceptable?
 

@@ -41,10 +41,10 @@ Breaking down on I-285 near the I-85 interchange in northeast Atlanta is one of 
 
 If a NAVIGATOR truck does not reach you first, you will be dealing directly with a private tow. Some companies charge a "highway premium" for lanes-blocked calls, running $25 to $75 extra. Ask specifically about that fee before you agree to service. For more on what highway towing costs in Atlanta, see our breakdown at [Towing Cost in Atlanta Georgia Highway](/towing-cost-in-atlanta-georgia-highway/).
 
-The other real risk is predato
+The other real risk is predatory towing. If your car gets towed from a breakdown spot without your consent, Atlanta's impound fees can exceed $200 just to reclaim the vehicle, plus daily storage fees. Get your car out within 24 hours.
+
 ![tow truck loading car](/images/towing-cost-atlanta-georgia-no-insurance/mid.jpg)
 *Photo: Pexels*
-ry towing. If your car gets towed from a breakdown spot without your consent, Atlanta's impound fees can exceed $200 just to reclaim the vehicle, plus daily storage fees. Get your car out within 24 hours.
 
 ## How Do I Keep the Bill as Low as Possible Right Now?
 

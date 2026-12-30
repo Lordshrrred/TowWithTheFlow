@@ -54,10 +54,10 @@ While you wait:
 - Keep your phone battery in mind. Turn off Wi-Fi, Bluetooth, and screen brightness to preserve charge.
 - If a highway patrol officer stops, let them stay behind you with their lights running. That patrol vehicle is protection.
 - Know your exact location before you call for a tow: look for mile markers, highway numbers, or nearby exit signs. Tell the dispatcher the highway number, your direction of travel, and the nearest mile marker. That information cuts response time.
-- If it is night, stay visible. Wear something light-colored or reflective if you
+- If it is night, stay visible. Wear something light-colored or reflective if you have it. [Breaking down on the highway at night alone carries extra risk worth reading about.](/what-to-do-if-car-breaks-down-on-highway-at-night-alone/)
+
 ![tow truck loading car](/images/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/mid.jpg)
 *Photo: Pexels*
- have it. [Breaking down on the highway at night alone carries extra risk worth reading about.](/what-to-do-if-car-breaks-down-on-highway-at-night-alone/)
 
 ## Should I Try to Diagnose the Problem or Just Call a Tow?
 

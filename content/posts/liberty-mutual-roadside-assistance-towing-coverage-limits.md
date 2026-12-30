@@ -51,10 +51,10 @@ For comparison, [USAA's roadside assistance towing coverage](/usaa-roadside-assi
 
 No, not as a default. Standard Liberty Mutual roadside assistance is designed for a tow to the nearest facility, not a 100-mile haul to a specialist or a dealer in another city. Long-distance towing is expensive. Hauling a car 100 miles on the interstate typically runs $300 to $600 or more depending on vehicle size and route. Liberty Mutual's roadside benefit will not cover that gap.
 
-If you need a long tow, you have a few options: pay the difference out of pocket, negotiate with a tow company on a flat rate, or check whether your auto policy includes any additional transportation or trip interruption benefit. Some Liberty Mutu
+If you need a long tow, you have a few options: pay the difference out of pocket, negotiate with a tow company on a flat rate, or check whether your auto policy includes any additional transportation or trip interruption benefit. Some Liberty Mutual policies bundle a small trip interruption benefit that kicks in if you break down more than 100 miles from home.
+
 ![tow truck loading car](/images/liberty-mutual-roadside-assistance-towing-coverage-limits/mid.jpg)
 *Photo: Pexels*
-al policies bundle a small trip interruption benefit that kicks in if you break down more than 100 miles from home.
 
 See [how much it costs to tow a car 100 miles on the interstate](/how-much-to-tow-car-100-miles-interstate/) for a clear breakdown of what you'd be paying before coverage is applied.
 

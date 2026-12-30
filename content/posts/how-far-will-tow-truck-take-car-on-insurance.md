@@ -48,11 +48,11 @@ The range across major providers is significant:
 - **AAA Plus:** 100 miles per tow, which covers most situations.
 - **AAA Premier:** 200 miles per tow.
 - **USAA roadside assistance:** Coverage is dollar-capped, not mileage-capped. The limit per incident is low enough that a long tow will exceed it quickly.
-- **Progressive 
+- **Progressive roadside add-on:** Dollar cap per incident, reimbursement model on some plans.
+- **State Farm Emergency Road Service:** Tows to the nearest service station, with mileage limits defined in the policy.
+
 ![tow truck loading car](/images/how-far-will-tow-truck-take-car-on-insurance/mid.jpg)
 *Photo: Pexels*
-roadside add-on:** Dollar cap per incident, reimbursement model on some plans.
-- **State Farm Emergency Road Service:** Tows to the nearest service station, with mileage limits defined in the policy.
 
 If you drive in rural areas or frequently travel long distances, the difference between a 5-mile and 100-mile tow limit is the difference between a minor inconvenience and a $400 bill. See the full AAA mileage breakdown at [AAA towing coverage miles per year limit](/aaa-towing-coverage-miles-per-year-limit/).
 

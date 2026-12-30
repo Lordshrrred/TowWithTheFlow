@@ -54,10 +54,10 @@ Arizona's 511 service and the ADOT traffic app can help you confirm your locatio
 
 Yes, nights and weekends commonly add a surcharge of roughly $25 to $75 on top of the normal rate. Phoenix summer demand can also stretch wait times and, at some companies, prices.
 
-When it's 110 degrees and everyone's overheating, dispatchers get slammed. If you're stuck in the heat, a long wait is a safety problem on its own. Read [what to do when your car overheats in Phoenix traffic](/car-overheating-in-traffic-what-to-do-in-phoenix/) a
+When it's 110 degrees and everyone's overheating, dispatchers get slammed. If you're stuck in the heat, a long wait is a safety problem on its own. Read [what to do when your car overheats in Phoenix traffic](/car-overheating-in-traffic-what-to-do-in-phoenix/) and the [after-hours tow cost guide](/towing-cost-phoenix-arizona-after-hours/) to plan for both.
+
 ![tow truck loading car](/images/towing-cost-in-phoenix-arizona-after-breakdown/mid.jpg)
 *Photo: Pexels*
-nd the [after-hours tow cost guide](/towing-cost-phoenix-arizona-after-hours/) to plan for both.
 
 A practical tip: if your engine is overheating, shut it off and don't open the radiator cap. Pressurized coolant causes serious burns. Wait for the engine to cool before touching anything under the hood.
 

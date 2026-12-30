@@ -54,10 +54,10 @@ The storage question is the one that burns people. If you tow to a repair shop o
 
 A company that won't quote a number, or says "we'll figure it out when we get there," is a red flag. Call the next one.
 
-## Can I Avoid Paying the Full Weekend 
+## Can I Avoid Paying the Full Weekend Rate?
+
 ![tow truck loading car](/images/how-much-does-emergency-towing-cost-on-weekends/mid.jpg)
 *Photo: Pexels*
-Rate?
 
 Often, yes. Check coverage before you pay out of pocket, because many drivers already have it and forget.
 

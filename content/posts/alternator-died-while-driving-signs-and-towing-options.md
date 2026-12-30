@@ -42,10 +42,10 @@ Pull over safely and stop the engine. Every additional second you run a dead alt
 
 Once stopped, do not try to jump-start the car and drive it. A jump gets the engine running on battery alone with no alternator to sustain it. You will stall again in minutes, possibly at a worse location. This is a tow situation. The [battery warning light while driving](/battery-warning-light-on-while-driving-what-does-it-mean/) article explains what the warning light is actually telling you and when it becomes critical.
 
-Call your roadside assistance provider. If you have AAA, USAA, State Farm, or GEICO coverage, this is exactly what it covers. If you are paying out of pocket, a local tow to a shop typically runs $75 to $150 for the first few miles, with most companies charging $3 to $
+Call your roadside assistance provider. If you have AAA, USAA, State Farm, or GEICO coverage, this is exactly what it covers. If you are paying out of pocket, a local tow to a shop typically runs $75 to $150 for the first few miles, with most companies charging $3 to $5 per mile after that. Flatbed is preferred for all-wheel-drive and low-clearance vehicles.
+
 ![tow truck loading car](/images/alternator-died-while-driving-signs-and-towing-options/mid.jpg)
 *Photo: Pexels*
-5 per mile after that. Flatbed is preferred for all-wheel-drive and low-clearance vehicles.
 
 ## Is a Flatbed or Wheel-Lift Tow Better for an Alternator Failure?
 

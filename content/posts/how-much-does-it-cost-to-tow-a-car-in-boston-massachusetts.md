@@ -39,10 +39,10 @@ Storage fees are also a real concern here. Boston impound lots charge $35 to $60
 
 If you have roadside assistance through your auto insurance policy, it likely covers a tow up to a set dollar amount or mileage limit, but read the fine print. Many Massachusetts policies cap towing reimbursement at $50 to $100, which covers a short local tow but leaves you short on anything heading out to the suburbs. AAA members in Massachusetts get towing coverage up to 5 miles on the Classic tier and up to 100 miles on the Premier tier.
 
-If you are paying cash with no coverage, get a price confirmed before the truck hooks up. Reputable companies will give you a quote. If a driver refuses to quote you a price upfront, call a different company. [See how towing cost after a breakdown in Boston typically plays out](/towing-cost-boston-massachusetts-a
+If you are paying cash with no coverage, get a price confirmed before the truck hooks up. Reputable companies will give you a quote. If a driver refuses to quote you a price upfront, call a different company. [See how towing cost after a breakdown in Boston typically plays out](/towing-cost-boston-massachusetts-after-breakdown/) so you know what to expect before you call.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-boston-massachusetts/mid.jpg)
 *Photo: Pexels*
-fter-breakdown/) so you know what to expect before you call.
 
 ## What If I Break Down on the Mass Pike or I-93?
 

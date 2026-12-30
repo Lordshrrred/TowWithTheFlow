@@ -40,10 +40,10 @@ If the temperature gauge spiked and then came back down on its own, a stuck ther
 
 No, not if you have steam, smoke, or a gauge in the red. Every mile you put on an overheating engine risks scoring the cylinder walls or cracking the head. A tow that costs $75-$150 is cheap compared to an engine that needs new head gaskets or a full rebuild.
 
-If the engine has fully cooled, the gauge is normal again, no warning lights are on, and you can top off the coolant reservoir with the correct coolant type for your car (check the cap on the reservoir, it will say), then driving a short distance to a shop with the heat running and the gauge watched is a calculated risk some mechanics would accept. A mile or two on a fully cooled engine with proper fluid level is very different from crawling five miles with the gauge climbing. 
+If the engine has fully cooled, the gauge is normal again, no warning lights are on, and you can top off the coolant reservoir with the correct coolant type for your car (check the cap on the reservoir, it will say), then driving a short distance to a shop with the heat running and the gauge watched is a calculated risk some mechanics would accept. A mile or two on a fully cooled engine with proper fluid level is very different from crawling five miles with the gauge climbing. If there is any doubt, tow it. For a related read on a coolant leak specifically, check out [coolant leak emergency: can I drive home?](/coolant-leak-emergency-can-i-drive-home/)
+
 ![tow truck loading car](/images/car-overheating-tow-or-let-it-cool-down/mid.jpg)
 *Photo: Pexels*
-If there is any doubt, tow it. For a related read on a coolant leak specifically, check out [coolant leak emergency: can I drive home?](/coolant-leak-emergency-can-i-drive-home/)
 
 ## What Do I Do Right Now While I'm on the Side of the Road?
 

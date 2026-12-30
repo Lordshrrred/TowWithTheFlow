@@ -59,10 +59,10 @@ Several things can double your estimate before you finish the call. Knowing them
 
 ## Does Insurance or AAA Cover This?
 
-Roadside assistance through your auto insurer or a motor club usually cove
+Roadside assistance through your auto insurer or a motor club usually covers some or all of a local Austin tow. The catch is coverage limits. Many policies cap reimbursement at $50 to $100, which covers a short tow but not a flatbed haul from North Lamar to a specialty shop in Cedar Park. Read the fine print on your policy before you assume you are fully covered.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-austin-texas/mid.jpg)
 *Photo: Pexels*
-rs some or all of a local Austin tow. The catch is coverage limits. Many policies cap reimbursement at $50 to $100, which covers a short tow but not a flatbed haul from North Lamar to a specialty shop in Cedar Park. Read the fine print on your policy before you assume you are fully covered.
 
 AAA covers towing to the nearest qualified repair facility within your membership's mileage limit. Classic membership covers 5 miles, Plus covers 100 miles. If your regular shop is 12 miles away, Classic members pay out of pocket for the extra distance. If you are weighing whether a membership makes sense, the [AAA membership vs. single tow cost comparison](/aaa-membership-worth-it-single-tow-cost-comparison/) breaks that down clearly.
 

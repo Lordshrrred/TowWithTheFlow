@@ -52,10 +52,10 @@ Fuel delivery covers the service call but not the cost of the gas itself. Lockou
 
 Both, with conditions. ERS covers towing after a mechanical breakdown. If you have comprehensive or collision coverage and the car needs a tow after an accident, that tow may be covered under those coverages instead, subject to your deductible. The two pathways are separate.
 
-I
+If the accident tow costs $150 and your deductible is $500, it makes no financial sense to file a collision claim for the tow alone. In that case, using your ERS benefit is smarter, since there's typically no deductible on the roadside add-on. For a deeper look at how accident towing and insurance intersect, [does car insurance cover towing after an accident](/does-car-insurance-cover-towing-after-accident/) lays out the full picture.
+
 ![tow truck loading car](/images/does-state-farm-roadside-assistance-cover-towing-cost/mid.jpg)
 *Photo: Pexels*
-f the accident tow costs $150 and your deductible is $500, it makes no financial sense to file a collision claim for the tow alone. In that case, using your ERS benefit is smarter, since there's typically no deductible on the roadside add-on. For a deeper look at how accident towing and insurance intersect, [does car insurance cover towing after an accident](/does-car-insurance-cover-towing-after-accident/) lays out the full picture.
 
 One thing to know: State Farm's ERS will not cover a tow if the car has been in a hit-and-run where you're filing a claim and the vehicle is being held as part of an investigation. That's a claims-department situation, not a roadside one.
 

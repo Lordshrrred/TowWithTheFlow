@@ -51,10 +51,10 @@ A few variables move the needle most:
 
 **Distance.** Every mile past the base rate adds $4 to $7. Know where you want the car taken before you call. Changing the destination mid-tow can cost you extra.
 
-**Time of da
+**Time of day.** Weekday afternoon tows on I-285 or the Downtown Connector cost more because the driver burns more time getting to you. Night rates after 10 p.m. often carry a $25 to $50 after-hours fee.
+
 ![tow truck loading car](/images/towing-cost-in-atlanta-georgia-flatbed/mid.jpg)
 *Photo: Pexels*
-y.** Weekday afternoon tows on I-285 or the Downtown Connector cost more because the driver burns more time getting to you. Night rates after 10 p.m. often carry a $25 to $50 after-hours fee.
 
 **Vehicle size and condition.** Trucks, SUVs, and vans cost more to load than sedans. A car that's on its side or partially under a guardrail requires winching, which adds $50 to $150 on top of the base tow rate.
 

@@ -49,13 +49,13 @@ If the light is on and the oil level is normal, do not drive the car. A normal o
 The most common cause is low oil level from a slow leak or burning oil that finally crossed a threshold. Other causes, in rough order of frequency:
 
 - **Failed oil pressure sending unit.** A cheap sensor ($15 to $50 part) reads incorrectly. The engine is fine, the sensor is not. A mechanic can confirm this with a manual gauge screwed into the block.
-- **Worn oil pump.*
-![mechanic checking oil dipstick](/images/oil-pressure-warning-light-came-on-driving-what-to-do/mid.jpg)
-*Photo: Pexels*
-* The pump that circulates oil loses efficiency as internal clearances wear. High-mileage engines above 150,000 miles are most vulnerable.
+- **Worn oil pump.** The pump that circulates oil loses efficiency as internal clearances wear. High-mileage engines above 150,000 miles are most vulnerable.
 - **Clogged oil pickup tube.** Sludge buildup, common in engines that went too long between oil changes or used the wrong weight oil, can restrict flow to the pump.
 - **Spun rod bearing.** If you heard a deep knocking before or after the light came on, this may have already happened. That is engine-out territory.
 - **Oil cooler line failure.** Some vehicles route oil through a cooler near the radiator. A burst line can dump oil fast.
+
+![mechanic checking oil dipstick](/images/oil-pressure-warning-light-came-on-driving-what-to-do/mid.jpg)
+*Photo: Pexels*
 
 The knocking sound is the key detail. No knock with normal oil level points to a sensor or pump issue. Knock plus oil pressure light means the engine may already be damaged. See [engine seized while driving: what to do and how to get an emergency tow](/engine-seized-while-driving-need-emergency-tow/) if things have already gotten that far.
 

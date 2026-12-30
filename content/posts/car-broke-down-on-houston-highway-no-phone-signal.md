@@ -47,10 +47,10 @@ Get out, but stay close to the barrier. Staying inside a stopped vehicle on a Ho
 
 The safest position is behind a concrete barrier wall if one runs along the shoulder, or up on a grassy embankment if there is one. Stay near enough to see your car and flag down help, but not in the travel lane or the immediate shoulder path. Keep your hazards running.
 
-If you have
+If you have children or elderly passengers who cannot safely walk up an embankment, keep them inside with seatbelts on, as far from the travel lane as possible, typically in the back seat on the passenger side.
+
 ![hazard lights car road](/images/car-broke-down-on-houston-highway-no-phone-signal/mid.jpg)
 *Photo: Pexels*
- children or elderly passengers who cannot safely walk up an embankment, keep them inside with seatbelts on, as far from the travel lane as possible, typically in the back seat on the passenger side.
 
 ## What Happens After I Get a Signal or Someone Stops to Help?
 

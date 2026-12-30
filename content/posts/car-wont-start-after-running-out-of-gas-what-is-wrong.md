@@ -46,10 +46,10 @@ Turn the key to the "on" position and listen at the fuel filler cap or near the 
 
 On most fuel-injected cars built after the mid-1990s, the fuel pump lives inside the gas tank and relies on gasoline for lubrication and cooling. Running it dry even briefly can seize or burn the brushes in an electric pump. This is especially common on vehicles with more than 80,000 miles, because the pump was already worn.
 
-If the pump is confirmed dead, the car needs to be towed. Driving with a failed pump is not possible and attempting to keep cranking risks draining your battery on top of the pump problem. If you're stranded somewhere exposed, take a look at [how long you can wait on the side of the road before police tow your car](/how-long-can-yo
+If the pump is confirmed dead, the car needs to be towed. Driving with a failed pump is not possible and attempting to keep cranking risks draining your battery on top of the pump problem. If you're stranded somewhere exposed, take a look at [how long you can wait on the side of the road before police tow your car](/how-long-can-you-wait-on-side-of-road-before-police-tow-your-car/) so you know your timeline.
+
 ![mechanic car engine diagnostic](/images/car-wont-start-after-running-out-of-gas-what-is-wrong/mid.jpg)
 *Photo: Pexels*
-u-wait-on-side-of-road-before-police-tow-your-car/) so you know your timeline.
 
 ## Is There Anything I Can Do on the Side of the Road Before Calling a Tow?
 

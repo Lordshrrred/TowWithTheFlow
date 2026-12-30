@@ -47,12 +47,12 @@ Get a quote over the phone before the truck rolls. Any reputable operator will g
 
 Three things to do before the driver arrives:
 
-- Confirm the destination address and ask if there is a drop fee at a repair 
-![tow truck loading car](/images/towing-cost-in-atlanta-georgia-no-insurance/mid.jpg)
-*Photo: Pexels*
-shop versus their own lot.
+- Confirm the destination address and ask if there is a drop fee at a repair shop versus their own lot.
 - Ask specifically whether the rate changes if it is after 9 p.m. or on a weekend.
 - Take a photo of your car and note the exact odometer reading or GPS location so you can verify mileage billed matches mileage driven.
+
+![tow truck loading car](/images/towing-cost-in-atlanta-georgia-no-insurance/mid.jpg)
+*Photo: Pexels*
 
 Scam billing in metro Atlanta does happen, particularly around the Downtown Connector (I-75/I-85 merge) and busy exit ramps in Buckhead. Drivers sometimes quote one rate and bill another. A written or text confirmation of the quote before dispatch protects you. See also [Towing Cost Atlanta Georgia No Insurance: What You'll Pay Right Now](/towing-cost-atlanta-georgia-no-insurance/) for additional pricing context specific to this situation.
 

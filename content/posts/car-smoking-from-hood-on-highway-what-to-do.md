@@ -52,10 +52,10 @@ If you do not have coolant with you, plain water works as an emergency fill to l
 
 ## Do I Need a Tow, or Can I Drive to a Mechanic?
 
-You need a tow. If the car smoked enough to see it from inside the cabin or in your mirrors while moving at highway speed, the underlying prob
+You need a tow. If the car smoked enough to see it from inside the cabin or in your mirrors while moving at highway speed, the underlying problem is serious enough that driving further risks catastrophic engine damage. A new engine or engine rebuild runs $3,000 to $7,000 or more depending on the vehicle. A tow costs $100 to $200 in most metro areas. The math is easy.
+
 ![hazard lights car road](/images/car-smoking-from-hood-on-highway-what-to-do/mid.jpg)
 *Photo: Pexels*
-lem is serious enough that driving further risks catastrophic engine damage. A new engine or engine rebuild runs $3,000 to $7,000 or more depending on the vehicle. A tow costs $100 to $200 in most metro areas. The math is easy.
 
 The only exception is if the smoke was minor, has completely stopped, you have confirmed the coolant level is normal, the temperature gauge is back in the normal range, and there is no burning smell. Even then, drive slowly to the nearest shop, not home. If the gauge climbs at all, pull over again immediately.
 

@@ -46,10 +46,10 @@ The cause is almost always in one of four systems: tires and wheels, brakes, dri
 
 Walk around the car and look at all four tires closely. You are looking for three things: a visible bulge or bubble on the sidewall, a section of tread that looks lower or shinier than the rest, or a flat spot. Run your hand across the tread on each tire while it is cold. Cupping, which feels like scalloped dips across the surface, indicates a suspension or shock absorber problem that is destroying the tire unevenly.
 
-Also check your tire pressure. A tire that is significantly low, say 15 PSI below spec, will flex and generate heat unevenly at highway speeds, wh
+Also check your tire pressure. A tire that is significantly low, say 15 PSI below spec, will flex and generate heat unevenly at highway speeds, which causes shaking and dramatically increases blowout risk. Your door jamb sticker shows the correct pressure for your specific vehicle. If a tire looks fine and pressure is correct but the shaking was severe, the internal belt may still be damaged. A shop can put it on a road-force balance machine, which spins the tire under load and detects internal irregularities that a visual check misses.
+
 ![hazard lights car road](/images/car-shaking-violently-highway-speeds-safe-to-drive/mid.jpg)
 *Photo: Pexels*
-ich causes shaking and dramatically increases blowout risk. Your door jamb sticker shows the correct pressure for your specific vehicle. If a tire looks fine and pressure is correct but the shaking was severe, the internal belt may still be damaged. A shop can put it on a road-force balance machine, which spins the tire under load and detects internal irregularities that a visual check misses.
 
 If you suspect a tire issue, do not attempt to drive to a shop at highway speed. If it is a short surface-street distance at low speed, that may be manageable. If it requires getting back on the freeway, call a tow. A [tire blowout on the highway](/tire-blowout-on-highway-what-to-do/) is a far worse outcome than a tow bill.
 

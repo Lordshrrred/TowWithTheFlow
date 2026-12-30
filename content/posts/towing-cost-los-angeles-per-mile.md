@@ -64,10 +64,10 @@ A hook-and-chain or wheel-lift tow on an AWD car can wreck the drivetrain. The e
 
 ## How Do I Avoid Getting Overcharged on a LA Freeway Tow?
 
-Get the total price, not just the per-mile rate, before the driver
+Get the total price, not just the per-mile rate, before the driver touches your car. The classic LA scam is a low phone quote followed by add-ons at the destination.
+
 ![tow truck loading car](/images/towing-cost-los-angeles-per-mile/mid.jpg)
 *Photo: Pexels*
- touches your car. The classic LA scam is a low phone quote followed by add-ons at the destination.
 
 Ask these questions on the phone:
 

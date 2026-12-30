@@ -46,10 +46,10 @@ A local tow in most U.S. cities runs $75 to $150 for the hook-up fee plus the fi
 - **Wait time:** If a garage attendant needs to unlock a level or an elevator, some companies bill a waiting fee after 15 minutes, typically $1 to $2 per minute.
 - **Mileage to the shop:** The base rate covers the hook-up and a short distance. Every mile beyond that runs $3 to $7 depending on your city.
 
-If you have roadside assistance through your auto insuran
+If you have roadside assistance through your auto insurance, call them first. Many policies cover a jump start at no cost and a tow up to a set dollar amount. Check your policy before paying out of pocket. If you're a USAA member, see [USAA Towing Coverage: How Much Does It Pay?](/usaa-towing-coverage-how-much-does-it-pay/) for specifics on what they actually reimburse.
+
 ![mechanic checking car battery](/images/car-battery-died-in-parking-garage-towing-options/mid.jpg)
 *Photo: Pexels*
-ce, call them first. Many policies cover a jump start at no cost and a tow up to a set dollar amount. Check your policy before paying out of pocket. If you're a USAA member, see [USAA Towing Coverage: How Much Does It Pay?](/usaa-towing-coverage-how-much-does-it-pay/) for specifics on what they actually reimburse.
 
 ## What If the Battery Won't Hold a Charge After a Jump?
 

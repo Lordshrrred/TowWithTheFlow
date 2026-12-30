@@ -51,10 +51,10 @@ If the leak is a slow seep, such as a weeping hose clamp, you may be able to top
 
 Skip the stop-leak additives from the parts store in an emergency. They rarely seal a fast leak and can clog the heater core and radiator passages.
 
-A hose that failed outright is the most common cause of a sudden, heavy leak. See [radiator hose burst while driving](/radiator-hose-burst-while-driving-can-i-drive-to-shop/) for how to conf
+A hose that failed outright is the most common cause of a sudden, heavy leak. See [radiator hose burst while driving](/radiator-hose-burst-while-driving-can-i-drive-to-shop/) for how to confirm it and what the repair involves.
+
 ![mechanic car repair](/images/coolant-leaking-fast-can-i-drive-to-nearest-mechanic/mid.jpg)
 *Photo: Pexels*
-irm it and what the repair involves.
 
 ## How Far Can I Drive Before the Engine Is Damaged?
 

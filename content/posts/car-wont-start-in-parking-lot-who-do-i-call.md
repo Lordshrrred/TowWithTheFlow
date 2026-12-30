@@ -44,10 +44,10 @@ If the battery is dead, a jump-start from another driver is the fastest fix avai
 
 If the jump works, drive straight to an auto parts store like AutoZone or O'Reilly. They will test your battery and alternator for free. A battery that needed a jump in a parking lot is often days from failing completely.
 
-If the jump does not work, stop there. A car that will not start after a good jump has a problem beyond the battery: a bad alternator, a failed starter motor, a security system lockout, or something mechanical. At that point you need a tow to a mechanic, not more jumping. [If you have been dealing with a n
+If the jump does not work, stop there. A car that will not start after a good jump has a problem beyond the battery: a bad alternator, a failed starter motor, a security system lockout, or something mechanical. At that point you need a tow to a mechanic, not more jumping. [If you have been dealing with a no-start situation connected to running out of gas recently, that is a separate issue entirely.](https://towwiththeflow.com/car-wont-start-after-running-out-of-gas-what-is-wrong/)
+
 ![mechanic car engine diagnostic](/images/car-wont-start-in-parking-lot-who-do-i-call/mid.jpg)
 *Photo: Pexels*
-o-start situation connected to running out of gas recently, that is a separate issue entirely.](https://towwiththeflow.com/car-wont-start-after-running-out-of-gas-what-is-wrong/)
 
 ## How Much Will a Tow Cost From a Parking Lot?
 

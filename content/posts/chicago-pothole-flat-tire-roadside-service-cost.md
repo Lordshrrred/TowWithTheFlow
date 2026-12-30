@@ -57,12 +57,12 @@ On Lake Shore Drive, the Dan Ryan (I-90/94), the Kennedy (I-90/94), or the Eisen
 Then:
 
 1. Photograph the pothole, the tire damage, and the street sign or nearest cross street.
-2. Call AAA, your insurer's roadside line, or your card issuer's benefit line first, since many include flat tire service at no charge
-![tow truck road](/images/chicago-pothole-flat-tire-roadside-service-cost/mid.jpg)
-*Photo: Pexels*
-.
+2. Call AAA, your insurer's roadside line, or your card issuer's benefit line first, since many include flat tire service at no charge.
 3. If you pay out of pocket, get a total quote and an arrival estimate.
 4. Don't change a tire on a busy expressway shoulder. Wait for a professional.
+
+![tow truck road](/images/chicago-pothole-flat-tire-roadside-service-cost/mid.jpg)
+*Photo: Pexels*
 
 ## Can I Get Money Back from the City for Pothole Damage in Chicago?
 

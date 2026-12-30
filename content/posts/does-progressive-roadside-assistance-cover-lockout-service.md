@@ -59,10 +59,10 @@ If your key fob is gone entirely rather than locked inside, a lockout service ge
 
 ## What Does a Lockout Cost If I Have to Pay Myself?
 
-Expect $50 to $150 for a standard daytime lockout from an independent locksmith. Nights, weekends, holidays, and rural calls push it higher. Some shops add a separate trip
+Expect $50 to $150 for a standard daytime lockout from an independent locksmith. Nights, weekends, holidays, and rural calls push it higher. Some shops add a separate trip charge on top of the service fee.
+
 ![roadside assistance car](/images/does-progressive-roadside-assistance-cover-lockout-service/mid.jpg)
 *Photo: Pexels*
- charge on top of the service fee.
 
 Get the total before the tech starts. Ask for a quote that includes the trip fee and any after-hours surcharge, and be wary of anyone who won't give a number over the phone or quotes an unusually low price, then inflates it on arrival. If you're comparing options, [AAA and other paid plans](/how-much-does-roadside-assistance-cost-without-insurance/) can also be worth pricing out, since a membership sometimes costs less than a single bad lockout bill.
 

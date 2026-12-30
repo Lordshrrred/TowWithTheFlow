@@ -63,10 +63,10 @@ A flatbed tow is the correct choice for a failed transmission, not a wheel-lift.
 
 ## How Much Will the Tow Cost, and Is It Worth It?
 
-A local flatb
+A local flatbed tow in most U.S. cities runs between $75 and $150 for the first few miles, with per-mile rates of $3 to $7 after that. If you are broken down 30 miles from a shop, budget $150 to $250.
+
 ![tow truck loading car](/images/transmission-failed-on-highway-tow-or-drive-to-shop/mid.jpg)
 *Photo: Pexels*
-ed tow in most U.S. cities runs between $75 and $150 for the first few miles, with per-mile rates of $3 to $7 after that. If you are broken down 30 miles from a shop, budget $150 to $250.
 
 That sounds like real money, but compare it to the repair math. A transmission solenoid replacement typically runs $150 to $400 in parts and labor. A single clutch pack repair is $500 to $1,500. A full transmission rebuild on a common vehicle like a Honda CR-V or Ford F-150 with a 10R80 automatic is $2,500 to $4,500. A remanufactured transmission swap can hit $5,000 to $7,000 installed.
 

@@ -48,10 +48,10 @@ Only partly. Miami-Dade County sets maximum rates for non-consensual tows, such 
 
 When you call a tow company yourself for a breakdown, that's a consensual tow. The county cap generally doesn't protect you there, so the quote you agree to is the price. That's why asking up front matters. If you want to verify current rate limits, check the Miami-Dade County website directly rather than trusting a number from a driver on the phone.
 
-## What Should I Ask Befo
+## What Should I Ask Before a Tow Truck Leaves With My Car?
+
 ![tow truck loading car](/images/towing-cost-miami-florida-per-mile/mid.jpg)
 *Photo: Pexels*
-re a Tow Truck Leaves With My Car?
 
 Ask for the total, in writing if possible, before the truck hooks up. Phone quotes drift, and the roadside is the worst place to negotiate. Ask these four questions:
 

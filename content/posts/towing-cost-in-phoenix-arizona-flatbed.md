@@ -55,10 +55,10 @@ Freeway breakdowns consistently cost more. The interchange at I-10 and I-17 (the
 
 Distance matters in the Phoenix metro more than most cities because the metro is genuinely large. A tow from Surprise on the west side to a dealer in Mesa can easily be 40 to 50 miles, putting the total bill at $250 to $350 even at standard per-mile rates.
 
-After-hours and weekend calls push costs further. If you break down on Loop 30
+After-hours and weekend calls push costs further. If you break down on Loop 303 on a Saturday night, expect to pay at the high end of every category. For the full breakdown of what weekend and night rates look like, check [Towing Cost in Phoenix Arizona After Hours at Night](/towing-cost-phoenix-arizona-after-hours-night/).
+
 ![tow truck loading car](/images/towing-cost-in-phoenix-arizona-flatbed/mid.jpg)
 *Photo: Pexels*
-3 on a Saturday night, expect to pay at the high end of every category. For the full breakdown of what weekend and night rates look like, check [Towing Cost in Phoenix Arizona After Hours at Night](/towing-cost-phoenix-arizona-after-hours-night/).
 
 ## How Do I Avoid Getting Overcharged for a Flatbed Tow in Phoenix?
 

@@ -46,12 +46,12 @@ The at-fault driver's liability insurance does not pay for your tow on the spot.
 Yes. Miami towing companies are allowed to charge legitimate add-ons, but some stack fees aggressively. Watch for these:
 
 - **After-hours surcharge:** Night and weekend tows add $25 to $75. On Brickell or South Beach after midnight, assume after-hours pricing.
-- **Storage fees:** If your car goes to their lot and not directly to your shop, you're on the clock. Miami storage runs $40 to $75 per day. Get the car out or transferred within 24 hour
-![tow truck loading car](/images/tow-truck-cost-in-miami-florida-after-accident/mid.jpg)
-*Photo: Pexels*
-s if you can.
+- **Storage fees:** If your car goes to their lot and not directly to your shop, you're on the clock. Miami storage runs $40 to $75 per day. Get the car out or transferred within 24 hours if you can.
 - **Impound vs. private tow:** If your car gets impounded by Miami-Dade Police after an accident with violations, you are paying impound fees on top of towing. That's a separate process from a standard private tow.
 - **Toll surcharges:** Tow trucks using the Turnpike or express lanes sometimes pass those tolls through to you.
+
+![tow truck loading car](/images/tow-truck-cost-in-miami-florida-after-accident/mid.jpg)
+*Photo: Pexels*
 
 Get an itemized invoice. If a line item is unclear, ask before you sign.
 

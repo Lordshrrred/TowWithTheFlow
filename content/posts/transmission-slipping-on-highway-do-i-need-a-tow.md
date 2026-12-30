@@ -36,10 +36,10 @@ Expect to pay $75 to $125 for a local tow under 5 miles, and $3 to $5 per mile b
 
 ## What Should I Tell the Tow Truck Driver and the Shop?
 
-Tell the driver you have a transmission problem and you need a flatbed, not a wheel-lift. Give them your exact milepost or highway marker. Most state highways post mile markers every tenth of a mile on green or white signs on the right shoulder. Note what the car 
+Tell the driver you have a transmission problem and you need a flatbed, not a wheel-lift. Give them your exact milepost or highway marker. Most state highways post mile markers every tenth of a mile on green or white signs on the right shoulder. Note what the car was doing when it slipped: highway speed, acceleration from a stop, coasting, or a specific gear. That detail helps the transmission tech narrow it down fast. Common culprits on a slipping automatic are a failing TCC (torque converter clutch) solenoid, worn clutch packs in the 2-3 shift, or low transmission fluid from a pan gasket leak. On a CVT (continuously variable transmission), the variator belt or pulley wear is the usual cause of that revs-versus-speed disconnect. Tell the shop all of it.
+
 ![tow truck loading car](/images/transmission-slipping-on-highway-do-i-need-a-tow/mid.jpg)
 *Photo: Pexels*
-was doing when it slipped: highway speed, acceleration from a stop, coasting, or a specific gear. That detail helps the transmission tech narrow it down fast. Common culprits on a slipping automatic are a failing TCC (torque converter clutch) solenoid, worn clutch packs in the 2-3 shift, or low transmission fluid from a pan gasket leak. On a CVT (continuously variable transmission), the variator belt or pulley wear is the usual cause of that revs-versus-speed disconnect. Tell the shop all of it.
 
 
 ![roadside assistance highway](/images/transmission-slipping-on-highway-do-i-need-a-tow/bottom.jpg)

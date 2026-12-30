@@ -64,10 +64,10 @@ Take photos of your car before loading. It takes ten seconds and settles damage 
 
 ## What Should I Do While Waiting for a Flatbed on a Boston Highway?
 
-Get the car as far onto the shoulder as you can, turn on your hazar
+Get the car as far onto the shoulder as you can, turn on your hazards, and get everyone out and away from traffic if you can do it safely. Stay behind the guardrail when one exists.
+
 ![tow truck loading car](/images/towing-cost-in-boston-massachusetts-flatbed-near-me/mid.jpg)
 *Photo: Pexels*
-ds, and get everyone out and away from traffic if you can do it safely. Stay behind the guardrail when one exists.
 
 Boston highway shoulders are narrow, and some stretches of the Southeast Expressway and Storrow Drive barely have one. If you can't pull over safely and traffic is close, stay buckled in with hazards on and call 911. Don't stand between your car and moving lanes.
 

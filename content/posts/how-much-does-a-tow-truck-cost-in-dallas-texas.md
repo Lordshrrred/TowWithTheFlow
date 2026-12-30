@@ -45,10 +45,10 @@ If your car had a collision, has a blown tire with a damaged rim, or won't shift
 
 After-hours towing in Dallas costs meaningfully more. Most private tow companies add a $25 to $75 surcharge for calls placed between roughly 10 p.m. and 6 a.m., and again on holidays. Weekend rates vary by company but expect a 15 to 25 percent premium over standard daytime pricing.
 
-If your car dies at 2 a.m. near the Deep Ellum en
+If your car dies at 2 a.m. near the Deep Ellum entertainment district or after a late night near Uptown, you're paying after-hours rates. [Tow Truck Cost in Dallas Texas After Business Hours](/tow-truck-cost-dallas-texas-after-business-hours/) has the full breakdown of what that looks like in dollars.
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-dallas-texas/mid.jpg)
 *Photo: Pexels*
-tertainment district or after a late night near Uptown, you're paying after-hours rates. [Tow Truck Cost in Dallas Texas After Business Hours](/tow-truck-cost-dallas-texas-after-business-hours/) has the full breakdown of what that looks like in dollars.
 
 ## Does My Insurance or Roadside Plan Cover Any of This?
 

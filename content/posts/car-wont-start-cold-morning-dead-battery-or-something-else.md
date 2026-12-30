@@ -50,10 +50,10 @@ Connect the red positive cable to the dead battery's positive terminal first, th
 
 Let the running car idle for two to three minutes before attempting to start the dead one. Cold batteries need time to accept a surface charge. If the car won't start after two tries, stop. Repeated cranking without a successful start can flood the engine or overheat the starter motor.
 
-I
+If you don't have jumper cables or a jump pack, and you're alone, your options are roadside assistance through your insurer or a service like AAA, or a tow to a shop. Check [Does AAA Cover Towing After an Accident or Only Breakdowns](/does-aaa-cover-towing-after-accident-or-only-breakdowns/) to understand exactly what your membership covers in a situation like this.
+
 ![mechanic checking car battery](/images/car-wont-start-cold-morning-dead-battery-or-something-else/mid.jpg)
 *Photo: Pexels*
-f you don't have jumper cables or a jump pack, and you're alone, your options are roadside assistance through your insurer or a service like AAA, or a tow to a shop. Check [Does AAA Cover Towing After an Accident or Only Breakdowns](/does-aaa-cover-towing-after-accident-or-only-breakdowns/) to understand exactly what your membership covers in a situation like this.
 
 ## When Should I Just Get the Car Towed Instead of Trying to Fix It on the Spot?
 

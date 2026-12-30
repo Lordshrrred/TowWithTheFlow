@@ -44,10 +44,10 @@ No. If the light is flashing and the car is shaking, even a few miles can push y
 
 Once the car is stopped and you have confirmed it is safe to stay with it, a tow is your next call. If you are on a busy highway shoulder, stay in your car with your seatbelt on until help arrives. If there is a guardrail and a safe escape path, standing behind the guardrail is safer than sitting in a car on a live shoulder. See the waiting guidance in [how long can you wait on the side of a highway for a tow](/how-long-can-you-wait-on-side-of-highway-for-tow/) for specifics on timing and safety.
 
-## What Do I Tell the Mec
+## What Do I Tell the Mechanic or Tow Truck?
+
 ![mechanic obd scanner](/images/check-engine-light-flashing-car-shaking-should-i-pull-over/mid.jpg)
 *Photo: Pexels*
-hanic or Tow Truck?
 
 Tell the mechanic you had a flashing check engine light with severe shaking, and that you shut it off immediately. That gives them a head start. They will plug in a scan tool and pull the stored misfire codes: P0300 is a random/multiple cylinder misfire, P0301 through P0308 point to a specific cylinder. From there they check the spark plug, ignition coil, and fuel injector on that cylinder first.
 

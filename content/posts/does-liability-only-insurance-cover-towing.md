@@ -48,10 +48,10 @@ You can usually pay the tow yourself, keep the receipt, and submit it to their i
 
 Expect some friction. Insurers sometimes delay payment until fault is confirmed. Our guide on [who pays for towing after a car accident that wasn't your fault](/who-pays-for-towing-after-a-car-accident-not-my-fault/) walks through how to get reimbursed.
 
-If you caused the accident, liability-only means your tow, your storage fees, and your
+If you caused the accident, liability-only means your tow, your storage fees, and your repairs are all yours to pay.
+
 ![tow truck loading car](/images/does-liability-only-insurance-cover-towing/mid.jpg)
 *Photo: Pexels*
- repairs are all yours to pay.
 
 ## How Much Will I Pay Out of Pocket Without Towing Coverage?
 

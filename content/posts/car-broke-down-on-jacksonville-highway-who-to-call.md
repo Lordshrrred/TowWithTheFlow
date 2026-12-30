@@ -41,10 +41,10 @@ If you're on a surface road like US-1 through Riverside or US-17 near Orange Par
 
 Expect to pay $75 to $125 for a local tow within Jacksonville city limits, plus $3 to $5 per mile beyond the first 5 to 7 miles. A tow from I-95 near the airport up to Ponte Vedra or down to Mandarin could run $150 to $200 depending on the company and time of day. See the full breakdown at [Towing Cost in Jacksonville Florida: What You'll Pay for Roadside Help](/towing-cost-jacksonville-florida/).
 
-A few things push the price up: after-hours calls, vehicles that need a flatbed (AWD, low-clearance cars, flood damage), and long hauls across the St. Johns River. If you're on the Arlington side 
+A few things push the price up: after-hours calls, vehicles that need a flatbed (AWD, low-clearance cars, flood damage), and long hauls across the St. Johns River. If you're on the Arlington side and your shop is in Riverside or Avondale, factor in bridge routing. Get a firm quote before the truck hooks up. Once it's hooked, you're typically committed to that price.
+
 ![hazard lights car road](/images/car-broke-down-on-jacksonville-highway-who-to-call/mid.jpg)
 *Photo: Pexels*
-and your shop is in Riverside or Avondale, factor in bridge routing. Get a firm quote before the truck hooks up. Once it's hooked, you're typically committed to that price.
 
 ## What If I Break Down in a Spot With No Shoulder or Near a Dangerous Intersection?
 

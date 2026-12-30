@@ -49,10 +49,10 @@ Possibly, and it depends on the policy, not on who was at fault. Roadside assist
 
 Collision coverage typically includes reasonable towing from the scene as part of the claim. Standalone roadside add-ons vary. Before you assume anything, read how [AAA handles towing after an accident versus a breakdown](/does-aaa-cover-towing-cost-after-accident-or-only-breakdowns/) and check your policy's mileage limit, since [how far insurance will tow your car](/how-far-will-insurance-tow-my-car-after-a-breakdown/) is where many drivers get surprised.
 
-One practical tip: call your own insurer even though you weren't at fault. Their claims rep can authorize the tow and move the car
+One practical tip: call your own insurer even though you weren't at fault. Their claims rep can authorize the tow and move the car to a shop they work with, which avoids a surprise yard bill.
+
 ![tow truck loading car](/images/who-pays-for-towing-after-a-car-accident-not-my-fault/mid.jpg)
 *Photo: Pexels*
- to a shop they work with, which avoids a surprise yard bill.
 
 ## How Much Will Towing and Storage Cost, and Who Covers the Daily Fees?
 

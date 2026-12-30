@@ -49,10 +49,10 @@ Ask these four questions:
 1. What is the total to tow from my exact location to my exact destination?
 2. Is that flatbed or hook, and does the price change?
 3. Are there fees for nights, fuel, winching, or wait time?
-4. How do you take paym
+4. How do you take payment, and will I get an itemized receipt?
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-houston-texas/mid.jpg)
 *Photo: Pexels*
-ent, and will I get an itemized receipt?
 
 Write down the company name, the truck number, and the quoted price. When the driver arrives, confirm the name on the truck matches who you called.
 

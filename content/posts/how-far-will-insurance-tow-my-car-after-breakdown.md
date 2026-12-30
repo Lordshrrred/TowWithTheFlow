@@ -53,10 +53,10 @@ You have three practical options:
 
 - **Tow to the nearest shop within your limit.** Fix it there, or arrange a second move later.
 - **Pay the overage.** Often cheaper than a second tow if the repair shop you trust is a bit past the cap.
-- **Split the trip.** Tow within coverage to a safe location, then arrange the rest separately. This rarely saves money, so do the 
+- **Split the trip.** Tow within coverage to a safe location, then arrange the rest separately. This rarely saves money, so do the math first.
+
 ![tow truck loading car](/images/how-far-will-insurance-tow-my-car-after-breakdown/mid.jpg)
 *Photo: Pexels*
-math first.
 
 Ask for the per-mile overage rate before the driver loads the car. Get it stated clearly, and if it sounds inflated, see [whether you can negotiate a tow truck price](/can-you-negotiate-tow-truck-price/).
 

@@ -44,10 +44,10 @@ Work all three channels at the same time: the tow company directly, your insuran
 
 **With the tow company:** Send a written dispute letter (email is fine, certified mail is better) that names every specific charge you believe is wrong, cites the correct amount you believe you owe, and states a deadline of 10 business days for a response. Attach your itemized invoice and your GPS mileage evidence.
 
-**With your insurance:** If you have roadside assistance or towing coverage, your insurer has a vested interest in making sure you were not overcharged, because they may be on the hook for part of it. File a claim even if you already paid out of pocket. If you used a credit card with roadside benefits, contact that card issuer directly. The [USAA roadside assistance towing reimbursement process](/usaa-roadside-assistance-towing-reimbursement-process/) is a good example of how reimbursement disputes work through an insurer, and the same general steps apply to most carriers. If you're unsure whether your policy even covers this kind of charge, [does insurance cover towing if your car breaks down and it's not an accident](/does-insurance-cover-towi
+**With your insurance:** If you have roadside assistance or towing coverage, your insurer has a vested interest in making sure you were not overcharged, because they may be on the hook for part of it. File a claim even if you already paid out of pocket. If you used a credit card with roadside benefits, contact that card issuer directly. The [USAA roadside assistance towing reimbursement process](/usaa-roadside-assistance-towing-reimbursement-process/) is a good example of how reimbursement disputes work through an insurer, and the same general steps apply to most carriers. If you're unsure whether your policy even covers this kind of charge, [does insurance cover towing if your car breaks down and it's not an accident](/does-insurance-cover-towing-if-car-breaks-down-not-accident/) explains what most policies actually pay.
+
 ![tow truck loading car](/images/how-to-dispute-a-towing-charge-after-roadside-emergency/mid.jpg)
 *Photo: Pexels*
-ng-if-car-breaks-down-not-accident/) explains what most policies actually pay.
 
 **With your state agency:** File a formal complaint online. State regulators can pull a tow company's license for repeated violations, so they take these complaints seriously. Your complaint also creates a public record that can support a small claims action if it comes to that.
 

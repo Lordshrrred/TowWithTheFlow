@@ -40,10 +40,10 @@ Try a jump start first. Connect the red cable to the dead battery's positive ter
 
 If you do not have jumper cables, a lithium-ion jump starter pack is a better cold-weather tool anyway. Most modern packs can jump start a V6 or smaller V8 even in single-digit temperatures. Keep one in your trunk. Cables require a second vehicle and the right angle to reach.
 
-If the jump start works but the car dies again within a few miles, get it to a shop before you end up stranded again. A battery that cannot hold a jump in cold weather needs replacement, not another jump. See our full breakdown on [car battery died in cold weath
+If the jump start works but the car dies again within a few miles, get it to a shop before you end up stranded again. A battery that cannot hold a jump in cold weather needs replacement, not another jump. See our full breakdown on [car battery died in cold weather: jump start vs tow](/car-battery-died-in-cold-weather-jump-start-vs-tow/) for exactly when to stop jumping and just call a tow.
+
 ![car jump start cold weather](/images/car-wont-start-clicking-noise-cold-weather/mid.jpg)
 *Photo: Pexels*
-er: jump start vs tow](/car-battery-died-in-cold-weather-jump-start-vs-tow/) for exactly when to stop jumping and just call a tow.
 
 If the car will not jump start and you hear a single hard click each time you try, call for a tow. You are not getting home on your own today.
 

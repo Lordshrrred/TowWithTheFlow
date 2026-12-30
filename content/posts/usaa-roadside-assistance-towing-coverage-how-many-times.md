@@ -36,10 +36,10 @@ Yes. USAA's ERS add-on typically covers jump starts, fuel delivery, flat tire ch
 
 ## Will Filing Multiple Roadside Claims Affect My USAA Premium?
 
-Frequent roadside claims can affect your renewal, though USAA does not publicly state an exact threshold. Insurance companies treat roadside assistance claims differently from collision claims, and they generally do not raise your rate after one or two ERS calls. But a pattern of repeated use, four or five claims in a policy year, signals to the underwriter that you are a higher-risk customer. If your car is breaking down repeatedly, you are better off getting it fixed than burning through roadside claims. If the problem is a recurring one li
+Frequent roadside claims can affect your renewal, though USAA does not publicly state an exact threshold. Insurance companies treat roadside assistance claims differently from collision claims, and they generally do not raise your rate after one or two ERS calls. But a pattern of repeated use, four or five claims in a policy year, signals to the underwriter that you are a higher-risk customer. If your car is breaking down repeatedly, you are better off getting it fixed than burning through roadside claims. If the problem is a recurring one like a failing alternator or a weak battery, address it directly. Here is more on [how long you can drive with a bad alternator](/how-long-can-you-drive-with-bad-alternator/) before it becomes a full breakdown situation.
+
 ![tow truck loading car](/images/usaa-roadside-assistance-towing-coverage-how-many-times/mid.jpg)
 *Photo: Pexels*
-ke a failing alternator or a weak battery, address it directly. Here is more on [how long you can drive with a bad alternator](/how-long-can-you-drive-with-bad-alternator/) before it becomes a full breakdown situation.
 
 ## What Should I Do Right Now If I Need a Tow and Have USAA?
 

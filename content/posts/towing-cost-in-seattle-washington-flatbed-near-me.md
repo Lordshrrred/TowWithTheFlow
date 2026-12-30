@@ -60,10 +60,10 @@ Have this ready:
 4. **Destination:** Your shop or home, with an address.
 5. **The question:** "What's the total, all-in, including hook-up and mileage?"
 
-Ask for the company name and truck arrival es
+Ask for the company name and truck arrival estimate. If someone shows up unprompted at a highway breakdown, don't hand over your keys without agreeing on a price first.
+
 ![tow truck loading car](/images/towing-cost-in-seattle-washington-flatbed-near-me/mid.jpg)
 *Photo: Pexels*
-timate. If someone shows up unprompted at a highway breakdown, don't hand over your keys without agreeing on a price first.
 
 ## What Do I Do If I'm Stuck on I-5, I-90, or SR 520?
 

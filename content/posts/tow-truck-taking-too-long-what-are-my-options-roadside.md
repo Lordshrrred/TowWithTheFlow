@@ -51,13 +51,13 @@ If they can't reassign it, ask about reimbursement. Many plans reimburse you if 
 
 Get out of the car and stand well away from traffic if you're on a highway shoulder. Stay behind the guardrail, upwind of the road, and keep your eyes off the lanes so you can react. A parked car on a narrow shoulder is a hazard, and secondary collisions with disabled vehicles are a leading danger of highway breakdowns.
 
-- Turn on hazards and, if safe, turn your wheels away fro
-![tow truck loading car](/images/tow-truck-taking-too-long-what-are-my-options-roadside/mid.jpg)
-*Photo: Pexels*
-m the lane.
+- Turn on hazards and, if safe, turn your wheels away from the lane.
 - Take the keys, phone, and wallet with you.
 - At night, keep your dome light off and stay outside the car on the far side of the barrier, not in the driver's seat.
 - Text your exact location to someone you trust. Your phone's map pin works.
+
+![tow truck loading car](/images/tow-truck-taking-too-long-what-are-my-options-roadside/mid.jpg)
+*Photo: Pexels*
 
 If it's dark, you have kids, or the shoulder is narrow, treat it as an emergency and call 911. Police can block a lane or arrive faster than a tow truck. More on this in [whether it's safe to wait for a tow on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) and [what to do with kids in the car at night](/car-broke-down-with-kids-in-the-car-at-night-what-to-do/).
 

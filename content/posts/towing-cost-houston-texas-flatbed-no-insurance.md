@@ -47,10 +47,10 @@ Check out [24 Hour Towing Extra Costs in Houston](/24-hour-towing-cost-extra-hou
 
 ## How Do I Avoid Getting Overcharged When I Have No Leverage?
 
-Ask for the full out-the-door price before the truck rolls. That is the single most effective move. A quote of "$75 hook-up plus $4 a mile" sounds reasonable until you get a bill with a fuel surcharge, a "heavy vehicle" surcharge, and a storage fee because the shop was closed when t
+Ask for the full out-the-door price before the truck rolls. That is the single most effective move. A quote of "$75 hook-up plus $4 a mile" sounds reasonable until you get a bill with a fuel surcharge, a "heavy vehicle" surcharge, and a storage fee because the shop was closed when they arrived.
+
 ![tow truck loading car](/images/towing-cost-houston-texas-flatbed-no-insurance/mid.jpg)
 *Photo: Pexels*
-hey arrived.
 
 Specific things to ask before they dispatch:
 

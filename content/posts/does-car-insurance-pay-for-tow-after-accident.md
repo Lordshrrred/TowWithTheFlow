@@ -60,10 +60,10 @@ If you're stuck with a tow bill you can't cover at the scene, tell your insurer 
 
 ## What Does an Accident Tow Cost If I'm Paying Myself?
 
-Expect roughly $100 to $300 for a standard local tow, and more for flatbeds, recovery from a ditch or embankment
+Expect roughly $100 to $300 for a standard local tow, and more for flatbeds, recovery from a ditch or embankment, or long distances. Accident scenes often add fees because of winching, debris cleanup, or after-hours rates.
+
 ![tow truck loading car](/images/does-car-insurance-pay-for-tow-after-accident/mid.jpg)
 *Photo: Pexels*
-, or long distances. Accident scenes often add fees because of winching, debris cleanup, or after-hours rates.
 
 Storage is the cost people miss. If your car sits at a tow yard or impound lot, daily fees stack up fast. See [how much an impound lot charges per day](/how-much-does-impound-lot-charge-per-day/) so you know what the clock is costing you.
 

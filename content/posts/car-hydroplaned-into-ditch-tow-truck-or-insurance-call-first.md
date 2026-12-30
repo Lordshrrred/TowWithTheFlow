@@ -52,10 +52,10 @@ For a breakdown of what this kind of tow costs in specific markets, the [towing 
 
 ## Is My Car Safe to Drive After Hydroplaning Into a Ditch?
 
-Prob
+Probably not, and you should assume it isn't until a mechanic says otherwise. A hydroplane event followed by a ditch impact puts real force through your suspension, wheels, and steering components.
+
 ![tow truck loading car](/images/car-hydroplaned-into-ditch-tow-truck-or-insurance-call-first/mid.jpg)
 *Photo: Pexels*
-ably not, and you should assume it isn't until a mechanic says otherwise. A hydroplane event followed by a ditch impact puts real force through your suspension, wheels, and steering components.
 
 Check these before you even attempt to move the car: Are any tires flat or visibly bent? Does the car sit level, or is one corner dropped? Can you see fluid on the ground under the engine bay? Transmission fluid, coolant, and power steering fluid all have distinct colors, red, green, and amber respectively.
 

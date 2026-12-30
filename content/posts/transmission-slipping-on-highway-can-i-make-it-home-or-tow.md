@@ -53,10 +53,10 @@ Reasons to stop:
 
 If you are unsure how hot things are, our guide on [transmission slipping bad and whether you can drive to the mechanic](/transmission-slipping-bad-can-i-drive-to-mechanic-or-need-tow/) goes deeper on the warning signs.
 
-## Does It Need a Flatbed
+## Does It Need a Flatbed Tow?
+
 ![tow truck loading car](/images/transmission-slipping-on-highway-can-i-make-it-home-or-tow/mid.jpg)
 *Photo: Pexels*
- Tow?
 
 Yes, for most cars. A flatbed lifts all four wheels off the ground so the transmission never turns, and that is the safest way to move a damaged one.
 

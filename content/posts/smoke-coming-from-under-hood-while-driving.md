@@ -47,10 +47,10 @@ White smoke or steam usually means coolant, blue-gray smoke means burning oil, a
 
 No. Even a quarter mile can turn a cheap repair into a destroyed engine or a car fire.
 
-If the smoke is steam from coolant, driving overheated can warp the cylinder head or kill the head gasket. That takes a $200 hose replacement and turns it into a $2,000 to $4,000 engine repair. If it's oil or fuel on a hot exhaust manifold, you're one drip away from flames. The only exception is moving the car a few car-lengths to
+If the smoke is steam from coolant, driving overheated can warp the cylinder head or kill the head gasket. That takes a $200 hose replacement and turns it into a $2,000 to $4,000 engine repair. If it's oil or fuel on a hot exhaust manifold, you're one drip away from flames. The only exception is moving the car a few car-lengths to get out of a travel lane, and only if you have to.
+
 ![mechanic car repair](/images/smoke-coming-from-under-hood-while-driving/mid.jpg)
 *Photo: Pexels*
- get out of a travel lane, and only if you have to.
 
 Wait at least 30 minutes before you or a mechanic touches anything under the hood. A hot radiator cap can spray boiling coolant. If it was just steam and the car has cooled completely, you can check the coolant reservoir level, but never open the radiator cap while it's warm.
 

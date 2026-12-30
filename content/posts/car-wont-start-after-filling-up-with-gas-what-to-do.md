@@ -52,10 +52,10 @@ Move the car away from the pump if you can push it or coast it in neutral. A no-
 
 Do not sit in the car with the windows up if you smell raw gasoline strongly inside the cabin. Step out and stand a safe distance away. A faint fuel smell after filling is normal. A strong, persistent smell is not.
 
-For overnight situations or if you are stuck somewhere less familiar, [this guide on waiting
+For overnight situations or if you are stuck somewhere less familiar, [this guide on waiting safely for a tow at night](/car-wont-start-parking-lot-night-safe-to-wait-for-tow/) covers what to do while you wait.
+
 ![mechanic car engine diagnostic](/images/car-wont-start-after-filling-up-with-gas-what-to-do/mid.jpg)
 *Photo: Pexels*
- safely for a tow at night](/car-wont-start-parking-lot-night-safe-to-wait-for-tow/) covers what to do while you wait.
 
 ## Could This Be Something More Serious Than the EVAP System?
 

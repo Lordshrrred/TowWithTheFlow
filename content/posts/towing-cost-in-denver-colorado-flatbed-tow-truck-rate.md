@@ -56,11 +56,11 @@ Common add-ons in the Denver area:
 - **After-hours or weekend surcharge:** Often a flat bump or a higher hourly rate. Details in [towing cost in Denver at night](/towing-cost-in-denver-colorado-at-night/).
 - **Winching or recovery:** If the car is in a ditch, on an embankment, or stuck in a snowbank, expect a separate winch charge. This is common along I-70 and the foothills west of C-470.
 - **Snow emergency pricing:** When storms hit, demand spikes and so do rates. See [tow truck cost during a Denver snow emergency](/tow-truck-cost-denver-snow-emergency/).
-- **Mountain or grade surcharge:** Pulling a car out of the foothills or up toward F
+- **Mountain or grade surcharge:** Pulling a car out of the foothills or up toward Floyd Hill costs more than a flat city tow.
+- **Storage fees:** If the car sits at a tow yard overnight, daily storage starts accruing. Move it fast.
+
 ![tow truck loading car](/images/towing-cost-in-denver-colorado-flatbed-tow-truck-rate/mid.jpg)
 *Photo: Pexels*
-loyd Hill costs more than a flat city tow.
-- **Storage fees:** If the car sits at a tow yard overnight, daily storage starts accruing. Move it fast.
 
 ## What Should I Ask Before the Tow Truck Is Dispatched?
 

@@ -57,11 +57,11 @@ A breakdown on I-70 near the Colorado Boulevard exit, on I-25 through the Mouset
 Other price drivers:
 
 - **Snow and ice.** Winter storms spike demand and slow every truck. See [towing during a Denver snow emergency](/tow-truck-cost-denver-snow-emergency/).
-- **After hours.** Late-night and holiday calls cost more. D
+- **After hours.** Late-night and holiday calls cost more. Details in [after-hours towing costs in Denver](/towing-cost-denver-colorado-after-hours/).
+- **Long hauls.** Towing to a shop in Boulder, Aurora, or Castle Rock adds real mileage.
+
 ![tow truck loading car](/images/towing-cost-denver-colorado-flatbed-2/mid.jpg)
 *Photo: Pexels*
-etails in [after-hours towing costs in Denver](/towing-cost-denver-colorado-after-hours/).
-- **Long hauls.** Towing to a shop in Boulder, Aurora, or Castle Rock adds real mileage.
 
 ## How Do I Avoid Overpaying for a Flatbed in Denver?
 

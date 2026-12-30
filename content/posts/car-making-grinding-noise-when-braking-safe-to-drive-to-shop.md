@@ -61,10 +61,10 @@ Then check three things:
 
 A useful trick: look through the wheel spokes at the rotor. A deep groove, a shiny blued ring, or a rotor that looks scored like a record means the damage is already well along.
 
-For the drive-or-tow decision in more detail, see [Car Making Grinding Noise When Braking: Safe to Drive or Tow?](/car-making-grinding-nois
+For the drive-or-tow decision in more detail, see [Car Making Grinding Noise When Braking: Safe to Drive or Tow?](/car-making-grinding-noise-when-braking-safe-to-drive-or-tow/).
+
 ![car wheel brake inspection](/images/car-making-grinding-noise-when-braking-safe-to-drive-to-shop/mid.jpg)
 *Photo: Pexels*
-e-when-braking-safe-to-drive-or-tow/).
 
 ## When Should I Call a Tow Instead of Driving?
 

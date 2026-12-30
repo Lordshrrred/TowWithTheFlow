@@ -42,10 +42,10 @@ The at-fault insurer is not obligated to pay storage fees that piled up because 
 
 ## Can You Negotiate or Dispute an Impound Release Fee?
 
-Yes, in some cases. Many states have laws capping what a towing company or impound lot can charge for a police-ordered tow. California, Texas, and Illinois all have rate regulations for non-consent tows, meaning the tow was ordered by police without your permission. If you were towed without consent and the lot is charging above the posted regulated rate, that is a disputable overcharge. Ask for the lot's posted rate sheet. They are l
+Yes, in some cases. Many states have laws capping what a towing company or impound lot can charge for a police-ordered tow. California, Texas, and Illinois all have rate regulations for non-consent tows, meaning the tow was ordered by police without your permission. If you were towed without consent and the lot is charging above the posted regulated rate, that is a disputable overcharge. Ask for the lot's posted rate sheet. They are legally required to display it in most states.
+
 ![tow truck loading car](/images/tow-truck-impound-lot-release-fee-who-covers-that/mid.jpg)
 *Photo: Pexels*
-egally required to display it in most states.
 
 If you believe you were overcharged, file a complaint with your state's consumer protection office or department of transportation. You still need to pay to get your car out first. Most jurisdictions require payment before release, even if a dispute is pending. You can often negotiate storage fees down if the car sat because of an insurance dispute or an administrative delay outside your control. Ask directly. The worst they say is no.
 

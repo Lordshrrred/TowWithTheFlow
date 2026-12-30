@@ -46,10 +46,10 @@ Move at least 100 feet away from the tracks, and stand at that 45-degree angle f
 
 Train strikes cause cars to be thrown and shredded violently. Steel and glass travel much farther than most people expect. Getting to the far side of a guardrail, a concrete barrier, or even a roadside ditch puts a physical barrier between you and that debris field. If you can see a train coming, move faster. If you cannot see one but can hear one or feel vibration in the ground, move just as fast.
 
-Do not go 
+Do not go back for anything inside the car. Not your phone, not your wallet, not your dog. If your dog is in the car, open the door and get it out before you move away, but do it fast and do not linger.
+
 ![mechanic car engine diagnostic](/images/stuck-on-railroad-tracks-car-wont-start-what-to-do/mid.jpg)
 *Photo: Pexels*
-back for anything inside the car. Not your phone, not your wallet, not your dog. If your dog is in the car, open the door and get it out before you move away, but do it fast and do not linger.
 
 ## What Happens to My Car After the Train Passes or the Threat Is Cleared?
 

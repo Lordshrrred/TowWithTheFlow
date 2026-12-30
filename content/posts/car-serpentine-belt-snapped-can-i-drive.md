@@ -42,10 +42,10 @@ Your power steering loss is also a real safety issue, not just an inconvenience.
 
 ## What Should I Do Right Now on the Side of the Road?
 
-Get completely off the road first. If you felt the belt snap while moving, coast to the shoulder or an exit ramp. Do not try to limp to a parking lot if it requires more than a few hundred feet o
+Get completely off the road first. If you felt the belt snap while moving, coast to the shoulder or an exit ramp. Do not try to limp to a parking lot if it requires more than a few hundred feet of driving.
+
 ![mechanic car repair](/images/car-serpentine-belt-snapped-can-i-drive/mid.jpg)
 *Photo: Pexels*
-f driving.
 
 Once stopped: turn off the engine immediately. Do not restart it. Turn on your hazard lights. If you are on a highway, stay in the car with your seatbelt on until help arrives, or exit away from traffic and stand behind a guardrail. Call your roadside assistance provider or a tow truck.
 

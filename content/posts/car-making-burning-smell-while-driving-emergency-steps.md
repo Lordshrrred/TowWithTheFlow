@@ -48,10 +48,10 @@ The smell tells you a lot. Here are the most common sources and what they mean:
 
 ## Can I Drive Home or Do I Need a Tow?
 
-In most cases, no. Drive home only if you have identified the exact cause, confirmed it is minor, and the smell has completely stopped. A dragging brake, burning oil, overheating coolant, or any electrical burning smell means you call a tow 
+In most cases, no. Drive home only if you have identified the exact cause, confirmed it is minor, and the smell has completely stopped. A dragging brake, burning oil, overheating coolant, or any electrical burning smell means you call a tow truck, not a mechanic from the driver's seat.
+
 ![roadside emergency equipment](/images/car-making-burning-smell-while-driving-emergency-steps/mid.jpg)
 *Photo: Pexels*
-truck, not a mechanic from the driver's seat.
 
 The one exception: you clearly ran over a plastic bag that melted onto your exhaust, the smell dissipated completely after a minute, and there is no smoke, no warning lights, and no other symptoms. Even then, pull over and check underneath before driving further.
 

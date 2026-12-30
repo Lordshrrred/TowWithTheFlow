@@ -49,10 +49,10 @@ One thing that speeds everything up: know your exact cross street before you cal
 
 ## What Will a Tow Actually Cost Me Here?
 
-A short local tow on or near t
+A short local tow on or near the Strip typically runs $75 to $150 for the first few miles, with a per-mile rate of $3 to $5 after that. Night and weekend calls can push the hook-up fee higher. If your car needs to go to a shop in Henderson or the northwest side of town near Summerlin, budget for a longer haul. For a full breakdown of what you're likely to pay, check [towing costs after a breakdown in Las Vegas](/towing-cost-in-las-vegas-nevada-after-breakdown/).
+
 ![mechanic car repair](/images/car-broke-down-on-las-vegas-strip-who-to-call/mid.jpg)
 *Photo: Pexels*
-he Strip typically runs $75 to $150 for the first few miles, with a per-mile rate of $3 to $5 after that. Night and weekend calls can push the hook-up fee higher. If your car needs to go to a shop in Henderson or the northwest side of town near Summerlin, budget for a longer haul. For a full breakdown of what you're likely to pay, check [towing costs after a breakdown in Las Vegas](/towing-cost-in-las-vegas-nevada-after-breakdown/).
 
 If you have no insurance coverage for towing, the out-of-pocket cost on the Strip can sting more than elsewhere in the city because some operators charge a premium for the congestion and difficult access. Get a price confirmed before the truck hooks up.
 

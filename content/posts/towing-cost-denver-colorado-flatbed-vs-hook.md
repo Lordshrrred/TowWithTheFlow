@@ -51,10 +51,10 @@ Flatbed only, no exceptions:
 - Cars with a dead transmission, broken axle, or flat tire
 - Anything in a ditch or after an accident
 
-Stuck in a snowbank or ditch o
+Stuck in a snowbank or ditch on a side street in Park Hill or along Havana? Neither truck helps until you're back on pavement. That's a winch recovery, and it costs extra. See [car stuck in snow ditch in Denver](/car-stuck-in-snow-ditch-denver-how-to-get-towed/).
+
 ![tow truck loading car](/images/towing-cost-denver-colorado-flatbed-vs-hook/mid.jpg)
 *Photo: Pexels*
-n a side street in Park Hill or along Havana? Neither truck helps until you're back on pavement. That's a winch recovery, and it costs extra. See [car stuck in snow ditch in Denver](/car-stuck-in-snow-ditch-denver-how-to-get-towed/).
 
 ## How Do I Make Sure the Right Truck Gets Sent?
 

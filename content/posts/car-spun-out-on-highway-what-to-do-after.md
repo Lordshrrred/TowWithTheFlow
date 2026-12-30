@@ -45,10 +45,10 @@ If you're not certain about any of this, call a tow. A flatbed is the right call
 
 Call police if anyone is hurt, if another vehicle was involved, or if the car is blocking any part of the roadway. You'll also want a police report if you're planning to file an insurance claim, even for a single-car incident.
 
-If the car spun out cleanly, came to rest on the shoulder with no contact and no injuries, a police call is optional. But call your insurance company as soon as you'
+If the car spun out cleanly, came to rest on the shoulder with no contact and no injuries, a police call is optional. But call your insurance company as soon as you're somewhere stable. Document the scene with photos before anything moves: position of the car, tire condition, any skid marks, and any contact points on the vehicle.
+
 ![hazard lights car road](/images/car-spun-out-on-highway-what-to-do-after/mid.jpg)
 *Photo: Pexels*
-re somewhere stable. Document the scene with photos before anything moves: position of the car, tire condition, any skid marks, and any contact points on the vehicle.
 
 For the tow itself, your insurance roadside assistance or a third-party membership like AAA covers a tow from a highway. If you're paying out of pocket, expect a hook-up fee of $50 to $100 plus a per-mile rate. Long highway distances add up fast. [Car broke down on interstate in the middle of nowhere](/car-broke-down-on-interstate-middle-of-nowhere-towing-cost/) covers what those longer tows actually cost.
 

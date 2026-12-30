@@ -57,11 +57,11 @@ Red flags:
 
 - A driver who shows up before you called anyone. Unsolicited tow trucks near a breakdown are a known scam, especially on I-94 and the Southfield Freeway.
 - No price, or "we'll figure it out when we get there."
-- Pressure to sign 
+- Pressure to sign a blank form.
+- Refusal to say where they're taking your car.
+
 ![tow truck loading car](/images/car-broke-down-in-detroit-who-to-call-for-towing/mid.jpg)
 *Photo: Pexels*
-a blank form.
-- Refusal to say where they're taking your car.
 
 Before you hand over keys, get the price in writing or by text, the destination address, and the truck's company name and plate. Photograph the car from all four sides first. If something gets damaged, you'll need that, and [here's what to do if a tow truck damages your car](/what-happens-if-tow-truck-damages-my-car/).
 

@@ -52,10 +52,10 @@ If the car is already at the lot, pay the disputed amount by credit card, get an
 - **Photograph your car** for new damage before you drive off, since disputes sometimes come with scratches.
 - **Don't threaten or argue loudly.** Document instead. Video of an itemized conversation helps more than a shouting match.
 
-If they won't release the car without cash and you're certain the charge is wrong, call your state's towing regulator or local police non-emergency line. Don't us
+If they won't release the car without cash and you're certain the charge is wrong, call your state's towing regulator or local police non-emergency line. Don't use 911 for a billing dispute.
+
 ![tow truck loading car](/images/tow-company-charged-more-than-quoted-on-phone/mid.jpg)
 *Photo: Pexels*
-e 911 for a billing dispute.
 
 ## How Do I Get the Extra Money Back After I Paid?
 

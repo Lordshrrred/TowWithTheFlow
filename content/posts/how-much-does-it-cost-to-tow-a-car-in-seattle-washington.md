@@ -45,10 +45,10 @@ Traffic is the other factor. If your tow truck sits in stop-and-go on I-5 betwee
 
 You pay the full rate out of pocket, and in Seattle that stings. Without roadside assistance through AAA, your insurer, or a motor club, a 10-mile tow inside the city can easily run $150 to $225 before any extras. A longer haul, say from a breakdown near the junction of I-5 and I-405 in Tukwila all the way up to a Ballard repair shop, covers roughly 18 miles and can land close to $300.
 
-Get a firm quote before the truck hooks up. Washington state does not cap tow rates the way some states do, so prices vary widely between operators. 
+Get a firm quote before the truck hooks up. Washington state does not cap tow rates the way some states do, so prices vary widely between operators. The number you get over the phone is negotiable more often than people realize, especially if you are paying cash immediately.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-seattle-washington/mid.jpg)
 *Photo: Pexels*
-The number you get over the phone is negotiable more often than people realize, especially if you are paying cash immediately.
 
 For a closer look at what no-insurance drivers actually pay in Seattle, see [Towing Cost Seattle Washington No Insurance](/towing-cost-seattle-washington-no-insurance-rates/).
 

@@ -46,10 +46,10 @@ Once you report the breakdown, GEICO or their dispatch partner contacts a local 
 
 If you're on a highway at night or in a dangerous spot, move away from traffic immediately and turn on your hazard lights before you do anything else. Your phone call to GEICO can wait 60 seconds while you get safe. For more on staying safe in that situation, see [Car Broke Down on Highway at Night: Safety Tips That Could Save Your Life](/car-broke-down-on-highway-at-night-safety-tips/).
 
-## Does GEICO Roadside Cov
+## Does GEICO Roadside Cover Breakdowns in the Middle of Nowhere?
+
 ![tow truck loading car](/images/geico-roadside-assistance-towing-distance-limit/mid.jpg)
 *Photo: Pexels*
-er Breakdowns in the Middle of Nowhere?
 
 Yes, but the "nearest qualified facility" clause gets complicated when you're genuinely remote. If the nearest open shop is 80 miles away because you broke down in a rural area late on a Sunday, GEICO should cover that full distance because that is the nearest option available. Get the GEICO claims rep to confirm the authorization before the truck hooks up.
 

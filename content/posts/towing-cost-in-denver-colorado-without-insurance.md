@@ -45,10 +45,10 @@ Weather is another multiplier. During a snow emergency or after a major storm, d
 
 ## What If I Need a Tow at Night in Denver With No Roadside Coverage?
 
-You can still get a tow quickly, but you will pay the after-hours rate. Call independent operators before calling a dispatch service or app, because apps often have dynamic pricing and the fee is less transp
+You can still get a tow quickly, but you will pay the after-hours rate. Call independent operators before calling a dispatch service or app, because apps often have dynamic pricing and the fee is less transparent until you confirm the job.
+
 ![tow truck loading car](/images/towing-cost-in-denver-colorado-without-insurance/mid.jpg)
 *Photo: Pexels*
-arent until you confirm the job.
 
 If your car dies on the shoulder of I-70 or US-36 near Wadsworth, stay in your vehicle with hazard lights on until you have confirmed a driver is en route. If you are on a high-speed interchange or feel unsafe on the shoulder, get behind the guardrail and wait. For more on handling a breakdown in the dark in Denver, [Car Broke Down in Denver at Night: Who to Call Right Now](/car-broke-down-in-denver-at-night-who-to-call/) covers exactly what to do step by step.
 

@@ -52,12 +52,12 @@ Get the full price in writing or by text before the truck leaves the lot. Tow-fo
 
 Watch for these:
 
-- **A quote that is only a hookup fee.** "$75 to hook up" can become $250
-![tow truck loading car](/images/tow-truck-cost-houston-texas-no-insurance-2/mid.jpg)
-*Photo: Pexels*
- once mileage and fees appear.
+- **A quote that is only a hookup fee.** "$75 to hook up" can become $250 once mileage and fees appear.
 - **Unsolicited trucks.** Some drivers cruise freeways and show up uninvited. If you did not call them, do not accept the tow.
 - **Vague storage or gate fees.** Ask whether there are any, and what they are per day.
+
+![tow truck loading car](/images/tow-truck-cost-houston-texas-no-insurance-2/mid.jpg)
+*Photo: Pexels*
 
 If a company changes the price at the scene, you have options. Read [tow company charged more than quoted on phone](/tow-company-charged-more-than-quoted-on-phone/) before you pay.
 

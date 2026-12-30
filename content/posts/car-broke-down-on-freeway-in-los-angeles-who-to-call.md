@@ -46,10 +46,10 @@ FSP can push or tow your car to the nearest freeway exit. They will not take you
 
 Call a private tow company directly. A local freeway tow in LA typically runs $75 to $150 for the hook-up and first few miles, plus $3 to $5 per mile after that. If you are stuck on the 405 near the Getty and your shop is in Burbank, budget for 15 to 20 miles of towing on top of the base rate. Traffic does not change the mileage cost, but it can slow response time significantly. For a full look at what you will pay without coverage, check [tow truck cost Los Angeles no insurance](/tow-truck-cost-los-angeles-no-insurance/).
 
-Search "tow truck near me" on Google Maps right now. Call two companies, get a quote
+Search "tow truck near me" on Google Maps right now. Call two companies, get a quote from each, and confirm they can reach your exact location. Tell them the freeway, direction, and the nearest on-ramp or cross street so they can find you without guessing.
+
 ![mechanic car repair](/images/car-broke-down-on-freeway-in-los-angeles-who-to-call/mid.jpg)
 *Photo: Pexels*
- from each, and confirm they can reach your exact location. Tell them the freeway, direction, and the nearest on-ramp or cross street so they can find you without guessing.
 
 ## Where Exactly Should I Position My Car and Myself While I Wait?
 

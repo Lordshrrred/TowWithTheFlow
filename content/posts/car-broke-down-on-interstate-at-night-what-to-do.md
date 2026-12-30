@@ -50,10 +50,10 @@ For a fuller breakdown of this specific judgment call, see [Car Died on Highway 
 
 Call 911 first to report your location and get a highway patrol response. Then call your roadside assistance provider (AAA, your insurance company, or a credit card benefit if you have one). If you have none of those, search "tow truck" plus the nearest city or interstate name to find a 24-hour service.
 
-On heavil
+On heavily traveled interstates near metro areas, a tow truck typically arrives within 30 to 60 minutes. On rural interstates, it can be 90 minutes or longer. Highway patrol response is usually faster. For realistic wait time expectations, [How Long Does It Take for a Tow Truck to Arrive](/how-long-does-it-take-for-a-tow-truck-to-arrive/) has the full picture.
+
 ![hazard triangle road safety](/images/car-broke-down-on-interstate-at-night-what-to-do/mid.jpg)
 *Photo: Pexels*
-y traveled interstates near metro areas, a tow truck typically arrives within 30 to 60 minutes. On rural interstates, it can be 90 minutes or longer. Highway patrol response is usually faster. For realistic wait time expectations, [How Long Does It Take for a Tow Truck to Arrive](/how-long-does-it-take-for-a-tow-truck-to-arrive/) has the full picture.
 
 If you have no cell service at all, your options narrow fast. Some interstates still have emergency call boxes mounted on blue signs along the shoulder, typically every mile. Walking to one is safer than walking along the roadway itself, so stay as far from the lanes as possible and move in the same direction as traffic so you can see what is coming.
 

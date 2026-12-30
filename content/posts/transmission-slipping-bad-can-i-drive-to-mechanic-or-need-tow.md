@@ -49,10 +49,10 @@ If you're on a freeway shoulder, get away from traffic and read [Car Died on Hig
 
 Not the answer, but it changes what's likely wrong. Slipping usually means low or burnt fluid, worn clutch packs, or a failing torque converter in a traditional automatic. In a CVT (common in Nissan, Subaru, and Honda models), slipping can feel like a rubber-band surge or a whine, and it often means a worn belt or pulley. CVTs are the least forgiving of continued driving.
 
-Dual-clutch transmissions, such as VW and Audi DSG units, usually shudder or hesitate rather than slip like a traditional automatic. Hesita
+Dual-clutch transmissions, such as VW and Audi DSG units, usually shudder or hesitate rather than slip like a traditional automatic. Hesitation at low speed is still a reason to stop driving.
+
 ![tow truck loading car](/images/transmission-slipping-bad-can-i-drive-to-mechanic-or-need-tow/mid.jpg)
 *Photo: Pexels*
-tion at low speed is still a reason to stop driving.
 
 A manual with a slipping clutch behaves differently: you press the gas, the revs climb, and the car doesn't follow. That is a worn clutch disc, and you can sometimes limp a short distance in a lower gear, but a clutch that slips badly will leave you stranded without warning.
 

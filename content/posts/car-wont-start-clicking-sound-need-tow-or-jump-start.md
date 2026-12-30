@@ -46,10 +46,10 @@ You can sometimes get a seized starter to fire one more time by tapping it firml
 
 ## Are the Battery Terminals the Real Problem?
 
-Corroded or loose terminals cause the same rapid-clicking symptom as a dead battery and get misdiagnosed constantly. Before you jump to conclusio
+Corroded or loose terminals cause the same rapid-clicking symptom as a dead battery and get misdiagnosed constantly. Before you jump to conclusions, look at the two terminals on top of the battery. White or blue-green powdery buildup on the posts means high resistance, and high resistance starves the starter of current even if the battery itself has a full charge.
+
 ![tow truck loading car](/images/car-wont-start-clicking-sound-need-tow-or-jump-start/mid.jpg)
 *Photo: Pexels*
-ns, look at the two terminals on top of the battery. White or blue-green powdery buildup on the posts means high resistance, and high resistance starves the starter of current even if the battery itself has a full charge.
 
 If you have water and a stiff brush or even a rag, wipe the terminals down. Loosen the cable clamps, wiggle them, and retighten them snugly. Then try the key again. This fix costs nothing and takes two minutes. If the car starts, you got lucky. Still get the battery and terminals properly cleaned and tested within the next day or two.
 

@@ -42,10 +42,10 @@ Save every receipt. Take a photo of the tow invoice before the driver leaves. Di
 
 ## Does GEICO Roadside Cover More Than Just Towing?
 
-Yes. GEICO's roadside assistance package includes towing, lockout service, flat tire change (to your spare), jump start, fuel delivery, and winching 
+Yes. GEICO's roadside assistance package includes towing, lockout service, flat tire change (to your spare), jump start, fuel delivery, and winching if you're stuck in a ditch or snow. Each of those benefits carries its own dollar cap or usage condition. The towing benefit is the one most people hit the ceiling on because towing is simply the most expensive service in the package.
+
 ![tow truck loading car](/images/geico-roadside-assistance-towing-how-much-will-they-pay/mid.jpg)
 *Photo: Pexels*
-if you're stuck in a ditch or snow. Each of those benefits carries its own dollar cap or usage condition. The towing benefit is the one most people hit the ceiling on because towing is simply the most expensive service in the package.
 
 Winching, for example, is usually limited to extraction within a certain distance from a road. If you're seriously off-road, GEICO may decline to cover it. Read the specific language on your declarations page rather than assuming the roadside package handles every situation.
 

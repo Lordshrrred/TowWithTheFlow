@@ -44,10 +44,10 @@ A locksmith also makes sense if your car uses a transponder key, a proximity fob
 
 Yes. All three AAA membership tiers (Classic, Plus, and Premier) include lockout service at no per-call charge, as long as you have not burned through your annual service call limit. Classic members get four calls per year total across all services. If a technician cannot open the door, AAA will cover a tow to a dealership instead.
 
-I
+If you are weighing whether a AAA membership makes financial sense overall, [comparing AAA membership cost to paying out of pocket for a tow](/how-much-does-aaa-membership-cost-compared-to-paying-for-tow/) lays out the real numbers. A single avoided locksmith visit gets you halfway to breaking even on a Classic membership.
+
 ![roadside assistance car](/images/locked-keys-in-car-roadside-assistance-or-locksmith-which-is-cheaper/mid.jpg)
 *Photo: Pexels*
-f you are weighing whether a AAA membership makes financial sense overall, [comparing AAA membership cost to paying out of pocket for a tow](/how-much-does-aaa-membership-cost-compared-to-paying-for-tow/) lays out the real numbers. A single avoided locksmith visit gets you halfway to breaking even on a Classic membership.
 
 ## What Should I Do Right Now While I Am Standing Outside My Car?
 

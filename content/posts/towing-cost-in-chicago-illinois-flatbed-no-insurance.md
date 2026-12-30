@@ -45,10 +45,10 @@ Get a written or verbal price before the truck hooks up. That is the single most
 
 Ask specifically: hook-up fee, per-mile rate, and any surcharges for expressway pickup or after-hours service. Get the total estimate confirmed. When the driver quotes $110 for 5 miles and you end up with a $220 bill, it almost always comes from undisclosed surcharges that were never mentioned. Ask about them explicitly.
 
-Without insurance, you lose a key layer of protection because your insurer cannot dispute 
+Without insurance, you lose a key layer of protection because your insurer cannot dispute the invoice on your behalf. That means you need to do the verification work yourself before the job starts, not after.
+
 ![tow truck loading car](/images/towing-cost-in-chicago-illinois-flatbed-no-insurance/mid.jpg)
 *Photo: Pexels*
-the invoice on your behalf. That means you need to do the verification work yourself before the job starts, not after.
 
 ## Is a Flatbed Actually Necessary, or Can I Save Money With a Different Truck?
 

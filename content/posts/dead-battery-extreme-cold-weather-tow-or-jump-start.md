@@ -48,10 +48,10 @@ Use good cables, not the thin bargain-bin ones. In extreme cold, undersized jump
 4. Let the donor vehicle run for three to five minutes before attempting to start the dead car.
 5. If it starts, keep the engine running for at least 15 to 20 minutes to let the alternator push charge back into the battery before you shut it off again.
 
-In temperatures below minus 10°F
+In temperatures below minus 10°F, even this process may fail on a marginal battery. If the car doesn't start after two attempts with a healthy donor vehicle, stop trying. You risk overheating the donor's charging system and you're not going to change the outcome. Call for a tow.
+
 ![mechanic checking car battery](/images/dead-battery-extreme-cold-weather-tow-or-jump-start/mid.jpg)
 *Photo: Pexels*
-, even this process may fail on a marginal battery. If the car doesn't start after two attempts with a healthy donor vehicle, stop trying. You risk overheating the donor's charging system and you're not going to change the outcome. Call for a tow.
 
 ## When Is Towing the Right Call Instead of a Jump Start?
 

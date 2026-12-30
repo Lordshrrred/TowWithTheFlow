@@ -42,10 +42,10 @@ Read [Does GEICO Cover Towing After an Accident?](/does-geico-cover-towing-after
 
 ## How Do I Actually Use GEICO Roadside Assistance When I'm Stuck?
 
-Call GEICO's roadside dispatch line from the GEICO mobile app or your policy documents. The app is the fastest path: open it, tap "Roadside Assistance," and enter your location. GEICO dispatches a contracted tow provider to your location. You do not pay the driver di
+Call GEICO's roadside dispatch line from the GEICO mobile app or your policy documents. The app is the fastest path: open it, tap "Roadside Assistance," and enter your location. GEICO dispatches a contracted tow provider to your location. You do not pay the driver directly in most cases. GEICO settles with the provider up to your covered limit, and if the bill runs over, the driver will collect the balance from you before releasing your vehicle.
+
 ![tow truck loading car](/images/does-geico-roadside-assistance-cover-towing-cost/mid.jpg)
 *Photo: Pexels*
-rectly in most cases. GEICO settles with the provider up to your covered limit, and if the bill runs over, the driver will collect the balance from you before releasing your vehicle.
 
 Keep your policy number and the app handy before you need them. If you are waiting on the shoulder of a busy highway, get as far from traffic as possible and stay behind the guardrail if one is present. For more on safely waiting for a tow, see [How to Stay Safe Waiting for a Tow Truck on the Highway](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 

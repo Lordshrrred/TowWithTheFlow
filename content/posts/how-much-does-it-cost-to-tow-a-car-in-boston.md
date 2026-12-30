@@ -56,10 +56,10 @@ Yes. Highway tows and downtown tows cost differently, and the stretch of road ma
 
 Side streets in the North End, Back Bay, or Beacon Hill are harder. Narrow one-way streets, resident parking, and double-parked cars slow a truck down, and some companies charge extra for tight-access pickups. A tow from Dorchester to a shop in Quincy is a short hop. A tow from Boston to Worcester is a long haul priced almost entirely by the mile.
 
-If you are on a highway, stay put and call fo
+If you are on a highway, stay put and call for help. Our page on [who to call when your car breaks down on a Boston highway](/car-broke-down-on-boston-highway-who-to-call/) covers the first moves.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-boston/mid.jpg)
 *Photo: Pexels*
-r help. Our page on [who to call when your car breaks down on a Boston highway](/car-broke-down-on-boston-highway-who-to-call/) covers the first moves.
 
 ## Will My Insurance or AAA Cover the Tow?
 

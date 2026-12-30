@@ -57,10 +57,10 @@ Then:
 
 If the car is rolling and you can't stop it, steer to the curb and use the parking brake. Do not stand behind or in front of a car on a grade. If it's blocking traffic on a narrow street, call 911.
 
-## What Should 
+## What Should I Tell the Tow Company Before They Come?
+
 ![tow truck loading car](/images/tow-truck-cost-seattle-washington-steep-hill/mid.jpg)
 *Photo: Pexels*
-I Tell the Tow Company Before They Come?
 
 Tell them exactly where you are, that it's a steep grade, and whether the car runs, steers, and rolls. These details decide the truck type and the price.
 

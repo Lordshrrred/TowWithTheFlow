@@ -36,10 +36,10 @@ A standard wheel-lift tow is usually fine unless your vehicle has all-wheel driv
 
 ## What Do I Do Right Now at the Scene?
 
-First, call the police and file a theft report. You need that report number for your insurance claim. Without it, most comprehensive insurance policies will not cover the repair, which typically runs $1,000 to $3,000 depending on the vehicle. Catalytic converters on Toyota Prius, Honda Element, Ford F-250 with a diesel particulate filter setup, and many trucks are among the most frequently targeted because they contain higher concentratio
+First, call the police and file a theft report. You need that report number for your insurance claim. Without it, most comprehensive insurance policies will not cover the repair, which typically runs $1,000 to $3,000 depending on the vehicle. Catalytic converters on Toyota Prius, Honda Element, Ford F-250 with a diesel particulate filter setup, and many trucks are among the most frequently targeted because they contain higher concentrations of palladium and rhodium.
+
 ![tow truck loading car](/images/catalytic-converter-stolen-car-wont-start-can-it-be-towed/mid.jpg)
 *Photo: Pexels*
-ns of palladium and rhodium.
 
 Take photos of the undercarriage damage before the tow truck arrives. Get a wide shot showing the cut pipe and close-ups of the cut ends and any dangling wires. Email them to yourself immediately so they're timestamped. Then call your insurance company. Converter theft is covered under comprehensive coverage, not collision, so your deductible may be lower than you expect. If you're waiting for the tow and the car is in a vulnerable location, [here's what to do when you're stranded in an unfamiliar area at night](/stranded-in-unfamiliar-area-at-night-car-broke-down-safety-tips/) while you wait.
 

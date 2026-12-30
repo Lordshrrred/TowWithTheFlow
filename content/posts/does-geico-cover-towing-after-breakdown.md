@@ -42,10 +42,10 @@ Before you call, get as specific as possible about your location. Street interse
 
 ## What If I Don't Have GEICO Roadside Service and Need a Tow Right Now?
 
-You call a private tow truck and pay out of pocket. A local tow typically runs $75 to $125 for the hook-up fee plus $3 t
+You call a private tow truck and pay out of pocket. A local tow typically runs $75 to $125 for the hook-up fee plus $3 to $7 per mile after the first few. A 10-mile tow can easily land at $125 to $175 depending on your area. Some credit cards, like certain Chase and Amex cards, include roadside assistance as a cardholder benefit. Check your wallet before calling a tow company.
+
 ![tow truck loading car](/images/does-geico-cover-towing-after-breakdown/mid.jpg)
 *Photo: Pexels*
-o $7 per mile after the first few. A 10-mile tow can easily land at $125 to $175 depending on your area. Some credit cards, like certain Chase and Amex cards, include roadside assistance as a cardholder benefit. Check your wallet before calling a tow company.
 
 If you have comprehensive or collision coverage through GEICO, those cover damage to your car in accidents and weather events. They do not cover a tow when your engine just dies on you. That is exactly what ERS is for. If you want to know what a tow costs when you're paying without any coverage, [here's what a tow truck costs without insurance](/how-much-does-a-tow-truck-cost-without-insurance/).
 

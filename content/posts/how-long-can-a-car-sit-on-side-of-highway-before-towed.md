@@ -55,11 +55,11 @@ Get help moving and make the car look disabled, not abandoned. You can buy yours
 1. **Turn on your hazards** and leave them on. Run them until the battery quits or help arrives.
 2. **Pull as far right as possible.** Steer the wheels away from traffic so a hit pushes the car off the road, not into lanes.
 3. **Call for help immediately.** Use your roadside plan, your insurer's app, or a local tow company. In an emergency, 911 will route you to highway patrol.
-4. **Stay near the car, but out of the line of traffic.** The safest spot is usually well behind the guardrail, upwind of the car. Only stay inside with your seatbelt on if t
+4. **Stay near the car, but out of the line of traffic.** The safest spot is usually well behind the guardrail, upwind of the car. Only stay inside with your seatbelt on if the shoulder is tight and exiting is riskier.
+5. **Leave a note if you must walk off.** Put your name, phone number, and "waiting on tow, arriving [time]" on the dashboard. It won't stop a tow if you're a hazard, but it can prevent an abandoned-vehicle flag.
+
 ![tow truck loading car](/images/how-long-can-a-car-sit-on-side-of-highway-before-towed/mid.jpg)
 *Photo: Pexels*
-he shoulder is tight and exiting is riskier.
-5. **Leave a note if you must walk off.** Put your name, phone number, and "waiting on tow, arriving [time]" on the dashboard. It won't stop a tow if you're a hazard, but it can prevent an abandoned-vehicle flag.
 
 If you plan to leave the car overnight to get help, call the highway patrol non-emergency line for that area first and report the location. A logged report often delays the tow. Don't assume it will, though.
 

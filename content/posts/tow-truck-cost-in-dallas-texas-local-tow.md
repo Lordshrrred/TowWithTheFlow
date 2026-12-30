@@ -56,12 +56,12 @@ Distance, truck type, time of day, and pickup location are what move the price. 
 The main factors:
 
 - **Flatbed vs. hook and chain:** All-wheel-drive vehicles, low sports cars, and most newer automatics should go on a flatbed. Dragging them can damage the drivetrain. See [hook and chain vs. flatbed costs in Dallas](/towing-cost-in-dallas-texas-hook-and-chain-vs-flatbed/).
-- **Time of day:** Nights, weekends, and holid
-![tow truck loading car](/images/tow-truck-cost-in-dallas-texas-local-tow/mid.jpg)
-*Photo: Pexels*
-ays carry surcharges. Details in [after-hours tow costs in Dallas](/tow-truck-cost-dallas-texas-after-business-hours/).
+- **Time of day:** Nights, weekends, and holidays carry surcharges. Details in [after-hours tow costs in Dallas](/tow-truck-cost-dallas-texas-after-business-hours/).
 - **Rush hour:** Slow traffic on I-35E or the Mixmaster near downtown can raise wait times and sometimes the bill.
 - **Destination:** Towing to your home in Plano costs less than towing to a shop in Fort Worth.
+
+![tow truck loading car](/images/tow-truck-cost-in-dallas-texas-local-tow/mid.jpg)
+*Photo: Pexels*
 
 ## How Do I Avoid Getting Overcharged on a Dallas Tow?
 

@@ -58,12 +58,12 @@ If limp mode comes back immediately or does not clear:
 
 1. Do not try to muscle past the speed limiter by flooring the gas. It will not work and you risk overheating.
 2. Turn on your hazard lights.
-3. If you are on a highway, exit at the next off-ramp. Do not stay on the interstate in limp mode. Other drivers exp
-![mechanic car repair](/images/car-wont-go-over-30-mph-limp-mode/mid.jpg)
-*Photo: Pexels*
-ect highway speeds and a car doing 30 mph in traffic is a serious hazard.
+3. If you are on a highway, exit at the next off-ramp. Do not stay on the interstate in limp mode. Other drivers expect highway speeds and a car doing 30 mph in traffic is a serious hazard.
 4. Call a shop and describe the symptoms. Most shops can give you a rough idea of likely causes over the phone.
 5. If you cannot safely reach a shop, call a tow.
+
+![mechanic car repair](/images/car-wont-go-over-30-mph-limp-mode/mid.jpg)
+*Photo: Pexels*
 
 If you ended up broken down on a highway before you could exit, check out the steps in [Broken Down on Highway at Night](/broken-down-on-highway-at-night-safety-tips-what-to-do/) for staying safe until help arrives.
 

@@ -52,10 +52,10 @@ Ask for the total price, not just the hookup fee. A good dispatcher can give you
 3. "Do you charge extra for a highway pickup or after hours?"
 4. "What forms of payment do you take?"
 
-Write down the company name and the quoted price. When the truck shows up, confirm the name on the truck matches. Predatory operators sometimes circle breakdowns, especially on I-95, and show up unrequested. If you didn't call them, don't let them hook up. If you're stuck on the highway and unsure who to call, [this guide to who to call on a Jacksonville highway](/car-broke-down-on-jacksonville-highway-who-to-c
+Write down the company name and the quoted price. When the truck shows up, confirm the name on the truck matches. Predatory operators sometimes circle breakdowns, especially on I-95, and show up unrequested. If you didn't call them, don't let them hook up. If you're stuck on the highway and unsure who to call, [this guide to who to call on a Jacksonville highway](/car-broke-down-on-jacksonville-highway-who-to-call/) covers your options.
+
 ![tow truck loading car](/images/towing-cost-in-jacksonville-florida-local-tow/mid.jpg)
 *Photo: Pexels*
-all/) covers your options.
 
 ## Does My Insurance or Membership Already Cover the Tow?
 

@@ -56,10 +56,10 @@ The most common causes are a failed pump or belt on hydraulic systems, and a fai
 - **Failed EPS motor or control module.** A steering warning light, often a steering wheel icon in amber or red, comes on.
 - **Electrical loss.** A dying alternator can drop system voltage until EPS shuts down as a protection. If the battery light was on first, read [alternator died while driving: symptoms and what happens next](/alternator-died-while-driving-symptoms-what-happens-next/).
 
-Some EPS cars reset themselves after a restart. Do not trust that. If ass
+Some EPS cars reset themselves after a restart. Do not trust that. If assist drops once, it can drop again at the worst moment.
+
 ![roadside emergency equipment](/images/power-steering-failed-while-driving-emergency/mid.jpg)
 *Photo: Pexels*
-ist drops once, it can drop again at the worst moment.
 
 ## Is It Safe to Keep Driving to a Shop?
 

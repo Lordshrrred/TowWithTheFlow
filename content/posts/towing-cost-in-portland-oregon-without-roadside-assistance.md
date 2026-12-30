@@ -50,10 +50,10 @@ Call two or three companies and get a total price quoted before anyone is dispat
 2. **Ask for the all-in number.** Say: "What's the total to tow from [address] to [shop], including hookup, mileage, and any surcharges?"
 3. **Confirm the truck type.** Flatbed or wheel lift.
 4. **Get an ETA and a company name.** Match the truck to the name when it arrives.
-5. **Decide your destination first.** Know the shop address before you call. Towing t
+5. **Decide your destination first.** Know the shop address before you call. Towing to your home is often cheaper than towing to a shop across town, and you can arrange the repair later.
+
 ![tow truck loading car](/images/towing-cost-in-portland-oregon-without-roadside-assistance/mid.jpg)
 *Photo: Pexels*
-o your home is often cheaper than towing to a shop across town, and you can arrange the repair later.
 
 If you have a card with benefits, check it. Some credit cards and phone-based memberships include roadside coverage you forgot about. Five minutes of checking can save $150.
 

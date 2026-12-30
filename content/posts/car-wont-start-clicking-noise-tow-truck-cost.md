@@ -58,10 +58,10 @@ Here's a quick reference:
 
 After-hours calls, typically anything after 6 p.m. or on weekends, add $25 to $50 to the base rate at most companies. Highway breakdowns sometimes cost more because the driver needs to stage safely and may require a faster response.
 
-If you have roadside assistance through your insurance, AAA, or your vehicle's m
+If you have roadside assistance through your insurance, AAA, or your vehicle's manufacturer program, a local tow may cost you nothing out of pocket. Check your coverage before you call a private tow company. Your insurer's app or the number on your insurance card is the fastest way to confirm.
+
 ![tow truck loading car](/images/car-wont-start-clicking-noise-tow-truck-cost/mid.jpg)
 *Photo: Pexels*
-anufacturer program, a local tow may cost you nothing out of pocket. Check your coverage before you call a private tow company. Your insurer's app or the number on your insurance card is the fastest way to confirm.
 
 ## Is It Safe to Wait in My Car While I Call for a Tow?
 

@@ -54,10 +54,10 @@ Traffic matters too, though not directly. Seattle tow operators charge by the mi
 
 Bridge tolls are a separate line item. If your car needs to cross the SR-520 floating bridge or the Tacoma Narrows, that toll is typically passed through to you on top of the mileage rate. The [Seattle towing and bridge tolls breakdown](/towing-cost-seattle-washington-bridge-tolls/) covers exactly what gets added and when.
 
-Mountain Pass situations are in a different cost category entirely. If you break down on US-2 near Ste
+Mountain Pass situations are in a different cost category entirely. If you break down on US-2 near Stevens Pass or on SR-20 heading toward Winthrop, those hauls can run $400 to $800 or more. A flatbed is almost always required for mountain terrain, and the per-mile rate increases.
+
 ![tow truck loading car](/images/towing-cost-seattle-washington-flatbed-vs-wheel-lift/mid.jpg)
 *Photo: Pexels*
-vens Pass or on SR-20 heading toward Winthrop, those hauls can run $400 to $800 or more. A flatbed is almost always required for mountain terrain, and the per-mile rate increases.
 
 ## Can I Negotiate the Price, and Does Insurance Cover Either Truck Type?
 

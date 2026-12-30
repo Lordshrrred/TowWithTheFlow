@@ -62,10 +62,10 @@ One practical tip: ask for the **total price to your destination**, not just the
 
 ## What Do I Do Right Now If My Car Breaks Down in Charlotte?
 
-Get the car out of traffic first, then call for a tow. On I-77, I-85, or I-485,
+Get the car out of traffic first, then call for a tow. On I-77, I-85, or I-485, pull as far onto the shoulder as you can, turn on your hazards, and stay in the car with your seatbelt on if traffic is close. If you can't get safe, call 911.
+
 ![tow truck loading car](/images/towing-cost-in-charlotte-north-carolina-flatbed/mid.jpg)
 *Photo: Pexels*
- pull as far onto the shoulder as you can, turn on your hazards, and stay in the car with your seatbelt on if traffic is close. If you can't get safe, call 911.
 
 Then:
 

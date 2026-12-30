@@ -44,10 +44,10 @@ Attach only to a proper recovery point. On most trucks and SUVs this is a tow ho
 
 A basic mud pull-out with a standard tow truck runs about $75 to $150 in most areas. If the truck needs to use a winch, or if you are significantly off the road surface, expect $150 to $300 or more. Recovery jobs in remote areas where the tow truck itself has to go off-road can push higher still.
 
-If you have roadside assistance through your insurer, check your policy limits before assuming it is fully covered. Some plans cap winch recovery or treat it as a tow rather than a simple service call. For a deeper look at what insurance actually covers in these situations, see [what your insurance pays for a tow when the car is not driveable](/does-insurance-cover-towing-if-car-is-not-driveable/). If you are paying out of pocket, [knowing whether you can negotiate the price after the fact
+If you have roadside assistance through your insurer, check your policy limits before assuming it is fully covered. Some plans cap winch recovery or treat it as a tow rather than a simple service call. For a deeper look at what insurance actually covers in these situations, see [what your insurance pays for a tow when the car is not driveable](/does-insurance-cover-towing-if-car-is-not-driveable/). If you are paying out of pocket, [knowing whether you can negotiate the price after the fact](/can-you-negotiate-tow-truck-price-after-breakdown/) is worth reading before you sign anything.
+
 ![mechanic car repair](/images/car-stuck-in-mud-on-side-of-road-who-to-call/mid.jpg)
 *Photo: Pexels*
-](/can-you-negotiate-tow-truck-price-after-breakdown/) is worth reading before you sign anything.
 
 ## What Do I Do While I Wait for the Tow Truck?
 

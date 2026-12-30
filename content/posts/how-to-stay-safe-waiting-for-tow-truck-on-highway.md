@@ -52,10 +52,10 @@ For nighttime breakdowns specifically, the steps are different enough that they 
 
 Call for your tow first, then call 911 if you are in a genuinely dangerous position (no shoulder, blind curve, construction zone). Dispatchers can send a highway patrol unit to protect your lane or block traffic while you wait.
 
-Give the tow company your exact mile marker or exit number, not just the highway name. On interstates, mile markers are posted on small green signs on the right shoulder every mile. This is the single fastest way to help the driver find you. If you are near an interchange, say so: "northbound I-80, just past the mile 214 marker, before the Route 9 
+Give the tow company your exact mile marker or exit number, not just the highway name. On interstates, mile markers are posted on small green signs on the right shoulder every mile. This is the single fastest way to help the driver find you. If you are near an interchange, say so: "northbound I-80, just past the mile 214 marker, before the Route 9 overpass" is far more useful than "on I-80 near the highway."
+
 ![tow truck loading car](/images/how-to-stay-safe-waiting-for-tow-truck-on-highway/mid.jpg)
 *Photo: Pexels*
-overpass" is far more useful than "on I-80 near the highway."
 
 Stay on the same side of the road as your car, and do not wander toward the tow truck when you see it approaching. Let the driver set up their warning lights and block the lane before you move anywhere near the vehicle or the roadway.
 

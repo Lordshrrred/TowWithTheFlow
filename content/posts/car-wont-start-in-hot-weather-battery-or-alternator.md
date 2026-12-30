@@ -46,10 +46,10 @@ If your car overheated before it stopped starting, that is a third scenario enti
 
 If you have jumper cables or a portable jump starter, try jumping the battery first. A quality portable jump starter like the Noco Boost Plus GB40 can crank a dead battery without another vehicle present and is worth keeping in your trunk for exactly this scenario.
 
-After jumping: if the car runs, drive directly to a shop or an auto parts store. Most AutoZo
+After jumping: if the car runs, drive directly to a shop or an auto parts store. Most AutoZone and O'Reilly locations will test your battery and alternator output for free with a digital load tester. Do not turn the car off until you get there. A shop will check alternator output voltage: a healthy alternator produces 13.8 to 14.7 volts at idle. Below 13 volts means it is not charging adequately.
+
 ![mechanic checking car battery](/images/car-wont-start-in-hot-weather-battery-or-alternator/mid.jpg)
 *Photo: Pexels*
-ne and O'Reilly locations will test your battery and alternator output for free with a digital load tester. Do not turn the car off until you get there. A shop will check alternator output voltage: a healthy alternator produces 13.8 to 14.7 volts at idle. Below 13 volts means it is not charging adequately.
 
 If the car will not jump or dies immediately after jumping, you need a tow. Do not keep cranking a hot engine repeatedly because repeated failed starts can stress a starter motor that is already dealing with heat-soak. Get off the road and call for help. If you broke down on a busy road or highway, [Car Died on Interstate: Who Do I Call First?](/car-died-on-interstate-who-do-i-call-first/) walks through exactly that situation.
 

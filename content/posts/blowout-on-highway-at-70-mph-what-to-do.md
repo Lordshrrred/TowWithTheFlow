@@ -50,10 +50,10 @@ Set out emergency triangles or a flare behind the car if you have them. [Emergen
 
 Call for roadside assistance or a tow truck. A blowout at 70 mph typically shreds the tire and damages the wheel, sometimes the wheel well too. Even if your spare is in good shape, a shredded sidewall or bent rim means your original tire is not just flat, it is destroyed.
 
-Keep your seatbelt on while you wait inside the car. If your car is visible but you are worried about visibility, call 911 and let them know your location, especially at night or in poor weather. On interstate
+Keep your seatbelt on while you wait inside the car. If your car is visible but you are worried about visibility, call 911 and let them know your location, especially at night or in poor weather. On interstates, use mile marker signs to give dispatchers your exact position. Something like "I-40 eastbound, mile marker 211" gets help to you faster than a vague description.
+
 ![hazard lights car road](/images/blowout-on-highway-at-70-mph-what-to-do/mid.jpg)
 *Photo: Pexels*
-s, use mile marker signs to give dispatchers your exact position. Something like "I-40 eastbound, mile marker 211" gets help to you faster than a vague description.
 
 If you are on a road trip far from home, [breaking down in an unfamiliar place adds stress](/car-broke-down-on-road-trip-in-unfamiliar-city-what-to-do/), but the process is the same. Call a tow, do not drive on the blown tire, and ask the tow driver to take you to a tire shop, not just a gas station.
 

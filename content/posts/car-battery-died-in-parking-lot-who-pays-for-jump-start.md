@@ -49,12 +49,12 @@ If you have a tool for it, use it. A $60 to $120 portable lithium jump starter l
 Do this before you call anyone:
 
 1. Turn off headlights, radio, and interior lights.
-2. Pop the hood and find the battery terminals. Look for white or blue crusty buildup, which can block a good connect
-![mechanic checking car battery](/images/car-battery-died-in-parking-lot-who-pays-for-jump-start/mid.jpg)
-*Photo: Pexels*
-ion.
+2. Pop the hood and find the battery terminals. Look for white or blue crusty buildup, which can block a good connection.
 3. Connect red to the dead battery's positive (+), red to the donor's positive, black to the donor's negative, and the last black clamp to bare metal on your engine block, away from the battery. Don't clamp it to the dead battery's negative terminal.
 4. Start the donor car, wait two to three minutes, then try yours.
+
+![mechanic checking car battery](/images/car-battery-died-in-parking-lot-who-pays-for-jump-start/mid.jpg)
+*Photo: Pexels*
 
 ## What If the Jump Start Doesn't Work?
 

@@ -55,10 +55,10 @@ Watch for these signs that you should not drive on it:
 - Air drops noticeably within a few minutes
 - Bulges or cracks in the sidewall
 - Visible cord or separation
-- The donut won't hold the pressure printed o
+- The donut won't hold the pressure printed on its sidewall
+
 ![changing tire car](/images/spare-tire-not-holding-air-emergency/mid.jpg)
 *Photo: Pexels*
-n its sidewall
 
 Even a good donut is a short-term fix. See [how long you can drive on a spare donut before it fails](/how-long-can-you-drive-on-a-spare-donut-tire-before-it-fails/) for realistic limits. Most donuts are rated for about 50 mph and roughly 50 miles.
 

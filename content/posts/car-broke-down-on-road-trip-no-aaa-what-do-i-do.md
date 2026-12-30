@@ -53,10 +53,10 @@ One thing to know: tow companies on or near interstates sometimes charge more th
 
 Tow to the nearest reputable repair shop that can actually diagnose what you have. On a road trip, "nearest" matters more than "my usual mechanic back home."
 
-Use Google Maps to find shops near your breakdown location and look for ones with reviews that mention road trip saves or quick turnarounds. C
+Use Google Maps to find shops near your breakdown location and look for ones with reviews that mention road trip saves or quick turnarounds. Call ahead before the tow truck hooks up, and confirm the shop can take the car today and has someone who can look at it. Some shops won't accept walk-ins, and you don't want to pay for a tow to a locked lot.
+
 ![mechanic car repair](/images/car-broke-down-on-road-trip-no-aaa-what-do-i-do/mid.jpg)
 *Photo: Pexels*
-all ahead before the tow truck hooks up, and confirm the shop can take the car today and has someone who can look at it. Some shops won't accept walk-ins, and you don't want to pay for a tow to a locked lot.
 
 If the car can't be fixed same-day, you'll need lodging. Factor that into your decision: sometimes it makes sense to tow a bit farther to a larger town where parts are more available and rental cars exist.
 

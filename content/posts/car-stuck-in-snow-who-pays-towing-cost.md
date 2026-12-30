@@ -44,10 +44,10 @@ If you're trying to figure out what your specific insurer covers right now, [Lib
 
 ## What Should I Do Right Now While I'm Stuck?
 
-Get your car visible and stay warm. Turn on your hazard lights immediately. If you're on a road shoulder, stay in the car with your seatbelt on until help arrives. If you're running the engine to stay warm, crack a window slightly and check that your exhaust pipe isn't blocked by snow, blocked exhausts cause carbon monoxide buildup fast
+Get your car visible and stay warm. Turn on your hazard lights immediately. If you're on a road shoulder, stay in the car with your seatbelt on until help arrives. If you're running the engine to stay warm, crack a window slightly and check that your exhaust pipe isn't blocked by snow, blocked exhausts cause carbon monoxide buildup fast.
+
 ![tow truck loading car](/images/car-stuck-in-snow-who-pays-towing-cost/mid.jpg)
 *Photo: Pexels*
-.
 
 Then call in this order: roadside assistance first (insurer or AAA), then a local tow company if you're not covered or need faster response. Avoid just flagging down strangers for a pull unless you have a tow strap rated for your vehicle weight. Improvised pulls with ratchet straps or ropes often snap and cause injuries, or they yank off bumper fascias and trailer hitches.
 

@@ -66,10 +66,10 @@ Steps once you're stopped safely:
 2. Get to the rightmost shoulder you can reach. On SR-99 (the tunnel section), there are emergency pull-outs roughly every half mile.
 3. Call 511 to report your location to WSDOT. The Incident Response program covers most of the I-5 and SR-99 corridors during peak hours.
 4. Then call a tow. Give the dispatcher your exact milepost or the nearest on-ramp name. On I-5 southbound, for example, "just past the I-90 interchange" is a useful landmark.
-5. Stay be
+5. Stay behind your vehicle or well off the road while you wait. Never stand between your car and traffic.
+
 ![tow truck loading car](/images/towing-cost-seattle-washington-flatbed-tow-truck/mid.jpg)
 *Photo: Pexels*
-hind your vehicle or well off the road while you wait. Never stand between your car and traffic.
 
 If the breakdown is engine failure and the car is genuinely not drivable, a flatbed is the right call regardless of cost. Wheel-lift towing a seized engine or a car with suspension damage can cause additional damage. See what Seattle flatbed towing costs look like when an engine fails in this related breakdown: [Engine Seized While Driving: Towing Costs in Seattle](/engine-seized-up-while-driving-towing-cost-seattle/).
 

@@ -45,10 +45,10 @@ Your options for the car itself:
 - **Auto insurance roadside assistance.** Many policies include it. Check your app or call your insurer.
 - **AAA.** Covers towing, jump starts, flat tires, and lockouts. [AAA vs. roadside assistance through insurance](/aaa-vs-roadside-assistance-through-insurance-which-is-better/) breaks down which is actually worth it.
 - **Credit card roadside assistance.** Some Visa and Mastercard products include this benefit. Check the back of your card or the cardholder portal.
-- **Pay out of pocket.** A local tow typically runs $75 to $150 for
+- **Pay out of pocket.** A local tow typically runs $75 to $150 for the first few miles, more for long-distance hauls. [Roadside assistance cost without a membership](/how-much-does-roadside-assistance-cost-without-a-membership/) has current numbers.
+
 ![mechanic car repair](/images/does-uber-or-lyft-help-if-your-car-breaks-down/mid.jpg)
 *Photo: Pexels*
- the first few miles, more for long-distance hauls. [Roadside assistance cost without a membership](/how-much-does-roadside-assistance-cost-without-a-membership/) has current numbers.
 
 If your battery died and a jump start failed, that car needs a tow, not a rideshare. See [dead battery jump start failed](/dead-battery-jump-start-failed-towing-cost/) for what to expect on cost.
 

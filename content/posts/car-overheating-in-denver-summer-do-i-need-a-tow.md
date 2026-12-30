@@ -44,10 +44,10 @@ Common culprits during Denver summers: low coolant from a slow leak, a failed th
 
 ## How Much Does a Tow Cost in Denver If I Do Need One?
 
-A local tow anywhere inside Denver proper runs $75 to $150 for the first few miles, with a per-mile charge of roughly $3 to $5 after that. If you are stranded farther out, say on the stretch of I-25 between the Valley Highway junction and En
+A local tow anywhere inside Denver proper runs $75 to $150 for the first few miles, with a per-mile charge of roughly $3 to $5 after that. If you are stranded farther out, say on the stretch of I-25 between the Valley Highway junction and Englewood, expect to be at the lower end. If you need a flatbed because the engine seized or you do not want the car on a wheel-lift, add $20 to $40 to those numbers. For a full breakdown of what you will pay, see [towing cost in Denver Colorado](/towing-cost-denver-colorado/).
+
 ![tow truck loading car](/images/car-overheating-in-denver-summer-do-i-need-a-tow/mid.jpg)
 *Photo: Pexels*
-glewood, expect to be at the lower end. If you need a flatbed because the engine seized or you do not want the car on a wheel-lift, add $20 to $40 to those numbers. For a full breakdown of what you will pay, see [towing cost in Denver Colorado](/towing-cost-denver-colorado/).
 
 If you have roadside assistance through your insurance or AAA, this tow may cost nothing out of pocket. Check your app or card before you call a tow truck cold. If you are paying out of pocket without coverage, [roadside assistance cost in Denver](/how-much-does-roadside-assistance-cost-denver-colorado/) is worth a quick read to understand your options.
 

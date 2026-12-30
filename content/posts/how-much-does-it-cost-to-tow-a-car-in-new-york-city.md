@@ -43,10 +43,10 @@ Staten Island and the outer edges of Queens and Brooklyn tend to run cheaper on 
 
 Get off the travel lanes immediately if you can move the car at all. On the BQE, the Cross Bronx (I-95), or the Van Wyck, staying in a live lane is genuinely dangerous. Turn on your hazards, get all passengers to the sidewalk or a guardrail side, and put distance between yourself and the car.
 
-Call 311 or flag down an NYPD unit if you are blocking traffic and cannot move. The city will dispatch a tow. If you want to choose your own shop rather than go to whatever impound the city uses, call a private company first and tell them your exact location. On major highways, give them the neares
+Call 311 or flag down an NYPD unit if you are blocking traffic and cannot move. The city will dispatch a tow. If you want to choose your own shop rather than go to whatever impound the city uses, call a private company first and tell them your exact location. On major highways, give them the nearest exit number or cross street. If you have roadside assistance through insurance, call that line first. Providers like GEICO and Progressive have set coverage limits that may cover the whole bill, or just part of it. [Know your GEICO roadside assistance towing distance limit](/geico-roadside-assistance-towing-distance-limit/) before you assume the whole tow is covered.
+
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-new-york-city/mid.jpg)
 *Photo: Pexels*
-t exit number or cross street. If you have roadside assistance through insurance, call that line first. Providers like GEICO and Progressive have set coverage limits that may cover the whole bill, or just part of it. [Know your GEICO roadside assistance towing distance limit](/geico-roadside-assistance-towing-distance-limit/) before you assume the whole tow is covered.
 
 ## How Do I Avoid Getting Ripped Off by a NYC Tow Company?
 

@@ -54,10 +54,10 @@ Tell them if a child or pet is locked inside. That changes the priority. If a ch
 
 You pay the locksmith directly, and a typical car lockout runs roughly $50 to $150 depending on time of day, location, and vehicle. Nights, weekends, and remote highways cost more. Newer cars with keyless entry and deadbolt-style security sometimes cost more because the entry is harder.
 
-Get a price before the technician starts. Ask for the full quote including the service fee and labor, not just the "starting at" number. A legitimate locksmith can give you a firm range over the ph
+Get a price before the technician starts. Ask for the full quote including the service fee and labor, not just the "starting at" number. A legitimate locksmith can give you a firm range over the phone.
+
 ![roadside assistance car](/images/does-state-farm-roadside-assistance-cover-lockout-service/mid.jpg)
 *Photo: Pexels*
-one.
 
 Other places that may cover a lockout:
 

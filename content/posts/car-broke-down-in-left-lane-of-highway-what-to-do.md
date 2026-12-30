@@ -51,10 +51,10 @@ Once the scene is secure, call your roadside provider or a tow company. If you'r
 
 ## How Long Will I Be Stuck, and What Will the Tow Cost?
 
-Expect 30 to 90 minutes for a tow on a busy highway, and much faster if highway patrol responds first and holds the lane. Response time depends on traffic, time of day, and how far the nearest tow operator is. See [how long it ta
+Expect 30 to 90 minutes for a tow on a busy highway, and much faster if highway patrol responds first and holds the lane. Response time depends on traffic, time of day, and how far the nearest tow operator is. See [how long it takes a tow truck to arrive on the highway](/how-long-does-it-take-for-a-tow-truck-to-arrive-on-highway/) for the factors that stretch it out.
+
 ![hazard lights car road](/images/car-broke-down-in-left-lane-of-highway-what-to-do/mid.jpg)
 *Photo: Pexels*
-kes a tow truck to arrive on the highway](/how-long-does-it-take-for-a-tow-truck-to-arrive-on-highway/) for the factors that stretch it out.
 
 Cost varies by city, distance, and whether your car needs a flatbed. A short highway recovery usually costs more than a basic local tow because of the lane-closure risk and the extra equipment involved. Lower-clearance and all-wheel-drive cars often need a flatbed, which our [flatbed checklist](/how-to-know-if-my-car-needs-a-flatbed-tow/) walks through.
 

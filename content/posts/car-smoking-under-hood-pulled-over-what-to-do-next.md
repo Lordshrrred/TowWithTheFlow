@@ -62,10 +62,10 @@ Any of these situations means the car needs diagnosis before you drive it. None 
 
 Wait at least 30 minutes after the engine shuts off before you touch anything. After that, use a cloth or glove to slowly open the hood latch. Stand to the side when you pop the hood in case steam releases.
 
-Never remove the radiator cap when the engine is hot. Check the plastic coolant overflow reservoir instead. It is 
+Never remove the radiator cap when the engine is hot. Check the plastic coolant overflow reservoir instead. It is translucent and has MIN and MAX lines on the side. If it is empty or the coolant is discolored brown or rusty, you have a cooling system problem. Do not add cold water to a hot engine.
+
 ![mechanic car repair](/images/car-smoking-under-hood-pulled-over-what-to-do-next/mid.jpg)
 *Photo: Pexels*
-translucent and has MIN and MAX lines on the side. If it is empty or the coolant is discolored brown or rusty, you have a cooling system problem. Do not add cold water to a hot engine.
 
 If the smoke was minimal and the engine has fully cooled, check the oil dipstick. Oil that looks milky or foamy indicates coolant mixing with oil, which is a head gasket symptom and means the car needs a trailer, not a top-off.
 

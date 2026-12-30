@@ -38,10 +38,10 @@ State Farm does not publish a hard annual use cap the way some competitors do, b
 
 ## Will State Farm's ERS Cover a Tow After a Car Accident?
 
-Accident towing is handled differently. If your breakdown happened because of a collision, your collision coverage is the right coverage to tap, not ERS. ERS is designed for mechanical breakdowns: dead battery, flat tire, empty fuel tank, seized alternator. A crash scene tow is typically billed through your collision deductible or your at-fault party's liability coverage. To understand how that works, 
+Accident towing is handled differently. If your breakdown happened because of a collision, your collision coverage is the right coverage to tap, not ERS. ERS is designed for mechanical breakdowns: dead battery, flat tire, empty fuel tank, seized alternator. A crash scene tow is typically billed through your collision deductible or your at-fault party's liability coverage. To understand how that works, read [does car insurance cover towing after an accident](/does-car-insurance-cover-towing-after-accident/).
+
 ![tow truck loading car](/images/does-state-farm-cover-towing-and-roadside-assistance/mid.jpg)
 *Photo: Pexels*
-read [does car insurance cover towing after an accident](/does-car-insurance-cover-towing-after-accident/).
 
 ## How Do I Actually Use State Farm Roadside Assistance When I'm Stuck?
 

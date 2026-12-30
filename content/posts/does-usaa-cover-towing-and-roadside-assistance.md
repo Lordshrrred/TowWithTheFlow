@@ -51,10 +51,10 @@ Exact dollar and mileage caps depend on your state and policy, so confirm yours 
 
 It depends on your policy's limit, and that limit is usually a mileage cap or a dollar cap per event. Anything past it comes out of your pocket at the tow company's per-mile rate.
 
-Pick your destination before the truck arrives. If the nearest shop is 8 miles away and your prefe
+Pick your destination before the truck arrives. If the nearest shop is 8 miles away and your preferred shop is 40, the extra 32 miles can blow through your cap. Tell the dispatcher your limit and ask the driver to confirm the mileage before hooking up. Our guide on [how far insurance will tow your car for free](/how-far-will-insurance-tow-my-car-for-free/) breaks down how these caps work across carriers.
+
 ![tow truck loading car](/images/does-usaa-cover-towing-and-roadside-assistance/mid.jpg)
 *Photo: Pexels*
-rred shop is 40, the extra 32 miles can blow through your cap. Tell the dispatcher your limit and ask the driver to confirm the mileage before hooking up. Our guide on [how far insurance will tow your car for free](/how-far-will-insurance-tow-my-car-for-free/) breaks down how these caps work across carriers.
 
 ## What If I Don't Have Roadside Coverage Through USAA?
 

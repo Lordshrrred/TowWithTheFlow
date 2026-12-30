@@ -40,10 +40,10 @@ Using AAA roadside assistance does not trigger an auto insurance claim and does 
 
 The situation changes if you separately file a towing reimbursement claim through your auto insurance after an accident. That is an insurance transaction, and depending on your carrier and your at-fault status, it could factor into your record. If you have AAA and your tow falls within your mileage limit, using AAA alone and skipping the insurance towing claim is often the smarter move financially.
 
-## What Should I Do at the Accident Scene Before Calling 
+## What Should I Do at the Accident Scene Before Calling AAA?
+
 ![tow truck loading car](/images/does-aaa-cover-towing-after-accident-or-just-breakdowns/mid.jpg)
 *Photo: Pexels*
-AAA?
 
 Call 911 first if anyone is injured or if the vehicles are blocking traffic unsafely. Once emergency services are notified or confirmed unnecessary, then call AAA. Give the dispatcher your exact location, the nature of the damage, and whether the car is in a lane, shoulder, or ditch.
 

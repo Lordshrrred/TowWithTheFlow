@@ -57,10 +57,10 @@ Don't set out flares or cones on a busy freeway if it means walking into traffic
 
 ## Should I Change the Tire Myself or Call for Help?
 
-On a freeway shoulder, call for help. A fast shoulder tire change with trucks passing at 70 mph is one of the most common ways people 
+On a freeway shoulder, call for help. A fast shoulder tire change with trucks passing at 70 mph is one of the most common ways people get hit. Even a few feet of shoulder isn't enough room.
+
 ![changing tire car](/images/blew-a-tire-on-the-freeway-what-do-i-do-next/mid.jpg)
 *Photo: Pexels*
-get hit. Even a few feet of shoulder isn't enough room.
 
 Change it yourself only if all of these are true: the shoulder is wide, you're well clear of the white line, the ground is flat and firm, you have a real spare and a working jack, and traffic is light. If any one is missing, wait for a pro.
 

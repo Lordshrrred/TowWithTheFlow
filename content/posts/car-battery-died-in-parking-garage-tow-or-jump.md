@@ -44,10 +44,10 @@ If two full jump attempts fail, you're likely dealing with more than a dead batt
 
 At that point, you need a tow. A mobile mechanic is worth considering if you want to avoid towing cost entirely. Some services will come to a parking garage, test the battery with a load tester on the spot, and swap in a new one within an hour. Interstate, AutoZone, and O'Reilly all have mobile battery replacement programs in most metro areas worth checking before you commit to a tow.
 
-If you do end up needing a tow, expect to pay $75 to $15
+If you do end up needing a tow, expect to pay $75 to $150 for a local haul to a shop. The article on [car won't start in parking garage: who to call](/car-wont-start-in-parking-garage-who-to-call/) goes deeper on local dispatch options if you're stuck and not sure who to contact.
+
 ![mechanic checking car battery](/images/car-battery-died-in-parking-garage-tow-or-jump/mid.jpg)
 *Photo: Pexels*
-0 for a local haul to a shop. The article on [car won't start in parking garage: who to call](/car-wont-start-in-parking-garage-who-to-call/) goes deeper on local dispatch options if you're stuck and not sure who to contact.
 
 ## Are There Any Safety Risks to Jumping a Car Inside a Garage?
 

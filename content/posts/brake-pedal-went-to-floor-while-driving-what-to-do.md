@@ -60,10 +60,10 @@ Pull over somewhere flat and safe, shift to park, set the parking brake, and loo
 - Wet, oily fluid under the car or on the inside of a wheel (brake fluid is clear to amber and slick)
 - A pedal that sinks slowly when you hold steady pressure at a stop
 
-Check the brake fluid reservoir under the hood. If it's low or e
+Check the brake fluid reservoir under the hood. If it's low or empty, you have a leak. Do not top it off and drive. Fluid that vanished went somewhere.
+
 ![mechanic car repair](/images/brake-pedal-went-to-floor-while-driving-what-to-do/mid.jpg)
 *Photo: Pexels*
-mpty, you have a leak. Do not top it off and drive. Fluid that vanished went somewhere.
 
 Same rule applies to every sudden system failure: if you can't trust it to stop, it doesn't move under its own power. Compare how we handle other drive-or-tow calls in [Brake Failure While Driving: What to Do in an Emergency](/brake-failure-while-driving-what-to-do-emergency/) and [Power Steering Went Out While Driving: Is It Safe to Drive Home?](/power-steering-went-out-while-driving-is-it-safe-to-drive-home/).
 

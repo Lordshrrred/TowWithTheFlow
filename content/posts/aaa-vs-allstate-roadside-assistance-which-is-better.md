@@ -52,10 +52,10 @@ If your household shares cars or you rent often, AAA fits better. If one person 
 
 ## What Does Each One Cost?
 
-Allstate's roadside add-on is typically the cheaper line item, because you're adding it to an existing policy rather than buying a standalone 
+Allstate's roadside add-on is typically the cheaper line item, because you're adding it to an existing policy rather than buying a standalone membership. AAA charges an annual membership fee that rises with the tier, and some clubs add a one-time enrollment fee.
+
 ![roadside assistance car](/images/aaa-vs-allstate-roadside-assistance-which-is-better/mid.jpg)
 *Photo: Pexels*
-membership. AAA charges an annual membership fee that rises with the tier, and some clubs add a one-time enrollment fee.
 
 Prices vary by state, by club, and by your policy, so get a live quote instead of trusting a number from a comparison page. Two things to do before you buy:
 

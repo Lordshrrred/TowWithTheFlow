@@ -50,10 +50,10 @@ If you have a brightly colored emergency kit bag, toss it on the roof. Anything 
 
 Call 911 first if you feel in danger, if you're on a stretch of highway with no shoulder, or if another vehicle has been involved. The dispatcher can contact the state highway patrol, which in most states patrols interstates and can respond faster than any tow truck.
 
-After that, call roadside assistance or a tow truck. Give them your exact mile marker, which is posted on small green signs along most U.S. interstates, your direction of travel, and a description of your car. If you are in the middle of nowhere with no cell signal, activate an SO
+After that, call roadside assistance or a tow truck. Give them your exact mile marker, which is posted on small green signs along most U.S. interstates, your direction of travel, and a description of your car. If you are in the middle of nowhere with no cell signal, activate an SOS on any satellite-capable device you have. Some newer smartphones support satellite emergency SOS even without cell coverage.
+
 ![hazard lights car road](/images/car-broke-down-on-highway-at-night-safety-tips/mid.jpg)
 *Photo: Pexels*
-S on any satellite-capable device you have. Some newer smartphones support satellite emergency SOS even without cell coverage.
 
 If you broke down because you ran out of fuel, see the specific steps in [what to do when you run out of gas on the highway](/ran-out-of-gas-on-highway-what-to-do/) before you call for a tow, since fuel delivery is faster and cheaper.
 

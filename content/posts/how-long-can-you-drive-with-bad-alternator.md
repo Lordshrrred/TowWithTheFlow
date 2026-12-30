@@ -60,10 +60,10 @@ If the alternator has already quit completely while you were driving, [alternato
 
 ## What Happens If I Push Too Far and the Car Stalls?
 
-The engine dies and you have no power steering and reduced brake assist. This is the real danger. Modern hydraulic power steering systems and vacuum
+The engine dies and you have no power steering and reduced brake assist. This is the real danger. Modern hydraulic power steering systems and vacuum-boosted brakes both depend on a running engine. When the engine stalls, steering becomes stiff immediately and the brake pedal gets hard. You can still stop the car, but it takes significantly more pedal force.
+
 ![car electrical system](/images/how-long-can-you-drive-with-bad-alternator/mid.jpg)
 *Photo: Pexels*
--boosted brakes both depend on a running engine. When the engine stalls, steering becomes stiff immediately and the brake pedal gets hard. You can still stop the car, but it takes significantly more pedal force.
 
 Get the car to the shoulder immediately when you feel the electrical systems failing. Do not wait for a complete shutdown in the middle of a lane. Once you're safely off the road, turn on your hazard lights. They will drain the battery faster, but your safety is worth it.
 

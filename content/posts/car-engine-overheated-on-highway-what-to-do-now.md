@@ -51,10 +51,10 @@ Never twist off the radiator cap on a hot engine. The system runs under pressure
 
 ## Can I Add Water or Coolant and Keep Going?
 
-You can, but only if the engine has fully cooled and you 
+You can, but only if the engine has fully cooled and you found a simple cause like a low reservoir. Add a 50/50 coolant mix if you have it, or plain water in an emergency, through the reservoir or the cap once it's cool. Plain water gets you to a shop. It doesn't fix freeze protection, so get it flushed after.
+
 ![mechanic engine coolant](/images/car-engine-overheated-on-highway-what-to-do-now/mid.jpg)
 *Photo: Pexels*
-found a simple cause like a low reservoir. Add a 50/50 coolant mix if you have it, or plain water in an emergency, through the reservoir or the cap once it's cool. Plain water gets you to a shop. It doesn't fix freeze protection, so get it flushed after.
 
 Start the engine and watch the gauge. If it climbs again within a few minutes, or coolant is dripping under the car, you have a leak or a failed water pump, thermostat, or radiator fan. Don't drive it. If the gauge holds steady, drive gently to the nearest shop with the heater still running.
 

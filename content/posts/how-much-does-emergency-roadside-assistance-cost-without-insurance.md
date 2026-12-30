@@ -59,12 +59,12 @@ Get a total price in writing or by text before the driver hooks up your car. Ask
 
 - What is the hookup fee and what does it include?
 - What is the per-mile rate, and where does mileage start counting?
-- Are there after-hours, fuel, or fuel-surcharge 
-![tow truck road](/images/how-much-does-emergency-roadside-assistance-cost-without-insurance/mid.jpg)
-*Photo: Pexels*
-fees?
+- Are there after-hours, fuel, or fuel-surcharge fees?
 - Is that the all-in price including tax?
 - Do you take card, or is it cash only?
+
+![tow truck road](/images/how-much-does-emergency-roadside-assistance-cost-without-insurance/mid.jpg)
+*Photo: Pexels*
 
 Call two companies if you can. A 5-minute comparison can save $50 or more. Be careful with unsolicited trucks that show up after an accident or breakdown. Some are predatory and quote prices only after your car is on the hook.
 

@@ -46,10 +46,10 @@ Several real-world factors can push a $125 tow into $250 territory fast.
 
 **Winching.** If your car went off the road into a ditch or got wedged somewhere it can't roll onto the flatbed under its own weight, the winch fee adds $50 to $150 on top of everything else.
 
-**Distance.** Houston is physically huge. A tow fro
+**Distance.** Houston is physically huge. A tow from The Woodlands down to a dealer on the Southwest Freeway near Hillcroft is over 35 miles. At $4 per mile, that's $140 in mileage alone before the base fee.
+
 ![tow truck loading car](/images/how-much-does-flatbed-tow-truck-cost-houston-texas/mid.jpg)
 *Photo: Pexels*
-m The Woodlands down to a dealer on the Southwest Freeway near Hillcroft is over 35 miles. At $4 per mile, that's $140 in mileage alone before the base fee.
 
 **No roadside assistance coverage.** Without AAA, insurance roadside, or a third-party plan, you're paying full retail. [Towing cost in Houston Texas flatbed with no insurance](/towing-cost-houston-texas-flatbed-no-insurance/) has the specific numbers for that situation.
 

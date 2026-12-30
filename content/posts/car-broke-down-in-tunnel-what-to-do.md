@@ -50,10 +50,10 @@ Do not spend time calling a tow company yourself. Tow access inside an active tu
 
 Yes, but the tunnel authority controls access and timing. Once emergency responders confirm your location, they will typically close one or both lanes and bring in a tow truck cleared to work in the tube. This process is usually faster than a standard highway breakdown because tunnel operators treat any stopped vehicle as a priority incident.
 
-Expect the tow to cost more than a 
+Expect the tow to cost more than a standard local tow. Tunnel response requires a licensed operator, sometimes a flatbed if it's a tight space, and the tow company may charge a premium for restricted-access jobs. If you have roadside assistance through AAA or your insurance carrier, report the breakdown to them after you have contacted 911, and let them know it's a tunnel situation. Coverage rules still apply, but the coordination goes through the tunnel authority first. For context on what a tow might run without coverage, see [how much does a tow truck cost with no insurance](/how-much-does-a-tow-truck-cost-with-no-insurance/).
+
 ![mechanic car repair](/images/car-broke-down-in-tunnel-what-to-do/mid.jpg)
 *Photo: Pexels*
-standard local tow. Tunnel response requires a licensed operator, sometimes a flatbed if it's a tight space, and the tow company may charge a premium for restricted-access jobs. If you have roadside assistance through AAA or your insurance carrier, report the breakdown to them after you have contacted 911, and let them know it's a tunnel situation. Coverage rules still apply, but the coordination goes through the tunnel authority first. For context on what a tow might run without coverage, see [how much does a tow truck cost with no insurance](/how-much-does-a-tow-truck-cost-with-no-insurance/).
 
 ## What If There's Smoke or Something Burning Inside the Tunnel?
 

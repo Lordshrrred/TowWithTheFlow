@@ -48,10 +48,10 @@ A smart move: if you already pay for AAA, don't add insurance roadside coverage.
 
 ## What Should I Check Before Paying for Duplicate Coverage?
 
-Check three things first: your AAA tow mileage, your insurer's tow limit, and whether your credit card or car warranty already covers you. Many drivers pay for a third layer they never knew t
+Check three things first: your AAA tow mileage, your insurer's tow limit, and whether your credit card or car warranty already covers you. Many drivers pay for a third layer they never knew they had.
+
 ![roadside assistance car](/images/roadside-assistance-worth-it-if-i-already-have-aaa/mid.jpg)
 *Photo: Pexels*
-hey had.
 
 1. **Log into your AAA account** and confirm your tier and free tow distance.
 2. **Pull your insurance declarations page.** Look for a roadside or towing line item. If it's already there, you're covered twice at no extra decision.

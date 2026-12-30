@@ -44,10 +44,10 @@ If you are safely on the shoulder with clearance from traffic, skip 911 and call
 
 Tow truck response times on interstates typically run 30 to 90 minutes depending on your location and time of day. Rural stretches of interstate can push that wait past two hours. Stay in your car with your seatbelt on if you are safely on the shoulder and far from traffic. A stationary car on a shoulder is hit by inattentive drivers more often than people expect. If your car is close to the travel lane, get over the guardrail entirely and wait there.
 
-Keep your hazards running. Crack a window if it is hot, because a car sitting on summer asphalt heats
+Keep your hazards running. Crack a window if it is hot, because a car sitting on summer asphalt heats up fast. If your battery is dead and the hazards are not working, tie something bright to the antenna or door handle. Text your location to someone who knows you are on the road.
+
 ![mechanic car repair](/images/car-died-on-interstate-who-do-i-call-first/mid.jpg)
 *Photo: Pexels*
- up fast. If your battery is dead and the hazards are not working, tie something bright to the antenna or door handle. Text your location to someone who knows you are on the road.
 
 If you are not sure what killed the car and think it might be something recoverable, check the basics: a [fuel pump failure](/fuel-pump-failed-on-highway-signs-and-next-steps/) feels like the engine just cuts out cleanly at speed, while a [serpentine belt snap](/serpentine-belt-snapped-while-driving-emergency-steps/) usually comes with a screech and a sudden loss of power steering. Do not restart and drive if the engine warning lights are on or if you heard a loud knock before the car died. You can turn a tow into an engine replacement that way.
 

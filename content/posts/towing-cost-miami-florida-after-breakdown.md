@@ -51,10 +51,10 @@ If your car is smoking and you're not sure whether to wait or abandon it, read [
 
 Most drivers in Florida carry some form of roadside assistance, but what it actually covers varies a lot. AAA Basic covers up to five miles of towing per call. AAA Plus extends that to 100 miles, which is enough for most Miami breakdowns. If you have roadside assistance through your auto insurer, check the dollar cap. A $50 or $75 cap won't cover most Miami tows once you factor in hookup fees and mileage.
 
-Florida does not cap private towing rates by statute for consent tows (the kind you call yourself). Non-consent tows, where a tow company is dispatched by law enforcement, are regulated at the county level. In Miami-Dade, non-consent tow rates are capped, but breakdown tows you arrange yourself are not. That means if you call a random company off a Google search without asking the price first, you have l
+Florida does not cap private towing rates by statute for consent tows (the kind you call yourself). Non-consent tows, where a tow company is dispatched by law enforcement, are regulated at the county level. In Miami-Dade, non-consent tow rates are capped, but breakdown tows you arrange yourself are not. That means if you call a random company off a Google search without asking the price first, you have limited recourse if the bill is higher than expected.
+
 ![tow truck loading car](/images/towing-cost-miami-florida-after-breakdown/mid.jpg)
 *Photo: Pexels*
-imited recourse if the bill is higher than expected.
 
 Always ask for a quote before they hook up the vehicle. Get the hookup fee, the per-mile rate, and the destination address confirmed. For a deeper look at what insurance typically covers in these situations, [Does Insurance Cover Towing If Car Is Not Driveable](/does-insurance-cover-towing-if-car-is-not-driveable/) walks through the details.
 

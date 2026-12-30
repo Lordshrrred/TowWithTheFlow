@@ -58,11 +58,11 @@ A few practical moves:
 
 - **Tow to your driveway if the shop is far.** If the car can wait for a repair appointment, a short tow home often costs less than a cross-town tow to your preferred mechanic.
 - **Pick a shop near the breakdown.** A shop off El Cajon Boulevard or in Kearny Mesa saves miles if you broke down nearby.
-- **Ask the shop if they offer tow credit.** Some shops will absorb 
+- **Ask the shop if they offer tow credit.** Some shops will absorb or reduce the tow charge if you let them do the repair.
+- **Avoid dealer tows by default.** Dealer-arranged tows can cost more than calling a local operator directly.
+
 ![tow truck loading car](/images/tow-truck-cost-san-diego-california-no-insurance/mid.jpg)
 *Photo: Pexels*
-or reduce the tow charge if you let them do the repair.
-- **Avoid dealer tows by default.** Dealer-arranged tows can cost more than calling a local operator directly.
 
 If you're comparing short versus long hauls, see [local vs. long-distance towing cost in San Diego](/towing-cost-san-diego-california-local-vs-long-distance/).
 

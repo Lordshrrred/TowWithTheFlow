@@ -61,10 +61,10 @@ Long-distance tows are where per-mile rates matter most. Many companies drop the
 
 ## How Do I Avoid Getting Overcharged on a Columbus Tow?
 
-Get the full price in writing 
+Get the full price in writing or by text before the driver leaves, and never accept a tow from a truck that just shows up uninvited. Unsolicited "wrecker chasers" circle crashes and breakdowns on busy stretches like I-71 near the Morse Road exit and charge whatever they think you'll pay.
+
 ![tow truck loading car](/images/towing-cost-in-columbus-ohio-per-mile/mid.jpg)
 *Photo: Pexels*
-or by text before the driver leaves, and never accept a tow from a truck that just shows up uninvited. Unsolicited "wrecker chasers" circle crashes and breakdowns on busy stretches like I-71 near the Morse Road exit and charge whatever they think you'll pay.
 
 Do this on the shoulder:
 

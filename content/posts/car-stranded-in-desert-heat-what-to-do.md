@@ -51,10 +51,10 @@ Get out of direct sun, but do not sit inside a closed, parked car. Interior temp
 
 ## How Much Water Do I Need and How Do I Make It Last?
 
-Sip steadily rather than saving it all for later. Rationing water by not drinking does not make you last longer. A
+Sip steadily rather than saving it all for later. Rationing water by not drinking does not make you last longer. A body that is dehydrated sooner fails sooner. Drink small amounts regularly and keep your supply in the shade.
+
 ![mechanic car repair](/images/car-stranded-in-desert-heat-what-to-do/mid.jpg)
 *Photo: Pexels*
- body that is dehydrated sooner fails sooner. Drink small amounts regularly and keep your supply in the shade.
 
 Don't drink alcohol, soda, or energy drinks. Don't drink radiator coolant or windshield washer fluid, ever. If you have sports drinks or salty snacks, use them to replace electrolytes lost to sweat.
 

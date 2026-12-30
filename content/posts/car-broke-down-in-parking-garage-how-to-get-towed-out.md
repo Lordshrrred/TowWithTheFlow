@@ -44,10 +44,10 @@ Expect to pay more than a standard street tow. A garage tow typically runs $100 
 
 The premium comes from a few things: the operator needs specialized equipment, the job takes longer, and maneuvering in a tight structure is higher-skill work. If they need to winch the car through multiple levels, that adds time billed at the hourly labor rate, usually $75 to $125 per hour on top of the base hook fee. Get a firm quote before they start. Most reputable operators will give you one once they know the specifics.
 
-If you have roadside assistance through your insurer or a membership plan, call them first. Some plans cover garage extractions, but the reimbursement cap may not cover the full cost of a specialty truck. Check [what State Farm roadside assistance actually covers](/does-state-farm-roadside-assistance-cover-towing/) before you assume you are fully protected, and factor in [what emergency roadside assistance costs without a membership](/how-
+If you have roadside assistance through your insurer or a membership plan, call them first. Some plans cover garage extractions, but the reimbursement cap may not cover the full cost of a specialty truck. Check [what State Farm roadside assistance actually covers](/does-state-farm-roadside-assistance-cover-towing/) before you assume you are fully protected, and factor in [what emergency roadside assistance costs without a membership](/how-much-does-emergency-roadside-assistance-cost-without-membership/) if you are paying out of pocket.
+
 ![tow truck loading car](/images/car-broke-down-in-parking-garage-how-to-get-towed-out/mid.jpg)
 *Photo: Pexels*
-much-does-emergency-roadside-assistance-cost-without-membership/) if you are paying out of pocket.
 
 ## What If My Car Won't Roll at All and the Tow Truck Can't Reach It?
 

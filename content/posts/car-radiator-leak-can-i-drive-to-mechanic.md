@@ -54,10 +54,10 @@ If you are on a highway, get as far right as possible, turn on your hazards, and
 
 A local tow of 5 to 10 miles typically runs $75 to $125. Many insurance policies with roadside assistance cover one tow per incident, often with a mileage cap around 15 miles. Check your policy before you pay out of pocket. [Progressive Insurance Covers Towing: How Much Does It Actually Pay?](/progressive-insurance-covers-towing-how-much/) has a breakdown of what to expect from a common carrier.
 
-Compare that t
+Compare that to the repair costs if you push too far:
+
 ![mechanic car repair](/images/car-radiator-leak-can-i-drive-to-mechanic/mid.jpg)
 *Photo: Pexels*
-o the repair costs if you push too far:
 
 - Radiator replacement: $300 to $800 parts and labor
 - Head gasket repair: $1,200 to $2,500

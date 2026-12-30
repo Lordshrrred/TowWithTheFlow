@@ -52,10 +52,10 @@ When you call, give the dispatcher:
 - The freeway name and direction (example: "I-10 East, just past the Silber Road exit")
 - The nearest mile marker or exit sign you can see
 - A description of your car including color
-- Whethe
+- Whether you're on the main lanes, frontage road, or exit ramp
+
 ![hazard lights car road](/images/car-broke-down-on-highway-in-houston-texas-what-to-do/mid.jpg)
 *Photo: Pexels*
-r you're on the main lanes, frontage road, or exit ramp
 
 Response times in Houston vary. During rush hour on I-45 or I-10, expect 45 to 90 minutes from a private company. HERO trucks may reach you faster if they're in the area.
 

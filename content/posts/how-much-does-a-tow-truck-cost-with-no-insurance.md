@@ -39,10 +39,10 @@ Yes, almost always. Highway breakdowns involve more risk for the driver and, in 
 
 ## Can I Negotiate the Price When I Have No Insurance?
 
-Sometimes, but not always. Private tow companies have more flexibility than highway-contracted operators. Calling two or three companies and getting quotes before committing is the single best thing you can do. Most will give you a price over the phone if you know your pickup location and destination. If you are already hooked up, negotiating is much harder. Get a verbal quote confirmed before anyone touches your car. For more detail on what actually works when you try to push back on price, [this breakdown on negotiating tow truck prices after a breakdown](/can-you-negotiate-to
+Sometimes, but not always. Private tow companies have more flexibility than highway-contracted operators. Calling two or three companies and getting quotes before committing is the single best thing you can do. Most will give you a price over the phone if you know your pickup location and destination. If you are already hooked up, negotiating is much harder. Get a verbal quote confirmed before anyone touches your car. For more detail on what actually works when you try to push back on price, [this breakdown on negotiating tow truck prices after a breakdown](/can-you-negotiate-tow-truck-price-after-breakdown/) is worth a read.
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-with-no-insurance/mid.jpg)
 *Photo: Pexels*
-w-truck-price-after-breakdown/) is worth a read.
 
 ## Is There Any Way to Reduce the Cost If I Can't Afford the Full Bill?
 

@@ -59,10 +59,10 @@ Common cost drivers in the city:
 
 For Manhattan-specific numbers, see [towing cost in New York City Manhattan](/towing-cost-new-york-city-manhattan/) and the [Manhattan rates breakdown](/towing-cost-new-york-city-manhattan-rates/).
 
-## How Do I A
+## How Do I Avoid Getting Overcharged on a Flatbed Tow?
+
 ![tow truck loading car](/images/towing-cost-in-new-york-city-flatbed-per-mile/mid.jpg)
 *Photo: Pexels*
-void Getting Overcharged on a Flatbed Tow?
 
 Get the all-in price on the phone before dispatch, and ask for it by text or email. A legitimate company can quote you a total from your location to your destination.
 

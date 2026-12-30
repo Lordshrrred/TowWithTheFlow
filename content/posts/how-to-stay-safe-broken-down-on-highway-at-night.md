@@ -61,10 +61,10 @@ For related situations like a tire going out at speed, check [tire blowout on hi
 
 ## Who Do I Call When Broken Down on a Highway at Night?
 
-Call 911 first if you are
+Call 911 first if you are in immediate danger, then your roadside assistance provider. If you feel safe and the car is off the road, you can reverse that order.
+
 ![hazard lights car road](/images/how-to-stay-safe-broken-down-on-highway-at-night/mid.jpg)
 *Photo: Pexels*
- in immediate danger, then your roadside assistance provider. If you feel safe and the car is off the road, you can reverse that order.
 
 Your roadside options:
 

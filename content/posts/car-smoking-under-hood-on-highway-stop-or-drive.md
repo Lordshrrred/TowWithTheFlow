@@ -59,10 +59,10 @@ While you wait:
 - Do not stand between your car and traffic.
 - Check your location on a highway sign or mile marker so a dispatcher can find you.
 
-If you break down in a bad spot, such as a bridge or the median, the rules shift slig
+If you break down in a bad spot, such as a bridge or the median, the rules shift slightly. See [broken down on a bridge](/car-broke-down-on-bridge-what-to-do-safety-steps/) or [broken down on the interstate median](/car-broke-down-on-interstate-median-what-to-do/).
+
 ![hazard lights car road](/images/car-smoking-under-hood-on-highway-stop-or-drive/mid.jpg)
 *Photo: Pexels*
-htly. See [broken down on a bridge](/car-broke-down-on-bridge-what-to-do-safety-steps/) or [broken down on the interstate median](/car-broke-down-on-interstate-median-what-to-do/).
 
 ## Can I Add Water and Drive Again After It Stops Smoking?
 

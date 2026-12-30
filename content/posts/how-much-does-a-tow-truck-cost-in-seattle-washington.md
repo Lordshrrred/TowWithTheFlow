@@ -51,11 +51,11 @@ A few other things that push your bill up:
 
 - **Winching or recovery:** If your car is in a ditch, off the road, or needs to be righted before towing, recovery fees run $50 to $200 extra
 - **Overnight or holiday calls:** Dispatching at 2 a.m. on a weekend in Ballard or West Seattle costs more than a Tuesday afternoon call
-- **Storage fees:** If your car sits in a tow yard overnight, expect $50 to $100 per d
+- **Storage fees:** If your car sits in a tow yard overnight, expect $50 to $100 per day
+- **No insurance:** Paying out of pocket is more expensive. If you are uninsured, [Towing Cost Seattle Washington No Insurance](/towing-cost-seattle-washington-no-insurance-rates/) shows you what to expect and how to keep costs down
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-seattle-washington/mid.jpg)
 *Photo: Pexels*
-ay
-- **No insurance:** Paying out of pocket is more expensive. If you are uninsured, [Towing Cost Seattle Washington No Insurance](/towing-cost-seattle-washington-no-insurance-rates/) shows you what to expect and how to keep costs down
 
 Always ask for the total estimated cost, hook-up fee plus mileage, before the truck rolls. Legitimate companies will give you a number over the phone.
 

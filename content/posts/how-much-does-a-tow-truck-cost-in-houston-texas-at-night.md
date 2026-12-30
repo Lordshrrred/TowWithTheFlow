@@ -41,10 +41,10 @@ A fair quote in Houston at night will be itemized: hook-up fee, per-mile rate, a
 
 Red flags: any company that refuses to quote over the phone, quotes a flat rate that sounds suspiciously low, or adds fees after the truck arrives that were never mentioned. If you are stranded somewhere sketchy at 2 a.m. and feel pressured to accept whatever price is given, take 60 seconds to call one more company for a comparison quote before agreeing to anything.
 
-One genuinely useful tactic: search "tow truck" on Google Maps, filter by "open now," and call the two or three closest results. Asking each dispatcher for an itemized quot
+One genuinely useful tactic: search "tow truck" on Google Maps, filter by "open now," and call the two or three closest results. Asking each dispatcher for an itemized quote takes about 90 seconds per call and can save you $50 to $80.
+
 ![tow truck loading car](/images/how-much-does-a-tow-truck-cost-in-houston-texas-at-night/mid.jpg)
 *Photo: Pexels*
-e takes about 90 seconds per call and can save you $50 to $80.
 
 ## Is It Safe to Wait for a Tow at Night on Houston Highways?
 

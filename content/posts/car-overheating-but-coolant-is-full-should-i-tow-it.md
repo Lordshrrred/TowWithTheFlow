@@ -44,10 +44,10 @@ While you wait, check your insurance or roadside assistance policy. Many major a
 
 ## How Much Will It Cost to Tow and Then Fix?
 
-A local tow to a nearby shop typically runs $75 to $150 for the first 5 to 7 miles, then $3 to $5 per mile after that. If you need a flatbed specifically 
+A local tow to a nearby shop typically runs $75 to $150 for the first 5 to 7 miles, then $3 to $5 per mile after that. If you need a flatbed specifically because your vehicle is all-wheel drive or has low ground clearance, expect the higher end of that range.
+
 ![tow truck loading car](/images/car-overheating-but-coolant-is-full-should-i-tow-it/mid.jpg)
 *Photo: Pexels*
-because your vehicle is all-wheel drive or has low ground clearance, expect the higher end of that range.
 
 The repair cost depends entirely on what caused the overheat. Thermostat replacement: $150 to $300 parts and labor. Water pump: $300 to $700. Radiator flush or replacement: $150 to $500. Blown head gasket: $1,500 to $4,000 at a minimum, often more on V6 or V8 engines. The tow is the cheap part. The reason you tow it instead of driving it is to keep the cheaper diagnosis from becoming the expensive one.
 

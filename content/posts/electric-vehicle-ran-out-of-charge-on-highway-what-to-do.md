@@ -46,10 +46,10 @@ For guidance on what to expect when your car breaks down on an interstate more b
 
 Call your automaker's roadside line first. Tesla, Ford (for Mustang Mach-E and F-150 Lightning), GM (for Bolt, Blazer EV, Silverado EV), and Rivian all include complimentary towing for the first few years of ownership or within a certain mileage threshold. Check your glove box card or the manufacturer's app for the number.
 
-If you are outside that coverage or need a third-party tow, a flatbed for an EV runs roughly the same as any flatbed tow: $125 to $2
+If you are outside that coverage or need a third-party tow, a flatbed for an EV runs roughly the same as any flatbed tow: $125 to $250 for a local haul under 10 miles, and $3 to $7 per mile after that. The catch with EVs is that destination matters. You need to reach a Level 2 or DC fast-charging location capable of accepting your connector type, or a certified dealer. A regular shop may not have the equipment or certifications to charge your vehicle or diagnose a battery management issue. That destination can add miles and cost compared to a typical breakdown.
+
 ![hazard lights car road](/images/electric-vehicle-ran-out-of-charge-on-highway-what-to-do/mid.jpg)
 *Photo: Pexels*
-50 for a local haul under 10 miles, and $3 to $7 per mile after that. The catch with EVs is that destination matters. You need to reach a Level 2 or DC fast-charging location capable of accepting your connector type, or a certified dealer. A regular shop may not have the equipment or certifications to charge your vehicle or diagnose a battery management issue. That destination can add miles and cost compared to a typical breakdown.
 
 If you carry roadside assistance through your insurance policy, call them next. Policies vary widely on whether they cover flatbed-only requirements, so confirm before the truck hooks up. [State Farm's roadside assistance towing coverage](/state-farm-roadside-assistance-towing-coverage-limit/) and [Progressive's towing coverage](/progressive-insurance-towing-coverage-how-much-will-they-pay/) both have per-incident caps worth knowing before you need them.
 

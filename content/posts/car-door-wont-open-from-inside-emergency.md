@@ -50,10 +50,10 @@ Drive directly to a shop. If the door can be opened from outside, have someone f
 
 The repair depends on the cause. A child lock reset takes 10 seconds: open the door from outside, find the lever on the door edge, and flip it to the unlocked position.
 
-A broken interior handle rod is a DIY repair for someone comfortable removing door panels. You need a trim removal tool, a replacement rod or clip
+A broken interior handle rod is a DIY repair for someone comfortable removing door panels. You need a trim removal tool, a replacement rod or clip specific to your make and model (search your vehicle's year, make, model, plus "interior door handle rod"), and about an hour. The rod itself typically costs under $20 at an auto parts store.
+
 ![roadside emergency equipment](/images/car-door-wont-open-from-inside-emergency/mid.jpg)
 *Photo: Pexels*
- specific to your make and model (search your vehicle's year, make, model, plus "interior door handle rod"), and about an hour. The rod itself typically costs under $20 at an auto parts store.
 
 A failed latch assembly runs $50 to $200 in parts depending on the vehicle, plus one to two hours of labor if a shop does it. On a newer vehicle with electronic latches, like many Ford and GM trucks with power cinch latches, the latch module itself can fail and may require a dealer scan tool to reset or replace. Expect the higher end of that cost range on those systems.
 

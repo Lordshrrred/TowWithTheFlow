@@ -40,10 +40,10 @@ Even a two-mile drive at this point can generate enough heat to warp the aluminu
 
 Pull over safely, turn off the engine, and leave it off. Do not add coolant to a hot engine. Do not open the radiator cap. Pressurized coolant can boil and cause severe burns. Let the engine cool for at least 45 minutes to an hour before you touch anything.
 
-Once it is cool, you can check the oil cap and dipstick for that milky residue. If you see it, you have your answer. Call a tow truck and have the car brought to a shop. Request a flatbed if the car is front-wheel drive or all-wheel drive. A flatbed is the right call for a car that should not be running at all. If you are unsure whether your car needs a flatbed specifically, [this breakdown of when a flatbed is required](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) will he
+Once it is cool, you can check the oil cap and dipstick for that milky residue. If you see it, you have your answer. Call a tow truck and have the car brought to a shop. Request a flatbed if the car is front-wheel drive or all-wheel drive. A flatbed is the right call for a car that should not be running at all. If you are unsure whether your car needs a flatbed specifically, [this breakdown of when a flatbed is required](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) will help you make the right call.
+
 ![tow truck loading car](/images/blown-head-gasket-symptoms-should-i-tow-or-drive/mid.jpg)
 *Photo: Pexels*
-lp you make the right call.
 
 Do not attempt to drive to "just see how far I get." That is how a $1,500 head gasket job becomes a $5,000 engine swap.
 
