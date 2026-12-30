@@ -767,6 +767,9 @@ def main():
     if args.preflight:  # settings must parse; spends and writes nothing
         print(f"Preflight passed: ${drafts.month_spend():.3f} of ${float(settings()['max_monthly_api_usd']):.2f} used this month, limit {daily_limit()} a day")
         return
+    policy = settings().get("provider_policy", "api_only")
+    if policy == "paused":
+        return skip("publishing is paused")
     if published_today() >= daily_limit():
         return skip(f"daily limit of {daily_limit()} already reached")
 
@@ -780,7 +783,10 @@ def main():
         found = source_first.problems(content, evidence, sources)
         if saved.get("status") not in ("verified", "published") or found:
             return skip(f"saved draft is not verified, nothing published: {keyword}")
+        content = re.sub(r"(?m)^date:.*$", f"date: {date.today().isoformat()}", content, count=1)  # published today, not when drafted
         return publish(keyword, content, sources, post_index, slug_file)
+    if policy in ("subscription_only", "manual"):
+        return skip("no prepared article and paid writing is turned off")
     spent, cap = drafts.month_spend(), float(settings().get("max_monthly_api_usd", 0))
     if spent >= cap:
         return skip(f"monthly API cap of ${cap:.2f} reached (${spent:.2f} estimated)")

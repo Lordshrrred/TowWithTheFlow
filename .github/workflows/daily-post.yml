@@ -68,8 +68,16 @@ jobs:
           git push --dry-run origin HEAD:main
           python scripts/generate_post.py --preflight
 
-      - name: Generate general post
+      - name: Publish a prepared article from the encrypted reserve, if enabled
+        id: reserve
         if: github.event.inputs.job != 'preflight'
+        env:
+          RESERVE_KEY: ${{ secrets.RESERVE_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python scripts/reserve_consume.py
+
+      - name: Generate general post
+        if: github.event.inputs.job != 'preflight' && steps.reserve.outputs.published != 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
@@ -97,6 +105,7 @@ jobs:
           fi
           git add scripts/keywords.txt scripts/last_general_slug.txt scripts/publishing_log.txt || true
           git add scripts/api_costs.jsonl 2>/dev/null || true
+          git add -A data/reserve 2>/dev/null || true
           git diff --staged --quiet || git commit -m "Auto: article slot $(date +%Y-%m-%d)"
           git pull --rebase --autostash origin main
           git push
