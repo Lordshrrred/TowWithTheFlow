@@ -5,7 +5,7 @@ Read-only export of full GA4 and Search Console history, for the private EarthSt
 This repository is public, so the result is encrypted to scripts/history_export_recipient.crt before it
 leaves the runner. Only the holder of the matching private key can read it. Nothing is printed but counts.
 """
-import json, os, subprocess, sys, time, urllib.parse, urllib.request
+import hashlib, json, os, subprocess, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
@@ -146,7 +146,13 @@ def inspect(u):
 
 # A fixed, evenly spread sample of real pages, so the indexed share can be compared from day to day.
 pages = sorted(u for u in seen["urls"] if "/tags/" not in u)
-urls = pages if len(pages) <= limit else [pages[i * len(pages) // limit] for i in range(limit)]
+# The same addresses every time (scripts/index_sample.txt), so days can be compared. Removed pages are
+# replaced by hash order, which new pages barely disturb.
+pinned = ROOT / "index_sample.txt"
+wanted = set(pinned.read_text().split()) if pinned.exists() else set()
+urls = [u for u in pages if u in wanted][:limit]
+urls += sorted((u for u in pages if u not in wanted), key=lambda u: hashlib.sha256(u.encode()).hexdigest())[:max(0, limit - len(urls))]
+urls.sort()
 # Plus a different slice each day of everything else, to discover problems the fixed sample cannot see.
 rest = [u for u in pages if u not in set(urls)]
 extra = int(os.environ.get("ROTATING_LIMIT", "200"))
