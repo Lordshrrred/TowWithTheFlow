@@ -14,7 +14,7 @@ from generate_post import SYSTEM_PROMPT, load_post_index, overlapping_title, pic
 
 
 def brief(skip_keywords: list[str]) -> dict:
-    index = load_post_index() + [("", k) for k in skip_keywords]  # topics already in the bank count as covered
+    index = load_post_index() + [(k, k) for k in skip_keywords]  # topics already in the bank count as covered
     keyword, sources, reason = pick_keyword(index)
     if not keyword:
         return {"keyword": None, "reason": reason}
