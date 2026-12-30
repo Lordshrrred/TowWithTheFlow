@@ -10,28 +10,53 @@ import sys
 import tempfile
 from pathlib import Path
 
+import source_first
+from generate_post import POSTS_DIR, daily_limit, extract_slug, published_today
+
 ROOT = Path(__file__).parent.parent
 RESERVE = ROOT / "data" / "reserve"
 SLUG = ROOT / "scripts" / "last_general_slug.txt"
 
 
-def consume(key: str, run=subprocess.run) -> bool:
+def consume(key: str, run=subprocess.run, retrieve=source_first.retrieve) -> bool:
+    """Publish the first usable item. An item is only set aside for a fault of its own; anything temporary keeps it."""
     policy = json.loads((ROOT / "data" / "publishing.json").read_text(encoding="utf-8")).get("provider_policy", "api_only")
     if not key or policy not in ("subscription_preferred", "subscription_only"):
         return False
+    if published_today() >= daily_limit():
+        return False
     with tempfile.TemporaryDirectory() as temp:
         key_file = Path(temp) / "reserve.key"
-        key_file.write_text(key, encoding="utf-8")
+        key_file.write_text(key + "\n", encoding="utf-8")
         key_file.chmod(0o600)
         for item in sorted(RESERVE.glob("*.cms")):
             draft = Path(temp) / "draft.json"
-            run(["openssl", "cms", "-decrypt", "-binary", "-inform", "DER", "-in", str(item), "-inkey", str(key_file), "-out", str(draft)], check=True)
+            try:
+                run(["openssl", "cms", "-decrypt", "-binary", "-inform", "DER", "-in", str(item), "-inkey", str(key_file), "-out", str(draft)], check=True)
+                saved = json.loads(draft.read_text(encoding="utf-8"))
+                content, evidence = source_first.split_evidence(saved["raw"])
+            except (subprocess.CalledProcessError, OSError, ValueError, KeyError) as error:
+                print(f"::warning::Could not open reserve item {item.name}; kept ({type(error).__name__})")
+                continue
+            if (POSTS_DIR / f"{extract_slug(content, saved['keyword'])}.md").exists():
+                item.unlink()  # already on the site: consumed once, never twice
+                continue
+            pages = retrieve(saved["sources"])
+            if len(pages) < len(saved["sources"]):
+                print(f"::warning::A source is unavailable today; {item.name} kept for a later run")
+                continue
+            if saved.get("status") != "verified" or source_first.problems(content, evidence, pages):
+                item.rename(item.with_suffix(".held"))  # its own fault; kept for the owner to look at
+                continue
             SLUG.write_text("", encoding="utf-8")
-            run([sys.executable, str(ROOT / "scripts" / "generate_post.py"), "--from-draft", str(draft)], check=True)
+            try:
+                run([sys.executable, str(ROOT / "scripts" / "generate_post.py"), "--from-draft", str(draft)], check=True)
+            except subprocess.CalledProcessError:
+                print(f"::warning::Publishing {item.name} failed; kept for a later run")
+                continue
             if SLUG.read_text(encoding="utf-8").strip():
                 item.unlink()
                 return True
-            item.rename(item.with_suffix(".held"))  # failed today's checks; kept for the owner to look at
     return False
 
 
