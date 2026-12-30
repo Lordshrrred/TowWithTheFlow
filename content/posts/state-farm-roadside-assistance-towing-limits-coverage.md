@@ -2,95 +2,90 @@
 image: "/images/state-farm-roadside-assistance-towing-limits-coverage/hero.jpg"
 title: "State Farm Roadside Assistance Towing Limits Coverage: What You Need to Know"
 date: 2026-06-02
-lastmod: 2026-12-29
-description: "State Farm towing coverage limits, distance restrictions, and what happens when you exceed them. Know your exact benefits before you break down."
+lastmod: 2026-12-30
+description: "What State Farm's Emergency Road Service coverage says about towing, labor and lockouts, what it doesn't cover, and where to check your own limits."
 tags: ["state farm", "roadside assistance", "towing coverage", "insurance limits", "breakdown help"]
 slug: "state-farm-roadside-assistance-towing-limits-coverage"
 clusters: ["insurance-coverage"]
 faq:
-  - q: "Does State Farm pay the tow truck directly or do I have to pay first?"
-    a: "You pay the tow truck driver upfront out of pocket, then submit your receipts to State Farm for reimbursement. Make sure to keep all documentation from the scene before the driver leaves."
-  - q: "What happens if my car breaks down more than 15 miles from home with basic coverage?"
-    a: "State Farm will cover the first 15 miles of the tow, and you pay for any distance beyond that out of pocket. If you know you need a long tow, upgrading to the Plus plan for around $8 more per year removes that distance cap entirely."
-  - q: "How do I know if I have basic or Plus roadside coverage on my State Farm policy?"
-    a: "Call State Farm at 877-627-5757 or log into the State Farm app to check your current policy details. It is worth confirming this before a breakdown happens so you know exactly what you are entitled to."
+  - q: "Where does State Farm tow my car under Emergency Road Service coverage?"
+    a: "State Farm says it covers towing to the nearest repair location if the covered vehicle is not drivable. Towing costs beyond the cost of a tow to the nearest repair facility are not covered if you prefer your own mechanic."
+  - q: "Do I pay the tow truck first or does State Farm pay directly?"
+    a: "State Farm's page says it will help pay reasonable emergency expenses but does not say how payment or reimbursement works. Check your policy or ask State Farm before you authorize a tow."
+  - q: "How do I know if I have Emergency Road Service coverage on my State Farm policy?"
+    a: "Check your declarations page, your State Farm app or ask your State Farm agent. State Farm says roadside assistance may be added to an existing policy."
 ---
 
-> **Quick Answer:** State Farm roadside assistance covers towing up to 15 miles for basic coverage or unlimited distance with Emergency Road Service Plus. You get 4 service calls per year with basic, unlimited with Plus. Coverage costs $17-25 annually and reimburses you after paying the tow truck company.
+> **Quick Answer:** If your State Farm auto policy includes Emergency Road Service coverage, State Farm says it will help pay reasonable emergency expenses, including towing to the nearest repair location when your vehicle is not drivable. It does not cover the extra cost of towing to a farther shop you prefer, or labor beyond the first hour. State Farm's page gives no mileage or dollar figures, so check your declarations page or ask your agent for your exact limits.
 
 ## What State Farm Covers
 
-State Farm offers two roadside assistance options with different towing limits:
+State Farm says that if you have Emergency Road Service coverage and your car, truck or electric vehicle breaks down or becomes disabled, it will help pay for reasonable emergency services:
 
-**Basic Emergency Road Service:**
-- Towing up to 15 miles from breakdown location
-- 4 service calls per 12-month policy period
-- Costs around $17 per year
+- Mechanical labor at the breakdown site, up to one hour
+- Towing to the nearest repair location if the covered vehicle is not drivable
+- Towing if the covered vehicle is stuck on or immediately next to a public road, such as in a ditch on a snowy road
+- Delivery of gas, oil, a battery or a tire change needed to get the vehicle driving again (the cost of those items is not covered)
+- Locksmith labor to unlock the vehicle if the key is lost, stolen or locked inside, up to one hour
 
-**Emergency Road Service Plus:**
-- Unlimited towing distance
-- Unlimited service calls per year
-- Costs around $25 per year
-
-Both plans require you to pay the tow truck driver upfront, then submit receipts to State Farm for reimbursement.
+State Farm says emergency road service is available 24/7 for towing and labor services.
 
 ## What To Do When You Need Towing
 
-1. **Call State Farm first** at 877-627-5757 to verify your coverage and get claim number
-2. **Ask specifically about distance limits** for your plan before authorizing the tow
-3. **Get written estimate** from tow truck driver if distance exceeds your coverage
-4. **Keep all receipts** and documentation for reimbursement
-5. **Submit claim online** through State Farm app or website within 30 days
+1. **Call State Farm** at 877-627-5757, or request help online.
+2. **Check your policy** for any limits that apply to your coverage before you authorize a tow.
+3. **Ask State Farm or your agent** how payment works, since State Farm's page doesn't say whether you pay first.
 
-If you have basic coverage and need towing beyond 15 miles, you'll pay the difference out of pocket. A [tow from highway to dealership](/towing-cost-from-interstate-to-dealership/) often exceeds this limit.
+A [tow from highway to dealership](/towing-cost-from-interstate-to-dealership/) may not be the nearest repair location, so confirm where the tow is covered to go.
 
 ![tow truck loading car](/images/state-farm-roadside-assistance-towing-limits-coverage/mid.jpg)
 *Photo: Pexels*
 
-## Distance and Dollar Limits
+## Towing Distance and Cost
 
-State Farm doesn't cap dollar amounts for covered towing, but they do limit distance. With basic coverage, anything beyond 15 miles comes out of your wallet. The Plus plan removes distance restrictions entirely.
+State Farm's page does not give a mileage limit or a dollar amount for towing. It describes covered towing as going to the nearest repair location. For your exact limits, check your declarations page, the State Farm app or ask your agent.
 
-Your policy year resets annually, not per calendar year. If you use all 4 calls with basic coverage, additional services aren't covered until your policy renews.
+On how often you can use the coverage, State Farm says you typically may request help as many times as needed. Check your policy for any limit that applies to you.
 
-Unlike some insurers, [State Farm's annual towing limits](/state-farm-covers-towing-how-much-per-year/) reset completely each policy period rather than rolling over unused services.
+For more on how often towing is covered, see [State Farm's annual towing limits](/state-farm-covers-towing-how-much-per-year/), and check your own policy for the final word.
 
-## What Happens When You Exceed Limits
+## What Isn't Covered
 
-When you exceed your plan's limits, State Farm stops paying. With basic coverage, this means:
-- Tows beyond 15 miles: you pay the excess distance
-- More than 4 calls per year: you pay the entire 5th call and beyond
+State Farm lists these limitations:
 
-The tow truck driver won't know your coverage details, so you'll pay the full amount upfront. State Farm only reimburses the covered portion when you file your claim.
+- Towing costs beyond what it would cost to tow your vehicle to the nearest repair facility, if you prefer your car be taken to your favorite mechanic
+- Labor costs beyond the first hour, if the problem is more than a minor fix at the breakdown site
 
-## Cost Comparison
+State Farm says to speak with an agent or check your policy for additional limitations. Coverage options may vary by state, and all coverages are subject to policy provisions and endorsements.
 
-State Farm's roadside assistance costs significantly less than paying for emergency towing out of pocket. However, if you frequently drive long distances or need multiple service calls, [comparing with AAA coverage](/aaa-towing-vs-private-tow-truck-cost-comparison/) might save money.
+## Cost of Coverage
 
-For drivers who rarely need towing, basic coverage handles most situations. Those who commute long distances or drive older vehicles benefit more from the Plus plan's unlimited coverage.
-
+State Farm says roadside assistance may be added to an existing policy and that several factors may determine the cost. State Farm's page gives no price. Ask a State Farm agent for a quote. If you want to compare options, see [comparing with AAA coverage](/aaa-towing-vs-private-tow-truck-cost-comparison/), and check your own AAA membership card for what it includes.
 
 ![roadside assistance highway](/images/state-farm-roadside-assistance-towing-limits-coverage/bottom.jpg)
 *Photo: Pexels*
 
 ## Stay Safe
 
-- Verify your exact coverage level before your policy period ends
-- Keep your policy number and State Farm's claim phone number in your phone
-- Document everything at the breakdown scene with photos
-- Never authorize towing beyond your coverage without getting cost estimates first
+- Check your declarations page or the State Farm app to confirm you have Emergency Road Service coverage
+- Keep State Farm's roadside number, 877-627-5757, saved in your phone
+- Ask your agent about anything your policy doesn't make clear before you break down
 
 ## Common Questions
 
-**Q: Does State Farm pay the tow truck directly or do I have to pay first?**
-A: You pay the tow truck driver upfront out of pocket, then submit your receipts to State Farm for reimbursement. Make sure to keep all documentation from the scene before the driver leaves.
+**Q: Where does State Farm tow my car under Emergency Road Service coverage?**
+A: State Farm says it covers towing to the nearest repair location if the covered vehicle is not drivable. Towing costs beyond the cost of a tow to the nearest repair facility are not covered if you prefer your own mechanic.
 
-**Q: What happens if my car breaks down more than 15 miles from home with basic coverage?**
-A: State Farm will cover the first 15 miles of the tow, and you pay for any distance beyond that out of pocket. If you know you need a long tow, upgrading to the Plus plan for around $8 more per year removes that distance cap entirely.
+**Q: Do I pay the tow truck first or does State Farm pay directly?**
+A: State Farm's page says it will help pay reasonable emergency expenses but does not say how payment or reimbursement works. Check your policy or ask State Farm before you authorize a tow.
 
-**Q: How do I know if I have basic or Plus roadside coverage on my State Farm policy?**
-A: Call State Farm at 877-627-5757 or log into the State Farm app to check your current policy details. It is worth confirming this before a breakdown happens so you know exactly what you are entitled to.
+**Q: How do I know if I have Emergency Road Service coverage on my State Farm policy?**
+A: Check your declarations page, your State Farm app or ask your State Farm agent. State Farm says roadside assistance may be added to an existing policy.
 
 ---
 
 *Need roadside help? Visit [Tow With The Flow](https://towwiththeflow.com/state-farm-roadside-assistance-towing-limits-coverage/) for real answers when your car breaks down.*
+
+## Sources
+
+- [State Farm: Emergency Road Service Coverage](https://www.statefarm.com/insurance/auto/coverage-options/emergency-road-service-coverage), checked 2026-12-30.
