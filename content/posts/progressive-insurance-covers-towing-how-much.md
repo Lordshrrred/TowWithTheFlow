@@ -2,69 +2,90 @@
 image: "/images/progressive-insurance-covers-towing-how-much/hero.jpg"
 title: "Progressive Insurance Covers Towing: How Much Does It Actually Pay?"
 date: 2026-09-10
-description: "Find out exactly how much Progressive insurance covers for towing, what plan you need, and what you'll owe out of pocket when you call for a tow."
+lastmod: 2026-12-30
+description: "How Progressive's roadside assistance add-on handles towing: the 15-mile rule, what you pay for, related services, and where to check your own limits."
 tags: ["Progressive insurance", "towing coverage", "roadside assistance", "insurance towing", "breakdown coverage"]
 slug: "progressive-insurance-covers-towing-how-much"
 clusters: ["insurance-coverage"]
 faq:
   - q: "Does Progressive Roadside Assistance have a limit on how many times I can use it per year?"
-    a: "Progressive does not publish a hard annual use cap for Roadside Assistance, but excessive use in a short period can flag your account and potentially affect renewal. One or two uses per year is normal and will not cause issues."
+    a: "Progressive says there may be a limit to the number of roadside events your policy covers. In some states, such as North Carolina and Virginia, coverage is subject to limits stated on your policy. Check your declarations page for your limit."
   - q: "Will using Progressive towing coverage raise my rates?"
-    a: "Using roadside assistance typically does not count as a claim that affects your collision or comprehensive rates. However, Progressive reserves the right to factor frequent roadside use into renewal pricing. A single tow is very unlikely to move your premium."
+    a: "Progressive's roadside assistance page does not say. Check your policy documents or ask Progressive before you rely on an answer."
   - q: "What does Progressive Roadside Assistance cover besides towing?"
-    a: "It covers flat tire changes using your spare, jump starts, lockout service, fuel and fluid delivery (you pay for the fuel itself), and winching if your car is stuck in a ditch or mud within 100 feet of a road."
+    a: "Progressive lists winching, jump-starts, fuel delivery, vehicle lockout and flat tire changes, plus up to one hour of on-scene labor. You pay for the fuel itself, replacement keys, and you need to provide the spare tire for a flat."
   - q: "Can I add Progressive Roadside Assistance after a breakdown has already happened?"
-    a: "No. You cannot add coverage mid-breakdown and apply it to the same incident. The add-on must be active before you request service. Add it now through the app if you do not have it."
+    a: "Progressive does not say whether new coverage applies to a breakdown that has already happened. It says you can add roadside assistance by logging in to your policy online or calling 1-800-776-4737, and that coverage may not be effective the same day."
   - q: "Does Progressive cover towing for an accident, or only breakdowns?"
-    a: "Roadside Assistance covers breakdowns. Accident-related towing is typically handled through your collision coverage, not Roadside Assistance. If the car is not driveable after a crash, file under collision and contact claims directly."
+    a: "Progressive describes roadside assistance as help when your vehicle has stopped running due to non-accident-related events, such as a mechanical or electrical breakdown. It does not say how towing after an accident is handled. Check your declarations page for the coverages you have."
 ---
-```
 
-> **Quick Answer:** Progressive covers towing through its Roadside Assistance add-on, which costs roughly $16 per year per vehicle. Coverage pays for towing to the nearest qualified repair facility, with no published per-tow dollar cap in most states. Without this add-on, Progressive pays nothing for a breakdown tow. If you only carry liability, you're paying out of pocket.
+> **Quick Answer:** Progressive's 24/7 Roadside Assistance is an extra coverage you add to your policy. For a breakdown, Progressive can arrange a tow within a 15-mile radius. If no repair shop is within 15 miles, it tows to the nearest qualified repair shop. Progressive does not state a price on its roadside page, so check your declarations page for what you pay and what you have.
 
 ## Does Progressive Automatically Cover Towing, or Do I Have to Add It?
 
-You have to add it. Progressive's Roadside Assistance is an optional endorsement, not something included in a standard auto policy. It is not bundled with comprehensive or collision coverage the way some drivers assume. If you never selected it at signup, open the Progressive app or log into your account right now and check under "Policy Details" before you assume you're covered.
+You have to add it. Progressive describes 24/7 Roadside Assistance as an extra coverage you can add to your policy. Services are provided by Agero.
 
-The add-on is called "Roadside Assistance" and it covers towing, flat tire changes, jump starts, fuel delivery, lockout service, and winching. All of those services fall under one low annual premium.
+Progressive lists these examples of services: towing, winching, jump-starts, fuel delivery, vehicle lockout, and flat tire. Roadside assistance is available for car insurance policies as well as motorcycles, RVs, and some vehicles used for towing.
+
+To see whether you have it, check your declarations page or the Progressive app.
 
 ## How Much Will Progressive Actually Pay for a Tow?
 
-Progressive's Roadside Assistance pays for towing to the nearest qualified repair facility, and in most states there is no fixed dollar limit on that covered tow. The key phrase is "nearest qualified shop." If you ask the driver to haul your car 80 miles across town to your preferred dealership, Progressive can decline to cover the extra distance and bill you for the overage.
+Progressive's page gives distance rules, not a dollar amount:
 
-For a standard local tow of 5 to 10 miles, you should expect no out-of-pocket cost beyond your program premium. For longer distances, Progressive may cover the base tow and charge you per mile beyond a reasonable threshold, depending on your state's policy wording. Pull up your declarations page to see if your state version specifies a mileage cap or dollar limit.
+- It can arrange a tow anywhere within a 15-mile radius.
+- If there isn't a repair shop within 15 miles, it tows to the nearest qualified repair shop.
+- If you choose a shop that isn't the closest one, you pay for the extra mileage.
+- You are responsible for the cost of any parts or repairs made to your vehicle.
 
-If you're also dealing with accident-related towing, the coverage works differently. [Whether insurance or you pays a tow after a crash](/car-accident-towing-fee-who-pays-insurance/) depends on fault, coverage type, and the shop the car goes to.
+The page does not state a per-mile rate, a dollar cap on a tow, or a per-tow charge. Check your declarations page for your limits.
+
+If you're also dealing with accident-related towing, see [whether insurance or you pays a tow after a crash](/car-accident-towing-fee-who-pays-insurance/). Progressive's roadside page describes roadside help for non-accident events such as a mechanical or electrical breakdown.
 
 ## How Do I Use Progressive Roadside Assistance When I'm Broken Down?
 
-Call 1-800-776-4737 or use the Progressive mobile app's Roadside Assistance button. The app is faster: it uses your GPS location to dispatch a driver without you having to describe exactly where you are, which matters when you're broken down on an unfamiliar stretch of interstate at night.
+Progressive gives three ways to get help: download and use the Progressive app, get support online, or call 1-800-776-4737. To get an app download link, text APP to 99354.
 
-After you request service, Progressive dispatches through a third-party network. Response times vary by location. Urban areas typically see 30 to 60 minutes. Rural highways can run longer. Stay in your car with your hazards on if you're on a high-speed road. If you're on an interstate shoulder, get out of the vehicle and behind the guardrail while you wait: vehicles are struck on shoulders regularly, and being outside the car and off the road is safer than sitting in the driver's seat.
+You can get help whether you're in your own driveway or on the road, if your vehicle has stopped running due to a non-accident-related event.
 
-Once the tow truck arrives, confirm the destination before the driver hooks up. Tell them which shop you want. If the shop is farther than what Progressive will cover at no cost, get a price on the extra mileage before you agree.
+Progressive does not state response times. Ask the dispatcher or check the app for your wait. Confirm the destination before the driver hooks up. If you pick a shop that isn't the closest, you pay for the extra mileage.
 
 ## What If I Don't Have Progressive Roadside Assistance and I Need a Tow Right Now?
 
-You'll pay out of pocket. A local tow runs $75 to $125 for the hook-up fee plus $3 to $7 per mile after that in most metro areas. A 10-mile tow typically lands between $100 and $175.
+Progressive's page does not give tow prices, so this article does not either. Without the add-on, check your declarations page, your other memberships and your membership cards for towing help.
 
-Y
+You can add roadside assistance by logging in to your policy online or calling 1-800-776-4737. Progressive says coverage may not be effective the same day.
+
 ![tow truck loading car](/images/progressive-insurance-covers-towing-how-much/mid.jpg)
 *Photo: Pexels*
-our options without coverage: call a local tow company directly, use AAA if you're a member, or check whether your credit card has roadside assistance. Some Visa and Mastercard products include towing dispatch as a cardholder benefit, though reimbursement limits are often $50 to $100, meaning you may still owe the driver money on the scene.
 
-After this is resolved, add Progressive Roadside Assistance to your policy. At roughly $16 per year, one tow pays for a decade of the premium. For comparison, [a tow for a dead battery that won't jump-start](/dead-battery-jump-start-failed-towing-cost/) easily costs $100 or more without coverage.
+For a related situation, see [a tow for a dead battery that won't jump-start](/dead-battery-jump-start-failed-towing-cost/). Progressive lists battery jump-starts as a roadside service, but check your policy for your coverage.
 
-## Is Progressive Roadside Assistance Worth It Compared to AAA or Other Options?
+## What Does Roadside Assistance Cover Besides Towing, and Where Are the Limits?
 
-For most drivers, yes. AAA's basic membership runs $60 to $80 per year and provides more robust coverage, including longer tow distances (up to 7 miles on Classic, unlimited on Premier), but you pay that fee regardless of whether you ever need it. Progressive's add-on costs a fraction of that and ties coverage directly to your vehicle, not a membership card.
+Progressive's page lists these services:
 
-The tradeoff: AAA's network is larger and dispatch tends to be faster in rural areas. If you drive frequently in low-density areas or do long road trips, AAA is worth the extra cost. If you drive mostly in metro areas and want basic protection against a busted fuel pump or dead battery, Progressive's add-on does the job.
+- **Winching:** if your car is stuck in mud, snow, water, or sand within 100 feet of a road or highway, Progressive pulls it out with a motor-powered cable or chain.
+- **Battery jump-start:** at the scene.
+- **Fuel delivery:** if you run out of gas. You pay only for the fuel. Delivery and service are free.
+- **Battery charge for electric cars:** Progressive can arrange a tow within a 15-mile radius, or to the nearest qualified charging facility if there isn't one within 15 miles. You pay only for the charge.
+- **Locksmith service:** if keys are lost, stolen, or locked inside. You are responsible only for replacement key costs.
+- **Flat tire change:** a roadside professional puts on your spare at no cost, as long as you can provide a spare.
+- **On-scene labor:** up to one hour if your car is disabled. For more time, you can have the vehicle towed to the nearest qualified repair shop or pay the extra costs.
 
-It's also worth comparing to what other insurers offer. [Liberty Mutual's roadside assistance limits](/liberty-mutual-roadside-assistance-towing-coverage-limits/) and [GEICO's breakdown towing coverage](/does-geico-cover-towing-after-breakdown/) work similarly but have different dollar caps and network sizes.
+Limits to check on your own policy:
+
+- There may be a limit to the number of roadside events your policy covers. In some states, such as North Carolina and Virginia, coverage is subject to limits stated on your policy.
+- Some services are only available to customers who bought coverages such as Comprehensive, Collision, Rental Reimbursement or Medical Payments before their loss. Progressive says to refer to your policy to verify which coverages you have.
+
+**Trip interruption.** In states where it is available, you can add trip interruption to roadside assistance. It applies if your car, motorcycle, or RV/trailer breaks down more than 100 miles from home. It covers up to $500 of covered breakdown costs such as alternative transportation, a hotel, and food. The daily limit is $100 for lodging, $50 for transportation, and $50 for food. Availability varies by state, so check your declarations page.
+
+**Motorcycles, boats and RVs.** Roadside coverage on a motorcycle, boat, or RV/trailer policy extends to any vehicle or trailer that tows or hauls it, even if Progressive doesn't insure that vehicle. For boats, it does not apply on the water. Progressive offers a separate coverage for on-water towing called Sign & Glide.
+
+For other insurers, see [Liberty Mutual's roadside assistance limits](/liberty-mutual-roadside-assistance-towing-coverage-limits/) and [GEICO's breakdown towing coverage](/does-geico-cover-towing-after-breakdown/). Check each one's own policy or membership card for its terms.
 
 ---
-
 
 ![roadside assistance highway](/images/progressive-insurance-covers-towing-how-much/bottom.jpg)
 *Photo: Pexels*
@@ -72,20 +93,24 @@ It's also worth comparing to what other insurers offer. [Liberty Mutual's roadsi
 ## Common Questions
 
 **Q: Does Progressive Roadside Assistance have a limit on how many times I can use it per year?**
-A: Progressive does not publish a hard annual use cap for Roadside Assistance, but excessive use in a short period can flag your account and potentially affect renewal. One or two uses per year is normal and will not cause issues.
+A: Progressive says there may be a limit to the number of roadside events your policy covers. In some states, such as North Carolina and Virginia, coverage is subject to limits stated on your policy. Check your declarations page for your limit.
 
 **Q: Will using Progressive towing coverage raise my rates?**
-A: Using roadside assistance typically does not count as a claim that affects your collision or comprehensive rates. However, Progressive reserves the right to factor frequent roadside use into renewal pricing. A single tow is very unlikely to move your premium.
+A: Progressive's roadside assistance page does not say. Check your policy documents or ask Progressive before you rely on an answer.
 
 **Q: What does Progressive Roadside Assistance cover besides towing?**
-A: It covers flat tire changes using your spare, jump starts, lockout service, fuel and fluid delivery (you pay for the fuel itself), and winching if your car is stuck in a ditch or mud within 100 feet of a road.
+A: Progressive lists winching, jump-starts, fuel delivery, vehicle lockout and flat tire changes, plus up to one hour of on-scene labor. You pay for the fuel itself, replacement keys, and you need to provide the spare tire for a flat.
 
 **Q: Can I add Progressive Roadside Assistance after a breakdown has already happened?**
-A: No. You cannot add coverage mid-breakdown and apply it to the same incident. The add-on must be active before you request service. Add it now through the app if you do not have it.
+A: Progressive does not say whether new coverage applies to a breakdown that has already happened. It says you can add roadside assistance by logging in to your policy online or calling 1-800-776-4737, and that coverage may not be effective the same day.
 
 **Q: Does Progressive cover towing for an accident, or only breakdowns?**
-A: Roadside Assistance covers breakdowns. Accident-related towing is typically handled through your collision coverage, not Roadside Assistance. If the car is not driveable after a crash, file under collision and contact claims directly.
+A: Progressive describes roadside assistance as help when your vehicle has stopped running due to non-accident-related events, such as a mechanical or electrical breakdown. It does not say how towing after an accident is handled. Check your declarations page for the coverages you have.
 
 ---
 
 *Need roadside help? Visit [Tow With The Flow](https://towwiththeflow.com/progressive-insurance-covers-towing-how-much/) for real answers when your car breaks down.*
+
+## Sources
+
+- [Progressive: Roadside assistance claims](https://www.progressive.com/claims/roadside-assistance/), checked 2026-12-30.
