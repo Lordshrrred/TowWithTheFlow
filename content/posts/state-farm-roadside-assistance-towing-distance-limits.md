@@ -2,6 +2,7 @@
 image: "/images/state-farm-roadside-assistance-towing-distance-limits/hero.jpg"
 title: "State Farm Roadside Assistance Towing Distance Limits: What You Need to Know"
 date: 2026-07-05
+lastmod: 2026-12-29
 description: "State Farm roadside assistance towing distance limits explained. Know exactly what's covered before you call, so you don't get hit with a surprise bill."
 tags: ["state farm roadside assistance", "towing distance limits", "roadside assistance coverage", "towing reimbursement", "car breakdown"]
 slug: "state-farm-roadside-assistance-towing-distance-limits"
@@ -12,7 +13,7 @@ faq:
   - q: "What if I want to be towed to my regular mechanic instead of the nearest shop?"
     a: "State Farm's standard coverage applies to the nearest qualified repair facility. If your preferred shop is farther away, you may owe the additional mileage cost out of pocket, so confirm the destination and any extra charges with the dispatcher before the truck is sent."
   - q: "Can I call my own tow truck and get reimbursed by State Farm later?"
-    a: "You can, but it creates more friction. Reimbursement takes longer, and you risk receiving less than your full benefit if the tow company is outside State Farm's network. Calling State Farm's roadside line at 1-800-732-5246 first keeps the claim straightforward."
+    a: "You can, but it creates more friction. Reimbursement takes longer, and you risk receiving less than your full benefit if the tow company is outside State Farm's network. Calling State Farm's roadside line at 877-627-5757 first keeps the claim straightforward."
 ---
 ```
 
@@ -24,7 +25,7 @@ faq:
 
 2. **Understand "nearest qualified repair facility."** State Farm's standard language covers a tow to the nearest shop that can handle your specific repair, not necessarily the shop you prefer. If you want a tow across town to your trusted mechanic, you may be responsible for the extra miles.
 
-3. **Call State Farm roadside directly at 1-800-732-5246.** Do not call a tow company first and plan to get reimbursed. If you go out of network, the reimbursement process is slower and you risk getting less than the full benefit. Calling through State Farm connects you to their dispatch network, which keeps the claim clean.
+3. **Call State Farm roadside directly at 877-627-5757.** Do not call a tow company first and plan to get reimbursed. If you go out of network, the reimbursement process is slower and you risk getting less than the full benefit. Calling through State Farm connects you to their dispatch network, which keeps the claim clean.
 
 4. **Ask the dispatcher two questions before they send the truck.** First: is this tow fully covered under my benefit amount? Second: if the destination I want is farther than the nearest shop, what is my out-of-pocket per mile? Get a name and a confirmation number.
 
@@ -70,7 +71,7 @@ A: Only up to your per-occurrence benefit limit, which is typically $50 to $150.
 A: State Farm's standard coverage applies to the nearest qualified repair facility. If your preferred shop is farther away, you may owe the additional mileage cost out of pocket, so confirm the destination and any extra charges with the dispatcher before the truck is sent.
 
 **Q: Can I call my own tow truck and get reimbursed by State Farm later?**
-A: You can, but it creates more friction. Reimbursement takes longer, and you risk receiving less than your full benefit if the tow company is outside State Farm's network. Calling State Farm's roadside line at 1-800-732-5246 first keeps the claim straightforward.
+A: You can, but it creates more friction. Reimbursement takes longer, and you risk receiving less than your full benefit if the tow company is outside State Farm's network. Calling State Farm's roadside line at 877-627-5757 first keeps the claim straightforward.
 
 ---
 

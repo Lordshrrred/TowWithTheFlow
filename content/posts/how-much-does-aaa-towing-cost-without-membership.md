@@ -2,6 +2,7 @@
 image: "/images/how-much-does-aaa-towing-cost-without-membership/hero.jpg"
 title: "How Much Does AAA Towing Cost Without a Membership?"
 date: 2026-03-01
+lastmod: 2026-12-29
 description: "AAA will tow non-members but charges full market rates, $75–$150+. Here's what it costs and whether joining on the spot makes sense."
 tags: ["AAA", "towing cost", "roadside assistance", "tow truck", "membership"]
 slug: "how-much-does-aaa-towing-cost-without-membership"
@@ -19,7 +20,7 @@ faq:
 
 ## What To Do
 
-1. **Call AAA's non-member line (1-800-222-4357).** AAA dispatches tows to non-members through their network, but you pay whatever the contracted tow company charges. Rates vary by location.
+1. **Call AAA's non-member line.** AAA dispatches tows to non-members through their network, but you pay whatever the contracted tow company charges. Rates vary by location.
 2. **Ask for the total cost upfront.** Since you're paying out of pocket, get a firm quote, hook-up fee plus per-mile rate to your destination, before they dispatch.
 3. **Compare with calling a local tow company directly.** AAA's non-member dispatch may or may not be cheaper. In some areas their contracted rates are competitive; in others you'll find better pricing by calling around.
 4. **Consider joining AAA on the spot, with realistic expectations.** AAA Basic runs $60–$80/year. You can sign up by phone. However, most AAA plans have a 3–7 day waiting period before roadside benefits kick in. You typically cannot use membership benefits for the breakdown that prompted you to join.

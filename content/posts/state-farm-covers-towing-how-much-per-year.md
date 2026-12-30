@@ -2,6 +2,7 @@
 image: "/images/state-farm-covers-towing-how-much-per-year/hero.jpg"
 title: "State Farm Towing Coverage: Annual Limits and What You Get"
 date: 2026-05-07
+lastmod: 2026-12-29
 description: "State Farm roadside assistance covers towing costs up to specific annual limits. Learn your coverage amounts and how to maximize benefits."
 tags: ["state-farm", "towing-coverage", "roadside-assistance", "insurance-limits", "annual-benefits"]
 slug: "state-farm-covers-towing-how-much-per-year"
@@ -29,7 +30,7 @@ Each service call typically covers one dispatched unit, one trip. If the tow tru
 
 ## What To Do When You Need Towing
 
-1. Call State Farm's roadside number: 1-877-SF-CLAIM (1-877-732-5246)
+1. Call State Farm's roadside number: 877-627-5757
 2. Provide your policy number and location
 3. Specify you need towing service
 4. Ask for confirmation of your remaining service calls for the year

@@ -2,6 +2,7 @@
 image: "/images/geico-roadside-assistance-how-many-calls-per-year/hero.jpg"
 title: "GEICO Roadside Assistance How Many Calls Per Year: Usage Limits Explained"
 date: 2026-05-21
+lastmod: 2026-12-29
 description: "GEICO roadside assistance allows unlimited calls per year for covered services. Learn what counts as a call, coverage limits, and when you might pay extra."
 tags: ["geico roadside assistance", "insurance coverage limits", "roadside assistance calls", "geico towing", "roadside help"]
 slug: "geico-roadside-assistance-how-many-calls-per-year"
@@ -20,7 +21,7 @@ faq:
 
 1. **Check your GEICO policy documents** to confirm you have roadside assistance coverage. Not all policies include it automatically.
 
-2. **Call GEICO directly at 1-800-424-3426** when you need roadside help. Save this number in your phone now.
+2. **Call GEICO directly** when you need roadside help. Save this number in your phone now.
 
 3. **Understand what counts as unlimited**: Jump starts, flat tire changes, lockout assistance, and minor mechanical help have no call limits.
 

@@ -2,6 +2,7 @@
 image: "/images/costco-auto-insurance-roadside-assistance-towing-coverage/hero.jpg"
 title: "Costco Auto Insurance Roadside Assistance: What Towing Coverage You Get"
 date: 2026-05-13
+lastmod: 2026-12-29
 description: "Find out exactly what roadside assistance and towing coverage comes with Costco auto insurance policies and how to use it when you break down."
 tags: ["costco auto insurance", "roadside assistance", "towing coverage", "breakdown help", "insurance benefits"]
 slug: "costco-auto-insurance-roadside-assistance-towing-coverage"
@@ -18,7 +19,7 @@ faq:
 
 ## What To Do When You Need Help
 
-1. **Call the roadside assistance number** on your insurance card or app (usually 1-800-247-7987)
+1. **Call the roadside assistance number** on your insurance card or app
 2. **Provide your policy number** and exact location using GPS coordinates or nearest mile marker
 3. **Describe the problem** clearly: won't start, flat tire, locked out, or need towing
 4. **Stay with your vehicle** in a safe location while help is dispatched

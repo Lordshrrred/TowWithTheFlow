@@ -2,6 +2,7 @@
 image: "/images/towing-cost-san-diego-california/hero.jpg"
 title: "Towing Cost in San Diego California: What You'll Pay and What to Do"
 date: 2026-03-15T08:19:00+00:00
+lastmod: 2026-12-29
 description: "San Diego towing costs $125-175 base plus $4-6/mile. Get breakdown help on I-5, I-8, SR-163 with city-specific safety tips and pricing details."
 tags: ["san diego", "california", "towing cost", "roadside emergency"]
 slug: "towing-cost-san-diego-california"
@@ -32,9 +33,9 @@ Heavy vehicles, luxury cars, or anything requiring special handling starts at $2
 
 1. **Get to safety immediately.** Pull completely off the roadway if possible. On freeways like I-5 or I-8, aim for the rightmost shoulder. Use your hazard lights and set up reflectors or flares if you have them.
 
-2. **Call 911 if you're on a major highway.** CHP responds to freeway breakdowns and coordinates towing. For local streets, call San Diego Police non-emergency at (619) 531-2000 to report your breakdown location.
+2. **Call 911 if you're on a major highway.** CHP responds to freeway breakdowns and coordinates towing. For local streets, call San Diego Police non-emergency to report your breakdown location.
 
-3. **Contact your tow service.** AAA members can call (800) 222-4357. Non-members should call established local companies like Bob's Towing (619) 298-6699 or Action Towing (619) 298-8697.
+3. **Contact your tow service.** AAA members can use the number on their membership card. Non-members should pick a company with recent reviews and ask for the total price first.
 
 4. **Stay with your vehicle if safely possible.** Lock your doors and wait inside, especially on busy routes like SR-163 or I-805 where traffic moves fast and close to the shoulder.
 

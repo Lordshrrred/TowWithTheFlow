@@ -2,6 +2,7 @@
 image: "/images/tow-truck-cost-aaa-vs-non-aaa-chicago/hero.jpg"
 title: "AAA vs Non-AAA Tow Truck Costs in Chicago: What You'll Actually Pay"
 date: 2026-03-23
+lastmod: 2026-12-29
 description: "Compare AAA membership towing costs versus independent tow truck prices in Chicago. Real numbers for local distance, medium haul, and long distance tows."
 tags: ["AAA towing", "Chicago tow truck", "towing costs", "roadside assistance", "car breakdown"]
 slug: "tow-truck-cost-aaa-vs-non-aaa-chicago"
@@ -25,14 +26,13 @@ faq:
    - Premier: 200 free miles
 
 2. **Call AAA if you're a member**
-   - Dial 1-800-AAA-HELP
+   - Dial the number on your membership card
    - Use the AAA mobile app for faster service
    - Average wait time: 45-90 minutes in Chicago
    - During winter storms or rush hour, expect waits on the longer end of that range. Log the request in the app even if you also call, as it timestamps your request and can speed dispatch.
 
 3. **For non-AAA emergency towing, call these Chicago operators**
-   - Chicago Towing: (773) 224-1100
-   - Millennium Towing: (312) 666-8697
+   - Search for a licensed tow company, read recent reviews, and ask for the total price before it is sent.
    - Always ask for total cost upfront before they hook up
    - If a truck shows up that you did not call, you are not obligated to use them. Predatory "bandit" towing does happen on Chicago expressways. Politely decline and wait for the company you contacted.
 

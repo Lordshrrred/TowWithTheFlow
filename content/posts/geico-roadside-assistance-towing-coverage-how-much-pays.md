@@ -2,13 +2,14 @@
 image: "/images/geico-roadside-assistance-towing-coverage-how-much-pays/hero.jpg"
 title: "GEICO Roadside Assistance Towing Coverage: How Much They Pay"
 date: 2026-05-18
+lastmod: 2026-12-29
 description: "GEICO roadside assistance covers towing up to $100 per incident with no annual limit. Learn exactly what's covered and when you'll pay out of pocket."
 tags: ["geico", "roadside assistance", "towing coverage", "insurance", "breakdown help"]
 slug: "geico-roadside-assistance-towing-coverage-how-much-pays"
 clusters: ["insurance-coverage"]
 faq:
   - q: "Can I pay the tow company myself and get reimbursed by GEICO later?"
-    a: "Yes, but only if you went through GEICO's dispatch process first. If you called a tow truck on your own without contacting GEICO at 1-800-424-3426, reimbursement is not guaranteed. Submit receipts through the GEICO app or by calling your agent, and GEICO will cover up to $100 of the documented cost."
+    a: "Yes, but only if you went through GEICO's dispatch process first. If you called a tow truck on your own without contacting GEICO, reimbursement is not guaranteed. Submit receipts through the GEICO app or by calling your agent, and GEICO will cover up to $100 of the documented cost."
   - q: "Does the $100 towing limit reset every year or every time I break down?"
     a: "It resets every incident, not annually. Each separate breakdown gives you a fresh $100 in towing coverage. There is no cap on how many incidents you can file in a year."
   - q: "Will using GEICO roadside assistance raise my insurance rates?"
@@ -30,7 +31,7 @@ To put the $100 cap in real context: a short local tow of 5 to 10 miles in most 
 
 ## What To Do When You Need Towing
 
-1. **Call GEICO first at 1-800-424-3426** before calling any tow truck
+1. **Call GEICO first** before calling any tow truck
 2. **Tell them you have Emergency Road Service** and need towing
 3. **Ask for cost estimate** if the tow seems expensive
 4. **Get written estimate** from tow driver showing total cost
@@ -75,7 +76,7 @@ That works out to roughly $1.25 to $1.65 per month. Even a single short tow that
 ## Common Questions
 
 **Q: Can I pay the tow company myself and get reimbursed by GEICO later?**
-A: Yes, but only if you went through GEICO's dispatch process first. If you called a tow truck on your own without contacting GEICO at 1-800-424-3426, reimbursement is not guaranteed. Submit receipts through the GEICO app or by calling your agent, and GEICO will cover up to $100 of the documented cost.
+A: Yes, but only if you went through GEICO's dispatch process first. If you called a tow truck on your own without contacting GEICO, reimbursement is not guaranteed. Submit receipts through the GEICO app or by calling your agent, and GEICO will cover up to $100 of the documented cost.
 
 **Q: Does the $100 towing limit reset every year or every time I break down?**
 A: It resets every incident, not annually. Each separate breakdown gives you a fresh $100 in towing coverage. There is no cap on how many incidents you can file in a year.

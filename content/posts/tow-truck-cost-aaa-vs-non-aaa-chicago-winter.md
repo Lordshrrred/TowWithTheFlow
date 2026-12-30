@@ -2,6 +2,7 @@
 image: "/images/tow-truck-cost-aaa-vs-non-aaa-chicago-winter/hero.jpg"
 title: "Tow Truck Cost: AAA vs Non-AAA in Chicago Winter"
 date: 2026-04-19
+lastmod: 2026-12-29
 description: "Chicago winter towing costs: AAA members pay $0-200, non-members face $150-400+ with surge pricing. Compare options when you're stuck."
 tags: ["tow truck cost", "AAA towing", "Chicago winter", "roadside assistance", "emergency towing"]
 slug: "tow-truck-cost-aaa-vs-non-aaa-chicago-winter"
@@ -19,7 +20,7 @@ faq:
 
 ## What To Do
 
-1. **Check your AAA membership status** on the app or call 1-800-AAA-HELP
+1. **Check your AAA membership status** on the app or your membership card
 2. **If you have AAA**, call immediately for fastest service during winter storms
 3. **If no AAA**, call multiple local tow companies for quotes before choosing
 4. **Ask about winter surcharges** upfront, many companies add 25-50% during snow events

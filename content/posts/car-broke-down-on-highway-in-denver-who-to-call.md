@@ -2,6 +2,7 @@
 image: "/images/car-broke-down-on-highway-in-denver-who-to-call/hero.jpg"
 title: "Car Broke Down on Highway in Denver: Who to Call Right Now"
 date: 2026-07-03
+lastmod: 2026-12-29
 description: "Car broke down on a Denver highway? Here's exactly who to call, what to do first, and what a tow will cost you in Colorado."
 tags: ["denver", "highway breakdown", "tow truck", "roadside assistance", "colorado"]
 slug: "car-broke-down-on-highway-in-denver-who-to-call"
@@ -19,7 +20,7 @@ faq:
 
 Your car just died on I-25, I-70, I-270, or C-470 and traffic is flying past you. Here is what to do in the next five minutes.
 
-> **Quick Answer:** Pull as far right as possible, turn on your hazards, and stay in your car with your seatbelt on. Call Colorado State Patrol at 303-239-4501 if you need immediate help, or call a Denver tow company directly. Expect a tow truck in 30 to 60 minutes depending on traffic and location. A local tow in Denver runs $75 to $175 for most breakdowns within city limits.
+> **Quick Answer:** Pull as far right as possible, turn on your hazards, and stay in your car with your seatbelt on. Call Colorado State Patrol if you need immediate help, or call a Denver tow company directly. Expect a tow truck in 30 to 60 minutes depending on traffic and location. A local tow in Denver runs $75 to $175 for most breakdowns within city limits.
 
 ## What To Do
 
@@ -29,7 +30,7 @@ Your car just died on I-25, I-70, I-270, or C-470 and traffic is flying past you
 
 3. **Stay inside the vehicle with your seatbelt buckled.** Highway shoulders are genuinely dangerous. Drivers drift toward stopped cars. Unless there is fire or smoke pouring out, stay put. If you do have to exit, get over the guardrail and away from traffic.
 
-4. **Call Colorado State Patrol: 303-239-4501.** They can dispatch a CDOT Courtesy Patrol truck on many Denver-area highways at no charge. These trucks carry gas, jumper cables, and can help with minor issues. They also set up traffic control if you are in a dangerous spot.
+4. **Call Colorado State Patrol.** They can dispatch a CDOT Courtesy Patrol truck on many Denver-area highways at no charge. These trucks carry gas, jumper cables, and can help with minor issues. They also set up traffic control if you are in a dangerous spot.
 
 5. **Call a tow truck if you need one.** CSP can dispatch one, or you can call directly. Give the dispatcher your exact location using a mile marker, the nearest exit name, or drop a pin and read the GPS coordinates. Mention which lane you are nearest to and the direction you are traveling.
 

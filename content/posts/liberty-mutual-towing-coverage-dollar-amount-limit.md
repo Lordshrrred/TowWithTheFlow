@@ -2,6 +2,7 @@
 image: "/images/liberty-mutual-towing-coverage-dollar-amount-limit/hero.jpg"
 title: "Liberty Mutual Towing Coverage Dollar Amount Limits Explained"
 date: 2026-04-21
+lastmod: 2026-12-29
 description: "Liberty Mutual towing coverage limits vary by policy. Standard coverage is $100-150, enhanced plans offer $200-500. Check your declarations page for exact amounts."
 tags: ["liberty mutual", "towing coverage", "insurance limits", "roadside assistance", "policy coverage"]
 slug: "liberty-mutual-towing-coverage-dollar-amount-limit"
@@ -19,7 +20,7 @@ faq:
 ## What To Do
 
 1. **Check your declarations page immediately** - Look for "Emergency Road Service," "Roadside Assistance," or "Towing Coverage" sections
-2. **Call Liberty Mutual directly** at 1-800-290-8711 to verify your current coverage limits
+2. **Call Liberty Mutual directly** to verify your current coverage limits
 3. **Ask the tow truck driver for an estimate** before they hook up your vehicle
 4. **Get a written receipt** showing the total towing cost and distance
 5. **Submit your claim online** through Liberty Mutual's app or website with your receipt

@@ -2,6 +2,7 @@
 image: "/images/farmers-insurance-towing-reimbursement-after-breakdown/hero.jpg"
 title: "Farmers Insurance Towing Reimbursement: How to Get Your Money Back"
 date: 2026-05-17
+lastmod: 2026-12-29
 description: "Get step-by-step instructions for Farmers Insurance towing reimbursement claims. Learn what's covered, required documents, and how to file."
 tags: ["farmers insurance", "towing reimbursement", "roadside assistance", "insurance claims", "breakdown coverage"]
 slug: "farmers-insurance-towing-reimbursement-after-breakdown"
@@ -18,11 +19,11 @@ faq:
 
 ## What To Do
 
-1. **Check your coverage immediately.** Log into your Farmers app or call 1-888-327-6335 to verify you have comprehensive, collision, or roadside assistance coverage that includes towing. Do this before you call a tow truck if the situation is safe enough to wait a few minutes. If your roadside assistance is active, Farmers can dispatch a contracted tow truck directly, which simplifies the reimbursement process and avoids out-of-pocket costs upfront.
+1. **Check your coverage immediately.** Log into your Farmers app or call the number on your insurance card to verify you have comprehensive, collision, or roadside assistance coverage that includes towing. Do this before you call a tow truck if the situation is safe enough to wait a few minutes. If your roadside assistance is active, Farmers can dispatch a contracted tow truck directly, which simplifies the reimbursement process and avoids out-of-pocket costs upfront.
 
 2. **Keep all paperwork.** Save your towing receipt, any repair estimates, and take photos of your vehicle's condition and location where it broke down. The receipt needs to show the towing company name, date, pickup and drop-off addresses, mileage towed, and the total charge. A generic handwritten receipt can slow down your claim significantly.
 
-3. **File your claim fast.** Report the incident within 24-72 hours through the Farmers app, website, or by calling their claims line at 1-800-435-7764. Waiting longer does not automatically disqualify your claim, but it gives the adjuster grounds to question the timeline and require more documentation to verify the incident.
+3. **File your claim fast.** Report the incident within 24-72 hours through the Farmers app, website, or by calling their claims line. Waiting longer does not automatically disqualify your claim, but it gives the adjuster grounds to question the timeline and require more documentation to verify the incident.
 
 4. **Provide complete information.** Include the exact breakdown location, time, cause of breakdown, towing company name, distance towed, and total cost. If the breakdown was caused by an accident, a flat tire on a highway, or mechanical failure, state that clearly. Adjusters look for a direct link between your covered event and the towing expense.
 

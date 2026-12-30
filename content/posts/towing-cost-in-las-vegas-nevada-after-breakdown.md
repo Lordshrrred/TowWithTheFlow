@@ -2,6 +2,7 @@
 image: "/images/towing-cost-in-las-vegas-nevada-after-breakdown/hero.jpg"
 title: "Towing Cost in Las Vegas Nevada After Breakdown: What You'll Pay Right Now"
 date: 2026-06-23
+lastmod: 2026-12-29
 description: "Broke down in Las Vegas? Here's exactly what towing costs in Nevada, what drives the price up, and how to avoid getting overcharged."
 tags: ["towing cost", "Las Vegas", "Nevada", "roadside emergency", "breakdown"]
 slug: "towing-cost-in-las-vegas-nevada-after-breakdown"
@@ -23,7 +24,7 @@ faq:
 
 1. **Get off the road completely.** If your car is still rolling, push it past the white fog line. On the Strip or I-15, a car in the travel lane is a serious danger to you and other drivers. Hazard lights on immediately.
 
-2. **Call Nevada Highway Patrol if you are on a freeway.** NHP dispatch is 702-486-4100. If your car is blocking traffic or you are in danger, that call comes before the tow company. NHP can also help direct traffic while you wait.
+2. **Call Nevada Highway Patrol if you are on a freeway.** If your car is blocking traffic or you are in danger, call 911. That call comes before the tow company. NHP can also help direct traffic while you wait.
 
 3. **Do not accept the first tow truck that pulls up uninvited.** Las Vegas has predatory towing operators, especially near tourist areas. An unsolicited driver can charge whatever they want and you have limited recourse once your car is on their hook. Get a price in writing before they touch the vehicle.
 

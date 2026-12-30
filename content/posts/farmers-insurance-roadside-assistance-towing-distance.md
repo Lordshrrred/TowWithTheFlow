@@ -2,6 +2,7 @@
 image: "/images/farmers-insurance-roadside-assistance-towing-distance/hero.jpg"
 title: "Farmers Insurance Roadside Assistance Towing Distance: What You Need to Know"
 date: 2026-06-16
+lastmod: 2026-12-29
 description: "Farmers Insurance roadside assistance towing distance limits explained. Know exactly how far they'll tow your car before you're stuck with the bill."
 tags: ["farmers insurance", "roadside assistance", "towing distance", "towing coverage", "car breakdown"]
 slug: "farmers-insurance-roadside-assistance-towing-distance"
@@ -16,13 +17,13 @@ faq:
 ---
 ```
 
-> **Quick Answer:** Farmers Insurance roadside assistance does not publish a fixed mileage cap the way some competitors do. Coverage is typically tied to a dollar amount per tow, usually $75 to $100 depending on your policy and state. That dollar limit is what controls how far your car actually gets towed. Call 1-800-435-7764 to confirm your specific limit before the tow truck hooks up.
+> **Quick Answer:** Farmers Insurance roadside assistance does not publish a fixed mileage cap the way some competitors do. Coverage is typically tied to a dollar amount per tow, usually $75 to $100 depending on your policy and state. That dollar limit is what controls how far your car actually gets towed. Call the number on your insurance card to confirm your specific limit before the tow truck hooks up.
 
 ## What To Do
 
 1. **Pull up your policy before you call dispatch.** Log into the Farmers app or your online account and find your Emergency Roadside Service endorsement. You need to know your per-occurrence dollar limit, not just whether you have coverage.
 
-2. **Call Farmers roadside dispatch at 1-800-435-7764.** Tell them your location, what broke, and where you need the car delivered. They coordinate the tow truck. Do not call a tow company independently first or you risk a reimbursement process instead of direct payment, which takes longer.
+2. **Call Farmers roadside dispatch.** Tell them your location, what broke, and where you need the car delivered. They coordinate the tow truck. Do not call a tow company independently first or you risk a reimbursement process instead of direct payment, which takes longer.
 
 3. **Ask the dispatcher exactly how far your coverage will take you.** Give them your destination address. They can tell you on the phone whether your dollar limit covers that distance. If it does not, you will owe the driver the difference in cash or card when the job is done.
 

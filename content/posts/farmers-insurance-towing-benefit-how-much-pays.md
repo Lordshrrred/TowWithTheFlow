@@ -2,6 +2,7 @@
 image: "/images/farmers-insurance-towing-benefit-how-much-pays/hero.jpg"
 title: "How Much Does Farmers Insurance Pay for Towing? Coverage Limits Explained"
 date: 2026-05-14
+lastmod: 2026-12-29
 description: "Farmers Insurance towing coverage pays $75-100 per incident with roadside assistance. Learn exact limits, costs, and what's covered."
 tags: ["farmers insurance", "towing coverage", "roadside assistance", "insurance benefits", "towing costs"]
 slug: "farmers-insurance-towing-benefit-how-much-pays"
@@ -18,9 +19,9 @@ faq:
 
 ## What To Do
 
-1. **Check your policy first** - Look at your declarations page or call Farmers at 1-888-327-6335 to confirm you have roadside assistance coverage
+1. **Check your policy first** - Look at your declarations page or call Farmers to confirm you have roadside assistance coverage
 
-2. **Call Farmers roadside assistance** - Use 1-800-435-7764 or their mobile app to request towing service
+2. **Call Farmers roadside assistance** - Use their mobile app or the number on your insurance card to request towing service
 
 3. **Stay with your vehicle** - Wait for the approved tow truck they dispatch
 

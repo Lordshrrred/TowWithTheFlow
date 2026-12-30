@@ -2,6 +2,7 @@
 image: "/images/geico-covers-towing-how-many-times-per-year/hero.jpg"
 title: "GEICO Towing Coverage: How Many Times Per Year Are You Covered?"
 date: 2026-05-10
+lastmod: 2026-12-29
 description: "Learn exactly how many times GEICO covers towing per year with roadside assistance. Get the facts on coverage limits and costs."
 tags: ["geico", "towing coverage", "roadside assistance", "insurance", "breakdown help"]
 slug: "geico-covers-towing-how-many-times-per-year"
@@ -19,7 +20,7 @@ faq:
 ## What To Do
 
 1. **Check your policy documents** or GEICO app to confirm your exact ERS coverage details
-2. **Call GEICO at 1-800-424-3426** if you need immediate towing service
+2. **Call GEICO** if you need immediate towing service
 3. **Stay with your vehicle** until the tow truck arrives if it's safe to do so
 4. **Keep receipts** if you pay out of pocket and need reimbursement later
 5. **Ask the tow operator** about costs upfront if your coverage limit might be exceeded

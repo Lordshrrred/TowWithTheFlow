@@ -2,6 +2,7 @@
 image: "/images/tow-truck-cost-aaa-vs-non-aaa-chicago-night/hero.jpg"
 title: "Tow Truck Cost: AAA vs Non-AAA in Chicago at Night"
 date: 2026-04-23
+lastmod: 2026-12-29
 description: "Chicago night towing costs: AAA members pay $0-200, non-members face $150-400+ with surge pricing and limited options."
 tags: ["tow truck cost", "AAA towing", "Chicago towing", "night towing", "roadside assistance"]
 slug: "tow-truck-cost-aaa-vs-non-aaa-chicago-night"
@@ -19,7 +20,7 @@ faq:
 
 ## What To Do
 
-1. **Check your AAA status first** - dig through your wallet, check the app, or call 800-222-4357 to verify active membership
+1. **Check your AAA status first** - dig through your wallet or check the app to verify active membership
 
 2. **Call AAA immediately if you're a member** - average wait times in Chicago are 45-90 minutes at night, but you're locked into their contracted rates
 

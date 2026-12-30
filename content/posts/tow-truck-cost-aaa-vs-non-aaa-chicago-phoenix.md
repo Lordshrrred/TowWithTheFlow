@@ -2,6 +2,7 @@
 image: "/images/tow-truck-cost-aaa-vs-non-aaa-chicago-phoenix/hero.jpg"
 title: "Tow Truck Cost: AAA vs Non-AAA in Chicago and Phoenix"
 date: 2026-04-24
+lastmod: 2026-12-29
 description: "Compare AAA vs non-AAA tow truck costs in Chicago and Phoenix. Real pricing breakdown for roadside assistance when your car breaks down."
 tags: ["AAA towing", "tow truck costs", "Chicago towing", "Phoenix towing", "roadside assistance"]
 slug: "tow-truck-cost-aaa-vs-non-aaa-chicago-phoenix"
@@ -21,7 +22,7 @@ faq:
 
 1. **Check your AAA membership status** - Log into the AAA app or call member services to verify coverage and available tows remaining
 
-2. **For AAA members** - Call AAA directly at 1-800-AAA-HELP, provide your membership number and exact location
+2. **For AAA members** - Call AAA directly, provide your membership number and exact location
 
 3. **For non-AAA emergencies** - Get quotes from 2-3 local tow companies before choosing, as prices vary significantly
 

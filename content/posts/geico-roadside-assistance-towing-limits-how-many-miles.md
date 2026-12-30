@@ -2,6 +2,7 @@
 image: "/images/geico-roadside-assistance-towing-limits-how-many-miles/hero.jpg"
 title: "GEICO Roadside Assistance Towing Limits: How Many Miles Coverage You Get"
 date: 2026-06-06
+lastmod: 2026-12-29
 description: "GEICO roadside assistance covers towing up to 15 miles per incident. Learn coverage limits, costs beyond that distance, and what to expect when you need help."
 tags: ["geico roadside assistance", "towing limits", "insurance coverage", "roadside help", "towing distance"]
 slug: "geico-roadside-assistance-towing-limits-how-many-miles"
@@ -68,7 +69,7 @@ Keep your preferred mechanic's address handy and measure the distance from commo
 
 Consider the total cost when your car breaks down far from home. [Towing from an interstate to a dealership](/towing-cost-from-interstate-to-dealership/) can be expensive, but using your GEICO coverage for the first 15 miles still saves you $45 to $105 compared to paying the full distance yourself.
 
-Call GEICO's roadside assistance at 1-800-424-3426 when you need towing. Have your policy number, exact location, and preferred destination ready to speed up the process.
+Call GEICO's roadside assistance when you need towing. Have your policy number, exact location, and preferred destination ready to speed up the process.
 
 ## Common Questions
 

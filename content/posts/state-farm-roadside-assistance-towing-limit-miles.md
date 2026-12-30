@@ -2,6 +2,7 @@
 image: "/images/state-farm-roadside-assistance-towing-limit-miles/hero.jpg"
 title: "State Farm Roadside Assistance Towing Limit Miles: Coverage Distance Explained"
 date: 2026-06-05
+lastmod: 2026-12-29
 description: "State Farm roadside assistance covers towing up to 15 miles per incident. Learn exact limits, overage costs, and what happens when you need longer distance tows."
 tags: ["state-farm", "roadside-assistance", "towing-limits", "insurance-coverage", "breakdown-help"]
 slug: "state-farm-roadside-assistance-towing-limit-miles"
@@ -19,7 +20,7 @@ faq:
 
 ## What To Do When You Need State Farm Roadside Towing
 
-1. **Call State Farm roadside assistance at 1-877-SF-4HELP (1-877-734-4357)** or use their mobile app to request service.
+1. **Call State Farm roadside assistance at 877-627-5757** or use their mobile app to request service.
 
 2. **Tell them your exact location** and destination. The operator will confirm if your destination is within the 15-mile coverage limit.
 

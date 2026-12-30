@@ -2,6 +2,7 @@
 image: "/images/farmers-insurance-roadside-assistance-towing-coverage-amount/hero.jpg"
 title: "Farmers Insurance Roadside Assistance Towing Coverage Amount: What You Need to Know"
 date: 2026-06-07
+lastmod: 2026-12-29
 description: "Find out exactly how much Farmers Insurance pays for towing coverage, distance limits, and reimbursement amounts when your car breaks down."
 tags: ["farmers insurance", "roadside assistance", "towing coverage", "insurance benefits", "breakdown help"]
 slug: "farmers-insurance-roadside-assistance-towing-coverage-amount"
@@ -18,7 +19,7 @@ faq:
 
 ## What To Do When You Need Farmers Insurance Towing
 
-1. **Call Farmers roadside assistance first** at 1-800-435-7764 before calling any tow truck. This ensures you follow their process correctly.
+1. **Call Farmers roadside assistance first** before calling any tow truck. This ensures you follow their process correctly.
 
 2. **Ask the dispatcher about your specific coverage limits** when you call. Coverage amounts can vary based on your policy type and add-ons you've purchased.
 

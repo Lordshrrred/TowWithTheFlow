@@ -2,6 +2,7 @@
 image: "/images/allstate-roadside-assistance-towing-distance-covered/hero.jpg"
 title: "Allstate Roadside Assistance Towing Distance: How Far Will They Tow?"
 date: 2026-04-20
+lastmod: 2026-12-29
 description: "Find out exactly how far Allstate roadside assistance will tow your car and what happens if you need to go further than their coverage limit."
 tags: ["allstate", "roadside assistance", "towing distance", "insurance coverage", "car breakdown"]
 slug: "allstate-roadside-assistance-towing-distance-covered"
@@ -20,7 +21,7 @@ faq:
 
 1. **Check your policy documents** - Look for your roadside assistance certificate or log into your Allstate account online to see your exact towing distance limit.
 
-2. **Call Allstate roadside assistance** at 1-800-ALLSTATE (1-800-255-7828) when you need a tow. They'll verify your coverage limits.
+2. **Call Allstate roadside assistance** when you need a tow. They'll verify your coverage limits.
 
 3. **Ask about your destination options** - They'll tow to the nearest qualified repair shop within your covered distance, not necessarily where you want to go.
 

@@ -2,6 +2,7 @@
 image: "/images/towing-cost-seattle-washington/hero.jpg"
 title: "Towing Cost in Seattle Washington: What You'll Pay and What to Do"
 date: 2026-02-28T08:15:00+00:00
+lastmod: 2026-12-29
 description: "Seattle towing costs $125-175 base plus $4-6/mile. Learn what to do when broken down on I-5, I-90, or city streets, plus local tips."
 tags: ["Seattle", "Washington", "towing cost", "roadside emergency"]
 slug: "towing-cost-seattle-washington"
@@ -30,7 +31,7 @@ Heavy vehicles pay significantly more: pickup trucks and SUVs start at $150-200,
 
 1. **Get to safety immediately.** Pull as far right as possible on highways. Seattle's narrow shoulders on I-5 through downtown create dangerous situations. Use emergency turnouts when available.
 
-2. **Call 911 first on major highways.** Washington State Patrol responds to I-5, I-90, I-405, and SR-99 breakdowns. They'll dispatch a tow truck and provide traffic control. For city streets, call Seattle Police non-emergency at (206) 625-5011.
+2. **Call 911 first on major highways.** Washington State Patrol responds to I-5, I-90, I-405, and SR-99 breakdowns. They'll dispatch a tow truck and provide traffic control. For city streets, call Seattle Police non-emergency.
 
 3. **Contact your roadside service.** AAA response times average 45-60 minutes in Seattle, longer during rush hours (7-9 AM, 4-7 PM). Insurance roadside coverage through Progressive, State Farm, or Geico typically uses local dispatch services.
 

@@ -2,6 +2,7 @@
 image: "/images/ran-out-of-gas-in-denver-who-to-call/hero.jpg"
 title: "Ran Out of Gas in Denver: Who to Call Right Now"
 date: 2026-07-01
+lastmod: 2026-12-29
 description: "Ran out of gas in Denver? Here's exactly who to call, what it costs, and how to stay safe until help arrives."
 tags: ["ran out of gas", "roadside assistance denver", "denver emergency help", "out of gas denver", "fuel delivery"]
 slug: "ran-out-of-gas-in-denver-who-to-call"
@@ -30,7 +31,7 @@ Ran out of gas in Denver and your car is sitting on the side of the road. Here i
 3. **Call for a fuel delivery.** Here are your options ranked by speed and cost:
 
    - **Your insurance roadside assistance.** If you have a policy through GEICO, State Farm, Progressive, AAA, or most other carriers, fuel delivery is usually included. Check your app or your insurance card for the number. This is almost always your cheapest or free option.
-   - **AAA** (1-800-222-4357). If you are a member, fuel delivery is covered. Non-members can join on the spot, though the cost goes up.
+   - **AAA**. If you are a member, fuel delivery is covered. Non-members can join on the spot, though the cost goes up.
    - **Local Denver towing and roadside companies.** Search "fuel delivery Denver" and call directly. Many shops that handle [towing in the Denver metro](/towing-cost-in-denver-colorado-long-distance/) also do fuel delivery runs. You will typically pay a service fee plus the cost of gas.
    - **On-demand apps.** HONK, Urgently, and similar apps dispatch local contractors. Good option if you want an ETA tracked on your phone.
 
@@ -38,7 +39,7 @@ Ran out of gas in Denver and your car is sitting on the side of the road. Here i
 
 5. **Stay with your car if it is safe.** If you broke down on a busy highway like I-25 near downtown or I-70 heading into the mountains, get behind a barrier or guardrail. Do not stand between your car and moving traffic. If you are in an unsafe area at night, lock yourself inside with hazards on and wait.
 
-6. **Call Colorado State Patrol if you are on a highway.** CSP dispatches CDOT Motorist Assistance Patrol trucks on major Denver-area interstates. These trucks carry a small amount of fuel and the service is free. Not guaranteed, but worth knowing: (303) 239-4501.
+6. **Call Colorado State Patrol if you are on a highway.** CSP dispatches CDOT Motorist Assistance Patrol trucks on major Denver-area interstates. These trucks carry a small amount of fuel and the service is free. Not guaranteed, but worth knowing.
 
 7. **Once you get fuel, drive straight to a gas station.** The delivery driver brings enough to get you there, usually one to two gallons. Do not push it further.
 

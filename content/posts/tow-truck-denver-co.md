@@ -2,6 +2,7 @@
 image: "/images/tow-truck-denver-co/hero.jpg"
 title: "Tow Truck Denver CO: What It Costs and What To Do When You're Stranded"
 date: 2026-03-20
+lastmod: 2026-12-29
 description: "Need a tow truck in Denver, CO? Average costs, response times, best routes, and what to do if your car breaks down on I-25, I-70, or downtown Denver."
 tags: ["towing", "Colorado", "Denver", "roadside assistance Colorado", "tow truck Denver"]
 slug: "tow-truck-denver-co"
@@ -108,7 +109,7 @@ For the I-70 mountain corridor specifically: [COTRIP.org](https://cotrip.org) sh
 
 **Speer Boulevard / 6th Avenue:** Fast-moving city arterials. Not as dangerous as I-25, but shoulders are narrow. Get as far right as you safely can.
 
-**DIA Airport:** Denver International has its own managed tow service. If you break down in a DIA lot or on Pena Boulevard, call the airport at (303) 342-2000 first. They have contracted towing.
+**DIA Airport:** Denver International has its own managed tow service. If you break down in a DIA lot or on Pena Boulevard, call the airport first. They have contracted towing.
 
 ---
 

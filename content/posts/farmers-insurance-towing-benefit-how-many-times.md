@@ -2,6 +2,7 @@
 image: "/images/farmers-insurance-towing-benefit-how-many-times/hero.jpg"
 title: "How Many Times Can You Use Farmers Insurance Towing Benefits?"
 date: 2026-05-13
+lastmod: 2026-12-29
 description: "Find out how many times you can use Farmers Insurance roadside assistance towing per year and what limits apply to your policy."
 tags: ["farmers insurance", "towing coverage", "roadside assistance", "insurance limits", "auto insurance"]
 slug: "farmers-insurance-towing-benefit-how-many-times"
@@ -19,7 +20,7 @@ faq:
 ## What To Do
 
 1. **Check your policy documents** for the exact number of towing calls allowed per year
-2. **Call Farmers at 1-800-435-7764** to verify remaining uses on your current policy period
+2. **Call Farmers** to verify remaining uses on your current policy period
 3. **Request towing service** through the Farmers mobile app or by calling the roadside assistance number
 4. **Keep track of usage** by saving service confirmation numbers and dates
 5. **Consider upgrading coverage** if you frequently need towing services

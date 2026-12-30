@@ -2,6 +2,7 @@
 image: "/images/state-farm-roadside-assistance-towing-limits-coverage/hero.jpg"
 title: "State Farm Roadside Assistance Towing Limits Coverage: What You Need to Know"
 date: 2026-06-02
+lastmod: 2026-12-29
 description: "State Farm towing coverage limits, distance restrictions, and what happens when you exceed them. Know your exact benefits before you break down."
 tags: ["state farm", "roadside assistance", "towing coverage", "insurance limits", "breakdown help"]
 slug: "state-farm-roadside-assistance-towing-limits-coverage"
@@ -12,7 +13,7 @@ faq:
   - q: "What happens if my car breaks down more than 15 miles from home with basic coverage?"
     a: "State Farm will cover the first 15 miles of the tow, and you pay for any distance beyond that out of pocket. If you know you need a long tow, upgrading to the Plus plan for around $8 more per year removes that distance cap entirely."
   - q: "How do I know if I have basic or Plus roadside coverage on my State Farm policy?"
-    a: "Call State Farm at 1-800-732-5246 or log into the State Farm app to check your current policy details. It is worth confirming this before a breakdown happens so you know exactly what you are entitled to."
+    a: "Call State Farm at 877-627-5757 or log into the State Farm app to check your current policy details. It is worth confirming this before a breakdown happens so you know exactly what you are entitled to."
 ---
 
 > **Quick Answer:** State Farm roadside assistance covers towing up to 15 miles for basic coverage or unlimited distance with Emergency Road Service Plus. You get 4 service calls per year with basic, unlimited with Plus. Coverage costs $17-25 annually and reimburses you after paying the tow truck company.
@@ -35,7 +36,7 @@ Both plans require you to pay the tow truck driver upfront, then submit receipts
 
 ## What To Do When You Need Towing
 
-1. **Call State Farm first** at 1-800-SF-CLAIM (1-800-732-5246) to verify your coverage and get claim number
+1. **Call State Farm first** at 877-627-5757 to verify your coverage and get claim number
 2. **Ask specifically about distance limits** for your plan before authorizing the tow
 3. **Get written estimate** from tow truck driver if distance exceeds your coverage
 4. **Keep all receipts** and documentation for reimbursement
@@ -88,7 +89,7 @@ A: You pay the tow truck driver upfront out of pocket, then submit your receipts
 A: State Farm will cover the first 15 miles of the tow, and you pay for any distance beyond that out of pocket. If you know you need a long tow, upgrading to the Plus plan for around $8 more per year removes that distance cap entirely.
 
 **Q: How do I know if I have basic or Plus roadside coverage on my State Farm policy?**
-A: Call State Farm at 1-800-732-5246 or log into the State Farm app to check your current policy details. It is worth confirming this before a breakdown happens so you know exactly what you are entitled to.
+A: Call State Farm at 877-627-5757 or log into the State Farm app to check your current policy details. It is worth confirming this before a breakdown happens so you know exactly what you are entitled to.
 
 ---
 
