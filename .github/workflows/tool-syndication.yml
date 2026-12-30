@@ -98,6 +98,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add scripts/tool_syndication_state.json scripts/tool_syndication_log.txt scripts/tool_companion_cache.json
+          git add scripts/api_costs.jsonl 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No tool syndication changes"
             exit 0

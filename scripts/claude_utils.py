@@ -7,10 +7,14 @@ runaway loop is visible instead of silently burning API spend.
 
 from __future__ import annotations
 
-import time
 import json
+import sys
+import time
+from pathlib import Path
 
 import anthropic
+
+import drafts
 
 MAX_RETRIES = 3
 BACKOFF_BASE_SECONDS = 2
@@ -36,22 +40,46 @@ def message_text(message):
     return "\n".join(block.text for block in message.content if getattr(block, "type", "text") == "text").strip()
 
 
+class BudgetExceeded(RuntimeError):
+    pass
+
+
+def monthly_cap() -> float:
+    """A missing or unreadable setting means no paid calls: the ceiling must never silently vanish."""
+    try:
+        value = json.loads((drafts.ROOT / "data" / "publishing.json").read_text(encoding="utf-8"))["max_monthly_api_usd"]
+        return max(0.0, float(value))
+    except (OSError, ValueError, KeyError, TypeError):
+        return 0.0
+
+
+def check_budget() -> None:
+    spent, cap = drafts.month_spend(), monthly_cap()
+    if spent >= cap:
+        raise BudgetExceeded(f"Monthly API cap of ${cap:.2f} reached (${spent:.2f} estimated)")
+
+
 def make_client(api_key: str) -> anthropic.Anthropic:
     """Anthropic client with the SDK's built-in retry/backoff capped at 3 attempts."""
     return anthropic.Anthropic(api_key=api_key, max_retries=MAX_RETRIES)
 
 
-def create_message(client: anthropic.Anthropic, *, log=print, **kwargs):
+def create_message(client: anthropic.Anthropic, *, log=print, purpose: str = "", keyword: str = "", **kwargs):
     """client.messages.create with logging around transient failures.
 
     The SDK already retries 429/5xx/connection errors internally (max_retries
     set via make_client). This wrapper just makes final failures visible in
     our own logs instead of surfacing only as a bare stack trace.
     """
+    check_budget()  # every paid call passes here, so no script can spend past the limit
     try:
         message = client.messages.create(**prepare_message(kwargs))
-        usage = message.usage.model_dump() if getattr(message, "usage", None) else {}
+        dump = getattr(getattr(message, "usage", None), "model_dump", None)
+        usage = dump() if dump else {}
         log("CLAUDE_USAGE " + json.dumps({"model": message.model, "usage": usage, "stop_reason": message.stop_reason}))
+        # Test doubles are not spending; only real models reach the ledger.
+        if str(getattr(message, "model", "")).startswith("claude-") and getattr(message, "usage", None):
+            drafts.record_cost(purpose or Path(sys.argv[0]).stem or "unlabelled", message, keyword)
         return message
     except (anthropic.RateLimitError, anthropic.APIConnectionError, anthropic.InternalServerError) as e:
         log(f"CLAUDE_API | giving up after {MAX_RETRIES} retries: {e}")

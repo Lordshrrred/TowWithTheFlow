@@ -1,4 +1,5 @@
 import unittest
+from unittest import mock
 from types import SimpleNamespace
 from claude_utils import prepare_message, message_text, create_message
 from consolidate_articles import plan, repeated_body
@@ -17,7 +18,8 @@ class ModelMigrationTests(unittest.TestCase):
             captured.append(json.loads(request.content))
             return httpx.Response(200, json={"id": "msg_offline", "type": "message", "role": "assistant", "model": "claude-sonnet-5-5", "content": [{"type": "text", "text": "OK"}], "stop_reason": "end_turn", "stop_sequence": None, "usage": {"input_tokens": 1, "output_tokens": 1}})
         with anthropic.Anthropic(api_key="offline", max_retries=0, http_client=httpx.Client(transport=httpx.MockTransport(respond))) as client:
-            create_message(client, model="claude-sonnet-5-5", max_tokens=32, messages=[{"role": "user", "content": "offline"}], log=lambda _: None)
+            with mock.patch("drafts.record_cost"), mock.patch("claude_utils.check_budget"):
+                create_message(client, model="claude-sonnet-5-5", max_tokens=32, messages=[{"role": "user", "content": "offline"}], log=lambda _: None)
         self.assertEqual(captured[0]["thinking"], {"type": "between_tools"})
         self.assertEqual(captured[0]["output_config"]["effort"], "medium")
     def test_consolidation_keeps_original_and_flattens_redirects(self):

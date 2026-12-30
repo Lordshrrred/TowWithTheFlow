@@ -30,7 +30,9 @@ class DraftSafetyTest(unittest.TestCase):
             self.addCleanup(patch.stop)
 
     def test_truncated_reply_is_saved_before_it_is_rejected(self):
-        with mock.patch.object(generate_post, "create_message", return_value=MESSAGE), mock.patch.object(generate_post, "make_client"):
+        fake = mock.Mock()
+        fake.messages.create.return_value = MESSAGE
+        with mock.patch.object(generate_post, "make_client", return_value=fake):
             with self.assertRaises(ValueError):
                 generate_post.generate_post("flooded road", [], [])
         saved = json.loads(drafts.draft_path("flooded road").read_text(encoding="utf-8"))

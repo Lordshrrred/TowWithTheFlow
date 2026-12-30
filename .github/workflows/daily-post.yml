@@ -105,6 +105,7 @@ jobs:
           fi
           git add scripts/keywords.txt scripts/last_general_slug.txt scripts/publishing_log.txt || true
           git add scripts/api_costs.jsonl 2>/dev/null || true
+          git add scripts/api_costs.jsonl 2>/dev/null || true
           git add -A reserve 2>/dev/null || true
           git diff --staged --quiet || git commit -m "Auto: article slot $(date +%Y-%m-%d)"
           git pull --rebase --autostash origin main
@@ -216,6 +217,7 @@ jobs:
       - name: Commit syndication log
         run: |
           git add scripts/synced-posts.txt scripts/wordpress-synced-posts.txt scripts/blogger-synced-posts.txt scripts/syndication_log.txt scripts/blog_variation_cache.json || true
+          git add scripts/api_costs.jsonl 2>/dev/null || true
           git diff --staged --quiet || git commit -m "Auto: syndicate general post $(date +%Y-%m-%d)"
           git pull --rebase --autostash origin main
           git push
@@ -278,6 +280,7 @@ jobs:
             exit 0
           fi
           git add scripts/wordpress-synced-posts.txt scripts/syndication_log.txt scripts/blog_variation_cache.json || true
+          git add scripts/api_costs.jsonl 2>/dev/null || true
           git commit -m "Auto: WordPress backlog syndication $(date +%Y-%m-%d)"
           git pull --rebase --autostash origin main
           git push
@@ -322,6 +325,7 @@ jobs:
             exit 0
           fi
           git add scripts/blogger-synced-posts.txt scripts/syndication_log.txt scripts/blog_variation_cache.json || true
+          git add scripts/api_costs.jsonl 2>/dev/null || true
           git commit -m "Auto: Blogger backlog syndication $(date +%Y-%m-%d)"
           git pull --rebase --autostash origin main
           git push

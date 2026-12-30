@@ -21,6 +21,10 @@ from datetime import datetime, timezone
 from email.mime.text import MIMEText
 from pathlib import Path
 
+from types import SimpleNamespace
+
+import claude_utils
+import drafts
 import requests
 
 ROOT = Path(__file__).parent.parent
@@ -255,6 +259,12 @@ Rules:
 4. When in doubt, use human_required with detailed instructions.
 """
 
+    try:
+        claude_utils.check_budget()
+    except claude_utils.BudgetExceeded as e:
+        print(f"[Claude] {e}; not calling")
+        return None
+
     max_retries = 3
     r = None
     for attempt in range(1, max_retries + 1):
@@ -280,6 +290,10 @@ Rules:
             r = None
         else:
             if r.ok:
+                reply = r.json()
+                used = reply.get("usage", {})
+                drafts.record_cost("auto-heal", SimpleNamespace(model=reply.get("model", CLAUDE_MODEL),
+                                   usage=SimpleNamespace(input_tokens=used.get("input_tokens", 0), output_tokens=used.get("output_tokens", 0))))
                 break
             if r.status_code == 429 or r.status_code >= 500:
                 print(f"[Claude] API error {r.status_code} (attempt {attempt}/{max_retries}): {r.text[:200]}")

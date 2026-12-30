@@ -469,6 +469,8 @@ def generate_post(keyword: str, post_index: list[tuple[str, str]] | None = None,
 
     message = create_message(
         client,
+        purpose="article",
+        keyword=keyword,
         model="claude-sonnet-5-5",
         max_tokens=4200,
         system=SYSTEM_PROMPT,
@@ -477,7 +479,7 @@ def generate_post(keyword: str, post_index: list[tuple[str, str]] | None = None,
 
     # Save what was paid for before anything can reject it, including a truncated reply.
     raw = "\n".join(getattr(b, "text", "") for b in message.content if getattr(b, "type", "text") == "text")
-    cost = drafts.record_cost("article", message, keyword)
+    cost = drafts.estimate(message.model, message.usage)
     drafts.save(keyword, status="raw", raw=raw, model=message.model, estimated_usd=round(cost, 5),
                 sources=[{"url": s["url"], "retrieved": s["retrieved"]} for s in (sources or [])])
     content = message_text(message).strip()
@@ -597,9 +599,8 @@ GATE_PROMPT = (
 def covered(keyword: str, sources: list[dict]) -> bool:
     """A check costing about a tenth of a cent, so the writer is not paid to say the sources are not enough."""
     pages = "\n\n".join(f"SOURCE {s['url']}\n{s['text']}" for s in sources)
-    message = create_message(make_client(ANTHROPIC_API_KEY), model="claude-haiku-5-5", max_tokens=5, system=GATE_PROMPT,
+    message = create_message(make_client(ANTHROPIC_API_KEY), purpose="coverage-check", keyword=keyword, model="claude-haiku-5-5", max_tokens=5, system=GATE_PROMPT,
                              messages=[{"role": "user", "content": f"SEARCH: {keyword}\n\n{pages}"}])
-    drafts.record_cost("coverage-check", message, keyword)
     return message_text(message).strip().upper().startswith("YES")
 
 
@@ -804,10 +805,9 @@ def main():
     found = source_first.problems(content, evidence, sources)
     if not found:
         review = create_message(
-            make_client(ANTHROPIC_API_KEY), model="claude-haiku-5-5", max_tokens=1500, system=source_first.REVIEW_PROMPT,
+            make_client(ANTHROPIC_API_KEY), purpose="support-review", keyword=keyword, model="claude-haiku-5-5", max_tokens=1500, system=source_first.REVIEW_PROMPT,
             messages=[{"role": "user", "content": f"ARTICLE\n{content}\n{source_first.writer_instructions(sources).split('SOURCE ', 1)[1]}"}],
         )
-        drafts.record_cost("support-review", review, keyword)
         found = source_first.parse_review(message_text(review))
     if found:
         drafts.save(keyword, status="held", reasons=found)
