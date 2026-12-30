@@ -26,6 +26,7 @@ from claude_utils import make_client, create_message, message_text
 from consolidate_articles import identity as article_identity, field as article_field, repeated_body
 from clusters import assign_cluster
 from assign_clusters import set_cluster_field
+import drafts
 import source_first
 
 # Load .env from repo root
@@ -473,6 +474,11 @@ def generate_post(keyword: str, post_index: list[tuple[str, str]] | None = None,
         messages=[{"role": "user", "content": user_message}]
     )
 
+    # Save what was paid for before anything can reject it, including a truncated reply.
+    raw = "\n".join(getattr(b, "text", "") for b in message.content if getattr(b, "type", "text") == "text")
+    cost = drafts.record_cost("article", message, keyword)
+    drafts.save(keyword, status="raw", raw=raw, model=message.model, estimated_usd=round(cost, 5),
+                sources=[{"url": s["url"], "retrieved": s["retrieved"]} for s in (sources or [])])
     content = message_text(message).strip()
 
     # Strip markdown code fences if present
@@ -581,7 +587,22 @@ def overlapping_title(keyword: str, post_index: list[tuple[str, str]]) -> str | 
     return None
 
 
-def pick_keyword(post_index: list[tuple[str, str]]) -> tuple[str | None, list[dict], str]:
+GATE_PROMPT = (
+    "Decide whether the source pages alone hold enough specific information to write a useful, accurate "
+    "400-word roadside article answering the search. Reply with exactly YES or NO."
+)
+
+
+def covered(keyword: str, sources: list[dict]) -> bool:
+    """A check costing about a tenth of a cent, so the writer is not paid to say the sources are not enough."""
+    pages = "\n\n".join(f"SOURCE {s['url']}\n{s['text']}" for s in sources)
+    message = create_message(make_client(ANTHROPIC_API_KEY), model="claude-haiku-5-5", max_tokens=5, system=GATE_PROMPT,
+                             messages=[{"role": "user", "content": f"SEARCH: {keyword}\n\n{pages}"}])
+    drafts.record_cost("coverage-check", message, keyword)
+    return message_text(message).strip().upper().startswith("YES")
+
+
+def pick_keyword(post_index: list[tuple[str, str]], gate=None, tries: int = 4) -> tuple[str | None, list[dict], str]:
     """Best pending keyword that is new ground and has retrievable sources. Otherwise the reason to skip."""
     pending = [(kw, score) for _, kw, score, done in load_keywords() if not done]
     pending.sort(key=lambda x: x[1] or 0, reverse=True)
@@ -595,9 +616,14 @@ def pick_keyword(post_index: list[tuple[str, str]]) -> tuple[str | None, list[di
             unsourced += 1
         else:
             sources = source_first.retrieve(source_first.matching_sources(keyword))
-            if sources:
+            if sources and (gate is None or gate(keyword, sources)):
                 return keyword, sources, ""
             unsourced += 1
+            if sources and gate:
+                hold_keyword(keyword)
+                tries -= 1
+                if not tries:
+                    break
     return None, [], f"no worthwhile topic: {local} local without verified data, {overlap} already covered, {unsourced} without a retrievable source"
 
 
@@ -617,24 +643,31 @@ def hold_keyword(keyword: str) -> None:
     KEYWORDS_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def queue_for_review(keyword: str, draft: str, reasons: list[str], sources: list[dict]) -> None:
-    """Private queue: the workflow encrypts this folder before it leaves the runner. Never committed."""
-    folder = ROOT / "review_queue"
-    folder.mkdir(exist_ok=True)
-    (folder / f"{date.today().isoformat()}-{slugify(keyword)[:60]}.json").write_text(json.dumps({
-        "keyword": keyword, "date": date.today().isoformat(), "reasons": reasons, "draft": draft,
-        "sources": [{"url": s["url"], "retrieved": s["retrieved"]} for s in sources],
-    }, indent=1), encoding="utf-8")
-
-
 def published_today() -> int:
     today = date.today().isoformat()
     return sum(1 for f in POSTS_DIR.glob("*.md")
                if re.search(rf"^date:\s*[\"']?{today}", f.read_text(encoding="utf-8"), re.MULTILINE))
 
 
+def settings() -> dict:
+    return json.loads((ROOT / "data" / "publishing.json").read_text(encoding="utf-8"))
+
+
 def daily_limit() -> int:
-    return int(json.loads((ROOT / "data" / "publishing.json").read_text(encoding="utf-8"))["max_new_articles_per_day"])
+    return int(settings()["max_new_articles_per_day"])
+
+
+def mark_failed() -> None:
+    """A later step failed after the draft was written: hold its topic so tomorrow does not pay for it again."""
+    for draft in drafts.DRAFTS.glob("*.json"):
+        keyword = json.loads(draft.read_text(encoding="utf-8"))["keyword"]
+        lines = KEYWORDS_FILE.read_text(encoding="utf-8").splitlines()
+        for i, line in enumerate(lines):
+            bare = line.strip().removeprefix("# DONE").strip()
+            if not line.strip().startswith("# HELD") and _parse_keyword_line(bare)[0].lower() == keyword.lower():
+                lines[i] = f"# HELD {bare}"
+        KEYWORDS_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        log_slot(f"failed after writing, draft kept for free retry: {keyword}")
 
 
 def ensure_backlink(content: str, slug: str) -> str:
@@ -719,6 +752,8 @@ def main():
         default=None,
         help="Override slug output filename (relative to scripts/). E.g. last_general_slug_2.txt",
     )
+    parser.add_argument("--from-draft", help="Publish a saved draft without calling any model")
+    parser.add_argument("--preflight", action="store_true", help="Check settings and budget, spend nothing")
     args = parser.parse_args()
     post_type = args.type
 
@@ -729,16 +764,30 @@ def main():
         slug_file.write_text("", encoding="utf-8")  # nothing for syndication to repeat
         log_slot(f"skipped | {reason}")
 
+    if args.preflight:  # settings must parse; spends and writes nothing
+        print(f"Preflight passed: ${drafts.month_spend():.3f} of ${float(settings()['max_monthly_api_usd']):.2f} used this month, limit {daily_limit()} a day")
+        return
     if published_today() >= daily_limit():
         return skip(f"daily limit of {daily_limit()} already reached")
 
     post_index = load_post_index()
     print(f"Loaded {len(post_index)} existing posts for internal linking")
-    keyword, sources, reason = pick_keyword(post_index)
+    if args.from_draft:
+        saved = json.loads(Path(args.from_draft).read_text(encoding="utf-8"))
+        content, evidence = source_first.split_evidence(saved["raw"])
+        keyword = saved["keyword"]
+        sources = source_first.retrieve(saved["sources"])
+        found = source_first.problems(content, evidence, sources)
+        if saved.get("status") not in ("verified", "published") or found:
+            return skip(f"saved draft is not verified, nothing published: {keyword}")
+        return publish(keyword, content, sources, post_index, slug_file)
+    spent, cap = drafts.month_spend(), float(settings().get("max_monthly_api_usd", 0))
+    if spent >= cap:
+        return skip(f"monthly API cap of ${cap:.2f} reached (${spent:.2f} estimated)")
+    keyword, sources, reason = pick_keyword(post_index, gate=covered)
     if not keyword:
         return skip(reason)
     print(f"Selected keyword: {keyword} | sources: {', '.join(s['url'] for s in sources)}")
-    city = None
 
     reply = generate_post(keyword, post_index, sources)
     if reply.lstrip().startswith("INSUFFICIENT SOURCES"):
@@ -751,11 +800,19 @@ def main():
             make_client(ANTHROPIC_API_KEY), model="claude-haiku-5-5", max_tokens=1500, system=source_first.REVIEW_PROMPT,
             messages=[{"role": "user", "content": f"ARTICLE\n{content}\n{source_first.writer_instructions(sources).split('SOURCE ', 1)[1]}"}],
         )
+        drafts.record_cost("support-review", review, keyword)
         found = source_first.parse_review(message_text(review))
     if found:
-        queue_for_review(keyword, content, found, sources)
+        drafts.save(keyword, status="held", reasons=found)
         hold_keyword(keyword)
         return skip(f"held for review ({len(found)} problem(s)): {keyword}")
+    drafts.save(keyword, status="verified")
+    publish(keyword, content, sources, post_index, slug_file)
+
+
+def publish(keyword: str, content: str, sources: list[dict], post_index: list[tuple[str, str]], slug_file: Path) -> None:
+    """Turn a verified draft into the article file. No model calls, so it can be retried for free."""
+    city = None
     generated_title = article_identity(article_field(content, "title"))
     repeated = next((slug for slug, title in post_index if article_identity(title) == generated_title), None)
     if repeated:
@@ -829,8 +886,12 @@ def main():
     print(f"Slug written to {slug_file.name}")
 
     mark_done(keyword)
+    drafts.save(keyword, status="published", slug=slug)
     log_slot(f"published | {slug} | sources: {' '.join(s['url'] for s in sources)}")
 
 
 if __name__ == "__main__":
-    main()
+    if "--mark-failed" in sys.argv:
+        mark_failed()
+    else:
+        main()

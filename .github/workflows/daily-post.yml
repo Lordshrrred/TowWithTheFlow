@@ -53,7 +53,19 @@ jobs:
         with:
           python-version: '3.11'
 
-      - run: pip install anthropic python-dotenv requests requests-oauthlib Pillow
+      - run: pip install -r requirements.txt
+
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.160.0'  # same as vercel.json; "latest" broke every run after 2026-12-22
+          extended: true
+
+      - name: Preflight, before anything is paid for
+        run: |
+          python -m unittest discover -s scripts -p 'test_*.py'
+          hugo --minify > /dev/null
+          git push --dry-run origin HEAD:main
+          python scripts/generate_post.py --preflight
 
       - name: Generate general post
         env:
@@ -61,27 +73,8 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python scripts/generate_post.py --type general
 
-      - name: Keep any rejected draft private (encrypted to the owner's key)
-        if: always()
+      - name: Check the site still builds with the article
         run: |
-          if [ -d review_queue ]; then
-            tar -cz review_queue | openssl cms -encrypt -binary -aes256 -outform DER -out review.cms scripts/history_export_recipient.crt
-          fi
-
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: review-queue
-          path: review.cms
-          if-no-files-found: ignore
-          retention-days: 30
-
-      - uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: '0.160.0'  # same as vercel.json; "latest" broke every run after 2026-12-22
-          extended: true
-
-      - run: |
           python scripts/check_cluster_health.py
           hugo --minify
 
@@ -99,6 +92,7 @@ jobs:
             git add static/images/ 2>/dev/null || true
           fi
           git add scripts/keywords.txt scripts/last_general_slug.txt scripts/publishing_log.txt || true
+          git add scripts/api_costs.jsonl 2>/dev/null || true
           git diff --staged --quiet || git commit -m "Auto: article slot $(date +%Y-%m-%d)"
           git pull --rebase --autostash origin main
           git push
@@ -120,6 +114,33 @@ jobs:
           else
             echo "Deploy triggered successfully"
           fi
+
+      - name: Encrypt every draft to the owner's key, whatever happened
+        if: always()
+        run: |
+          if [ -d review_queue ]; then
+            tar -cz review_queue | openssl cms -encrypt -binary -aes256 -outform DER -out review.cms scripts/history_export_recipient.crt
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review-queue
+          path: review.cms
+          if-no-files-found: ignore
+          retention-days: 90
+
+      - name: If a later step failed, hold the topic and record the spend
+        if: failure()
+        run: |
+          python scripts/generate_post.py --mark-failed
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git reset -q
+          git add scripts/keywords.txt scripts/publishing_log.txt scripts/api_costs.jsonl || true
+          git diff --staged --quiet || git commit -m "Auto: article slot failed, topic held"
+          git pull --rebase --autostash origin main
+          git push
 
   syndicate-new-1:
     runs-on: ubuntu-latest
