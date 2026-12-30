@@ -16,6 +16,7 @@ on:
         type: choice
         options:
           - generate-general
+          - preflight
           - syndicate-new-1
           - syndicate-wordpress-backlog
           - syndicate-blogger-backlog
@@ -41,7 +42,7 @@ jobs:
     runs-on: ubuntu-latest
     if: >-
       (github.event_name == 'schedule' && github.event.schedule == '0 9 * * *') ||
-      (github.event_name == 'workflow_dispatch' && github.event.inputs.job == 'generate-general')
+      (github.event_name == 'workflow_dispatch' && contains(fromJSON('["generate-general","preflight"]'), github.event.inputs.job))
 
     steps:
       - uses: actions/checkout@v4
@@ -68,12 +69,14 @@ jobs:
           python scripts/generate_post.py --preflight
 
       - name: Generate general post
+        if: github.event.inputs.job != 'preflight'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python scripts/generate_post.py --type general
 
       - name: Check the site still builds with the article
+        if: github.event.inputs.job != 'preflight'
         run: |
           python scripts/check_cluster_health.py
           hugo --minify
@@ -84,6 +87,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Commit the article, or the reason the slot was skipped
+        if: github.event.inputs.job != 'preflight'
         run: |
           SLUG=$(cat scripts/last_general_slug.txt)
           if [ -n "$SLUG" ]; then
@@ -98,6 +102,7 @@ jobs:
           git push
 
       - name: Trigger site deploy
+        if: github.event.inputs.job != 'preflight'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
