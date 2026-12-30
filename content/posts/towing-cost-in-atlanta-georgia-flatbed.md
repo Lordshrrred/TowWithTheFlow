@@ -29,7 +29,7 @@ A flatbed tow in Atlanta starts around $100 to $125 for the hookup and first few
 
 Flatbeds cost more than wheel-lift trucks because the equipment is heavier, more specialized, and requires more skill to operate. You pay for that. For most AWD vehicles, low-profile cars, or anything with a damaged drivetrain, a flatbed is not optional.
 
-If you are weighing costs across different breakdown scenarios, the [towing cost in Atlanta Georgia overview](/towing-cost-in-atlanta-georgia/) gives a broader breakdown by situation type.
+If you are weighing costs across different breakdown scenarios, the [towing cost in Atlanta Georgia overview](/towing-cost-in-atlanta-georgia-average-price/) gives a broader breakdown by situation type.
 
 ## Why Does Atlanta Flatbed Towing Cost More Than Other Places?
 

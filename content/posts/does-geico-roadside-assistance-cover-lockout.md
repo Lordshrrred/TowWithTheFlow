@@ -40,7 +40,7 @@ If you call a locksmith yourself first and then try to get reimbursed, GEICO may
 
 You have options. If you are in a safe location, waiting is usually the right call. If you are in an unsafe situation, such as a dark parking structure, an unfamiliar area at night, or you have a child or pet in the vehicle, call 911 immediately. Police can request emergency assistance faster than a standard locksmith dispatch.
 
-If the wait time is unacceptable and you hire your own locksmith, keep the receipt and document everything. Submit it to GEICO for reimbursement right after. Expect the reimbursement to be capped at your policy's per-incident limit. If cost is a concern, check out [how much roadside assistance costs without a membership](/how-much-does-roadside-assistance-cost-without-membership/) before you call a random locksmith off Google, because prices vary wildly and some out-of-pocket locksmith calls run $100 to $200 or more.
+If the wait time is unacceptable and you hire your own locksmith, keep the receipt and document everything. Submit it to GEICO for reimbursement right after. Expect the reimbursement to be capped at your policy's per-incident limit. If cost is a concern, check out [how much roadside assistance costs without a membership](/how-much-does-roadside-assistance-cost-without-a-membership/) before you call a random locksmith off Google, because prices vary wildly and some out-of-pocket locksmith calls run $100 to $200 or more.
 
 ## Does GEICO Cover Lockouts If My Keys Were Stolen, Not Just Locked Inside?
 

@@ -45,7 +45,7 @@ Here is the specific problem: your insurer typically covers reasonable towing an
 If you are disputing a tow charge that was added during this process, [how to dispute a towing charge after a roadside e
 ![tow truck loading car](/images/does-gap-insurance-cover-towing-after-total-loss/mid.jpg)
 *Photo: Pexels*
-mergency](/how-to-dispute-a-towing-charge-after-a-roadside-emergency/) walks through exactly how to handle that.
+mergency](/how-to-dispute-a-towing-charge-after-roadside-emergency/) walks through exactly how to handle that.
 
 ## Does It Matter Whether My Car Was Totaled in a Crash or Due to a Mechanical Failure?
 

@@ -27,7 +27,7 @@ faq:
 
 Most Houston tow companies charge an after-hours fee on top of their standard rate, and that fee kicks in anywhere from 8 p.m. to 10 p.m. depending on the company. Expect to pay a hook-up fee of $75 to $100, plus $4 to $7 per mile, plus an after-hours surcharge of $25 to $75. A 10-mile tow from a breakdown on I-10 near Gessner Road to a shop in the Energy Corridor will land you somewhere between $125 and $200 total. That number climbs fast if you're further out, say a breakdown near the Grand Parkway (TX-99) in Katy or out past Beltway 8 in Pasadena.
 
-Flatbed rates run higher. If your car is all-wheel drive, has a low front bumper, or is a leased vehicle that the dealer requires to be flatbed-towed, budget an extra $20 to $50 on top of the standard rate. For a full breakdown of flatbed pricing, see [how much a flatbed tow truck costs in Houston Texas](/how-much-does-a-flatbed-tow-truck-cost-houston-texas/).
+Flatbed rates run higher. If your car is all-wheel drive, has a low front bumper, or is a leased vehicle that the dealer requires to be flatbed-towed, budget an extra $20 to $50 on top of the standard rate. For a full breakdown of flatbed pricing, see [how much a flatbed tow truck costs in Houston Texas](/how-much-does-a-tow-truck-cost-in-houston-texas-at-night/).
 
 ## Why Does Towing Cost More at Night in Houston?
 

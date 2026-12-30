@@ -41,7 +41,7 @@ faq:
 
 ## What It Might Cost
 
-A tow from a highway to a transmission shop typically runs $100 to $300 for under 20 miles. Longer distances push that to $400 or more. The transmission repair itself is a separate conversation. Minor slipping from a fluid issue: $150 to $400 to flush, refill, and diagnose. A full rebuild or remanufactured unit: $1,800 to $3,500 or higher on some vehicles. Ask the shop for a written estimate before authorizing any work. If your insurance roadside benefit covers part of the tow, file that claim before paying out of pocket. More on that at [Does Your Car Insurance Deductible Apply to Towing Costs?](/car-insurance-deductible-applies-to-towing-costs-when/)
+A tow from a highway to a transmission shop typically runs $100 to $300 for under 20 miles. Longer distances push that to $400 or more. The transmission repair itself is a separate conversation. Minor slipping from a fluid issue: $150 to $400 to flush, refill, and diagnose. A full rebuild or remanufactured unit: $1,800 to $3,500 or higher on some vehicles. Ask the shop for a written estimate before authorizing any work. If your insurance roadside benefit covers part of the tow, file that claim before paying out of pocket. More on that at [Does Your Car Insurance Deductible Apply to Towing Costs?](/car-insurance-deductible-applies-to-towing-cost/)
 
 
 ![tow truck highway](/images/transmission-slipping-on-highway-emergency-steps/bottom.jpg)
