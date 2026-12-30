@@ -8,7 +8,10 @@ class ModelMigrationTests(unittest.TestCase):
     def test_installed_sdk_sends_the_migration_settings(self):
         import json
         import anthropic
-        import httpx
+        try:
+            import httpx2 as httpx  # the pinned SDK
+        except ImportError:
+            import httpx  # older SDKs
         captured = []
         def respond(request):
             captured.append(json.loads(request.content))
