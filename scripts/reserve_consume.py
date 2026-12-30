@@ -21,7 +21,11 @@ SLUG = ROOT / "scripts" / "last_general_slug.txt"
 def consume(key: str, run=subprocess.run, retrieve=source_first.retrieve) -> bool:
     """Publish the first usable item. An item is only set aside for a fault of its own; anything temporary keeps it."""
     policy = json.loads((ROOT / "data" / "publishing.json").read_text(encoding="utf-8")).get("provider_policy", "api_only")
-    if not key or policy not in ("subscription_preferred", "subscription_only"):
+    if policy not in ("subscription_preferred", "subscription_only"):
+        return False
+    if not key:
+        if any(RESERVE.glob("*.cms")):
+            print("::warning::Prepared articles are waiting but RESERVE_KEY is not set")
         return False
     if published_today() >= daily_limit():
         return False
