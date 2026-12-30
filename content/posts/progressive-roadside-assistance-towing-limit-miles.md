@@ -2,69 +2,64 @@
 image: "/images/progressive-roadside-assistance-towing-limit-miles/hero.jpg"
 title: "Progressive Roadside Assistance Towing Limit Miles: What You Need to Know"
 date: 2026-05-08
-description: "Progressive roadside assistance covers towing up to 15 miles from breakdown location. Learn coverage limits, costs, and what happens beyond the limit."
+lastmod: 2026-12-30
+description: "Progressive's roadside assistance add-on tows within a 15-mile radius, or to the nearest qualified shop if none is within 15 miles. Here is what the company states and where to check the rest."
 tags: ["progressive insurance", "roadside assistance", "towing limits", "insurance coverage", "breakdown help"]
 slug: "progressive-roadside-assistance-towing-limit-miles"
 clusters: ["insurance-coverage"]
 faq:
   - q: "Can I ask the tow truck to take me to my own mechanic instead of the nearest shop?"
-    a: "Progressive's coverage only pays for the tow to the nearest qualified facility. If you want to go to a different shop, you can, but you will be responsible for any mileage beyond what the nearest-shop route would have covered, plus all costs if that preferred shop is farther away."
+    a: "Progressive says that if you choose a shop that isn't the closest one, you pay for the extra mileage. You are also responsible for the cost of any parts or repairs. Check your declarations page for the terms of your own policy."
   - q: "What counts as a \"qualified repair facility\" under Progressive's policy?"
-    a: "Generally it means a licensed auto repair shop capable of servicing your vehicle type. Dealerships, franchise repair chains, and most independent shops qualify. A friend's garage or a parts store parking lot does not. If you are unsure, ask the dispatcher to confirm the destination before the truck is dispatched."
+    a: "Progressive's roadside page says it tows to the nearest qualified repair shop when none is within 15 miles, but it does not define \"qualified.\" Check your policy, the Progressive app or your declarations page, or ask when you request service."
   - q: "Does using roadside assistance affect my Progressive insurance rates?"
-    a: "Roadside assistance claims are typically not counted as at-fault accidents and do not directly raise your premium the way a collision claim would. However, Progressive can factor in claims frequency over time, so it is worth checking your policy terms if you have used the benefit multiple times in a short period."
+    a: "Progressive's roadside page does not say. Check your declarations page or policy, or ask Progressive."
 ---
-> **Quick Answer:** Progressive roadside assistance covers towing up to 15 miles from your breakdown location to the nearest qualified repair facility. Beyond 15 miles, you pay the additional mileage cost directly to the tow truck driver.
+> **Quick Answer:** Progressive says it can arrange a tow within a 15-mile radius. If no repair shop is within 15 miles, it tows to the nearest qualified repair shop. If you choose a shop that isn't the closest, you pay for the extra mileage.
 
 ## What To Do
 
-1. **Call Progressive roadside assistance** at 1-800-776-4737 or use their mobile app
-2. **Confirm your location** with GPS coordinates or nearest cross streets
-3. **Ask the dispatcher** to verify your towing coverage and find the nearest shop within 15 miles
-4. **If no shop exists within 15 miles**, ask for the closest qualified facility and confirm additional costs
-5. **Get written estimate** from tow driver for any mileage beyond the 15-mile limit before authorizing service
-6. **Keep all receipts** for potential reimbursement claims
+1. **Get help now** through the Progressive app, online support, or by calling 1-800-776-4737. You can also text APP to 99354 for an app download link.
+2. **Check that you have the coverage.** Roadside assistance is an extra coverage added to a policy, so look at your declarations page.
+3. **Ask about the destination.** If you want a shop other than the closest one, expect to pay for the extra mileage.
 
-A few things worth knowing before the truck arrives. The 15-mile radius is measured from your exact breakdown point, not from where you called. If you walked half a mile to get a signal, the clock still starts at the car. Also, Progressive dispatches to the nearest qualified repair facility, which means a shop capable of handling your vehicle type. A transmission shop that only does automatics may not qualify if you drive a manual. If you are on a highway, tell the dispatcher which mile marker or exit you are near. That single detail cuts response time significantly, especially at night when landmarks are hard to describe.
-
-If you use the mobile app, it pulls your GPS location automatically, which is faster and more accurate than trying to read road signs in the dark. The app also lets you track the tow truck in real time so you are not standing in the dark wondering if anyone is coming.
-
-![tow truck loading car](/images/progressive-roadside-assistance-towing-limit-limits/mid.jpg)
+![tow truck loading car](/images/progressive-roadside-assistance-towing-limit-miles/mid.jpg)
 *Photo: Pexels*
 
 ## Coverage Details
 
-Progressive's standard roadside assistance includes:
-- Towing up to 15 miles from breakdown location
-- Service available 24/7/365
-- Covers mechanical breakdowns, accidents, flat tires, dead batteries
-- Must tow to nearest qualified repair facility, not necessarily your preferred shop
+Progressive describes its 24/7 Roadside Assistance as an extra coverage you can add to your policy. Services are provided by Agero. The page says it applies when your vehicle has stopped running because of a non-accident event, such as a mechanical or electrical breakdown.
 
-The 15-mile limit applies per incident, not per day. If you break down, get towed, and the repair fails the same afternoon, a second breakdown is a second incident with a fresh 15-mile limit from that new location.
+Services Progressive lists:
+- **Towing:** within a 15-mile radius. If no repair shop is within 15 miles, to the nearest qualified repair shop.
+- **Winching:** if your car is stuck in mud, snow, water or sand within 100 feet of a road or highway.
+- **Jump-start:** at the scene.
+- **Fuel delivery:** you pay only for the fuel.
+- **Lockout or lost keys:** a qualified service provider is dispatched. You pay only for replacement keys.
+- **Flat tire:** a roadside professional puts on your spare at no cost, if you provide a spare.
+- **On-scene labor:** up to one hour if your car is disabled.
 
-Progressive's roadside assistance also covers jump starts, fuel delivery (you pay for the fuel itself), lockout service, and flat tire changes using your own spare. These are separate from towing, so using one does not burn your towing benefit for that incident.
+Progressive also says:
+- There may be a limit on the number of roadside events your policy covers. In some states, such as North Carolina and Virginia, coverage is subject to the limits stated on your policy.
+- Some services are available only to customers who bought certain coverages, such as Comprehensive or Collision, before the loss.
+- Coverage is subject to the terms of your policy.
 
-**Extended coverage options:**
-- Some policies offer 100-mile towing for additional premium
-- Commercial policies may have different limits
-- Check your specific policy documents for exact coverage
-
-The 100-mile upgrade is worth considering if you regularly drive rural stretches where the nearest dealership or specialty shop is far. The added premium is typically modest compared to a single out-of-pocket long tow.
+Whether a limit on events applies to you, and which coverages you hold, are not answered on the page. Check your declarations page or policy.
 
 ## What It Might Cost
 
-**Beyond the 15-mile limit:**
-- Average additional cost: $3-7 per mile
-- 25-mile tow total cost: $30-70 for extra 10 miles
-- Rural areas typically cost more due to limited tow truck availability
+Progressive's page gives no towing prices. It says:
+- If you choose a shop that isn't the closest, you pay for the extra mileage.
+- You are responsible for the cost of any parts or repairs.
+- For fuel delivery, you pay only for the fuel.
+- For lockouts, you pay only for replacement keys.
+- If you need more than one hour of on-scene labor, you can have the vehicle towed to the nearest qualified repair shop or pay for the extra costs.
 
-In practice, rural rates often run closer to $6-8 per mile because fewer drivers operate in those areas and deadhead distance (driving back empty) is longer. If you are towing a large truck, SUV, or AWD vehicle that requires a flatbed, expect the per-mile rate to land at the higher end of that range. Flatbeds cost more to operate than wheel-lift trucks and are required for most AWD and low-clearance vehicles.
+For the per-mile cost of a longer tow or the cost of towing without coverage, ask the tow provider or Progressive. The page does not state these.
 
-**Without roadside coverage:**
-- Full towing cost: $100-300 depending on distance and vehicle type
-- Emergency after-hours service adds 50-100% surcharge
+Trip interruption is a separate add-on to roadside assistance, in states where it is available. Progressive says it applies if your vehicle breaks down more than 100 miles from home. It covers up to $500 of covered breakdown costs, such as alternative transportation, a hotel and food. The daily limits are $100 for lodging, $50 for transportation and $50 for food. Availability varies by state, so check your declarations page.
 
-That after-hours surcharge is real. A tow at 2 a.m. on a Sunday that might cost $150 during business hours can easily run $250-300. If you are not sure whether your policy includes roadside assistance, check the declarations page or call Progressive's main line before you need it.
+To add roadside or extra coverages, log in to your policy online or call 1-800-776-4737. Progressive says coverage may not take effect the same day.
 
 ![roadside assistance highway](/images/progressive-roadside-assistance-towing-limit-miles/bottom.jpg)
 *Photo: Pexels*
@@ -72,23 +67,22 @@ That after-hours surcharge is real. A tow at 2 a.m. on a Sunday that might cost 
 ## Common Questions
 
 **Q: Can I ask the tow truck to take me to my own mechanic instead of the nearest shop?**
-A: Progressive's coverage only pays for the tow to the nearest qualified facility. If you want to go to a different shop, you can, but you will be responsible for any mileage beyond what the nearest-shop route would have covered, plus all costs if that preferred shop is farther away.
+A: Progressive says that if you choose a shop that isn't the closest one, you pay for the extra mileage. You are also responsible for the cost of any parts or repairs. Check your declarations page for the terms of your own policy.
 
 **Q: What counts as a "qualified repair facility" under Progressive's policy?**
-A: Generally it means a licensed auto repair shop capable of servicing your vehicle type. Dealerships, franchise repair chains, and most independent shops qualify. A friend's garage or a parts store parking lot does not. If you are unsure, ask the dispatcher to confirm the destination before the truck is dispatched.
+A: Progressive's roadside page says it tows to the nearest qualified repair shop when none is within 15 miles, but it does not define "qualified." Check your policy, the Progressive app or your declarations page, or ask when you request service.
 
 **Q: Does using roadside assistance affect my Progressive insurance rates?**
-A: Roadside assistance claims are typically not counted as at-fault accidents and do not directly raise your premium the way a collision claim would. However, Progressive can factor in claims frequency over time, so it is worth checking your policy terms if you have used the benefit multiple times in a short period.
+A: Progressive's roadside page does not say. Check your declarations page or policy, or ask Progressive.
 
 ## Stay Safe
 
-- Stay in your vehicle if on highway until tow truck arrives
-- Turn on hazard lights immediately
-- Pull completely off roadway when possible
-- Keep emergency kit in vehicle with water, flashlight, phone charger
-- Never accept rides from strangers while waiting for tow truck
-- If unsafe location, ask dispatcher for police assistance
+Save 1-800-776-4737 in your phone, or set up the Progressive app before you need it.
 
 ---
 
-*Need roadside help? Visit [Tow With The Flow](https://towwiththeflow.com/progressive-roadside-assistance-towing-limit-miles/) for real answers when your car breaks down.*
+*Need roadside help? Visit [Tow With The Flow](https://towwiththeflow.com/progressive-roadside-assistance-towing-limit-miles/).*
+
+## Sources
+
+- [Progressive: Roadside assistance claims](https://www.progressive.com/claims/roadside-assistance/). Checked 2026-12-30.
