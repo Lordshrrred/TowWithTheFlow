@@ -147,6 +147,13 @@ def inspect(u):
 # A fixed, evenly spread sample of real pages, so the indexed share can be compared from day to day.
 pages = sorted(u for u in seen["urls"] if "/tags/" not in u)
 urls = pages if len(pages) <= limit else [pages[i * len(pages) // limit] for i in range(limit)]
+# Plus a different slice each day of everything else, to discover problems the fixed sample cannot see.
+rest = [u for u in pages if u not in set(urls)]
+extra = int(os.environ.get("ROTATING_LIMIT", "200"))
+start = (date.today().toordinal() * extra) % len(rest) if rest else 0
+rotating = set((rest[start:] + rest[:start])[:extra])
+stable = len(urls)
+urls = urls + sorted(rotating)
 if urls:
     first = inspect(urls[0])
     if "error" in first:
@@ -154,6 +161,8 @@ if urls:
     else:
         with ThreadPoolExecutor(4) as pool:
             out["inspect"] = [first, *pool.map(inspect, urls[1:])]
+        for i, row in enumerate(out["inspect"]):
+            row["sample"] = "stable" if i < stable else "rotating"
 
 plain = ROOT / "_history.json"
 plain.write_text(json.dumps(out))

@@ -3,7 +3,7 @@ name: Private History Export
 # Daily and on request. Read-only Google queries; the result is encrypted before upload because this repo is public.
 on:
   schedule:
-    - cron: '30 12 * * *'  # daily, before the owner's Mac collects it
+    - cron: '15 2 * * *'  # daily; GitHub often starts hours late, so this is well ahead of collection
   workflow_dispatch:
 
 permissions:
