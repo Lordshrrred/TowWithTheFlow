@@ -14,7 +14,7 @@ import source_first
 from generate_post import POSTS_DIR, daily_limit, extract_slug, published_today
 
 ROOT = Path(__file__).parent.parent
-RESERVE = ROOT / "data" / "reserve"
+RESERVE = ROOT / "reserve"
 SLUG = ROOT / "scripts" / "last_general_slug.txt"
 
 

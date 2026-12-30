@@ -17,13 +17,13 @@ class ConsumeTests(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         root = Path(temp.name)
-        for folder in ("data/reserve", "posts"):
+        for folder in ("data", "reserve", "posts"):
             (root / folder).mkdir(parents=True)
         (root / "data/publishing.json").write_text('{"provider_policy": "subscription_preferred"}')
-        self.item, self.posts = root / "data/reserve/a.cms", root / "posts"
+        self.item, self.posts = root / "reserve/a.cms", root / "posts"
         self.item.write_bytes(b"sealed")
         self.published, self.today, self.fail = True, 0, False
-        for name, value in {"ROOT": root, "RESERVE": root / "data/reserve", "SLUG": root / "slug.txt", "POSTS_DIR": self.posts,
+        for name, value in {"ROOT": root, "RESERVE": root / "reserve", "SLUG": root / "slug.txt", "POSTS_DIR": self.posts,
                             "published_today": lambda: self.today, "daily_limit": lambda: 1}.items():
             patcher = mock.patch.object(rc, name, value)
             patcher.start()
