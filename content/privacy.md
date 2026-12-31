@@ -25,7 +25,9 @@ We use this information to:
 
 ## Analytics and cookies
 
-Tow With The Flow uses analytics tools that may place cookies or collect similar usage data to understand site traffic and page performance. This helps us improve the site, but we do not sell personal information.
+We use Google Analytics 4 to count visits and see which guides and tools are used. It sets cookies in your browser and sends Google information such as the pages you view, the address that brought you here, your device and browser type, your approximate location, and events such as using a tool. We do not send Google your name or email address, and we do not sell personal information. See [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites). You can block Google Analytics with your browser's cookie settings or [Google's opt-out add-on](https://tools.google.com/dlpage/gaoptout).
+
+Some tools and checklists save your answers in your own browser so they are there when you come back. Pages load fonts from Google Fonts, which receives your IP address. Our hosting provider processes requests and keeps technical logs.
 
 ## Email communications
 
