@@ -2,61 +2,61 @@
 image: "/images/allstate-covers-towing-but-car-totaled-who-pays/hero.jpg"
 title: "Allstate Covers Towing But Car Totaled: Who Pays for What?"
 date: 2026-05-16
-description: "When Allstate totals your car after towing, find out who pays towing costs and how total loss settlements work with your coverage."
+lastmod: 2026-12-30
+description: "Towed and then totaled? How roadside towing and a total loss claim can be separate matters, what to ask Allstate, and how to protect your settlement."
 tags: ["allstate insurance", "total loss", "towing coverage", "car insurance claims", "totaled vehicle"]
 slug: "allstate-covers-towing-but-car-totaled-who-pays"
 clusters: ["insurance-coverage"]
 faq:
-  - q: "Will filing a towing claim through Allstate raise my rates?"
-    a: "Roadside assistance claims typically do not affect your premium because they are not fault-based. Your collision or comprehensive claim may affect your renewal rate depending on your policy and claim history, but the towing portion on its own is not a rating factor."
-  - q: "Can Allstate make me accept their first total loss offer?"
-    a: "No. You can negotiate the actual cash value before signing. Provide written evidence of comparable vehicles in your area and any documentation of recent repairs or upgrades, and request a revised offer in writing."
-  - q: "What happens if I still owe more on the car than Allstate will pay?"
-    a: "If you do not have gap insurance, you are responsible for the remaining loan balance after Allstate pays out the actual cash value. Contact your lender immediately to discuss payment options for the shortfall."
+  - q: "Will a roadside tow raise my rates?"
+    a: "Allstate says events on a roadside membership are not insurance claims. For auto policy roadside plans you file a claim for towing, and Allstate says the price of roadside coverage may increase after services that require one."
+  - q: "Can I negotiate a total loss offer?"
+    a: "You can question the value and send evidence such as comparable local listings and repair receipts. Check your policy for its dispute process."
+  - q: "What if I owe more than the car is worth?"
+    a: "Unless you have gap or similar coverage, expect the remaining loan balance to stay with you. Check your policy and loan documents and contact your lender."
 ---
-> **Quick Answer:** If Allstate covers your towing and later totals your car, they typically pay both the towing bill and your total loss settlement according to your policy limits. The towing cost usually comes from your roadside assistance coverage, while the total loss payment comes from your comprehensive or collision coverage minus your deductible.
+
+> **Quick Answer:** The tow and the total loss can be handled under different coverages, so ask your Allstate claim handler about each. A roadside membership or policy roadside plan may pay toward towing within its terms. The value of a totaled car is a matter for your collision or comprehensive claim, if you carry that coverage.
 
 ## What To Do
 
-1. **Keep all towing receipts** - Save every document from the tow truck company, including the invoice and any storage fees. Take photos of the paperwork in case originals get lost. If the car went to a storage yard, ask for a daily rate sheet in writing so there are no surprises when you go to retrieve your belongings.
+1. **Keep all towing receipts**, including the invoice and any storage fees. If the car is in a storage yard, ask for the daily rate in writing.
 
-2. **Contact your Allstate agent immediately** - Report the total loss and confirm which coverages apply to your situation. The faster you open the claim, the sooner the clock stops on storage fees. Delays of even a few days can add $100 or more in yard charges that Allstate may or may not cover depending on your policy language.
+2. **Report the claim to Allstate promptly** and ask which coverages apply and whether storage is covered. Storage charges can keep adding up while you wait.
 
-3. **Ask about towing payment timing** - Some adjusters pay towing costs directly to the tow company, others reimburse you after you pay. If you have not yet paid the tow yard, ask Allstate to issue a direct payment. This avoids you fronting cash and waiting for a reimbursement check that could take 7-14 business days.
+3. **Ask who pays the tow company.** Find out whether Allstate will pay it directly or reimburse you, and how long that takes.
 
-4. **Verify your actual cash value** - Allstate will offer the car's market value minus depreciation. Research comparable vehicles in your area before accepting. Use at least three sources: Kelley Blue Book, Edmunds, and local listings on Autotrader or Craigslist. If your car had recent repairs, new tires, or low mileage for its age, document those with receipts and push back if the initial offer does not reflect them. Allstate adjusters can revise offers when given solid comparable data.
+4. **Check the value offered.** Compare it with similar vehicles for sale near you and pricing guides. Send receipts for recent repairs or new tires if the offer seems low.
 
-5. **Calculate your total settlement** - Your check equals the actual cash value minus your deductible, plus any covered towing costs if they haven't been paid separately. Write this out on paper before you sign anything. A $12,000 actual cash value minus a $500 deductible means a $11,500 settlement check, with towing reimbursed separately or already handled directly.
+5. **Get the settlement in writing**, showing the vehicle value, your deductible, and how towing and storage are treated.
 
-6. **Handle the title transfer** - Allstate needs your title to complete the total loss settlement. If the car is financed, they'll work directly with your lender. If you own the car outright, locate the title before the adjuster asks for it. A lost title requires a replacement from your state DMV, which can slow the process by a week or more.
+6. **Handle the title.** If the car is financed, your lender will be involved. If you own it, find the title early, since replacing a lost one takes time.
 
 ![tow truck loading car](/images/allstate-covers-towing-but-car-totaled-who-pays/mid.jpg)
 *Photo: Pexels*
 
 ## How Coverage Works
 
-Your roadside assistance coverage (usually $25-100 per incident) handles towing costs. This coverage has no deductible and doesn't affect your rates. It is designed for exactly this kind of situation, a breakdown that leads to a bigger claim, and the two coverages run on separate tracks.
+**Towing under roadside assistance:** It depends on your product. Allstate's membership plans include 15, 25 or 100 miles of towing by plan level. Auto policy roadside plans list possible reimbursement based on distance and coverage details, and require a claim for towing. Allstate's roadside page does not say how roadside towing applies to a crash tow or a totaled vehicle, so confirm that your roadside benefit applies.
 
-Your comprehensive or collision coverage pays for the totaled vehicle. You'll pay your chosen deductible ($250, $500, $1000, etc.) and receive the difference. Comprehensive applies when the loss was caused by something outside your control, like a deer strike, flood, or fire. Collision applies when the car was in an accident. The deductible amount is the same either way; what matters is which event caused the damage.
+**The totaled vehicle:** This goes through your collision or comprehensive coverage if you have it, subject to your deductible and policy terms. If another driver was at fault, their liability insurer may also be responsible.
 
-If you have gap insurance through Allstate, it covers the difference between what you owe on the loan and the car's actual cash value. For example, if you owe $14,000 but Allstate values the car at $11,500, gap insurance covers the remaining $2,500. Without it, that balance stays with you.
+**A loan balance:** Check whether you carry gap or loan coverage.
 
 ## What It Might Cost
 
-Towing typically costs $75-200 for local hauls, more for long distances or specialty equipment. A flatbed for an AWD or all-wheel-drive vehicle often runs 20-30% more than a standard wheel-lift tow. Storage fees run $20-50 per day at most tow yards, and some yards charge a gate fee on top of the daily rate.
-
-Your out-of-pocket expense equals your collision or comprehensive deductible minus any towing reimbursement if you paid upfront.
+Tow and storage charges vary by company and location. Ask for an itemized bill and the daily storage rate. What you end up paying depends on your deductible, your coverage limits and anything your policy does not cover.
 
 ## Common Questions
 
-**Q: Will filing a towing claim through Allstate raise my rates?**
-A: Roadside assistance claims typically do not affect your premium because they are not fault-based. Your collision or comprehensive claim may affect your renewal rate depending on your policy and claim history, but the towing portion on its own is not a rating factor.
+**Q: Will a roadside tow raise my rates?**
+A: Allstate says events on a roadside membership are not insurance claims. For auto policy roadside plans you file a claim for towing, and Allstate says the price of roadside coverage may increase after services that require one.
 
-**Q: Can Allstate make me accept their first total loss offer?**
-A: No. You can negotiate the actual cash value before signing. Provide written evidence of comparable vehicles in your area and any documentation of recent repairs or upgrades, and request a revised offer in writing.
+**Q: Can I negotiate a total loss offer?**
+A: You can question the value and send evidence such as comparable local listings and repair receipts. Check your policy for its dispute process.
 
-**Q: What happens if I still owe more on the car than Allstate will pay?**
-A: If you do not have gap insurance, you are responsible for the remaining loan balance after Allstate pays out the actual cash value. Contact your lender immediately to discuss payment options for the shortfall.
+**Q: What if I owe more than the car is worth?**
+A: Unless you have gap or similar coverage, expect the remaining loan balance to stay with you. Check your policy and loan documents and contact your lender.
 
 ![roadside assistance highway](/images/allstate-covers-towing-but-car-totaled-who-pays/bottom.jpg)
 *Photo: Pexels*
@@ -66,8 +66,12 @@ A: If you do not have gap insurance, you are responsible for the remaining loan 
 - Don't sign any settlement papers until you understand all payments
 - Get written confirmation of what Allstate will pay directly versus reimburse
 - Remove all personal items before the car goes to salvage
-- Cancel your registration and insurance only after the settlement completes
+- Ask your insurer and state motor vehicle agency before canceling insurance or registration
 
 ---
 
 *Need roadside help? Visit [Tow With The Flow](https://towwiththeflow.com/allstate-covers-towing-but-car-totaled-who-pays/) for real answers when your car breaks down.*
+
+## Sources
+
+- [Allstate: Roadside assistance](https://www.allstate.com/roadside-assistance), checked 2026-12-30

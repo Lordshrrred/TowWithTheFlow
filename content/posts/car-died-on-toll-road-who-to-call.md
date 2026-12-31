@@ -2,66 +2,62 @@
 image: "/images/car-died-on-toll-road-who-to-call/hero.jpg"
 title: "Car Died on Toll Road: Who to Call Right Now"
 date: 2026-08-31
-description: "Car died on a toll road? Here's exactly who to call, what to do first, and how to get towed without making a dangerous situation worse."
+lastmod: 2026-12-30
+description: "Car died on a toll road? Get out of traffic, call the toll road's assistance number or 911, and check who is allowed to tow you."
 tags: ["toll road breakdown", "roadside emergency", "who to call", "tow truck", "breakdown on highway"]
 slug: "car-died-on-toll-road-who-to-call"
 clusters: ["roadside-help"]
 faq:
   - q: "Do toll roads have their own emergency phone number?"
-    a: "Yes. Every major toll authority in the U.S. operates its own incident management line, and many post the number on the toll plaza, overhead signs, and their website. If you cannot find it, dial 511 to reach your state's DOT traffic line, which can connect you to the right responders."
+    a: "Many do, such as *347 on Florida's Turnpike and *11 on the Pennsylvania Turnpike. Check signs or the operator's website, and call 911 in an emergency."
   - q: "Will I get charged a toll violation if my car breaks down on the toll road?"
-    a: "No. Once you notify the toll authority of a breakdown, the violation is waived. Make sure you actually call them or speak with a road ranger so there is a record of the incident tied to your plate or account."
+    a: "Ask the toll authority. Rules differ, so keep a record of the breakdown and contact them if you're billed."
   - q: "Can a tow truck come directly onto the toll road to get me?"
-    a: "Yes, tow trucks are authorized to access toll roads. The toll authority can sometimes coordinate this. If you are calling a private tow company, give them the milepost number and direction of travel so their driver can find you quickly."
+    a: "Not always. Some toll roads, including the New Jersey Turnpike, allow only authorized garages."
   - q: "What if my car dies in the toll booth lane itself?"
-    a: "Put it in neutral immediately and push it to the side if you can, or wave down a toll worker. Toll plazas have staff or cameras monitoring all lanes, and someone will respond within minutes. This is one of the safer places to break down on a toll road."
+    a: "Turn on your hazards and stay alert for traffic. Don't walk or push the car through moving lanes; call the operator or 911, or signal toll staff."
   - q: "Is it safe to wait in my car on a toll road shoulder?"
-    a: "No. Get out of the car and move behind the guardrail. Vehicles stopped on highway shoulders are struck by passing traffic with alarming regularity. Distance from the car is your best protection while you wait for help."
+    a: "It depends on where you are. The Pennsylvania Turnpike's safety page says to stay in the car and wait for the safety patrol, and also, in its breakdown FAQ, to exit away from traffic and wait behind the guiderail. If you can't get off the road or can't safely reach a protected place, stay in with your seat belt on and call for help."
 ---
 
-> **Quick Answer:** Call the toll authority first, not 911 (unless you are in immediate danger). Every major toll road in the U.S. has its own incident response team, and they can reach you faster than a private tow truck. After that call, contact your roadside assistance provider or a tow company. Get off the travel lanes and stay behind a guardrail while you wait.
+> **Quick Answer:** If you're in danger, call 911. Otherwise call the toll road's own assistance number, posted by the operator: for example *347 on Florida's Turnpike or *11 on the Pennsylvania Turnpike. Ask before calling your own tow company, because some toll roads only allow authorized ones.
 
 ## Who Do I Call First When My Car Dies on a Toll Road?
 
-Call the toll road's emergency line first. Look for the number on the toll plaza signage, the toll authority's website, or the printed receipt from your last transaction. If you cannot find it, dial 511, the national traveler information number, which most states connect to their DOT traffic management system. They can dispatch a road ranger or incident response vehicle directly to your location. These responders are free to drivers on most toll roads and can push your car to a safe area, change a flat, or provide a fuel can.
+Look for the assistance number on roadway signs or the toll authority's website. Numbers differ:
 
-If you are in immediate physical danger, call 911. Otherwise, save that line for true emergencies. An idle car in a travel lane is serious, but toll road patrols are trained specifically for this situation and will often reach you faster than local police.
+- **Florida's Turnpike:** *347 (*FHP)
+- **Pennsylvania Turnpike:** *11 or 1-800-332-3880
+- **New Jersey Turnpike:** 833-875-4243
 
-After you have made contact with the toll authority, call your insurance roadside assistance, AAA, or a private tow company to arrange a tow to a shop if the car cannot be quickly restarted.
+If you can't find the number, your state's 511 service may help. Call 911 in any emergency.
+
+Don't assume any tow company can pick you up. The New Jersey Turnpike, for example, says only its authorized garages may tow or provide roadside help there. Ask the operator before calling your insurer's or your own tow company.
 
 ## How Do I Stay Safe Until Help Arrives?
 
-Turn on your hazard lights the moment the car dies. If you have any momentum left, steer toward the right shoulder or, better, an emergency pull-off. Do not stop in a live travel lane any longer than it takes to coast to the side.
+Turn on your hazard lights and coast to the shoulder or a pull-off if you can. If you can't get off the road, it's usually safer to stay in the car with your seat belt on and hazard lights flashing, and call 911. If you have to get out, use the side away from traffic. The Pennsylvania Turnpike's safety page gives two instructions: stay inside your vehicle and wait for the safety patrol or authorized service, and, in its breakdown FAQ, exit on the side away from traffic and wait behind the guiderail or barrier. Unless you can get out safely and reach a protected place, stay in the car with your seat belt on.
 
-Once stopped, get everyone out of the car and move behind the guardrail or up the embankment, away from traffic. Do not stand behind or beside the vehicle. If you have emergency triangles or road flares, place them at 50 to 100 feet behind the car to warn approaching drivers. For a solid breakdown of how those two warning options compare, see [emergency triangle vs flares on the highway](/emergency-triangle-vs-flares-which-is-safer-on-highway/).
-
-Stay on the phone with dispatch until help arrives. Give them the nearest milepost marker or overhead sign number. Those green or white markers along the right side of the roadway are your most precise location identifier on a toll road, far more useful than a mile estimate.
+Give the operator your milepost and direction of travel. For warning devices, see [emergency triangle vs flares on the highway](/emergency-triangle-vs-flares-which-is-safer-on-highway/).
 
 ## Will the Toll Road's Road Ranger Actually Tow My Car?
 
-Road rangers on most toll roads will push or drive your car to the nearest safe pull-off or emergency crossover, but they are not a free tow to a shop. Their job is to clear the travel lanes. Once you are in a safe staging area, you still need a tow truck to transport the vehicle to a repair facility.
+Don't count on a free tow to a shop. Florida's Turnpike Road Rangers offer roadside assistance; other roads dispatch authorized providers who charge for service. Ask what's free, what costs money and where the car will be taken.
 
-Some toll authorities will coordinate a tow directly and bill you later. Others will wait with you until your tow truck arrives. Ask the road ranger when they reach you exactly what they can do and whether they can hold until your tow arrives, since policies vary by state and toll operator.
+For a seized engine, see [engine seized while driving](/engine-seized-while-driving-need-emergency-tow/).
 
-If you are dealing with a more serious mechanical failure like a seized engine, your roadside situation is more involved. The article on [engine seized while driving](/engine-seized-while-driving-need-emergency-tow/) walks through the towing specifics for that scenario.
+## What Should I Ask About the Price of a Toll Road Tow?
 
-## How Much Will a Tow Off a Toll Road Cost?
+Rates depend on the road and provider. Some toll authorities set maximum rates for authorized providers; the New Jersey Turnpike publishes this for its garages. Ask for the rate and estimated total before service.
 
-If you are paying out of pocket, expect a hook-up fee of $75 to $125 plus a per-mile charge of $3 to $7. A 10-mile tow to the nearest exit with a repair shop could run $100 to $195. On express toll roads in metro areas, the nearest exit with services may only be a mile or two away. On longer rural toll corridors, you could be looking at 10 to 20 miles before you hit a town with a shop, which pushes the bill higher.
+Check your own roadside coverage too. See [does GEICO cover towing after breakdown](/does-geico-cover-towing-after-breakdown/) and [does USAA cover emergency roadside towing costs](/does-usaa-cover-emergency-roadside-towing-costs/), and ask whether your plan reimburses a toll road's provider.
 
 ![mechanic car repair](/images/car-died-on-toll-road-who-to-call/mid.jpg)
 *Photo: Pexels*
 
-Check whether your auto insurance policy includes roadside assistance before you call a private company. GEICO, State Farm, and USAA all offer towing reimbursement under their roadside packages. If you have coverage, you may owe nothing out of pocket. [Does GEICO cover towing after breakdown](/does-geico-cover-towing-after-breakdown/) and [does USAA cover emergency roadside towing costs](/does-usaa-cover-emergency-roadside-towing-costs/) both have the details on what those plans actually pay.
-
 ## What If I Do Not Have Roadside Assistance and Cannot Afford a Tow?
 
-You still have options. The toll road's road ranger service is free in most states, and they can at minimum move you out of danger. Once you are safely off the travel lanes, you can use apps like Urgently or Honk to compare tow truck quotes in real time. You can also call local shops near the next exit directly. Independent shops sometimes dispatch their own trucks for less than a national dispatch service.
-
-If the car needs a very long haul, get a quote before you authorize the tow. A 100-mile interstate tow has a specific cost range worth knowing before you agree to anything. See [how much to tow a car 100 miles on the interstate](/how-much-to-tow-car-100-miles-interstate/) for current pricing.
-
----
-
+Call the toll road's assistance number anyway so you can be moved out of danger, and ask what it will cost. A local shop or tow company may help once the car is somewhere an outside company is allowed to collect it. Get a quote before a long haul; see [what to ask before a long interstate tow](/how-much-to-tow-car-100-miles-interstate/).
 
 ![tow truck road](/images/car-died-on-toll-road-who-to-call/bottom.jpg)
 *Photo: Pexels*
@@ -69,19 +65,26 @@ If the car needs a very long haul, get a quote before you authorize the tow. A 1
 ## Common Questions
 
 **Q: Do toll roads have their own emergency phone number?**
-A: Yes. Every major toll authority in the U.S. operates its own incident management line, and many post the number on the toll plaza, overhead signs, and their website. If you cannot find it, dial 511 to reach your state's DOT traffic line, which can connect you to the right responders.
+A: Many do, such as *347 on Florida's Turnpike and *11 on the Pennsylvania Turnpike. Check signs or the operator's website, and call 911 in an emergency.
 
 **Q: Will I get charged a toll violation if my car breaks down on the toll road?**
-A: No. Once you notify the toll authority of a breakdown, the violation is waived. Make sure you actually call them or speak with a road ranger so there is a record of the incident tied to your plate or account.
+A: Ask the toll authority. Rules differ, so keep a record of the breakdown and contact them if you're billed.
 
 **Q: Can a tow truck come directly onto the toll road to get me?**
-A: Yes, tow trucks are authorized to access toll roads. The toll authority can sometimes coordinate this. If you are calling a private tow company, give them the milepost number and direction of travel so their driver can find you quickly.
+A: Not always. Some toll roads, including the New Jersey Turnpike, allow only authorized garages.
 
 **Q: What if my car dies in the toll booth lane itself?**
-A: Put it in neutral immediately and push it to the side if you can, or wave down a toll worker. Toll plazas have staff or cameras monitoring all lanes, and someone will respond within minutes. This is one of the safer places to break down on a toll road.
+A: Turn on your hazards and stay alert for traffic. Don't walk or push the car through moving lanes; call the operator or 911, or signal toll staff.
 
 **Q: Is it safe to wait in my car on a toll road shoulder?**
-A: No. Get out of the car and move behind the guardrail. Vehicles stopped on highway shoulders are struck by passing traffic with alarming regularity. Distance from the car is your best protection while you wait for help.
+A: It depends on where you are. The Pennsylvania Turnpike's safety page says to stay in the car and wait for the safety patrol, and also, in its breakdown FAQ, to exit away from traffic and wait behind the guiderail. If you can't get off the road or can't safely reach a protected place, stay in with your seat belt on and call for help.
+
+## Sources
+
+- [Pennsylvania Turnpike: Safety](https://www.paturnpike.com/traveling/safety)
+- [Florida's Turnpike: Safety](https://floridasturnpike.com/safety/)
+- [New Jersey Turnpike: Roadside assistance](https://www.njta.gov/roadside-assistance/new-jersey-turnpike/)
+- [Progressive: Car breakdown on the highway](https://www.progressive.com/answers/car-breakdown-on-highway/)
 
 ---
 

@@ -1,55 +1,53 @@
 ---
 image: "/images/does-insurance-cover-towing-if-car-is-not-driveable/hero.jpg"
-title: "Does Insurance Cover Towing If Car Is Not Driveable: What You'll Actually Get Paid"
+title: "Does Insurance Cover Towing If Your Car Is Not Driveable? What to Check"
 date: 2026-07-16
-description: "Find out if your auto insurance covers towing a non-driveable car, which policies apply, what gets reimbursed, and what comes out of your pocket."
+lastmod: 2026-12-30
+description: "Which kinds of auto coverage can pay to tow a car that will not drive, and what to check before you call."
 tags: ["towing insurance", "roadside assistance", "car breakdown", "auto insurance", "towing coverage"]
 slug: "does-insurance-cover-towing-if-car-is-not-driveable"
 clusters: ["insurance-coverage"]
 faq:
   - q: "Does liability insurance cover towing a car that broke down?"
-    a: "No. Liability coverage only pays for damage you cause to other people and their property. It does not cover your own vehicle for any reason, including a breakdown tow."
+    a: "No. Liability coverage is for damage or injury you cause to others, not for towing your own broken-down car."
   - q: "Can I call my insurance company for a tow if my car died on the highway?"
-    a: "Yes, if you have roadside assistance or Emergency Road Service on your policy. Call the number on your insurance card and ask for roadside dispatch. If you only have liability, they cannot help with a tow."
+    a: "Yes, if you have roadside coverage. Call the number on your insurance card. If you are in a travel lane or in danger, call 911 first."
   - q: "Does comprehensive insurance include towing?"
-    a: "Sometimes. Comprehensive covers the damage from events like theft, flood, or a deer strike. Towing may be included as part of that claim settlement, but it is not automatic. Check your policy or call your agent to confirm."
-  - q: "What if the tow costs more than my insurance will reimburse?"
-    a: "You pay the difference directly to the tow company. Get the receipt and submit the full amount to your insurer anyway. They pay their limit and the rest is on you."
+    a: "Not necessarily. Towing may be handled as part of a covered loss, or may need roadside or towing coverage. Check your policy."
+  - q: "What if the tow costs more than my insurance will pay?"
+    a: "You are generally responsible for the rest. Keep the receipt and ask your insurer what it will pay."
   - q: "Does using roadside assistance count as a claim on my insurance?"
-    a: "Usually not in the traditional sense. Most insurers classify roadside and towing calls as service events, not claims, so they typically do not affect your premium or your claims history the way an accident would."
+    a: "It depends on the insurer. Ask your agent."
 ---
 
-> **Quick Answer:** Yes, insurance can cover towing a non-driveable car, but only if you have the right add-on. Roadside assistance or towing coverage (sometimes called Emergency Road Service) pays the tow directly or reimburses you later. Liability-only policies cover nothing. Comprehensive and collision cover the accident itself but not always the tow unless you added roadside. Check your declarations page right now.
+> **Quick Answer:** It can, if you have the right coverage. Roadside assistance or towing coverage is the usual way a breakdown tow gets paid. Liability coverage does not pay to tow your own car. Check your declarations page.
 
 ## Does My Auto Insurance Actually Pay for a Tow When My Car Won't Move?
 
-It depends entirely on what coverage you bought, not just whether you have insurance. A basic liability policy covers damage you cause to others. It does not pay a cent toward towing your own disabled vehicle. To get towing covered, you need one of two things: a roadside assistance rider added to your policy, or a comprehensive/collision policy that bundles in Emergency Road Service (ERS). Some insurers like State Farm sell roadside as a standalone add-on for a few dollars a month. Others include it automatically when you carry comprehensive. Pull up your declarations page or call your insurer before you call a tow truck.
+It depends on what coverage you bought, not just whether you have insurance. Liability coverage is for damage you cause to others. For a breakdown, look for roadside assistance, emergency road service or towing and labor coverage on your declarations page, or call your insurer before you call a tow truck.
 
 ## What Types of Coverage Actually Cover a Non-Driveable Car Tow?
 
-Three coverage types can apply, and they work differently. First, roadside assistance or ERS riders: these are the most direct. You call your insurer's dispatch line, they send a contracted tow truck, and the bill goes straight to them up to your policy limit. Second, comprehensive or collision coverage: if your car became non-driveable because of an accident, a deer strike, a flood, or a falling object, your comp or collision claim may include towing as part of the loss. The tow gets bundled into the claim, not billed separately. Third, credit card roadside programs: Visa Signature and some Mastercard World cards include towing reimbursement as a cardholder benefit. You pay upfront and submit a receipt. Know which one you have before you are stuck on the side of the road.
+First, roadside assistance or emergency road service: you call your insurer's number and they send a provider. Second, comprehensive or collision coverage: if the car cannot be driven because of an accident or other covered loss, ask whether towing is part of that claim. Third, some credit cards and motor clubs include roadside help; read the benefit terms.
 
-If you ended up out of pocket because your policy didn't cover what you expected, read up on [does insurance cover towing after an accident deductible](/insurance-covers-towing-after-accident-deductible/) for a clear breakdown of how deductibles interact with tow claims.
+If you ended up out of pocket, read about [towing after an accident and your deductible](/insurance-covers-towing-after-accident-deductible/).
 
-## How Much Will Insurance Actually Reimburse for a Tow?
+## Is There a Standard Reimbursement Amount for a Tow?
 
-Most roadside assistance riders cap the tow benefit at $50 to $100 per incident, which may not cover a long tow. A standard local tow of 5 to 10 miles typically runs $75 to $150. If your car broke down 40 miles from the nearest shop, a flatbed tow can run $250 to $400 or more, and your policy may only cover the first $75. You pay the difference. State Farm's roadside add-on, for example, covers actual towing costs up to a set dollar limit per disablement. Read the exact limit on your policy. Checking [State Farm roadside assistance dollar limit towing](/state-farm-roadside-assistance-dollar-limit-towing/) gives you a real-world look at how those caps play out. If you carry Allstate, their per-incident structure works differently. See [Allstate roadside assistance how many times per year](/allstate-roadside-assistance-how-many-times-per-year/) to understand how they count and cap usage.
+There is no standard amount. State Farm, for example, says its emergency road service covers towing to the nearest repair location if the covered vehicle is not drivable, and does not cover the extra cost of towing farther to a mechanic you prefer. Other insurers use different limits. See [State Farm roadside assistance towing coverage](/state-farm-roadside-assistance-dollar-limit-towing/) and [Allstate roadside assistance how many times per year](/allstate-roadside-assistance-how-many-times-per-year/), then confirm with your own policy.
 
 ## What If I Don't Have Roadside Coverage and My Car Can't Be Driven?
 
 ![tow truck loading car](/images/does-insurance-cover-towing-if-car-is-not-driveable/mid.jpg)
 *Photo: Pexels*
 
-You have three options. Pay out of pocket, which is straightforward but can sting. Join AAA before you need it next time. Or use a credit card benefit if your card includes roadside. Right now, if you are stuck, call a local tow company directly and pay with whatever you have. Most tow companies accept credit cards. If money is genuinely tight and you have no roadside coverage at all, check out [roadside assistance without insurance membership cost](/roadside-assistance-without-insurance-membership-cost/) for what pay-as-you-go or membership options cost so you can compare before you commit.
+You have options. Pay out of pocket, join a motor club for next time, or check whether a credit card includes roadside help. If you are stuck now, call a local tow company, ask for the total price and how to pay. You can also compare [roadside assistance without insurance membership cost](/roadside-assistance-without-insurance-membership-cost/).
 
-For non-driveable situations specifically, do not try to negotiate a lower rate by promising to tip in cash. Give the dispatcher your exact location, the make and model of your vehicle, and whether it needs a flatbed (all-wheel-drive vehicles, low-clearance cars, and vehicles with seized brakes typically require one).
+Give the dispatcher your exact location, the make and model of your vehicle, and anything that may call for a flatbed, such as all-wheel drive, low clearance or wheels that will not turn.
 
 ## Will Filing a Towing Claim Raise My Insurance Rates?
 
-A roadside assistance or ERS claim usually does not raise your premium. These are considered service claims, not fault claims, and most insurers do not count them against your driving record. However, filing multiple roadside claims in a short period can flag your account. Some insurers will non-renew a policy with excessive service claims even if none of them involve an accident. Two or three towing claims in a year is usually fine. Filing six is where some companies start to notice. If the tow is part of a larger collision or comprehensive claim, that underlying claim may affect your rate depending on fault and your insurer's rules, but the tow itself is rarely the issue.
-
----
-
+It depends on your insurer and state. Ask your agent how roadside calls are recorded and whether frequent use affects your policy. A larger collision or comprehensive claim is a separate question.
 
 ![roadside assistance highway](/images/does-insurance-cover-towing-if-car-is-not-driveable/bottom.jpg)
 *Photo: Pexels*
@@ -57,19 +55,23 @@ A roadside assistance or ERS claim usually does not raise your premium. These ar
 ## Common Questions
 
 **Q: Does liability insurance cover towing a car that broke down?**
-A: No. Liability coverage only pays for damage you cause to other people and their property. It does not cover your own vehicle for any reason, including a breakdown tow.
+A: No. Liability coverage is for damage or injury you cause to others, not for towing your own broken-down car.
 
 **Q: Can I call my insurance company for a tow if my car died on the highway?**
-A: Yes, if you have roadside assistance or Emergency Road Service on your policy. Call the number on your insurance card and ask for roadside dispatch. If you only have liability, they cannot help with a tow.
+A: Yes, if you have roadside coverage. Call the number on your insurance card. If you are in a travel lane or in danger, call 911 first.
 
 **Q: Does comprehensive insurance include towing?**
-A: Sometimes. Comprehensive covers the damage from events like theft, flood, or a deer strike. Towing may be included as part of that claim settlement, but it is not automatic. Check your policy or call your agent to confirm.
+A: Not necessarily. Towing may be handled as part of a covered loss, or may need roadside or towing coverage. Check your policy.
 
-**Q: What if the tow costs more than my insurance will reimburse?**
-A: You pay the difference directly to the tow company. Get the receipt and submit the full amount to your insurer anyway. They pay their limit and the rest is on you.
+**Q: What if the tow costs more than my insurance will pay?**
+A: You are generally responsible for the rest. Keep the receipt and ask your insurer what it will pay.
 
 **Q: Does using roadside assistance count as a claim on my insurance?**
-A: Usually not in the traditional sense. Most insurers classify roadside and towing calls as service events, not claims, so they typically do not affect your premium or your claims history the way an accident would.
+A: It depends on the insurer. Ask your agent.
+
+## Sources
+
+- [State Farm: Emergency road service coverage](https://www.statefarm.com/insurance/auto/coverage-options/emergency-road-service-coverage)
 
 ---
 
