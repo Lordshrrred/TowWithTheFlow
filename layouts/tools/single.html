@@ -15,6 +15,7 @@
       {{ else if eq .Params.assetType "comparison" }}
       {{ partial "tools/plan-compare.html" . }}
       {{ end }}
+      {{ partial "tools/offer.html" . }}
       {{ .Content }}
       {{ partial "authority-related.html" . }}
     </div>

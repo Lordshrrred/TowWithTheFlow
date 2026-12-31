@@ -1,0 +1,8 @@
+{{/* A partner link appears only when the owner has an approved program and fills in data/offers.json as
+     {"name": "...", "url": "https://...", "text": "..."}. Empty means nothing is shown. */}}
+{{ with index site.Data.offers .File.ContentBaseName }}
+<aside class="offer">
+  <p><a href="{{ .url }}" rel="sponsored nofollow noopener" target="_blank" data-commercial="{{ $.File.ContentBaseName }}">{{ .text }}</a></p>
+  <p class="post-meta">Paid link: {{ .name }} may pay this site if you buy, at no extra cost to you. It does not change the calculation above.</p>
+</aside>
+{{ end }}
