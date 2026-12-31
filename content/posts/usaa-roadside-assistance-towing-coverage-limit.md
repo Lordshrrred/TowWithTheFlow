@@ -19,7 +19,6 @@ faq:
   - q: "What if USAA can't get a tow truck to me quickly enough and I need to hire my own?"
     a: "Pay the driver, get a detailed receipt, and submit for reimbursement through USAA. Reimbursement is capped at your policy's towing limit, so you will absorb anything above that amount."
 ---
-```
 
 USAA roadside assistance is built into their Emergency Road Service add-on, and the towing benefit has a real dollar cap that can catch you off guard on a long haul or an expensive recovery. Here is exactly what that limit means and what to do if your tow costs more than it covers.
 

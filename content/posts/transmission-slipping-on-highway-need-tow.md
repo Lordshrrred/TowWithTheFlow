@@ -18,7 +18,6 @@ faq:
   - q: "How long can I leave my car on the highway shoulder while I wait for the tow?"
     a: "Most states allow a disabled vehicle on a highway shoulder for one to two hours before it gets tagged for removal, but enforcement varies. Stay with the vehicle if it is safe to do so, get behind a barrier if one is available, and make sure your hazard lights are on. See [how long can you leave a broken down car on the highway](/how-long-can-you-leave-broken-down-car-on-highway/) for state-by-state context."
 ---
-```
 
 > **Quick Answer:** Yes, get a tow. A slipping transmission on the highway means your drivetrain is losing its ability to transfer power reliably. Driving further risks total transmission failure, possible loss of vehicle control, and a much larger repair bill. Signal right, exit or pull onto the shoulder, turn on your hazards, and call a tow truck. Do not try to limp it to a shop.
 

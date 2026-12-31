@@ -18,7 +18,6 @@ faq:
   - q: "Is a flashing check engine light the same as a solid one?"
     a: "No. A solid light means a stored fault code that needs attention soon. A flashing light means an active, ongoing problem causing immediate damage. The flashing version always takes priority."
 ---
-```
 
 > **Quick Answer:** A flashing check engine light combined with shaking means your engine is actively misfiring and dumping raw fuel into your catalytic converter. This is not a "drive to the shop tomorrow" situation. Pull over safely, turn the car off, and call for a tow. Continuing to drive risks a $1,500+ catalytic converter replacement on top of whatever caused the misfire.
 

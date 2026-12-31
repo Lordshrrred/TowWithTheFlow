@@ -18,7 +18,6 @@ faq:
   - q: "Can I just pay out of pocket for tows and skip roadside assistance entirely?"
     a: "You can, but a single tow for a mechanical failure runs $75 to $200 for a short haul and can top $400 or more for a longer distance. One incident likely costs more than a year or two of roadside coverage. The math rarely favors skipping it."
 ---
-```
 
 > **Quick Answer:** Standard car insurance usually covers towing only after an accident, and only if you added comprehensive or collision. It rarely covers lockouts, dead batteries, fuel delivery, or mechanical breakdowns. A separate roadside assistance plan fills those gaps. If your insurer offers roadside as a cheap add-on, compare what it actually covers before assuming you're already set.
 

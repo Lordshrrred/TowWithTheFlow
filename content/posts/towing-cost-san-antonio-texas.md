@@ -15,7 +15,6 @@ faq:
   - q: "Can my car be ticketed or towed by the city while I wait for a tow truck?"
     a: "San Antonio gives disabled vehicles about 30 minutes on city streets before ticketing, though highway rules vary by location. Calling a tow truck promptly and staying with your vehicle helps avoid a second tow bill from the city."
 ---
-```
 
 > **Quick Answer:** San Antonio towing costs range from $95-140 for the base hookup fee, plus $3-5 per mile. After-hours service adds $25-50 to your bill. Highway calls on I-35 or Loop 410 typically cost more than local streets. Expect to pay $150-250 total for most calls within the city limits.
 

@@ -18,7 +18,6 @@ faq:
   - q: "How much does it cost to repair a slipping transmission versus replacing it?"
     a: "A solenoid replacement runs $150 to $400 parts and labor. A clutch pack rebuild inside the transmission is typically $1,200 to $2,500. A full rebuilt or remanufactured transmission replacement runs $2,500 to $5,000 or more depending on the vehicle. Catching it early, before you burn the friction material, is the difference between a solenoid job and a full replacement."
 ---
-```
 
 > **Quick Answer:** Yes, pull over safely and call a tow. A slipping transmission on the highway means the clutch packs or bands inside are failing and driving further will turn a repair into a rebuild or replacement. If the slip is severe (engine revs shoot up but the car barely accelerates), do not drive it. If it's mild and only happened once, you may be able to limp a short distance, but the safest call is a flatbed.
 

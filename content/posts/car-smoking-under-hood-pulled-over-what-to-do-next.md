@@ -18,7 +18,6 @@ faq:
   - q: "How much will a tow cost if I am stuck on a highway?"
     a: "A standard tow from a highway to a nearby shop typically runs $75 to $150 for the first five miles, then $3 to $7 per additional mile, depending on your state and the time of day. After-hours and weekend calls cost more. Your roadside assistance plan may cover it entirely."
 ---
-```
 
 > **Quick Answer:** Do not open the hood yet. Turn off the engine, get yourself and passengers away from the car, and call for a tow. White or gray smoke usually means coolant burning off from an overheated engine. Blue or black smoke points to oil or fuel burning. Either way, driving it further is the wrong call. Wait for the engine to cool at least 30 minutes before touching anything under the hood.
 

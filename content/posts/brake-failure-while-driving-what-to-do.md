@@ -14,7 +14,6 @@ faq:
   - q: "How do I use the emergency brake to stop without spinning out?"
     a: "Apply it slowly and steadily rather than yanking it hard. Gradual pressure reduces speed through the rear wheels without locking them up, which is what causes a spin at higher speeds."
 ---
-```
 
 Your brake pedal just went to the floor. Or it's soft and barely slowing you down. Either way, you have a few seconds to make good decisions. Here is what to do.
 

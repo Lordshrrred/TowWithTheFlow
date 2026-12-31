@@ -19,7 +19,6 @@ faq:
   - q: "What if my car broke down on Atlanta highway at night and I feel unsafe waiting?"
     a: "Lock yourself inside the car with hazards on and call 911. Georgia State Patrol responds to stranded motorist calls and will stay until help arrives. Do not accept help from strangers who stop uninvited on an Atlanta highway at night. Keep your phone charged and stay on the line with dispatch if you feel threatened."
 ---
-```
 
 > **Quick Answer:** Call 911 if you're in immediate danger, then call a tow truck. In Atlanta, search "tow truck near me" or use your insurance roadside app. Georgia DOT's HERO units patrol I-285, I-75, I-85, and I-20 for free and can push you to safety. Turn on your hazards the second you stop rolling, get everyone out of the car, and move behind the guardrail.
 

@@ -19,7 +19,6 @@ faq:
   - q: "How long does it take to get a tow truck in Las Vegas?"
     a: "Most calls see a truck within 30 to 60 minutes. During peak hours on I-15 or around the Strip, or during extreme heat events when breakdowns spike, waits can stretch to 90 minutes or more."
 ---
-```
 
 > **Quick Answer:** Towing a car in Las Vegas runs $75 to $150 for a short local haul, roughly 5 to 10 miles. Longer tows, Strip-area calls, or late-night hookups push that to $200 or more. Expect a hookup fee of $50 to $100 just to get the truck rolling, plus $3 to $7 per mile after that. No insurance? Budget on the higher end.
 

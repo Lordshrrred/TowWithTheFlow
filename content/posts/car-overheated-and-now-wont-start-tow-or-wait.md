@@ -18,7 +18,6 @@ faq:
   - q: "How much will it cost to tow an overheated car to a shop?"
     a: "A local tow under 10 miles typically runs $75 to $125 in most U.S. cities. Longer distances add a per-mile charge, usually $3 to $5 per mile beyond the base. If your car is a front-wheel-drive or AWD and cannot be put in neutral, you will need a flatbed, which costs a bit more."
 ---
-```
 
 > **Quick Answer:** Do not try to restart a hot engine repeatedly. Turn it off, pop the hood, and wait at least 30 minutes. If the car still won't start after it cools down, or if you saw steam, heard knocking, or the temperature gauge went into the red, call a tow. Driving or cranking a severely overheated engine can turn a $300 repair into a $4,000 one.
 

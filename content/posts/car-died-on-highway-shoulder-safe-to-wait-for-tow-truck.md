@@ -18,7 +18,6 @@ faq:
   - q: "Is it safe to accept help from a stranger who pulls over?"
     a: "Use judgment. Staying in your car to talk through a cracked window is safer than getting out to talk. Accept a phone call offer if you have no signal. Decline offers to get in their vehicle. Most people who pull over are genuinely trying to help, but you do not know who they are, and keeping distance is reasonable."
 ---
-```
 
 > **Quick Answer:** Yes, you can wait on the highway shoulder for a tow, but only if you set up correctly. Get as far right as possible, turn on your hazard lights, and get everyone out of the car and behind the guardrail or up the embankment, away from traffic. Stay out of the vehicle until the tow truck arrives. The shoulder is one of the most dangerous places on a highway.
 

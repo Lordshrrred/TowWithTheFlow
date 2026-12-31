@@ -18,7 +18,6 @@ faq:
   - q: "My car is still under warranty. Does that affect what I should do?"
     a: "Yes. If your car is under a manufacturer's powertrain warranty, call the dealership before authorizing any repairs at an independent shop. Some warranties require dealer-performed diagnosis to stay valid. Your roadside assistance through the manufacturer (standard on most new vehicles for the first few years) may tow you to the dealership at no charge."
 ---
-```
 
 > **Quick Answer:** A flashing check engine light combined with shaking means your engine is actively misfiring. Raw fuel is dumping into your exhaust and can destroy your catalytic converter in minutes. Continuing to drive risks a repair bill that multiplies fast. Pull over safely, shut the engine off, and call a tow truck. Do not restart and drive to the shop.
 

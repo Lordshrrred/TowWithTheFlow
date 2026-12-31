@@ -18,7 +18,6 @@ faq:
   - q: "Is it worth fixing a seized AC compressor or should I just bypass it?"
     a: "A bypass using a shorter serpentine belt is a real option if you want to get the car running without AC, and some shops offer it cheaply. But you lose air conditioning entirely, and in summer heat that is a serious comfort and safety issue. Get a quote for both options and decide based on the car's age, mileage, and overall condition."
 ---
-```
 
 > **Quick Answer:** A seized AC compressor locks up the serpentine belt, which stops the engine dead. Your car is not driveable. Turn it off immediately if it is still running, get off the road safely, and call a tow. Attempting to drive it risks snapping the belt entirely or damaging the alternator, power steering pump, and water pump on the same belt loop.
 

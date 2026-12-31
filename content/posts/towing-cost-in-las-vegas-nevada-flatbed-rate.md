@@ -15,7 +15,6 @@ faq:
   - q: "How long does a tow truck typically take to arrive on the Las Vegas Strip or I-15?"
     a: "Expect 30 to 60 minutes during peak hours due to traffic congestion on the Strip and freeway interchanges. Calling during off-peak hours or from a side street location can shorten that wait noticeably."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Las Vegas typically runs $95 to $175 for a local haul under 10 miles. The hookup fee starts around $75 to $95, then add $3 to $5 per mile after that. Nighttime calls, Strip congestion, and AWD or low-clearance vehicles push the price higher. Get a written quote before they hook up your car.
 

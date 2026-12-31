@@ -16,7 +16,6 @@ faq:
   - q: "How long does a tow truck take to arrive in Las Vegas during peak summer months?"
     a: "Wait times run 45 minutes to over 90 minutes during June through September, especially on busy corridors like the I-15 and the Strip. Higher breakdown volume during heat waves strains local fleets, so call as soon as you are safely off the road and do not assume a truck is nearby."
 ---
-```
 
 > **Quick Answer:** A tow in Las Vegas typically runs $75 to $125 for the hookup fee plus $3 to $7 per mile after that. A 10-mile tow to a shop will cost most people $105 to $195. Night calls, Strip-area traffic, and summer heat can push that number higher. If you broke down on the I-15 or US-95, expect $150 to $250 once you factor in demand pricing and distance to a certified shop.
 

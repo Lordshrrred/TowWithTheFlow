@@ -18,7 +18,6 @@ faq:
   - q: "Is it safe to change a blown tire on the highway shoulder myself?"
     a: "Only if you are fully clear of traffic, the ground is level and firm, and you can do it quickly. On a busy interstate, waiting for a tow is safer than kneeling on the shoulder next to 70 mph traffic."
 ---
-```
 
 > **Quick Answer:** If your spare is a compact "donut" rated under 50 mph, visibly cracked, or underinflated, do not drive it to a mechanic more than a mile or two. Call a tow. A local tow to a tire shop runs $75 to $150 in most U.S. cities. If you have roadside assistance through your insurer or AAA, that tow is likely free or heavily discounted.
 

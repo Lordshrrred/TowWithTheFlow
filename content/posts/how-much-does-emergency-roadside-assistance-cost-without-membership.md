@@ -18,7 +18,6 @@ faq:
   - q: "Is it worth buying a AAA membership after I'm already broken down?"
     a: "Not for your current breakdown. Most membership plans have a waiting period of 24 to 72 hours before your first call is covered. Pay out of pocket now, then decide if the annual fee makes sense going forward based on [how a single tow compares to the membership cost](/aaa-membership-worth-it-single-tow-cost-comparison/)."
 ---
-```
 
 > **Quick Answer:** Without a membership, emergency roadside assistance runs $50 to $150 for a jump start or lockout, $75 to $300 for a tow, and $50 to $100 for fuel delivery or a flat tire change. Prices vary by location, time of day, and service type. You pay the full cost out of pocket, with no discounts or reimbursement unless your auto insurance includes roadside coverage.
 

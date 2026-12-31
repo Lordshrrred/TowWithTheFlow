@@ -18,7 +18,6 @@ faq:
   - q: "Will using State Farm roadside assistance raise my insurance premium?"
     a: "Roadside assistance claims are generally not counted as at-fault accidents and do not directly trigger a rate increase in most states. However, multiple claims in a short window can be a factor at renewal. Check your policy language or ask your agent to be sure."
 ---
-```
 
 > **Quick Answer:** State Farm's roadside assistance typically covers towing up to a set dollar amount per disablement, commonly $75 to $100 depending on your policy and state. That limit often does not cover a long tow, an after-hours call, or a flatbed. Anything above the cap comes out of your pocket. Call your agent or check your declarations page to confirm your exact limit before you need it.
 

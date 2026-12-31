@@ -18,7 +18,6 @@ faq:
   - q: "Can I break my own car window to get back in?"
     a: "You can, it is your car. But it is a last resort. A side window costs $150 to $400 to replace, glass goes everywhere inside the cabin, and the cut risk is real. Only break a window if there is a person or animal trapped inside in dangerous heat or cold, or if you face an immediate physical threat and need to drive away."
 ---
-```
 
 > **Quick Answer:** Don't stand next to your car fumbling with your phone. Move to a lit, populated spot nearby, stay on the phone with someone, and call a locksmith or roadside assistance immediately. If you feel threatened at any point, call 911. Your car can be dealt with later. You cannot.
 

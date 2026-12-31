@@ -18,7 +18,6 @@ faq:
   - q: "Will my insurance cover the tow for a transmission breakdown?"
     a: "Only if you have roadside assistance added to your policy. Standard liability or collision coverage does not cover mechanical breakdowns. Check your policy for roadside or emergency assistance riders. AAA membership also covers this. If you're not sure what your insurer pays, [Does GEICO Cover Towing After Breakdown](/does-geico-cover-towing-after-breakdown/) covers how these claims typically work."
 ---
-```
 
 > **Quick Answer:** A manual that won't shift is most often a failed clutch, a broken shift linkage, or low/contaminated transmission fluid. If you can't get it into gear at all, or you're stuck on the road, don't try to drive it. Call a tow. Forcing a stuck shifter can destroy the synchros or the linkage entirely, turning a manageable repair into a much bigger one.
 

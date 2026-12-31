@@ -14,7 +14,6 @@ faq:
   - q: "Can I leave my car on the interstate shoulder and come back for it later?"
     a: "In most states, a vehicle left unattended on an interstate shoulder can be ticketed or towed by authorities within a few hours, sometimes sooner in high-traffic or construction zones. Contact your state's highway patrol to ask about the grace period before abandoning the car, even temporarily."
 ---
-```
 
 > **Quick Answer:** Towing from a remote interstate location typically costs $150 to $600 or more, depending on how far the nearest tow truck has to travel and how far your car needs to go. Hook-up fees run $50 to $100, plus $3 to $7 per mile. Rural calls often tack on a "rural response fee" of $50 to $150. If you have roadside assistance through your insurer or AAA, call them first.
 

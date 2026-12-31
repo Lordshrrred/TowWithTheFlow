@@ -18,7 +18,6 @@ faq:
   - q: "My car went into limp mode and now won't start at all. What happened?"
     a: "If the car stalled out during limp mode and will not restart, the fault has likely progressed beyond a sensor issue. Overheating, a failed fuel pump, or a serious transmission failure can all cause this. At that point you need a tow, not a restart attempt."
 ---
-```
 
 > **Quick Answer:** Limp mode is your car's computer cutting power to prevent engine or transmission damage. You can usually drive slowly to a nearby shop, but do not push it onto a highway or try to drive more than a few miles. Pull over if the engine starts overheating, you smell burning, or the car begins to jerk. Get it diagnosed before you drive it any further than necessary.
 

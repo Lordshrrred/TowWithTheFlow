@@ -18,7 +18,6 @@ faq:
   - q: "Should I move my car before dealing with an uninvited tow truck?"
     a: "Only if the car is driveable and it is safe to do so. If the car can be driven off the road or into a parking lot, that removes the urgency the scammer is counting on. Never move a car that may have frame, wheel, or brake damage from the accident."
 ---
-```
 
 > **Quick Answer:** Yes, this is almost always a scam called "chaser" or "bandit" towing. A tow truck that shows up at your accident without being dispatched by police, your insurance, or you is there to hook your car and charge whatever they want. You are not obligated to let them touch your vehicle. Stay calm, say no, and call your own tow truck or your insurer.
 

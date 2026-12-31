@@ -18,7 +18,6 @@ faq:
   - q: "If my car was wrongfully towed, can I get a full refund of all fees?"
     a: "If a court or local authority determines the tow was unlawful, you are typically entitled to a full refund including storage. Document everything, file a complaint with your city or county, and consider small claims court for amounts under the local threshold if the towing company refuses to refund."
 ---
-```
 
 > **Quick Answer:** In most cases, you pay the impound release fee yourself, out of pocket. Insurance rarely covers impound storage charges directly. If another driver caused the accident that got your car towed, their liability coverage may reimburse you. If police ordered the tow, you can sometimes dispute the fee but you still pay first and fight later.
 

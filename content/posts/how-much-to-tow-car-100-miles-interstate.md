@@ -18,7 +18,6 @@ faq:
   - q: "How long does a 100-mile tow take?"
     a: "Add the driver's travel time to reach you (could be 30 to 90 minutes) plus roughly 2 hours of driving at the legal tow speed of 55 mph. Budget 3 to 4 hours total from the time you call to the time your car is at the shop."
 ---
-```
 
 > **Quick Answer:** A 100-mile interstate tow typically runs $250 to $600 without roadside assistance coverage. Most tow companies charge a hookup fee of $50 to $100, then $3 to $5 per mile after that. At $4 per mile over 100 miles, you're looking at $450 to $500 before any extras. Call your insurance or roadside membership first. You may owe nothing.
 

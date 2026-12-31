@@ -18,7 +18,6 @@ faq:
   - q: "Does roadside assistance cover a battery replacement on the highway?"
     a: "Many roadside programs will deliver and install a replacement battery on the spot for an additional charge. AAA's battery service is a well-known example. Call your provider and ask specifically about mobile battery service at your location before assuming a tow is your only option."
 ---
-```
 
 > **Quick Answer:** Pull as far right onto the shoulder as possible, turn on your hazard lights immediately, and stay in the car with your seatbelt on. Call roadside assistance, your insurance company, or a local tow truck. A jump start or battery delivery is the most common fix. If you have no service, use the SOS feature on your phone or flag down a highway patrol vehicle.
 

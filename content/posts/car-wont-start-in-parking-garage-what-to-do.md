@@ -18,7 +18,6 @@ faq:
   - q: "Does roadside assistance cover tows from inside a parking structure?"
     a: "Generally yes. Roadside assistance through insurers like State Farm or GEICO typically covers towing from wherever the car is disabled, including garages. The catch is mileage limits, some policies only cover the first five to seven miles. Check your policy limit before you authorize a tow to a shop across town."
 ---
-```
 
 Your car won't start in a parking garage. You're stuck in a concrete box with low ceilings, bad cell reception, and people trying to get around you. Here's what to actually do.
 

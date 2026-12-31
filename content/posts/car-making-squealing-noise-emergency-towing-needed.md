@@ -18,7 +18,6 @@ faq:
   - q: "Will a tow truck driver be able to tell me what's wrong before I get to the shop?"
     a: "Possibly. A good driver will take a look if you ask, and many can identify an obvious brake issue or a snapped belt on the spot. But they cannot diagnose a brake system or a failing bearing properly without a lift and tools. Use their opinion as a starting point, not a verdict."
 ---
-```
 
 > **Quick Answer:** A high-pitched squeal is not always an emergency, but two situations make it one: if the noise comes with pulling, grinding, or a soft brake pedal, stop immediately and call a tow. Same if your [serpentine belt snapped](/serpentine-belt-snapped-on-highway-tow-or-wait/) or a wheel bearing is howling at highway speed. Both can leave you stranded or cause you to lose control.
 

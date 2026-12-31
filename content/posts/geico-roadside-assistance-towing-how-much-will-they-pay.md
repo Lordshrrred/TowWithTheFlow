@@ -18,7 +18,6 @@ faq:
   - q: "Does GEICO roadside assistance cover towing after an accident, not just a breakdown?"
     a: "It depends on how the incident is classified. If the car is not drivable after a collision, GEICO may handle towing under your collision or comprehensive coverage instead of roadside assistance. Check with GEICO before dispatching so the claim goes under the right coverage and you're not double-dipping."
 ---
-```
 
 > **Quick Answer:** GEICO's roadside assistance towing benefit typically covers up to $100 per disablement incident, though some policies carry a higher limit. That covers most local tows but falls short on longer hauls. If your tow costs more, you pay the difference out of pocket. Check your declarations page or the GEICO app for the exact dollar cap on your specific policy before you call a truck.
 

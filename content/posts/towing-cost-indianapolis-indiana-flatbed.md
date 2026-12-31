@@ -19,7 +19,6 @@ faq:
   - q: "Do flatbed tow trucks in Indianapolis charge extra for electric vehicles?"
     a: "Some do, typically $25 to $50 added to the base rate. EVs are heavier, require specific tie-down points, and cannot be towed any other way. Confirm the EV surcharge when you call for a quote."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Indianapolis typically runs $100 to $250 for a local haul of 5 to 10 miles. Expect a hookup fee of $75 to $125, then $3 to $5 per mile after the first few. AWD vehicles, low-clearance cars, and breakdowns on I-465 or I-70 during rush hour can push that number higher fast.
 

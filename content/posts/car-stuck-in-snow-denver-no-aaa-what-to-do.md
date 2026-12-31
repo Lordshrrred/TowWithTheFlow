@@ -19,7 +19,6 @@ faq:
   - q: "Does my car insurance cover a tow if I'm stuck in snow and have no AAA?"
     a: "It depends on your policy. If you have comprehensive coverage with a roadside assistance add-on, yes, many policies will reimburse you for a tow or dispatch one directly. Call your insurer's roadside line from the scene or check your app before calling a tow truck so you know who's paying."
 ---
-```
 
 > **Quick Answer:** You don't need AAA to get unstuck. Call a local Denver tow company directly and ask specifically for a snow recovery or winch-out. Expect to pay $75 to $150 for a basic winch-out, more if you're buried deep or in a tricky spot. Stay in your car with hazards on, keep a window cracked, and don't spin your tires into a deeper hole while you wait.
 

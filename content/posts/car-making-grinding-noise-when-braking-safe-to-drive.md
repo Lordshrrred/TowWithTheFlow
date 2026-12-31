@@ -18,7 +18,6 @@ faq:
   - q: "Can I keep driving if only one wheel is grinding?"
     a: "One grinding wheel means uneven braking, which causes the car to pull to that side under hard braking. That is a safety hazard, not just a mechanical inconvenience. Get it inspected the same day."
 ---
-```
 
 Your car is making a grinding noise every time you hit the brakes. You need to know right now whether you can keep driving or whether you need to pull over and call for help.
 

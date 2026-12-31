@@ -18,7 +18,6 @@ faq:
   - q: "Can a manual car be jump started if the clutch is out?"
     a: "Jump starting will not help a clutch failure. The problem is mechanical, not electrical. If the car will not move because the clutch is gone, no amount of battery power fixes that."
 ---
-```
 
 > **Quick Answer:** A failed clutch means your car cannot be driven safely. Towing runs $75 to $125 for a local haul under 10 miles, and $3 to $7 per mile after that. Most flatbed tows for a clutch failure land between $100 and $250 depending on your location and distance to the shop. Call a tow, not a friend with jumper cables. This one cannot be nursed home.
 

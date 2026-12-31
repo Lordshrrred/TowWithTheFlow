@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if my engine is already damaged from driving with the blown head gasket?"
     a: "The mechanic will do a compression test and a combustion leak test using a chemical block tester. A cylinder that has significantly lower compression than the others points to gasket failure or head damage. If two adjacent cylinders read very low, the gasket has likely blown between them. The shop may also scope the cylinders or inspect the head for warping with a straight edge."
 ---
-```
 
 > **Quick Answer:** Do not drive a car with a blown head gasket to the mechanic. Even a short drive risks warping the aluminum cylinder head, hydrolock from coolant in the combustion chamber, or a full engine seizure. The repair goes from $1,500 to $12,000+ the moment the block or head takes secondary damage. Call a tow truck. A flatbed is best.
 

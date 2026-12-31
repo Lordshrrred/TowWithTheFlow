@@ -18,7 +18,6 @@ faq:
   - q: "Is a flashing check engine light covered by roadside assistance?"
     a: "Roadside assistance covers the tow, not the repair. If your policy includes towing, they will get the car to a shop. What the shop finds and fixes is a separate bill, covered only if you have mechanical breakdown insurance or an extended warranty."
 ---
-```
 
 > **Quick Answer:** Yes, pull over now. A flashing check engine light is not the same as a steady one. It means your engine is actively misfiring and dumping raw fuel into your catalytic converter. Keep driving and you risk destroying a $1,500+ part in minutes, or causing a fire. Get off the road, shut the engine off, and call for help.
 

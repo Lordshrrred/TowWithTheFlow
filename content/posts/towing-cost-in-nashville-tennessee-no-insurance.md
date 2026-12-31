@@ -19,7 +19,6 @@ faq:
   - q: "What happens if my car gets towed and I can't pay the bill?"
     a: "The tow company can hold your vehicle until the bill is paid. Storage fees accumulate daily, sometimes $35 to $60 per day. Do not leave the car sitting. Negotiate a payment arrangement directly with the operator before walking away."
 ---
-```
 
 Without insurance or a roadside plan, you're paying the full rate directly to the tow company. Nashville has no shortage of tow operators, but rates vary by zone, time of day, and truck type. Here's what to expect before you make that call.
 

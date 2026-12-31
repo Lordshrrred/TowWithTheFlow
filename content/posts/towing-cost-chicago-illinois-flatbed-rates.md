@@ -19,7 +19,6 @@ faq:
   - q: "What if I don't have insurance or roadside assistance?"
     a: "You pay out of pocket. Rates do not change based on your coverage status. For a full look at what to expect, [Towing Cost in Chicago Illinois Flatbed No Insurance: What You'll Pay Right Now](/towing-cost-in-chicago-illinois-flatbed-no-insurance/) lays out exactly what you will owe."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Chicago costs $95 to $175 for a local haul under 10 miles. Longer runs add $4 to $7 per mile after the base charge. Expect to pay more if you're on the Dan Ryan, the Edens, or anywhere in the Loop where positioning a flatbed takes extra time. Keep cash or a card ready: most operators require payment before they drop the car.
 

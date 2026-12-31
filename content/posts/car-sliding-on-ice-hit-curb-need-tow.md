@@ -18,7 +18,6 @@ faq:
   - q: "How long will a tow take to arrive after an ice storm?"
     a: "Tow trucks get swamped during winter weather events. Waits of 60 to 120 minutes are common in a heavy storm. Call immediately, then stay warm in the car with hazards on. If you are on a highway, most states run road condition hotlines through 511 that can also dispatch assistance."
 ---
-```
 
 > **Quick Answer:** Get off the road if you can move the car safely, then check for a flat tire, bent wheel, or fluid leaking under the car. If the steering pulls hard, a tire is flat, or you see any fluid on the ground, do not drive it. Call a tow. If the car feels normal and nothing is leaking or visibly bent, you may be able to drive to a shop, but have it inspected before your next highway trip.
 

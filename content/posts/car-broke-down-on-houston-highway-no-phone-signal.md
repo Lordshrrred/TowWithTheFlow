@@ -19,7 +19,6 @@ faq:
   - q: "What should I keep in my car for a no-signal breakdown situation?"
     a: "A bright cloth or safety vest, a portable battery bank with a charged phone, a whistle, and a printed list of your roadside assistance info and tow company numbers. On long Houston commutes, a basic emergency kit matters more than most drivers think. You can also review [how to signal for help if your car breaks down and you have no phone](/how-to-signal-for-help-car-breaks-down-no-phone/) for a full rundown of non-phone options. If you end up waiting for a tow and want to know what it will cost you out of pocket, [towing cost in Houston Texas](/towing-cost-houston-texas/) breaks down current rates by distance and service type. And if your breakdown involves more than just being stranded, like a crash, check [car accident on freeway in Houston towing cost and who pays](/car-accident-freeway-houston-towing-cost-who-pays/) for how the costs get split."
 ---
-```
 
 > **Quick Answer:** Get your car as far right as possible, turn on your hazards, and get out on the passenger side away from traffic. Tie something bright to your antenna or door handle. Walk to the nearest call box if one is visible, or to the next exit ramp. On most Houston freeways, TxDOT's Freeway Incident Response and Clearance (FIRC) patrol trucks actively drive major corridors and will stop to help or radio dispatch for you.
 

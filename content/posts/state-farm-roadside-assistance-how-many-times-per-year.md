@@ -18,7 +18,6 @@ faq:
   - q: "Is State Farm roadside assistance worth adding to my policy?"
     a: "It depends on what you're comparing it to. At a few dollars per month, it's cheap. But the per-incident dollar cap is low, and heavy use risks your policy. If you drive a lot or own an older car with reliability issues, a standalone plan or [a dealership-based roadside plan](/roadside-assistance-through-car-dealership-worth-it/) might give you better coverage without the claim-frequency risk."
 ---
-```
 
 > **Quick Answer:** State Farm does not publish a fixed annual limit on roadside assistance calls. Most policyholders can use it multiple times per year without a problem. However, State Farm reserves the right to non-renew your policy if they consider your usage excessive, and the threshold is not spelled out in the policy documents. Three to four calls in a year is generally fine. A pattern of monthly calls is not.
 

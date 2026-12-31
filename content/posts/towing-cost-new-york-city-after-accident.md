@@ -19,7 +19,6 @@ faq:
   - q: "How long do I have to pick up my car from an NYC tow yard before fees get out of control?"
     a: "Pick it up as fast as possible. At $25 to $40 per day, a one-week delay adds $175 to $280 in storage alone. Some yards also charge an after-hours release fee if you pick up outside business hours, so call ahead and confirm the release process before you show up."
 ---
-```
 
 > **Quick Answer:** After an accident in New York City, expect to pay $150 to $300 for a basic local tow if you call your own company. If the NYPD dispatches an authorized tow truck, the city sets the rates: $125 to $175 for the tow itself, plus storage fees of $25 to $40 per day starting immediately. Your auto insurance may cover the full bill, but you need to call them before the car moves.
 

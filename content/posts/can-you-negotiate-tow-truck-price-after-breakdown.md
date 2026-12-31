@@ -18,7 +18,6 @@ faq:
   - q: "What happens if I can't afford to pay the tow bill right now?"
     a: "Ask the company if they'll hold the car for 24 to 48 hours without charging daily storage while you arrange payment. Many will, especially for a first-day situation. Storage fees typically start after the first business day and can add up fast, so don't let the car sit without a plan."
 ---
-```
 
 > **Quick Answer:** Yes, you can negotiate tow truck prices, but your leverage is highest before the truck hooks up your car. Ask for the total cost upfront, get it in writing, and compare it against your insurance roadside benefit or AAA before agreeing. Once the car is loaded, your options shrink fast. Acting in the first two minutes saves the most money.
 

@@ -18,7 +18,6 @@ faq:
   - q: "How do I prevent the serpentine belt from snapping again?"
     a: "Most belts are rated for 60,000 to 100,000 miles. If yours failed early, inspect the tensioner and idler pulleys. A worn tensioner bearing or a seized pulley creates uneven belt stress and is the most common cause of premature belt failure. Replace those components at the same time as the belt."
 ---
-```
 
 > **Quick Answer:** You cannot drive with a snapped serpentine belt. The belt runs your alternator, power steering pump, and water pump simultaneously. Without it, your battery drains within minutes, your engine overheats, and steering gets heavy fast. Pull over safely, shut the engine off, and call for a tow. Driving even a short distance risks serious engine damage.
 

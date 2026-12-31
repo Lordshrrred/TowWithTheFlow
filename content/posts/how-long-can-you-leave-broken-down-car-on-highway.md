@@ -18,7 +18,6 @@ faq:
   - q: "How do I find out which impound lot has my car if I come back and it is gone?"
     a: "Call the non-emergency line for the state police or highway patrol that covers that road. They log every tow they authorize and can tell you which yard has the vehicle and what fees have accrued."
 ---
-```
 
 > **Quick Answer:** Most states allow 24 to 72 hours before law enforcement can have your car towed as an abandoned vehicle. On active travel lanes or near an interchange, police can call a tow immediately, no waiting period required. If your car is on the shoulder, get it moved within a few hours. Do not leave it overnight and hope for the best.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Is there a deductible for a towing claim after an accident?"
     a: "If the tow is billed through your collision claim, your collision deductible applies. If it is billed separately as a towing and labor endorsement claim, many policies cover it with no deductible. Check your declarations page for the towing endorsement details specifically."
 ---
-```
 
 > **Quick Answer:** Comprehensive insurance does not cover towing after a collision. Comprehensive covers non-collision events like theft, hail, flooding, or hitting a deer. If another car hit you, collision coverage handles the tow. If you caused the accident, you need collision or a separate towing rider. Liability-only policies don't cover your tow at all. Check your declarations page now, not after the truck arrives.
 

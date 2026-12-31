@@ -18,7 +18,6 @@ faq:
   - q: "What if the tow truck driver says I need to decide on a shop right now?"
     a: "You have the right to choose any shop you want. If you have no preference, ask the driver which shops near you are open and stock common tire sizes. You can also call ahead to confirm availability before the driver starts the tow."
 ---
-```
 
 > **Quick Answer:** Get off the travel lanes immediately, even if that means driving slowly on the rim to the nearest exit or wide shoulder. Turn on your hazards the moment you feel the flat. Once stopped safely, stay in your car or behind the guardrail. Call roadside assistance or a tow truck. Without a spare, your only real options are a tow, a tire delivery service, or run-flat assistance if your car has run-flat tires.
 

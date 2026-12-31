@@ -18,7 +18,6 @@ faq:
   - q: "What if my spare is also flat or I don't have one?"
     a: "You need a tow. Do not drive on the rim. [If you have no spare and no roadside assistance](/flat-tire-no-spare-no-roadside-assistance-options/), call a local tow company directly or use a roadside app. Some shops can bring a tire to you on the shoulder, but that service is not available everywhere."
 ---
-```
 
 > **Quick Answer:** Grip the wheel firmly with both hands, do not brake hard, and hold your lane. Ease off the gas slowly and let the car decelerate on its own. Once you drop below 30 mph, steer gradually toward the shoulder. Put on your hazards, get as far off the road as possible, and call for help. Do not try to change the tire on a live highway lane.
 

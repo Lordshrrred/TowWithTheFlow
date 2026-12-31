@@ -18,7 +18,6 @@ faq:
   - q: "Does comprehensive insurance cover towing costs separately from roadside assistance?"
     a: "Comprehensive covers damage from events like floods, fire, and theft. It does not automatically include towing. Towing coverage is typically a separate roadside assistance add-on. [Does comprehensive insurance cover towing cost](/does-comprehensive-insurance-cover-towing-cost/) explains exactly what you're covered for."
 ---
-```
 
 > **Quick Answer:** A single tow typically runs $75 to $200 for a local haul and can hit $500 or more for long distances. AAA Classic membership costs around $60 to $75 per year. If you need even one tow annually, membership usually pays for itself. But your car insurance or credit card may already cover towing, which changes the math entirely.
 

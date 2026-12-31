@@ -18,7 +18,6 @@ faq:
   - q: "Should I get the car towed to a dealer or an independent shop?"
     a: "Either can diagnose it, but an independent shop with a strong reputation for engine work will often charge less labor and be just as qualified. Get the car somewhere with a mechanic who can do a compression test and oil pressure test before any teardown. A diagnosis first tells you whether you are dealing with a bearing job or a full replacement."
 ---
-```
 
 > **Quick Answer:** A knocking engine at highway speed almost always means pull over now. The two likeliest causes are low oil pressure or rod knock, and either one can seize your engine within minutes of continued driving. Kill the throttle, coast to the shoulder safely, shut it off, and call for a tow. Do not restart and drive. The repair bill for a seized engine is four to ten times the cost of a tow.
 

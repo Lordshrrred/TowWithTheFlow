@@ -18,7 +18,6 @@ faq:
   - q: "What do I tell the tow company when I call?"
     a: "Give them your exact location (lot name, street address, nearest cross street), describe where in the lot you're parked, tell them the year, make, and model of your car, and tell them the destination for the tow. Have your insurance or roadside membership info ready before you dial."
 ---
-```
 
 A dead car in a parking lot at night is one of the most common roadside situations, and one of the most stressful. You're not on a highway, which is good. But you're also alone, possibly in a dark or unfamiliar lot, and your options feel limited. Here's how to handle it.
 

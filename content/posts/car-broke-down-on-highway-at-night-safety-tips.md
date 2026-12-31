@@ -18,7 +18,6 @@ faq:
   - q: "How long will a tow truck take to reach me on a highway at night?"
     a: "Response times vary widely. Urban interstates average 30 to 60 minutes. Rural stretches of highway, especially past 10 p.m., can mean a 90-minute or longer wait. Give your exact location, stay visible, and keep your phone charged. If you have roadside assistance through your insurer or AAA, they can sometimes locate a closer truck faster than calling a random local company."
 ---
-```
 
 > **Quick Answer:** Pull as far right onto the shoulder as you can, turn on your hazard lights immediately, and stay inside the car with your seatbelt on. At night, visibility is your biggest threat. Place reflective triangles or road flares at least 200 feet behind your vehicle. Call 911 if you feel unsafe, then call a tow. Do not stand behind or next to your car.
 

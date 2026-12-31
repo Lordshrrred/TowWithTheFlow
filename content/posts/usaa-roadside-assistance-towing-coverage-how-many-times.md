@@ -18,7 +18,6 @@ faq:
   - q: "Does USAA roadside assistance work for a car that broke down away from home?"
     a: "Yes. ERS coverage applies wherever you are driving in the United States, not just near your home. If you break down on a road trip in an unfamiliar city, call the number on your insurance card and they will dispatch a local provider."
 ---
-```
 
 > **Quick Answer:** USAA's Emergency Road Service (ERS) coverage does not publish a hard annual cap on towing uses, but the benefit is tied to each disabling occurrence, not a set number of trips per year. Coverage limits vary by state and policy, typically reimbursing up to $50 to $100 per tow. Your best move right now: call USAA at the number on your insurance card and ask dispatch to confirm your per-incident limit before the truck rolls.
 

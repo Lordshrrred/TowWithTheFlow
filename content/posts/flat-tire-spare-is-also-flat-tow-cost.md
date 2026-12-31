@@ -18,7 +18,6 @@ faq:
   - q: "Can the tow truck driver just fill my spare and leave instead of towing?"
     a: "Sometimes. If the spare is flat from a simple valve stem failure, a driver with an air compressor can inflate it roadside. But most roadside tow drivers do not carry replacement valve cores or patch kits. If the spare has a puncture or a cracked sidewall, inflating it is not safe. Ask when you call, but do not count on it."
 ---
-```
 
 > **Quick Answer:** When your flat tire spare is also flat, you need a tow. There is no driving out of this one. Expect to pay $75 to $125 for a local tow under 10 miles, and $3 to $7 per mile after that. If you have roadside assistance through your insurer or AAA, this tow is almost certainly covered. Call for help now, then read the rest.
 

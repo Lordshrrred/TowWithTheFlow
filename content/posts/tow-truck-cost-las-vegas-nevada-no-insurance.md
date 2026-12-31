@@ -15,7 +15,6 @@ faq:
   - q: "Is it cheaper to call a tow truck myself or wait for police to call one?"
     a: "Calling yourself is usually cheaper. When Nevada Highway Patrol requests a tow on your behalf, the responding company may be a contracted rotation truck, and those rates are not always the lowest available. Calling independently lets you shop around, compare quotes, and choose a company that fits your budget."
 ---
-```
 
 > **Quick Answer:** Without insurance in Las Vegas, expect to pay $75 to $125 for a local hookup fee plus $3 to $7 per mile towed. A short in-city tow runs $100 to $175. A breakdown on I-15 or US-95 farther from the city can push $250 to $400 or more. Prices spike at night, on weekends, and during summer heat when demand is high and drivers are short.
 

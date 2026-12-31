@@ -18,7 +18,6 @@ faq:
   - q: "Will my insurance cover the tow for a steering failure?"
     a: "If you have roadside assistance on your policy or through AAA, yes. If you are paying out of pocket, a local flatbed tow typically runs $75 to $150 for the first few miles and more for longer distances. Check your coverage before you assume you are on your own."
 ---
-```
 
 > **Quick Answer:** If your steering wheel locks while moving, grip it firmly with both hands and do not fight it hard. Ease off the gas, turn on your hazards, and guide the car to the shoulder using whatever steering you have. Do not turn the ignition to accessory mode while moving. Once stopped safely, call a tow. Do not drive the car again until a mechanic finds the cause.
 

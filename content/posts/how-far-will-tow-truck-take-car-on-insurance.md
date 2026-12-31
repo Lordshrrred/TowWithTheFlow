@@ -18,7 +18,6 @@ faq:
   - q: "If I have both AAA and insurance roadside assistance, which one should I use?"
     a: "Use whichever gives you the longer tow for your situation. AAA Plus at 100 miles will almost always beat a basic insurance add-on. Using AAA also means your insurance claim count stays clean, which matters at renewal. Save insurance roadside assistance for situations where your AAA uses are exhausted."
 ---
-```
 
 > **Quick Answer:** Most insurance-based roadside assistance plans cover towing to the nearest qualified repair facility, typically 5 to 25 miles depending on your insurer and plan tier. Some policies cap the dollar amount instead of the mileage. If the shop you want is farther than your coverage allows, you pay the difference per mile out of pocket. Check your declarations page before you call for a tow.
 

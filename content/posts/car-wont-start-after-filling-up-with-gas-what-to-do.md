@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if I need a tow or if a jump start will fix this?"
     a: "If the engine cranks normally but won't fire, a jump start will not help. That is a fuel or sensor issue, not a battery issue. If you hear nothing or just a single click when you turn the key, then the battery is involved and a jump is worth trying first. [This breakdown of tow vs. jump decisions](/car-wont-start-in-cold-weather-tow-or-jump-start/) walks through the distinction."
 ---
-```
 
 > **Quick Answer:** The most common reason a car won't start right after a fill-up is a flooded or overwhelmed EVAP (evaporative emission control) purge valve. Do not keep cranking. Try pressing the gas pedal to the floor once, then crank for up to 10 seconds. If it still won't fire, the fix is usually a faulty purge valve or a saturated charcoal canister. Neither issue will resolve on its own at the pump.
 

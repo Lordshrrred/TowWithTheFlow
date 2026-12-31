@@ -18,7 +18,6 @@ faq:
   - q: "Can I get my belongings out of the car if I can't pay and they take it to the lot?"
     a: "In most states, tow companies are required to allow you access to retrieve personal property from the vehicle even if you haven't paid the tow bill. Call the lot before showing up, bring your ID, and get that in writing when you arrive."
 ---
-```
 
 > **Quick Answer:** If you can't pay the tow truck driver on the spot, the driver can legally hold your car at their lot until you pay. Most private tow companies accept credit cards and some allow deferred payment, but they are not required to release your vehicle without payment. Storage fees start accumulating immediately, often $40 to $75 per day, so the longer you wait, the more you owe.
 

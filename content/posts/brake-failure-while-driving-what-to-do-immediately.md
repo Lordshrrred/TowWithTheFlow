@@ -14,7 +14,6 @@ faq:
   - q: "Does using the parking brake to stop the car damage it?"
     a: "Applying it gradually at low to moderate speeds typically causes minimal damage, and that is a reasonable tradeoff in an emergency. Yanking it hard at high speed is what causes rear wheel lockup and loss of control, so use firm and steady pressure rather than a sharp pull."
 ---
-```
 
 Your brake pedal just went to the floor. Or it feels mushy, soft, or completely unresponsive. This is one of the most dangerous mechanical failures you can experience behind the wheel, and the next 30 seconds matter more than anything else.
 

@@ -14,7 +14,6 @@ faq:
   - q: "Will police help me get back into my car if I call them instead of a locksmith?"
     a: "Most police departments do not carry lockout tools and cannot open your car for you, but they can stand by and keep you safe while you wait for a locksmith. If you feel threatened, call 911 first and sort out the car second."
 ---
-```
 
 You are locked out of your car in an area that makes you uncomfortable. The goal right now is not just to get back in your car. It is to stay safe while you do it.
 

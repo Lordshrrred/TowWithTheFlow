@@ -18,7 +18,6 @@ faq:
   - q: "How long can I wait on the shoulder before the tow truck arrives?"
     a: "Stay in the car with your seatbelt on and hazards flashing. If you are on an interstate, most tow trucks arrive in 30 to 60 minutes. If you feel unsafe on the shoulder, get out of the passenger side and move behind the guardrail. Never stand between your car and moving traffic."
 ---
-```
 
 > **Quick Answer:** If your transmission has fully failed, meaning the car won't move, shifts into neutral on its own, or is making grinding/clunking noises, get it towed. Do not drive it. Driving a failed automatic or CVT transmission even a few miles can turn a $2,000 repair into a $5,000 rebuild or full replacement. A flatbed tow is the right call here.
 

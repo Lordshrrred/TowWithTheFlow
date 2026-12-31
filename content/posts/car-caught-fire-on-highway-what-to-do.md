@@ -14,7 +14,6 @@ faq:
   - q: "What if I smell something burning but do not see any smoke or flames?"
     a: "Treat it as a warning and pull over right away. Burning odors often come from electrical shorts, overheating brakes, or fluid leaking onto hot engine parts, any of which can turn into an open fire within minutes."
 ---
-```
 
 > **Quick Answer:** Pull over immediately and get everyone out of the car. Do not try to grab belongings. Move at least 100 feet away from the vehicle, stay off the road, and call 911. Do not open the hood if you see flames. A car fire can reach the fuel tank in minutes. Your life is worth more than the car.
 

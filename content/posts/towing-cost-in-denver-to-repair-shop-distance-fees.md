@@ -15,7 +15,6 @@ faq:
   - q: "How do I avoid being overcharged if I am stranded and stressed?"
     a: "Ask for a total quote upfront that includes the hookup fee, mileage rate, and any surcharges before the truck leaves. If a company refuses to give you an itemized estimate over the phone, call a different company."
 ---
-```
 
 > **Quick Answer:** In Denver, expect to pay $75 to $125 for a hookup fee, plus $3 to $7 per mile to a repair shop. A 10-mile tow lands between $105 and $195 under normal conditions. Distance drives most of the cost. After hours, bad weather, or a freeway pickup will push that number higher. Get a quote before they hook up.
 

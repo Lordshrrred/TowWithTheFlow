@@ -18,7 +18,6 @@ faq:
   - q: "What can I do to prevent this from happening again?"
     a: "A catalytic converter shield (a steel plate bolted over the converter) is the most effective deterrent. Brands like Cat Security and MillerCAT make model-specific shields. Installation typically costs $200 to $400 at a shop. It won't make theft impossible, but most thieves move on to easier targets."
 ---
-```
 
 > **Quick Answer:** Yes, your car can and should be towed after a catalytic converter theft. Most cars won't start or run properly without one because the exhaust system is now open and the engine management system may throw fault codes that prevent normal operation. Do not drive it. Call a tow truck and get it to a shop or your insurance company's preferred repair facility.
 

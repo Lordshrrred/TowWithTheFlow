@@ -14,7 +14,6 @@ faq:
   - q: "What if the tow happens first and I only find out later that a claim was opened?"
     a: "Contact your insurer as soon as you discover it and ask whether the tow can be separated from the claim and processed under your roadside assistance benefit instead. The sooner you act, the more likely the adjustment can be made before the claim is finalized."
 ---
-```
 
 > **Quick Answer:** Your deductible usually does NOT apply to towing if you have a standalone roadside assistance add-on. It CAN apply if the tow is part of a comprehensive or collision claim, for example after an accident or a tree falls on your car. The key is which coverage type is paying the bill. Check your policy before you assume you owe nothing.
 

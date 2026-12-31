@@ -18,7 +18,6 @@ faq:
   - q: "Can a missing gas cap cause my car to not start?"
     a: "No. A missing cap does not affect fuel delivery or ignition. If your car will not start, the gas cap is not the cause. Check your battery, fuel level, and other systems first. See our guide on [car won't start in hot weather](/car-wont-start-in-hot-weather-battery-or-alternator/) if you are dealing with a no-start situation."
 ---
-```
 
 > **Quick Answer:** Yes, you can drive a short distance to the gas station without a gas cap. It will not cause your engine to stall or fail in the next few miles. The real risks are fuel vapor escaping, a check engine light triggering, and debris getting into the tank if you drive longer distances. Get a replacement cap today, not tomorrow.
 

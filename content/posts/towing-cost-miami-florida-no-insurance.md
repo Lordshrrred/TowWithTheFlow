@@ -19,7 +19,6 @@ faq:
   - q: "Is AAA worth signing up for right now if I'm already broken down in Miami?"
     a: "If your tow isn't immediate, yes. AAA membership includes towing and you can sign up online in minutes. There is typically a waiting period of about an hour before you can use it after joining, so act fast if you have time. If the tow truck is already on the way, paying out of pocket and then signing up for AAA for future situations is the smarter move."
 ---
-```
 
 > **Quick Answer:** Without insurance, a standard tow in Miami runs $75 to $125 for the hook-up plus $3 to $7 per mile. A short local tow, say 5 miles from a breakdown on I-95 to a shop in Little Havana, comes out to roughly $90 to $160 out of pocket. Longer hauls or flatbed service cost more. You pay cash or card directly to the driver, upfront.
 

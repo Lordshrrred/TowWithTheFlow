@@ -18,7 +18,6 @@ faq:
   - q: "Is a blown head gasket always the cause of steam from the hood?"
     a: "No. A blown head gasket is one cause, but burst hoses, a failed water pump, and a cracked radiator are just as common and often cheaper to fix. The head gasket is typically suspected when you also see white smoke from the tailpipe, milky residue on the oil cap, or the engine loses coolant with no visible external leak."
 ---
-```
 
 > **Quick Answer:** Stop driving immediately. Steam means your coolant is boiling, which means your engine is already at a temperature that causes serious damage, sometimes within minutes. Turn off the engine, get clear of the car, and do not open the hood yet. This is a tow situation, not a "let it cool down and keep going" situation. Do not drive it.
 

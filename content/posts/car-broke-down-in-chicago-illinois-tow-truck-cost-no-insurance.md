@@ -19,7 +19,6 @@ faq:
   - q: "Do tow truck prices in Chicago vary by neighborhood?"
     a: "Yes, practically speaking. Companies working the Loop, River North, or Near North Side often charge more due to traffic and parking difficulty. Tows from residential neighborhoods on the Far South Side or Northwest Side tend to run a bit cheaper. Always get a quote that includes your pickup address."
 ---
-```
 
 > **Quick Answer:** Without insurance or roadside assistance in Chicago, expect to pay $75 to $125 for a hookup fee plus $3 to $7 per mile towed. A short local tow of 5 to 10 miles runs $100 to $175 out of pocket. Longer hauls, flatbed service, or a breakdown on a major expressway can push that to $250 or more. Call private companies directly and get a price before they hook up your car.
 

@@ -18,7 +18,6 @@ faq:
   - q: "The car pulled hard and then I heard metal grinding after I stopped. What does that mean?"
     a: "Metal grinding after a blowout usually means the rim contacted the pavement while the tire shredded. The wheel may be cracked or severely bent. Do not drive on it. You need a flatbed tow and a shop inspection before putting any load on that corner of the car."
 ---
-```
 
 > **Quick Answer:** Do not brake hard and do not jerk the wheel. Grip the steering wheel firmly with both hands, ease off the gas, and steer straight. Let the car slow on its own, then signal and move gradually toward the shoulder. Once stopped completely and safely off the road, turn on your hazard lights and call for help. Do not attempt to change the tire on an active highway lane.
 

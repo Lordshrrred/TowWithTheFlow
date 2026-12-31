@@ -15,7 +15,6 @@ faq:
   - q: "Will AAA cover the full cost of a tow in Nashville?"
     a: "AAA typically covers tows up to 5 miles for basic members and up to 100 miles for Premier members, with no out-of-pocket charge within those limits. If your tow exceeds your covered distance, you pay the per-mile rate only for the extra miles."
 ---
-```
 
 > **Quick Answer:** In Nashville, expect to pay $75 to $125 for a hookup fee plus $3 to $7 per mile. A short local tow of 5 to 10 miles typically runs $90 to $165. A longer haul across town or out to a suburb can push $200 to $350. After-hours, holiday, and flatbed rates add to that. Have a number ready before you call.
 

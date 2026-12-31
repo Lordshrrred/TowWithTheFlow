@@ -19,7 +19,6 @@ faq:
   - q: "Will my regular car insurance cover a tow if I break down from overheating?"
     a: "Standard liability insurance does not. You need roadside assistance or comprehensive coverage with a towing add-on. Check your policy before you assume you're covered, and have a backup plan if you're not."
 ---
-```
 
 > **Quick Answer:** Pull completely off the road, turn on your hazards, and get out of the car if it's overheating or smoking. In Las Vegas summer heat, the interior of a parked car can hit 160°F within minutes. Stay in the shade outside the vehicle, call for a tow or roadside assistance, and drink whatever water you have. Do not sit in a car with no A/C running in July or August.
 

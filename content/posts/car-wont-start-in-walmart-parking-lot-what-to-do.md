@@ -18,7 +18,6 @@ faq:
   - q: "What if my car won't start because of something other than the battery?"
     a: "If a jump doesn't help and the engine cranks normally but won't fire, you're likely looking at a fuel pump, a bad crankshaft position sensor, or an ignition system failure. None of those are roadside fixes. Call a tow and have it taken to a shop for a proper diagnosis."
 ---
-```
 
 You turned the key and nothing happened. Or you got a single click. Or the engine cranked but wouldn't catch. Either way, you're sitting in a Walmart parking lot and you need to figure out your next move fast.
 

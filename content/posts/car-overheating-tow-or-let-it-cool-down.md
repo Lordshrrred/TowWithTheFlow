@@ -18,7 +18,6 @@ faq:
   - q: "My temperature gauge came back down after I pulled over. Is it safe to drive now?"
     a: "Possibly, but only if the engine is fully cooled, the coolant reservoir is at the proper level, there is no steam or leaks, and no warning lights are on. Drive directly to a shop and watch the gauge the whole way. A gauge that spiked and recovered on its own usually means there is an underlying problem that will happen again."
 ---
-```
 
 > **Quick Answer:** If the temperature gauge is buried in the red and you see steam or smoke, stop driving immediately and call a tow. If the gauge crept up but you caught it early with no steam and no warning lights, pulling over and letting it cool for 30-45 minutes is reasonable. The difference comes down to what you see and how far gone the gauge is.
 

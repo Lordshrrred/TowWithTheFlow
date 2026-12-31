@@ -18,7 +18,6 @@ faq:
   - q: "Does USAA cover towing for a flat tire if I don't have a spare?"
     a: "Yes. If you have no spare or the spare is unusable, USAA will authorize a tow to the nearest tire shop rather than a tire change. No-spare situations fall under the standard towing benefit, not the flat tire change benefit."
 ---
-```
 
 > **Quick Answer:** Yes, USAA covers emergency roadside towing, but only if you have roadside assistance added to your policy. The basic tier covers towing up to 15 miles. Higher tiers extend that to 100 miles or more. If you skipped the add-on, your standard USAA auto policy does not pay for a tow unless the vehicle is being recovered after a covered accident.
 

@@ -18,7 +18,6 @@ faq:
   - q: "What should I keep in my car for exactly this situation?"
     a: "At minimum: a reflective triangle set, a flashlight with fresh batteries, a phone charger or battery pack, a reflective safety vest, and your roadside assistance information saved in your phone contacts. A basic first aid kit and a blanket round it out. These items fit in a small bag in your trunk and cover most highway breakdown situations."
 ---
-```
 
 > **Quick Answer:** Get as far off the road as possible, turn on your hazard lights immediately, and stay in your car with your seatbelt on if you cannot get fully clear of traffic. Call 911 or a tow service, then use flares or reflective triangles behind the car. Never stand between your car and moving traffic, and never accept a ride from a stranger who stops unsolicited.
 

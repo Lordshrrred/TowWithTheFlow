@@ -19,7 +19,6 @@ faq:
   - q: "What happens if my car is on I-5 in Seattle and I can't reach a tow company fast?"
     a: "Washington State Patrol can contact WSDOT's Incident Response trucks, which patrol major Seattle freeways including I-5 and I-90. They can push your car to a safe spot. They won't tow you to a shop, but they'll get you off the travel lane while you arrange a flatbed."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Seattle typically runs $95 to $185 for a local haul under 10 miles. Expect a $75–$100 hook-up fee plus $4–$7 per mile after that. Longer runs, like from Rainier Valley to a shop in Bellevue crossing SR-520, can push $200 or more. AWD and 4WD vehicles almost always require a flatbed, which is worth knowing before you call.
 

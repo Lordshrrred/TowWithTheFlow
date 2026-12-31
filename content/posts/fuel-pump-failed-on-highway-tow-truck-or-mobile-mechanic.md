@@ -14,7 +14,6 @@ faq:
   - q: "Will my roadside assistance plan pay for a mobile mechanic, or only a tow?"
     a: "Most roadside assistance plans through insurers and auto clubs cover towing but not mobile mechanic labor or parts. Call your provider before booking a mobile mechanic to confirm what is included, so you are not caught with an unexpected out-of-pocket bill on top of a stressful situation."
 ---
-```
 
 > **Quick Answer:** A failed fuel pump on the highway means your engine will stall and won't restart. Get off the road immediately, turn on hazards, and call for help. A mobile mechanic can replace the pump roadside if you are in an urban area and parts are available. If you are outside a city or it's late at night, a tow truck to a shop is your most reliable option.
 

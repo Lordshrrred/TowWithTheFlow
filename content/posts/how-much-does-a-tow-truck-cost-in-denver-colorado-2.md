@@ -15,7 +15,6 @@ faq:
   - q: "How long does it take for a tow truck to arrive in Denver during bad weather or rush hour?"
     a: "During normal conditions most Denver companies arrive within 30 to 60 minutes, but heavy snow, ice, or I-25 and I-70 congestion can push that to 90 minutes or longer. Calling two companies at once and going with whoever confirms the shorter ETA is a practical way to reduce your wait."
 ---
-```
 
 > **Quick Answer:** A local tow in Denver typically costs $75 to $150 for the first few miles, with per-mile rates of $3 to $7 after that. Flatbed service runs higher, usually $100 to $250 depending on distance. After-hours calls, highway jobs on I-25 or I-70, and specialty vehicles all push the price up. Expect to pay cash or card on the spot unless you have roadside assistance coverage.
 

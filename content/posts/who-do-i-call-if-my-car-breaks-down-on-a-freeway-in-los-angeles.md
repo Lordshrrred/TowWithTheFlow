@@ -19,7 +19,6 @@ faq:
   - q: "What if I break down in a lane and cannot get to the shoulder?"
     a: "Call 911 immediately. Turn on hazards, stay buckled until CHP or FSP arrives if you cannot safely exit the vehicle, and if you can get out safely, exit from the passenger side away from traffic. Do not try to push the car yourself in live traffic."
 ---
-```
 
 > **Quick Answer:** Your first call depends on the situation. If there's any safety risk, call 911. If you're just stuck, call Freeway Service Patrol (FSP) at 511, which is free on most LA freeways during commute hours. After that, call your roadside assistance provider or a private tow truck. Get off the travel lanes first, then make calls.
 

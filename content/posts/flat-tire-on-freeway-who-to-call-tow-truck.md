@@ -18,7 +18,6 @@ faq:
   - q: "Does AAA cover a flat tire change on the freeway or just towing?"
     a: "AAA covers both. A flat tire change is a standard service call, so if you have a usable spare, they'll change it on the spot at no extra cost per incident. Towing is also covered, with the distance limits depending on your membership tier (Classic covers 5 miles, Plus covers 100 miles)."
 ---
-```
 
 > **Quick Answer:** Get off the travel lanes first. If you can limp to a shoulder or exit, do it. Then call your roadside assistance provider (AAA, your insurance's roadside line, or a local tow company directly). If you have no spare or the tire shredded, you need a tow truck, not just a service call. If you're in a dangerous spot, call 911 first.
 

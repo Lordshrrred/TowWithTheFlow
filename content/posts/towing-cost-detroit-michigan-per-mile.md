@@ -19,7 +19,6 @@ faq:
   - q: "How much does a tow from Detroit to a suburb like Troy or Ann Arbor cost per mile?"
     a: "Detroit to Troy is roughly 20 miles. At $4 per mile plus a $90 hook-up fee, that comes to about $170. Detroit to Ann Arbor is around 40 miles, putting you at $250 or more before any surcharges. For longer hauls, ask specifically about long-distance flat rates, some companies offer them."
 ---
-```
 
 > **Quick Answer:** In Detroit, most tow trucks charge a hook-up fee of $75 to $100, then $3 to $5 per mile after that. A 5-mile tow runs roughly $90 to $125. A 15-mile tow from, say, the I-75 and I-94 interchange out to Warren or Dearborn lands closer to $150 to $175. Flatbeds cost more. No insurance means you pay all of it out of pocket before they'll drop the car.
 

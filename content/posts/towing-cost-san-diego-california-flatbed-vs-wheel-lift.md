@@ -19,7 +19,6 @@ faq:
   - q: "Does AAA send flatbeds or wheel lift trucks?"
     a: "AAA dispatches based on vehicle need. They will send a flatbed for AWD, 4WD, and damaged vehicles. Standard eligible vehicles may get a wheel lift. If you have a specific need, tell the call center when you request service."
 ---
-```
 
 > **Quick Answer:** In San Diego, a wheel lift tow runs $75 to $125 for a local haul. A flatbed costs $100 to $175 for the same distance. AWD, low-clearance, and damaged vehicles almost always require a flatbed. Your vehicle type and pickup location, not just mileage, drive the final number. If you have roadside assistance through insurance, verify whether your policy specifies truck type before you call.
 

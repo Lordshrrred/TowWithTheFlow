@@ -18,7 +18,6 @@ faq:
   - q: "What if the smoke stops on its own? Is it safe to drive then?"
     a: "Not without knowing why it stopped. If the coolant boiled off and the reservoir is now empty, the smoke stops because there is nothing left to vaporize. That is not a fix. Have the car inspected before driving any real distance. A brief puff that clears and does not return, with no warning lights and a normal temp gauge, is lower risk, but still worth a shop visit that day."
 ---
-```
 
 > **Quick Answer:** No, a car smoking under the hood is not safe to drive. Pull over immediately, shut the engine off, and get clear of the vehicle. Smoke means something is burning or boiling over: coolant, oil, a belt, or worse. Driving through it risks engine seizure, fire, or complete mechanical failure. You almost certainly need a tow.
 

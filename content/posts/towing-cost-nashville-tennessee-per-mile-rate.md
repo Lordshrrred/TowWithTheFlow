@@ -15,7 +15,6 @@ faq:
   - q: "How much extra will I pay for a tow in Nashville late at night or on a weekend?"
     a: "Most Nashville tow operators add 15 to 25 percent to their standard rate for calls between 10 p.m. and 6 a.m. or on weekends. On a base bill of $150, that surcharge adds roughly $22 to $37 to your total."
 ---
-```
 
 > **Quick Answer:** In Nashville, expect to pay a hookup fee of $50 to $100, plus $3 to $7 per mile after that. A short local tow of 5 to 10 miles typically runs $75 to $150. A longer haul across Davidson County or out toward Brentwood or Hendersonville can push $200 to $350 or more. Night, weekend, and heavy traffic add to that base rate.
 

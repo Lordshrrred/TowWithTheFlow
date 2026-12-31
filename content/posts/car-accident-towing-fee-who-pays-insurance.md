@@ -18,7 +18,6 @@ faq:
   - q: "The tow yard is charging storage fees daily. How do I stop the clock?"
     a: "Have the vehicle moved as soon as possible, either to a body shop, your home, or a less expensive lot. Contact your insurer the same day as the accident and tell them where the car is. Many insurers will authorize moving the vehicle to an approved facility quickly once they know storage is accumulating. Do not wait for the adjuster to reach out first."
 ---
-```
 
 > **Quick Answer:** After an accident, who pays the towing fee depends on fault and your coverage. If you're not at fault, the at-fault driver's liability insurance typically covers your tow. If you caused the accident, your own roadside assistance or comprehensive/collision add-on pays, but only if you have it. Without either, you pay out of pocket, usually $100 to $300 for a local tow.
 

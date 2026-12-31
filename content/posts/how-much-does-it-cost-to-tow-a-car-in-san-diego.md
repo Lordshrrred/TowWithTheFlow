@@ -19,7 +19,6 @@ faq:
   - q: "Is it cheaper to use AAA for a tow in San Diego?"
     a: "If you're already a member, yes. AAA covers a free tow up to 5 miles with basic membership, and up to 100 miles with Premier membership. The annual cost of a Plus or Premier membership is often less than a single out-of-pocket tow, so it pays for itself fast in San Diego's traffic-heavy environment."
 ---
-```
 
 Towing a car in San Diego is not cheap, and the price swings fast depending on where you broke down, how far the shop is, and what kind of truck shows up.
 

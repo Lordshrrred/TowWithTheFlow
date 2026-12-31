@@ -15,7 +15,6 @@ faq:
   - q: "What happens if I can't afford to pay the tow truck driver on the spot?"
     a: "The driver can legally refuse to release your vehicle until payment is made. If you cannot pay, your car may be taken to a storage lot and held, with daily fees adding up fast. Apps like Honk or Urgent.ly show fixed prices upfront, which can help you confirm affordability before a truck is dispatched."
 ---
-```
 
 > **Quick Answer:** Without insurance in Los Angeles, expect to pay $75 to $125 for a hookup fee plus $5 to $12 per mile after that. A short 5-mile tow runs $100 to $185. A 15-mile tow across town can hit $250 to $320 or more. Freeway breakdowns, after-hours calls, and flatbed requirements all push the number higher. Cash or card, you pay before the driver unhooks your car.
 

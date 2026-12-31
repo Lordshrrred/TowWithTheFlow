@@ -14,7 +14,6 @@ faq:
   - q: "What does it mean if the smoke under my car smells like rotten eggs?"
     a: "A sulfur or rotten egg smell usually points to the catalytic converter. It may be clogged, overheating, or partially melted, and it can ignite nearby grease or debris. Have it inspected before driving further."
 ---
-```
 
 > **Quick Answer:** Smoke from under the car but not the hood usually points to burning oil or fluid that has dripped onto the exhaust system, an overheating brake caliper, or a catalytic converter issue. It is rarely an engine fire, but it is never something to ignore. Pull over safely, kill the engine, and get everyone out while you figure out what you are dealing with.
 

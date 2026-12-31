@@ -14,7 +14,6 @@ faq:
   - q: "Can a bad alternator ruin my battery too?"
     a: "Yes, repeatedly draining a battery to near zero can permanently reduce its capacity and shorten its lifespan. When you get the alternator replaced, have the shop test the battery as well to see if it needs to be replaced at the same time."
 ---
-```
 
 > **Quick Answer:** When your alternator dies while driving, the battery takes over powering everything. You have roughly 15 to 30 minutes before the car dies completely, depending on battery charge and electrical load. Turn off everything you don't need, get to a safe exit or shoulder, and call a tow. Do not try to make it home.
 

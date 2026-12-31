@@ -18,7 +18,6 @@ faq:
   - q: "What if my car needs to be towed more than once in the same month?"
     a: "Each breakdown event is a separate incident, so each one qualifies for its own reimbursement up to your per-incident cap. There is no monthly or annual tow count restriction written into most GEICO ERS policies, but if you are consistently needing tows, consider whether roadside assistance alone is meeting your needs. [Is roadside assistance worth it if you already have insurance?](/roadside-assistance-worth-it-if-you-have-insurance-already/) walks through how to evaluate your total coverage picture."
 ---
-```
 
 > **Quick Answer:** GEICO's roadside assistance towing benefit is typically capped at $75 to $100 per incident, depending on your policy. If your tow costs more than that, you pay the difference out of pocket. To get reimbursed, you pay the tow company directly, then submit your receipt and service info to GEICO. Processing usually takes 2 to 3 weeks.
 

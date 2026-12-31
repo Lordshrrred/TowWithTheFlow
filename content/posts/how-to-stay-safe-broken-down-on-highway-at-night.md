@@ -18,7 +18,6 @@ faq:
   - q: "What if I break down in a tunnel or on a bridge at night?"
     a: "Get out and move to the emergency pedestrian walkway immediately if one exists. Never stop in a tunnel lane if you can avoid it. Turn on hazards and call 911 right away. Bridges and tunnels remove your ability to move off the road, so emergency responders need to know your location fast."
 ---
-```
 
 > **Quick Answer:** Get your car as far right as possible, turn on your hazard lights immediately, and get out of the vehicle on the passenger side away from traffic. Move up the embankment or behind a guardrail if one is available. Stay there, not in your car, until help arrives. Call 911 if you feel unsafe at any point, then call your roadside assistance.
 

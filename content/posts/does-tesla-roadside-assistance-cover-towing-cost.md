@@ -18,7 +18,6 @@ faq:
   - q: "Is Tesla Roadside Assistance available 24 hours a day?"
     a: "Yes, Tesla Roadside Assistance operates 24/7, every day of the year. Response times vary by location and time of day, but the service line is always reachable through the app or your account contact number."
 ---
-```
 
 > **Quick Answer:** Yes, Tesla Roadside Assistance covers towing in most breakdown situations during your warranty period, with no mileage cap specified. Coverage is 24/7 and included with your vehicle warranty at no added cost. Once your warranty expires, you pay out of pocket unless you have third-party coverage. Flatbed towing only. Situations caused by accidents, collisions, or owner negligence are not covered.
 

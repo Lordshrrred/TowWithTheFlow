@@ -18,7 +18,6 @@ faq:
   - q: "Is a stolen catalytic converter covered under my car warranty?"
     a: "No. Theft is not a manufacturer defect, so factory warranties don't apply. This is strictly an insurance matter under your comprehensive coverage."
 ---
-```
 
 > **Quick Answer:** A stolen catalytic converter leaves your engine unable to run properly, and in many cases the car won't start at all or will run so roughly it's unsafe to drive. Call 911 to file a police report first, then call a tow truck. You need a flatbed. Do not try to drive it. Towing a short distance will run $75 to $150 in most cities, and your comprehensive auto insurance should cover both the tow and the converter replacement.
 

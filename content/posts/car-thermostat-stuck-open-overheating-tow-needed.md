@@ -18,7 +18,6 @@ faq:
   - q: "How long does a thermostat replacement take at a shop?"
     a: "On most engines, 1 to 2 hours. It is a straightforward job. The shop will also pressure-test the cooling system and typically bleed the air out of the lines before returning the car. If they find a second problem like a water pump or head gasket, the estimate will change significantly."
 ---
-```
 
 > **Quick Answer:** A thermostat stuck open usually causes slow warm-up and poor heat, not overheating. If your car is overheating with a stuck-open thermostat, you likely have a second problem: a failed water pump, a blocked radiator, or a coolant leak. Pull over now, shut the engine off, and call a tow. Driving an overheating engine for more than a few minutes risks a seized engine or a blown head gasket.
 

@@ -19,7 +19,6 @@ faq:
   - q: "Can I negotiate the tow price after the fact if it seems too high?"
     a: "Sometimes. If the operator inflated charges or added fees not disclosed upfront, dispute it directly and cite the original quote. Some companies will adjust to avoid a Nevada Transportation Authority complaint. For more on what actually works, read [Can You Negotiate Tow Truck Price After a Breakdown](/can-you-negotiate-tow-truck-price-after-breakdown/)."
 ---
-```
 
 > **Quick Answer:** A tow from the Las Vegas Strip area typically runs $95 to $175 for a local haul, but expect $150 to $225 or more on weekend nights, holidays, or if your car is on Las Vegas Boulevard itself. Hook-up fees, mileage charges, and after-hours premiums all stack fast here. Get the total price confirmed before you authorize anything.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Is it safe to drive in a lower gear if the transmission is slipping?"
     a: "In a manual, downshifting to a lower gear that holds cleanly is a reasonable way to limp off the highway. In an automatic, manually selecting a lower range (using the L or 2 position, or paddle shifters if equipped) can help by reducing the load on damaged higher-gear clutch packs. This is not a fix, but it can get you to an exit. Do not do this for more than a couple of miles."
 ---
-```
 
 > **Quick Answer:** No, it is not safe to keep driving with a slipping transmission on the highway. A slipping transmission can drop you out of gear without warning at speed, leaving you without power to accelerate or merge safely. Get to the right shoulder as soon as you can do it safely, then assess whether you can limp to an exit or need a tow.
 

@@ -14,7 +14,6 @@ faq:
   - q: "How do I avoid getting overcharged by a tow truck driver at the scene?"
     a: "Ask for the total cost before the driver hooks up your vehicle, and request confirmation by text or in writing. If the price seems high, call one or two other companies, since rates in the same area can vary by 30 to 50 percent."
 ---
-```
 
 > **Quick Answer:** Roadside assistance without a membership or insurance add-on costs $50 to $300+ out of pocket depending on the service. A jump start runs $50 to $100. A lockout is $75 to $150. A tow typically starts at $100 and climbs fast with distance. You can call a local tow company directly, use an app like Urgently or HONK, or pay a gas station for a referral. No membership required for any of it.
 

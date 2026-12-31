@@ -18,7 +18,6 @@ faq:
   - q: "Is roadside assistance through a credit card better than either AAA or insurance?"
     a: "Credit card roadside is usually reimbursement-based, not dispatch-based. You call a tow company, pay upfront, and submit for reimbursement later. That is a problem when you are broke and stranded. AAA dispatches and pays the tow directly. For how credit card coverage actually works, see [Does Credit Card Roadside Assistance Cover Towing Cost](/does-credit-card-roadside-assistance-cover-towing-cost/)."
 ---
-```
 
 > **Quick Answer:** AAA is better if you drive a lot, have an older car, or want consistent service without touching your claims history. Insurance-based roadside assistance is cheaper upfront but often has tighter towing limits, and using it can affect your rates. If you rarely break down, insurance coverage is probably enough. If breakdowns are a real possibility, AAA is worth the annual fee.
 

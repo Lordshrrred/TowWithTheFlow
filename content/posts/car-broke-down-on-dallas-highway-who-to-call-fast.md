@@ -19,7 +19,6 @@ faq:
   - q: "Will my insurance company cover the tow even if I called a company they didn't dispatch?"
     a: "It depends on your policy. Many policies reimburse a flat amount per tow. Call your insurer before authorizing the tow if you have time, so you know what's covered. [Comparing roadside plans](/state-farm-roadside-assistance-vs-aaa-which-is-better/) before a breakdown happens is the smarter move."
 ---
-```
 
 > **Quick Answer:** Call 911 if you're in danger, then call a tow company or roadside assistance service. In Dallas, TxDOT's Highway Emergency Response Operators (HERO) patrol I-20, I-30, I-35E, I-635 (LBJ Freeway), and US-75 during peak hours and will stop to help for free. If HERO doesn't reach you, call your insurance roadside line, AAA, or a local tow company. Get off the travel lanes immediately.
 

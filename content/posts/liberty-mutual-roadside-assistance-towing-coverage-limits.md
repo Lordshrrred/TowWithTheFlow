@@ -18,7 +18,6 @@ faq:
   - q: "Does Liberty Mutual roadside assistance cover motorcycles or trailers?"
     a: "Standard roadside assistance on an auto policy covers the insured vehicle listed on that policy. Motorcycles and trailers typically need to be separately listed and covered. Check your declarations page or call Liberty Mutual to confirm which vehicles are included."
 ---
-```
 
 > **Quick Answer:** Liberty Mutual's roadside assistance add-on typically covers towing to the nearest qualified repair facility, but the coverage limit varies by policy, usually $50 to $100 per occurrence. It does not automatically cover long-distance tows or your preferred shop across town. Always call Liberty Mutual's dispatch first, because using a tow truck you called yourself may not be reimbursed.
 

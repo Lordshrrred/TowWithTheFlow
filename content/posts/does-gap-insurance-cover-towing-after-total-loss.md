@@ -18,7 +18,6 @@ faq:
   - q: "Does roadside assistance pay the tow even if the car ends up being a total loss?"
     a: "Yes. Roadside assistance does not know at the time of the tow whether the car will be totaled. It pays for the tow itself. The total loss determination happens later at the shop. Those are two separate transactions covered by two separate parts of your policy."
 ---
-```
 
 > **Quick Answer:** No. GAP insurance does not cover towing. It pays the difference between your car's actual cash value and what you still owe on your loan or lease when your insurer declares a total loss. The tow bill after a wreck or total loss event falls under your auto policy's collision, comprehensive, or roadside assistance coverage, not GAP.
 

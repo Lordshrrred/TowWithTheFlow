@@ -14,7 +14,6 @@ faq:
   - q: "How do I know if my car has run flat tires or just a missing spare?"
     a: "Check the sidewall of each tire for markings like \"RFT,\" \"SSR,\" \"ROF,\" or \"EMT,\" which are manufacturer codes for run flat construction. You can also check your door jamb sticker or owner's manual, and if there is no spare tire or compressor kit in the trunk, run flats are very likely standard on your vehicle."
 ---
-```
 
 > **Quick Answer:** Yes, most run flat tires let you drive up to 50 miles at no more than 50 mph after a blowout or complete pressure loss. That range drops fast if the tire is visibly shredded, if you exceed the speed limit, or if your car is heavily loaded. Check your owner's manual for your specific model's limit. If the sidewall is torn or the rim is grinding, stop and call a tow.
 

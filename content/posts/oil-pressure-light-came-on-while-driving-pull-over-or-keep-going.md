@@ -18,7 +18,6 @@ faq:
   - q: "Will my insurance or roadside assistance cover a tow if I break down due to an oil pressure issue?"
     a: "Roadside assistance through AAA, your insurer, or a credit card benefit typically covers the tow itself regardless of cause. Check whether your policy includes a tow and what the mileage limit is before you call, since limits vary significantly by plan."
 ---
-```
 
 > **Quick Answer:** Pull over immediately and shut the engine off. A lit oil pressure light means your engine may not be getting enough lubrication right now. Every second you keep driving risks permanent engine damage, seized bearings, or a destroyed crankshaft. Do not wait for an exit. Get off the road, turn the key off, and check the oil level before you go any further.
 

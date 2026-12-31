@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if it's the battery or the alternator?"
     a: "Any auto parts store, AutoZone, O'Reilly, or Advance Auto, will test both for free while you wait. The test takes about five minutes and will tell you which component is actually failing. Do not replace parts based on guessing."
 ---
-```
 
 > **Quick Answer:** When the battery light comes on while driving, you have roughly 15 to 45 minutes before the car dies, depending on what's running and whether your alternator has failed. Turn off everything you don't need: AC, heated seats, rear defrost, radio. Keep driving toward a safe stop or a shop. Do not turn the engine off until you reach your destination, because it may not restart.
 

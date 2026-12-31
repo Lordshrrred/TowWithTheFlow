@@ -18,7 +18,6 @@ faq:
   - q: "My engine is making a knocking sound along with the overheating. Is that related?"
     a: "Yes, and it is bad. A knock alongside overheating means oil lubrication is failing, likely because coolant has contaminated the oil and broken down its viscosity. Bearings and cylinder walls are being damaged right now if the engine is running. Shut it off immediately. This is now a potential engine replacement situation, not just a head gasket job. [Read more about engine knocking at highway speed and whether to tow or drive.](/engine-knocking-noise-highway-speed-tow-or-drive/)"
 ---
-```
 
 > **Quick Answer:** Do not drive on a blown head gasket. Stop the car as soon as it is safe to do so. Driving even a few miles with a blown head gasket can warp or crack your cylinder head, turning a $1,500 repair into a $4,000 engine rebuild. Call a tow truck. The symptoms to watch for are white smoke from the exhaust, coolant loss with no visible leak, milky oil on the dipstick, and a temperature gauge climbing into the red.
 

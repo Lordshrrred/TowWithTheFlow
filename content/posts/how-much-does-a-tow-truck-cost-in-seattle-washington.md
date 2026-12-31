@@ -19,7 +19,6 @@ faq:
   - q: "What happens if I can't pay the tow truck driver in Seattle?"
     a: "Most companies require payment on delivery, either cash or card. If you cannot pay, the company may tow your vehicle to their lot and hold it until the balance is settled, with daily storage fees accruing. Do not let it sit more than a day or two."
 ---
-```
 
 > **Quick Answer:** A tow truck in Seattle costs $75 to $150 for a short local tow of 5 to 10 miles. Longer hauls run $150 to $300 or more, billed at $4 to $7 per mile after the hook-up fee. Flatbed trucks cost more than wheel-lift rigs. Traffic, bridge tolls, and your breakdown location all push the price up.
 

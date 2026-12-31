@@ -18,7 +18,6 @@ faq:
   - q: "Is AAA worth it just for flat tire coverage, or should I use my insurance's roadside assistance instead?"
     a: "It depends on how often you drive and what your insurer actually pays out. Insurance roadside assistance is often capped at very low dollar amounts per incident, sometimes $50 or less, which may not cover a long tow. AAA's mileage-based coverage is more predictable. Read [AAA vs roadside assistance through insurance: which is actually better](/aaa-vs-roadside-assistance-through-insurance-which-is-better/) to compare them side by side."
 ---
-```
 
 > **Quick Answer:** Yes, AAA covers towing for a flat tire under all membership levels: Classic, Plus, and Premier. But towing is usually the last resort. AAA will first send a technician to change your flat using your spare. If you have no spare, or the spare is also flat, they'll tow you. How far they'll tow depends on your membership tier.
 

@@ -19,7 +19,6 @@ faq:
   - q: "Is there any way to get cheaper towing in LA without insurance?"
     a: "AAA membership costs around $60 to $130 per year and covers multiple tows. If you're not already a member, you can join after a breakdown, but most plans have a waiting period before the first tow benefit applies. For future situations, it's the most reliable way to cut the out-of-pocket cost."
 ---
-```
 
 > **Quick Answer:** A flatbed tow with no insurance in Los Angeles typically runs $150 to $350 for a short local haul of 5 to 10 miles. Longer runs, freeway pickups, and after-hours calls push that higher, sometimes past $500. You pay the full bill out of pocket, so knowing the rate structure before you call saves real money.
 

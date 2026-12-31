@@ -18,7 +18,6 @@ faq:
   - q: "My car won't start and it's making no sound at all, not even a click. What's wrong?"
     a: "Complete silence usually means the battery is entirely dead, a cable connection is loose or corroded, or a fuse has blown. Check that the battery cables are tight at both the battery and the chassis ground. If they are secure and you get nothing, the battery is likely fully discharged and will need a jump or replacement."
 ---
-```
 
 > **Quick Answer:** Cold weather kills batteries faster than anything else, and that is the most likely reason your car won't start. Try a jump start first. If the engine cranks slowly or clicks but won't fire, a weak battery is the culprit. If it cranks fine but won't run, you're looking at a fuel or ignition issue. Below is what to check and in what order.
 

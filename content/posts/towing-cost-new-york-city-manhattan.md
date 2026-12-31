@@ -15,7 +15,6 @@ faq:
   - q: "Does AAA cover towing in Manhattan?"
     a: "Yes, AAA memberships include towing, but coverage limits vary by membership tier. Basic members typically get up to 5 miles of free towing, while higher tiers extend that to 100 miles or more per incident."
 ---
-```
 
 > **Quick Answer:** Towing in Manhattan runs $150 to $350 for a basic local haul, often higher in Midtown or during peak hours. A hook-up fee alone can hit $100 before the truck even moves. If your car gets impounded by the city, add $185 or more just to get it out of the pound. Use insurance or a roadside plan if you have one.
 

@@ -15,7 +15,6 @@ faq:
   - q: "Does Phoenix have any rules about how much a tow company can charge?"
     a: "Arizona does not cap towing rates statewide, so prices vary between companies. Licensed operators are required to disclose their rates on request, which is why confirming the hookup fee and per-mile rate before the truck is dispatched protects you from surprises at drop-off."
 ---
-```
 
 A car breakdown in Phoenix during summer is not just an inconvenience. When it is 112 degrees outside and your car dies on the I-10 or Loop 202, you have maybe 10 minutes before heat becomes a medical problem. Get safe first, then worry about the tow bill.
 

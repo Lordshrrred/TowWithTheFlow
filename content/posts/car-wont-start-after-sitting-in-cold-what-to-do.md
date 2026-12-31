@@ -18,7 +18,6 @@ faq:
   - q: "Should I call a tow truck or a mobile battery service?"
     a: "Call a mobile battery service first if you are in a safe location like a parking lot or driveway. They can test and replace the battery on the spot, often for less than the cost of a tow plus shop labor. If you are on a highway or in a genuinely unsafe spot, call for a tow."
 ---
-```
 
 > **Quick Answer:** Cold weather kills batteries and thickens engine oil, both of which make starting harder or impossible. Try a jump start first. If the engine cranks slowly or clicks, you almost certainly have a weak battery. If it cranks normally but won't fire, the problem is likely fuel delivery or a flooded engine. Either way, do not keep grinding the starter or you will make things worse.
 

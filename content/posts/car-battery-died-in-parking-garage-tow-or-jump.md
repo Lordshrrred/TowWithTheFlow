@@ -18,7 +18,6 @@ faq:
   - q: "How long does it take for roadside assistance to reach a parking garage?"
     a: "Typically 30 to 60 minutes in a metro area, though it varies by time of day and how busy service is. Give the dispatcher the exact level and section of the garage when you call. Dispatchers need a specific location to find you, not just the garage name."
 ---
-```
 
 > **Quick Answer:** Jump start first, tow only if the jump fails or something else is wrong. A dead battery in a parking garage is usually fixable on the spot with jumper cables or a portable jump starter. Call your roadside assistance, a mobile battery service, or a good Samaritan with cables. If the car still won't start after two solid jump attempts, then it's time to call a tow.
 

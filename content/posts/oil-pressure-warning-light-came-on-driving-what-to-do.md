@@ -18,7 +18,6 @@ faq:
   - q: "Can a bad oil filter cause the oil pressure light to come on?"
     a: "Yes. A filter that is cross-threaded, installed without removing the old gasket, or has a failed anti-drainback valve can restrict flow or cause pressure to drop. If the light came on shortly after an oil change, that is the first thing to check."
 ---
-```
 
 > **Quick Answer:** Pull over safely and shut the engine off within the next 30 seconds to 2 minutes. The oil pressure light is not a "check soon" warning. It means your engine may not be getting lubrication right now. Driving on it risks seizing the engine completely. Get off the road, check your oil level once the car is stopped, and call for a tow if the level is fine or you see no obvious leak.
 

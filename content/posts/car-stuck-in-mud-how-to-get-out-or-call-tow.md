@@ -18,7 +18,6 @@ faq:
   - q: "Will my insurance cover a tow if I got stuck off-road on purpose?"
     a: "Comprehensive or roadside assistance add-ons sometimes exclude off-road recoveries or limit winch-out coverage. If you drove off-road intentionally and got stuck, some policies treat that differently than a road breakdown. Call your insurer before assuming coverage. For more detail on how insurance handles non-driveable situations, see [Does Insurance Cover Towing If Car Is Not Driveable](/does-insurance-cover-towing-if-car-is-not-driveable/)."
 ---
-```
 
 > **Quick Answer:** Turn your wheels straight, clear mud from around the tires, and try rocking the car by shifting between Drive and Reverse in short bursts. If traction mats, floor mats, or a tow strap with another vehicle don't free you within a few attempts, stop spinning. Continued wheel spin digs you in deeper. At that point, call a tow or recovery service.
 

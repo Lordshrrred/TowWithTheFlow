@@ -18,7 +18,6 @@ faq:
   - q: "Does GAP insurance cover towing?"
     a: "No. GAP insurance only covers the difference between what you owe on your car loan and what your insurer pays out after a total loss. It has nothing to do with towing or roadside service."
 ---
-```
 
 > **Quick Answer:** Homeowners insurance does not cover towing costs. It covers your house and personal property inside it, not your vehicle or anything that happens to it on the road. Towing coverage comes from your auto insurance policy (usually as a roadside assistance add-on), a membership like AAA, or your credit card. Check those three sources first.
 

@@ -18,7 +18,6 @@ faq:
   - q: "What if my car won't start again after it overheated and cooled down?"
     a: "A no-start after overheating usually means the engine hydrolocked from coolant leaking into a cylinder, or the heat warped something enough to kill compression. Do not crank it repeatedly. Call a tow and tell the shop the car overheated before it stopped starting. [Car Won't Start After Overheating: Do I Need a Tow?](/car-wont-start-after-overheating-do-i-need-tow/) walks through exactly what is likely happening."
 ---
-```
 
 > **Quick Answer:** Pull over immediately and shut the engine off. Do not try to drive through it. If the temperature gauge is pegged or you see steam, you need a tow, not a cooldown. Driving an overheating engine through stop-and-go traffic, even for a few more blocks, can warp the cylinder head or crack the engine block. Call a tow truck now and let the engine cool before anyone opens the hood.
 

@@ -18,7 +18,6 @@ faq:
   - q: "What if the smoking stops after I pull over, does that mean it fixed itself?"
     a: "No. Smoke stops when the leaking fluid burns off or the component cools. The underlying failure is still there. Do not restart and drive without a proper diagnosis."
 ---
-```
 
 > **Quick Answer:** Pull over immediately. Engine smoke is never a "wait and see" situation. White smoke usually means coolant burning. Blue smoke means oil burning. Black smoke means fuel or electrical. Any of these can turn into a seized engine, a fire, or a complete breakdown within minutes. Get to the right shoulder, shut off the engine, get out safely, and call for a tow.
 

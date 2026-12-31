@@ -18,7 +18,6 @@ faq:
   - q: "My car overheated and now it won't start. What happened?"
     a: "If the engine seized, the pistons have fused to the cylinder walls from extreme heat. That is a catastrophic failure that typically means engine replacement. If it just cranks and won't fire, it may have hydrolocked from coolant entering the combustion chamber through a blown head gasket. Either way, do not keep cranking. You need a tow and a diagnosis before doing anything else."
 ---
-```
 
 > **Quick Answer:** Yes, pull over right now. A overheating engine can warp a cylinder head or seize completely within minutes of the temperature gauge hitting red. Get to the right shoulder, turn the engine off, and do not open the hood yet. Do not keep driving to the next exit hoping it cools down. The repair bill for a warped head gasket starts around $1,500 and climbs fast.
 

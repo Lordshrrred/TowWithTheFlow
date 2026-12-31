@@ -19,7 +19,6 @@ faq:
   - q: "What if I can't afford the tow truck cost right now in Miami?"
     a: "Most Miami tow companies accept credit cards. Some will negotiate a reduced rate if you're going to a specific shop they work with regularly. If you truly cannot pay, the company can legally hold your vehicle. Your cheapest path is to call multiple companies, get competing quotes, and pick the lowest legitimate one."
 ---
-```
 
 > **Quick Answer:** Without insurance, a tow truck in Miami typically costs $75 to $125 for a short local haul up to 5 miles, and $150 to $250 or more for longer runs across town. Flatbed trucks cost more. Rates spike at night, on weekends, and during hurricane season. You're paying out of pocket, so call at least two companies before you commit.
 

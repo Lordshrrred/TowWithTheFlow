@@ -14,7 +14,6 @@ faq:
   - q: "Will one gallon of gas be enough to get me off the highway?"
     a: "One gallon is typically enough to drive several miles to the nearest exit or gas station, which is all you need. Do not try to extend that fuel further down the highway; get off and fill up completely before continuing your trip."
 ---
-```
 
 > **Quick Answer:** Put your hazards on immediately and coast to the right shoulder. Do not stop in a travel lane. Once parked, stay in your car with your seatbelt on and call for fuel delivery or roadside assistance. Do not walk along the highway to find gas. A gallon delivered to your window is worth far more than the risk of walking on a live highway.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Will my insurance pay if police call their own tow company?"
     a: "If you have roadside assistance through your insurance, it typically reimburses a tow regardless of which company was dispatched, up to your policy limit. Get an itemized receipt from the tow company before they leave."
 ---
-```
 
 > **Quick Answer:** On most U.S. highways, you have roughly 30 minutes to a few hours before a trooper tags your car for removal. The real limit is not police policy, it is your physical safety on the shoulder. A disabled vehicle on a high-speed highway is at serious risk of being struck, especially at night. Call for a tow immediately, stay out of the car if traffic is close, and never stand between your vehicle and moving lanes.
 

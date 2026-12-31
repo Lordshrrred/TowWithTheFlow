@@ -18,7 +18,6 @@ faq:
   - q: "Does AAA membership cover other drivers in my household?"
     a: "The primary membership covers only the named member. Household members need associate memberships, which cost an additional $30 to $50 each per year. Each associate member gets the same service call coverage independently."
 ---
-```
 
 > **Quick Answer:** A single tow without coverage typically runs $100 to $200 for a local haul. AAA Classic membership costs around $60 to $75 per year. If you pay out of pocket even once, you've likely covered more than a year of membership. But whether it's worth it depends on what else you'd actually use, and whether one tow is really all you're comparing.
 

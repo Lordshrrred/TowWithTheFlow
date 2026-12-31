@@ -19,7 +19,6 @@ faq:
   - q: "Is it cheaper to tow during the day than at night in Chicago?"
     a: "Yes. Daytime weekday tows avoid after-hours surcharges, which typically add $50 to $75 to the total. If your car is safely off the road and the situation is not urgent, waiting until morning can save you real money."
 ---
-```
 
 > **Quick Answer:** In Chicago, tow trucks charge $4 to $7 per mile after an initial hook-up fee of $75 to $125. A 10-mile tow on the Dan Ryan or Kennedy Expressway typically runs $115 to $195 out of pocket. Flatbed rates and after-hours calls push that higher. Get a quote before they hook up, not after.
 

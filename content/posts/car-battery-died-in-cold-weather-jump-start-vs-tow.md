@@ -18,7 +18,6 @@ faq:
   - q: "Will my car insurance or roadside plan cover a jump start call?"
     a: "Most roadside assistance plans, including those from AAA, USAA, State Farm, and GEICO, cover jump starts. The key details to check are whether battery replacement is covered separately and whether there's a mileage limit on the tow if a jump doesn't work."
 ---
-```
 
 > **Quick Answer:** Try a jump start first if you have cables or a jump pack and the battery is less than four years old. Let the car run at least 20 minutes after a successful jump before turning it off again. If it won't take a charge, dies again within a day, or the battery is old, stop wasting time and call a tow. A dead battery in serious cold is often a battery that needs replacing, not just a jump.
 

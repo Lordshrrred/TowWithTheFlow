@@ -19,7 +19,6 @@ faq:
   - q: "Does Charlotte have any free roadside assistance programs I can use without insurance?"
     a: "NCDOT HELP trucks patrol I-77, I-85, I-277, and I-485 during peak hours and will push or stabilize a disabled vehicle for free. They do not provide tows to a shop. For a full tow, you will need to call a private company and pay out of pocket."
 ---
-```
 
 > **Quick Answer:** Without insurance in Charlotte, expect to pay $75 to $125 for a basic local tow of 5 miles or less. Longer hauls run $3 to $7 per mile on top of a hookup fee. After-hours calls, flatbed trucks, and heavily trafficked spots like the I-85/I-277 interchange add cost. Get a price locked in before they hook up your car.
 

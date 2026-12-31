@@ -18,7 +18,6 @@ faq:
   - q: "How long will a tow truck take to reach me?"
     a: "In most metro areas, 30 to 60 minutes is typical during normal hours. After hours, weekends, or bad weather can push that to 90 minutes or more. Give your exact location including cross streets or a highway mile marker when you call, not just a city or neighborhood, so dispatch can route the closest truck accurately."
 ---
-```
 
 > **Quick Answer:** Yes, a failed fuel pump means you need a tow. The engine cannot run without fuel pressure, and no amount of jumping the battery or waiting will fix it on the spot. A mobile mechanic can sometimes replace it roadside, but most situations require getting the car to a shop. Call for a tow or roadside service now and do not try to crank the engine repeatedly.
 

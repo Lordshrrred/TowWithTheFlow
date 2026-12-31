@@ -18,7 +18,6 @@ faq:
   - q: "What if the parking garage won't let the tow truck in without a ticket or payment?"
     a: "Pay the garage exit fee yourself before the tow truck arrives if possible. Some garages will waive or reduce the fee for a breakdown situation if you speak to an attendant directly. Either way, don't wait for the tow company to negotiate that on your behalf as it will cost you time."
 ---
-```
 
 Your battery is dead and you're stuck in a parking garage. The exits are tight, the ceiling is low, and you're not sure who can even get to you. Here's exactly what to do.
 

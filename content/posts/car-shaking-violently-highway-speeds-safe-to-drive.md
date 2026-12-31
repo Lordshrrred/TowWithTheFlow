@@ -18,7 +18,6 @@ faq:
   - q: "My car shakes when I brake from highway speeds but feels fine at cruising speed. Do I need a tow?"
     a: "Probably not an immediate tow, but do not ignore it. Shaking only when braking from high speed points to warped front rotors. Your stopping distance is longer and less predictable with warped rotors. Drive conservatively, avoid hard braking, and get it to a brake shop within a day or two."
 ---
-```
 
 > **Quick Answer:** No, a car shaking violently at highway speeds is not safe to drive. Ease off the gas, slow down gradually, and pull over as soon as you can do it safely. Violent shaking at speed points to a wheel, tire, or suspension problem that can escalate to a blowout or loss of control without warning. Get it inspected before driving it again.
 

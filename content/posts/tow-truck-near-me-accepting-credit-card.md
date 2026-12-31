@@ -14,7 +14,6 @@ faq:
   - q: "Will I get charged extra for paying with a credit card instead of cash?"
     a: "Some tow companies add a processing fee of 3 to 5 percent for card transactions. Always ask about this fee before you confirm the booking so the final amount is not a surprise when the job is done."
 ---
-```
 
 > **Quick Answer:** Most tow truck companies accept credit cards, but not all drivers carry a reader or the company may be cash-only. Call ahead and ask directly before they dispatch. If you have roadside assistance through insurance, your card may never come out at all. Apps like Urgent.ly and Honk connect you to verified operators and handle payment digitally.
 

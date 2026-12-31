@@ -19,7 +19,6 @@ faq:
   - q: "Is a snow extraction the same thing as a regular tow in Denver?"
     a: "Not exactly. Extraction is just getting your car unstuck. A tow moves it to a destination. Some companies charge for both if they pull you out and then drive you to a shop. Confirm up front whether the quote covers extraction only or extraction plus transport."
 ---
-```
 
 > **Quick Answer:** Call a local Denver tow company or your roadside assistance provider. A basic snow extraction in Denver runs $75 to $150 if you're accessible. If you're buried deep, high-centered, or on a steep side street, expect $150 to $300 or more. During a declared snow emergency, demand spikes and so do wait times. Stay in your car with hazards on until help arrives.
 

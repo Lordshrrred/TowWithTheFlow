@@ -18,7 +18,6 @@ faq:
   - q: "Does cold weather permanently damage a car battery?"
     a: "Not usually on its own, but extreme cold accelerates existing wear. A battery that freezes solid while fully discharged can crack internally and is permanently damaged. A healthy, fully charged battery can withstand very low temps without lasting harm, which is why keeping it charged matters most in winter."
 ---
-```
 
 > **Quick Answer:** Cold weather kills batteries fast because freezing temperatures reduce a battery's cranking power by up to half. If you hear a slow crank or nothing at all, try a jump start first. If the battery won't hold a charge after jumping, or temps are below 0°F, call a tow. A battery that's fully discharged and frozen needs replacement, not a jump.
 

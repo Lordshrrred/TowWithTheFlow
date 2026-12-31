@@ -19,7 +19,6 @@ faq:
   - q: "Is flatbed towing covered by AAA in Los Angeles?"
     a: "AAA covers flatbed towing in LA up to the mileage limit on your membership tier: 5 miles for Classic, 100 miles for Plus, and 200 miles for Premier. If your destination is farther, you pay the per-mile overage at the contracted rate, not the street rate, which is usually lower than what you would pay out of pocket."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Los Angeles typically runs $125 to $250 for the first 5 miles, with per-mile rates of $4 to $7 after that. On a freeway like the 405 or the 10, you may also face a CHP-dispatch premium that pushes the total higher. Expect $200 to $350 for most local hauls, and significantly more if you need a long-distance drag across the basin.
 

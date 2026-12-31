@@ -18,7 +18,6 @@ faq:
   - q: "Does my car insurance cover running out of gas?"
     a: "Standard collision and comprehensive policies do not. Roadside assistance riders from State Farm, GEICO, and others often do cover fuel delivery, sometimes for free per incident. Check your insurer's app right now while you are waiting so you know before you call a private company."
 ---
-```
 
 > **Quick Answer:** Steer to the right shoulder immediately, get as far from traffic as possible, and turn on your hazard lights. Do not stay in the car if you're stopped in a live lane. Call 911 if you're in danger, or a roadside assistance service for a fuel delivery. Most fuel deliveries arrive in 30 to 60 minutes and cost $50 to $100 without a membership.
 

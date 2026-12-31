@@ -18,7 +18,6 @@ faq:
   - q: "Does insurance cover towing for a snapped serpentine belt?"
     a: "Roadside assistance add-ons typically cover towing for mechanical breakdowns including a snapped belt. Standard liability-only policies do not. Check your declarations page or call your insurer while you wait for the tow truck."
 ---
-```
 
 > **Quick Answer:** No, you cannot drive with a snapped serpentine belt. The belt powers your alternator, power steering pump, water pump, and AC compressor simultaneously. Without it, your battery will drain within minutes, your engine will overheat, and you will lose power steering. Pull over immediately, turn off the engine, and call for a tow.
 

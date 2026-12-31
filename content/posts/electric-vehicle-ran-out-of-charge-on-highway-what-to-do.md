@@ -18,7 +18,6 @@ faq:
   - q: "What if I ran out of charge in a tunnel or underpass?"
     a: "Get the car to neutral immediately and signal for help. Do not attempt to push it yourself in live traffic. A breakdown in an enclosed structure is a priority call for 911. [This guide on breaking down in a tunnel](/car-broke-down-in-tunnel-what-to-do/) walks through the specific steps."
 ---
-```
 
 > **Quick Answer:** Put your hazards on immediately and coast to the right shoulder. Do not stop in a travel lane. Once safely stopped, call your automaker's roadside assistance line (Tesla, Rivian, GM, Ford, and most others have 24/7 EV-specific lines). Your car needs a flatbed tow, not a jump start, and it needs to go to a charging station or dealer, not a standard shop. Do not let anyone push or dolly-tow an EV on its drive wheels.
 

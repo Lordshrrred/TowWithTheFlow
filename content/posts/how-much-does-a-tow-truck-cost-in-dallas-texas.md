@@ -19,7 +19,6 @@ faq:
   - q: "Do Dallas tow trucks charge more for heavy vehicles like trucks or SUVs?"
     a: "Yes. Full-size pickups, SUVs, and vans often carry a $25 to $50 surcharge because they require more equipment and take longer to secure. Always mention your vehicle type when you call so the dispatcher sends the right truck and quotes you accurately."
 ---
-```
 
 > **Quick Answer:** A tow truck in Dallas, Texas costs $75 to $150 for a local tow under 10 miles. Longer hauls run $3 to $7 per mile after a base hookup fee of $50 to $75. Flatbed trucks, after-hours calls, and highway pickups push that higher. If you're on I-635 or I-35E with a disabled vehicle, expect to pay toward the top of those ranges.
 

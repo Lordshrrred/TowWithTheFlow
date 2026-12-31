@@ -15,7 +15,6 @@ faq:
   - q: "Can I have both State Farm's add-on and AAA?"
     a: "Yes. Compare what each would actually pay for your usual trips before paying for both."
 ---
-```
 
 > **Quick Answer:** State Farm's emergency road service is an add-on to your car insurance and pays for common roadside expenses on the car it covers, including towing to the nearest repair location. AAA is a separate membership whose towing miles go up with the tier, and prices and terms depend on your local club. Which is cheaper depends on the prices you are offered and how far you would need to be towed.
 

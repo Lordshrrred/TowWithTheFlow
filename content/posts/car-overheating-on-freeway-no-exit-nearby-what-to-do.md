@@ -14,7 +14,6 @@ faq:
   - q: "Will my insurance or roadside assistance cover a tow from the freeway?"
     a: "Many auto insurance policies and roadside assistance memberships do cover freeway tows at little or no out-of-pocket cost. Check your policy or call your provider before booking a tow truck, since the hookup fee and per-mile charges can add up quickly if you are paying out of pocket."
 ---
-```
 
 > **Quick Answer:** If your temp gauge is in the red and there's no exit, move to the right shoulder immediately and shut the engine off. Do not keep driving hoping to reach an exit. Five minutes of continued driving on an overheated engine can warp the head or seize the block entirely. Get off the road, call for a tow, and let the engine cool before you do anything else.
 

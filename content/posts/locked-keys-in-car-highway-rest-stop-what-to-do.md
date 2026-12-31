@@ -18,7 +18,6 @@ faq:
   - q: "What if I have no roadside assistance and can't afford a locksmith right now?"
     a: "State police or highway patrol can sometimes help you contact a local locksmith and may know which services are closest to your rest stop. Do not call 911 for this unless there is a safety emergency. Most rest stops have posted information boards or a phone near the entrance. Some truckers carry slim-jims and will offer to help, but again, the risk of vehicle damage from an amateur attempt is real."
 ---
-```
 
 > **Quick Answer:** Call your roadside assistance provider first. AAA, your insurance, or a credit card benefit will dispatch a locksmith to your location at no or low out-of-pocket cost. If you have none of those, call a local locksmith directly. A lockout at a rest stop is not a 911 situation unless someone is trapped inside the vehicle. Expect 30 to 60 minutes for help to arrive.
 

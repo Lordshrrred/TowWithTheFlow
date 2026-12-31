@@ -19,7 +19,6 @@ faq:
   - q: "Is it cheaper to use local San Diego tow companies or a national service like AAA?"
     a: "If you already have AAA or roadside coverage through your insurer, use it. The per-incident cost is effectively zero within your coverage limits. If you do not, local San Diego tow companies will generally quote lower cash rates than app-based national dispatch services, which add a margin on top of the local company's rate."
 ---
-```
 
 > **Quick Answer:** A local tow in San Diego costs $75 to $150 for the first five miles, then $3 to $7 per mile after that. A flatbed runs higher, usually $125 to $250 for a short haul. If you break down on I-5, I-8, or I-15 and the California Highway Patrol calls a tow, expect a CHP Incident Management Team truck, which may carry a higher dispatch rate billed directly to you.
 

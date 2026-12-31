@@ -15,7 +15,6 @@ faq:
   - q: "Is it safe to wait inside my car on the highway shoulder in Denver?"
     a: "Yes, staying inside your vehicle with your seatbelt on is safer than standing outside on a busy highway like I-25 or I-70. Keep your hazard lights running, stay in the passenger seat away from the traffic side, and only exit if there is smoke, fire, or a serious structural risk."
 ---
-```
 
 You're broken down somewhere in Denver and you need to know how long it's actually going to take. Here's the straight answer.
 

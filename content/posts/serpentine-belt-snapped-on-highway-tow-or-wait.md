@@ -18,7 +18,6 @@ faq:
   - q: "Can the serpentine belt be replaced on the side of the road?"
     a: "Technically yes, if someone brings the correct belt and you have basic tools. In practice, it is risky roadside work on a live shoulder, and you need to confirm the belt routing and check for a damaged tensioner before restarting. Most people are better off towing to a shop."
 ---
-```
 
 > **Quick Answer:** Tow it. A snapped serpentine belt kills your alternator output and, on most cars, your power steering. On many engines it also drives the water pump, meaning your engine will overheat within minutes of running. Do not start the car again to "just get to an exit." Call a tow and wait safely off the road.
 

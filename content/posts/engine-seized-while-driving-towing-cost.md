@@ -14,7 +14,6 @@ faq:
   - q: "Is a seized engine always a total loss, or can it be repaired?"
     a: "It depends on the cause and extent of the damage. A spun bearing on an otherwise intact engine can sometimes be rebuilt for $1,500 to $3,000, while a cracked block or destroyed pistons may push repair costs past the vehicle's value. Always get a written diagnosis from a mechanic before agreeing to a full engine replacement."
 ---
-```
 
 > **Quick Answer:** A seized engine means the motor has locked up and the car cannot move under its own power. You need a flatbed tow truck immediately. Do not try to restart it. Towing a seized engine vehicle typically costs $75 to $250 for a local tow (5 to 15 miles), and up to $500 or more for longer distances. Flatbed rates, hookup fees, and your location all affect the final number.
 

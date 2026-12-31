@@ -18,7 +18,6 @@ faq:
   - q: "Will a tow truck come to a highway at night, or do I need to get to an exit first?"
     a: "Tow trucks respond to highway breakdowns directly all the time. Give the dispatcher the highway number, mile marker if you can see one, and which direction you're traveling. They're used to it. You do not need to walk to an exit."
 ---
-```
 
 > **Quick Answer:** Get off the travel lanes immediately. If the car moves, roll it as far onto the right shoulder as possible, past the white fog line. Turn on your hazard lights the second something feels wrong. Once stopped, stay inside with your seatbelt on, call 911 or a tow service, and keep your interior lights off so you can see outside. Do not stand between your car and traffic.
 

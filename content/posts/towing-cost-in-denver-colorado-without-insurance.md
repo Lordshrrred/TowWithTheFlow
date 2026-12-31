@@ -19,7 +19,6 @@ faq:
   - q: "Does my credit card cover towing in Denver?"
     a: "Some do. Visa Signature and certain Mastercard World cards include roadside assistance reimbursement, often $50 to $100 per incident. Check the benefits portal for your specific card before you assume it applies."
 ---
-```
 
 > **Quick Answer:** Without insurance or roadside assistance, expect to pay $75 to $125 for a local Denver tow of the first 5 miles, then $3 to $7 per mile after that. A cross-town haul from Capitol Hill to a shop in Lakewood can run $150 to $225 out of pocket. Storage fees start fast, often within 24 hours. Call at least two companies and ask for a written total before they hook up.
 

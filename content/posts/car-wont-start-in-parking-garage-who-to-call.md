@@ -18,7 +18,6 @@ faq:
   - q: "Is it okay to push my car to a better spot while waiting?"
     a: "In a flat section of the garage, pushing is fine if you have help and the path is clear. Put the car in neutral, release the parking brake, and have one person steer. Never push it toward a ramp or incline. On an incline, leave it where it is and let the tow driver manage the move. [Car Won't Start After Sitting for a Month: Tow or Fix It Yourself?](/car-wont-start-after-sitting-month-tow-or-fix/) has useful context if the no-start is related to a long period of inactivity."
 ---
-```
 
 > **Quick Answer:** Call roadside assistance first, whether through AAA, your insurance, or a credit card benefit. If you don't have a membership, call a local tow company directly and ask for a jump start service. Most garages also have a security or management line that can help you reach assistance or let a service vehicle in. Do not try to push the car yourself.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Is it worth fixing an overheated car or should I just sell it?"
     a: "It depends on whether engine damage occurred and what the car is worth. If you pulled over quickly and only need the original cause fixed (a hose, thermostat, or water pump), repairs are typically $150 to $600 and worth doing on a reliable vehicle. If the head gasket is blown or the head is warped, get a repair estimate and compare it to the car's current market value before committing. A mechanic can do a compression test and coolant pressure test to tell you what you are dealing with."
 ---
-```
 
 > **Quick Answer:** Do not drive an overheating car to the mechanic. The risk of warping the cylinder head or cracking the engine block is real and immediate, and those repairs run $1,500 to $5,000 or more. A local tow costs $75 to $150 in most cities. That math is not close. Shut it down, call a tow, and save yourself a far bigger bill.
 

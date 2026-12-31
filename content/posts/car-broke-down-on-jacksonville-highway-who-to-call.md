@@ -19,7 +19,6 @@ faq:
   - q: "My car broke down in Jacksonville but I don't have AAA or roadside insurance. What are my options?"
     a: "Call a local independent tow company directly. You can also check whether your credit card offers roadside assistance as a benefit. Some manufacturers like Ford and GM include complimentary roadside for newer vehicles. If cost is a concern, get quotes from two companies before committing."
 ---
-```
 
 > **Quick Answer:** Call 911 if you're in danger. If you're safely off the road, call a local tow company or your roadside assistance provider next. In Jacksonville, FDOT's Road Rangers patrol I-95, I-10, and I-295 during peak hours and will stop to help for free. If you don't have coverage, a local tow typically runs $75 to $150 for the first several miles.
 

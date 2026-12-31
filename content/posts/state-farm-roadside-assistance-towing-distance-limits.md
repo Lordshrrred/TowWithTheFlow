@@ -15,7 +15,6 @@ faq:
   - q: "Can I call my own tow truck and get reimbursed by State Farm later?"
     a: "You can, but it creates more friction. Reimbursement takes longer, and you risk receiving less than your full benefit if the tow company is outside State Farm's network. Calling State Farm's roadside line at 877-627-5757 first keeps the claim straightforward."
 ---
-```
 
 > **Quick Answer:** State Farm roadside assistance does not publish a hard mileage cap for towing. Coverage is tied to a dollar limit, not a distance limit. Most policies cover towing to the nearest qualified repair facility. The benefit amount varies by policy, typically $50 to $150 per occurrence. If your tow costs more than your covered amount, you pay the difference out of pocket.
 

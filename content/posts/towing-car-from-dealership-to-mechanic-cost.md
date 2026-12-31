@@ -18,7 +18,6 @@ faq:
   - q: "Can the mechanic I'm going to arrange the tow on my behalf?"
     a: "Many independent shops have relationships with local tow operators and can make the call for you. Some will even front the tow cost and add it to your repair invoice. It's worth asking, especially if you're not local to the area where the car is sitting."
 ---
-```
 
 Towing a car from a dealership to an independent mechanic is more common than people think. Maybe the dealer quoted you $3,000 for a transmission and your regular shop will do it for half that. Maybe you bought a used car that won't start and you need it moved before you can even assess the damage. Either way, you need a tow and you want to know what it's going to cost.
 

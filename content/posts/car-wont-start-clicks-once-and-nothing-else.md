@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if my alternator is causing the battery to die and causing the clicking?"
     a: "If your battery repeatedly dies and jump starts solve it temporarily, the alternator may not be recharging the battery while you drive. Most auto parts stores will test your alternator for free. The alternator should produce between 13.5 and 14.7 volts at idle when tested with a multimeter across the battery terminals with the engine running."
 ---
-```
 
 > **Quick Answer:** One click when you turn the key almost always means your battery is too dead to crank the engine, or the starter solenoid has failed. If jumper cables get it running, the battery or alternator is your problem. If it clicks once and still won't start after a jump, the starter is likely bad and you need a tow.
 

@@ -18,7 +18,6 @@ faq:
   - q: "What causes a car to spin out on a dry highway?"
     a: "The most common causes are a sudden tire blowout, a brake that grabs on one side due to a stuck caliper, or a rear suspension failure. Overcorrecting a drift at highway speed is also common. If the road was dry and clear, get the car inspected before driving it again."
 ---
-```
 
 > **Quick Answer:** Stay in the car with your seatbelt on if you're off the travel lanes and not in immediate danger. Turn on hazard lights immediately. If you're in a live lane, get out and get far off the roadway. Call 911 if there's any injury, then call a tow. Don't try to drive a car that spun out until a mechanic has checked the steering, suspension, and tires.
 

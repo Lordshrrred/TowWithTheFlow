@@ -18,7 +18,6 @@ faq:
   - q: "What is the cheapest way to cover long tows if I only have AAA Classic?"
     a: "Upgrade to AAA Plus. The annual cost difference between Classic and Plus is typically $30 to $50 depending on your region, and one long tow at overage rates will far exceed that amount. Alternatively, check whether your auto insurance policy includes roadside assistance with a higher per-tow mileage limit."
 ---
-```
 
 > **Quick Answer:** AAA does not cap your towing coverage by total miles per year. The limit is per service call, and it depends on your membership tier: Classic covers up to 5 miles per tow, Plus covers up to 100 miles, and Premier covers up to 200 miles. You can call for multiple tows in a year, but the miles-per-call ceiling is fixed by your tier.
 

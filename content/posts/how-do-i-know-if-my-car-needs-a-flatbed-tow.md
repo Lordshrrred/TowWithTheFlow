@@ -18,7 +18,6 @@ faq:
   - q: "Does a flatbed tow cost more, and will insurance cover the difference?"
     a: "Flatbeds typically cost $25 to $75 more than a wheel-lift for a local tow. Most comprehensive roadside assistance plans cover it, but reimbursement-based plans may cap the total. Call your insurer while you wait for the truck and ask what they will pay."
 ---
-```
 
 > **Quick Answer:** Your car needs a flatbed if all four wheels cannot roll freely, if the drivetrain is damaged, or if the vehicle is all-wheel drive or four-wheel drive. Also use a flatbed for low-clearance cars, vehicles with front-end damage, cars that are stuck in a ditch, or any situation where lifting just the front or rear wheels would cause further damage.
 

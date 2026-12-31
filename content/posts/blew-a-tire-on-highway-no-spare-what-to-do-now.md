@@ -18,7 +18,6 @@ faq:
   - q: "Should I accept help from a stranger who pulls over?"
     a: "Use judgment. If someone in a marked highway service truck pulls over, that's legitimate help. If a random driver offers a ride, stay with your car, keep your doors locked, and wait for professional roadside assistance. Your car is easier to replace than your safety."
 ---
-```
 
 > **Quick Answer:** Pull as far right as you can, turn on your hazards, and stay in the car away from traffic. Without a spare, your options are a tow to the nearest tire shop, a mobile tire service that brings a tire to you, or run-flat foam as a very short-term fix. Do not try to drive on a blown tire. Call for help and wait it out safely.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Will my insurance cover the cost of fuel delivery on the highway?"
     a: "Only if you have roadside assistance coverage added to your policy. Standard liability or collision coverage does not include it. [Progressive's roadside assistance coverage](/progressive-insurance-towing-coverage-how-much-will-they-pay/) and similar policies typically cover one fuel delivery per incident, but confirm your specific policy limits before assuming you are covered."
 ---
-```
 
 Running out of gas on a highway is one of the most fixable breakdowns you can have, but it becomes dangerous the moment you stop moving at speed. The next few minutes matter. Here is exactly what to do.
 

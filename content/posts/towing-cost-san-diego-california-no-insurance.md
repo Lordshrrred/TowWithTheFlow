@@ -19,7 +19,6 @@ faq:
   - q: "Is it cheaper to get AAA than to pay for one tow in San Diego?"
     a: "Usually yes. A single out-of-pocket tow in San Diego often costs $125 to $175. AAA Basic membership starts around $70 per year and covers tows up to 5 miles per incident. If you break down more than once, the math gets even more lopsided."
 ---
-```
 
 > **Quick Answer:** Without insurance, a local tow in San Diego runs $85 to $175 for the first 5 miles, plus $4 to $7 per mile after that. Flatbed service costs more, typically $125 to $200 for a short haul. After-hours calls, freeway hookups on I-5 or I-15, and vehicles that need special rigging push that number higher. Get the price in writing before the truck hooks up.
 

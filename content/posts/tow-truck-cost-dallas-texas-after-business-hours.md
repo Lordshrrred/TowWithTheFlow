@@ -19,7 +19,6 @@ faq:
   - q: "Does AAA cover after-hours towing in Dallas with no extra charge to me?"
     a: "AAA members pay no after-hours surcharge directly. The service is included in your membership tier. Classic members get up to 5 miles towed free per call. Plus and Premier tiers cover 100 and 200 miles respectively. The tow company still charges AAA the after-hours rate, but that cost does not get passed to you at the time of service."
 ---
-```
 
 > **Quick Answer:** After-hours tow truck cost in Dallas runs $125 to $250 for a local tow of 5 to 10 miles. Night surcharges typically add $50 to $100 on top of a company's daytime base rate. Weekend and holiday calls push the number higher. Flatbed service costs more than wheel-lift. If you have roadside assistance through your insurance or AAA, use it now because out-of-pocket after-hours rates in Dallas are steep.
 

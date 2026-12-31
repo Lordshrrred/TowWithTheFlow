@@ -18,7 +18,6 @@ faq:
   - q: "How long before someone finds me if I'm on a remote road?"
     a: "On a U.S. interstate, usually under an hour before a patrol or service vehicle passes. On rural state routes or county roads, it can be several hours. If you told someone your route before you left, they can report you missing and narrow down your location. Going forward, [roadside assistance coverage](/roadside-assistance-worth-it-if-you-have-insurance-already/) is worth adding before your next long drive."
 ---
-```
 
 > **Quick Answer:** Raise your hood, tie something bright to your antenna or door handle, and turn on your hazard lights if the battery still has charge. Stay in your car on highways. If you have flares or a reflective triangle, deploy them 100 to 200 feet behind your vehicle. These signals tell passing drivers and highway patrol you need help, without a phone.
 

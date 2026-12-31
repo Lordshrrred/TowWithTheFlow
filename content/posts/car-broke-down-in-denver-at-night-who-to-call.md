@@ -19,7 +19,6 @@ faq:
   - q: "What information should I have ready when I call a tow truck?"
     a: "Your exact location (cross streets or highway mile marker), your car's make, model, and year, whether it's drivable or needs to be winched, and where you want it towed. Having the destination shop's address ready saves time and avoids getting towed somewhere inconvenient."
 ---
-```
 
 > **Quick Answer:** Call a local 24-hour tow company first, then your insurance or AAA if you have roadside coverage. If you're on I-25, I-70, or another highway, get off the road completely, turn on your hazards, and stay in the car with doors locked until help arrives. A night tow in Denver typically runs $90 to $175 depending on distance and your location.
 

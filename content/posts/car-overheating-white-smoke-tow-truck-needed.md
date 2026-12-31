@@ -18,7 +18,6 @@ faq:
   - q: "Will my insurance cover the tow if I caused the overheating by ignoring a warning light?"
     a: "Roadside assistance coverage pays for the tow regardless of how the breakdown happened. The question of fault only matters for the repair bill, and even then, mechanical breakdowns are typically handled under your own insurance or out of pocket, not as a liability claim."
 ---
-```
 
 > **Quick Answer:** White smoke from an overheating engine is coolant burning off inside your combustion chamber. That means a blown head gasket, a cracked head, or a cracked block until proven otherwise. Stop driving immediately, turn off the engine, and call a tow truck. Every mile you drive risks turning a $1,500 repair into a $6,000 engine replacement or worse.
 

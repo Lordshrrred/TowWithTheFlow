@@ -18,7 +18,6 @@ faq:
   - q: "Is it legal to run out of gas on the highway?"
     a: "In most states it is not a criminal offense, but a trooper can cite you for creating a hazardous condition in some jurisdictions, especially if your car is blocking a lane. Getting stopped on the shoulder with hazards on is almost never cited. The priority is your safety, not the legal question."
 ---
-```
 
 > **Quick Answer:** Get as far right as you possibly can before the engine quits entirely, coast to the shoulder, turn on your hazard lights immediately, and stay in the car with your seatbelt on. Call 911 if you feel unsafe, then call for gas delivery or roadside assistance. Do not walk along the highway in the dark to find a gas station.
 

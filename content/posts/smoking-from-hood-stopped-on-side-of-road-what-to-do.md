@@ -18,7 +18,6 @@ faq:
   - q: "Can a coolant leak cause the engine to catch fire?"
     a: "Coolant itself does not ignite, but an oil leak hitting a hot exhaust manifold can. If the smoke smells sweet and looks like white steam, you are probably looking at a coolant issue. If it smells like burning oil or rubber, treat it as a potential fire risk and stay away from the vehicle."
 ---
-```
 
 > **Quick Answer:** Get away from the car. If smoke is coming from under the hood and you're already stopped, turn off the engine immediately, get all passengers out, move at least 50 feet away from the vehicle, and call for help. Do not open the hood. Smoke means heat, pressure, or both, and either one can injure you. The car is replaceable. You are not.
 

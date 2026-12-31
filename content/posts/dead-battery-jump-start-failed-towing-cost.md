@@ -18,7 +18,6 @@ faq:
   - q: "How long does a tow truck take to arrive after a failed jump start?"
     a: "Response times vary widely. In urban areas, 30 to 60 minutes is common. Rural or highway locations can stretch to 90 minutes or more. If you are using a roadside assistance service, they will give you an estimated arrival when you call."
 ---
-```
 
 > **Quick Answer:** If a jump start failed, you likely need a tow. Expect to pay $75 to $125 for a short local tow (under 5 miles) and $150 to $300 or more for longer hauls. A failed jump usually points to a dead cell in the battery, a bad alternator, or a parasitic drain that a jump cable can't overcome. You need a mechanic, not another jump.
 

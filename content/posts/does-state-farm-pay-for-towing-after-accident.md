@@ -18,7 +18,6 @@ faq:
   - q: "Does State Farm cover towing if my airbags deployed and the car is totaled?"
     a: "Yes. Collision coverage applies whether the car is repairable or declared a total loss. The tow to a facility for the damage assessment is covered as part of the collision claim. See [airbag deployed car still runs: can I drive it](/airbag-deployed-car-still-runs-can-i-drive-it/) if you are unsure whether your car is actually safe to move under its own power."
 ---
-```
 
 > **Quick Answer:** Yes, State Farm can pay for towing after an accident, but it depends on which coverage you have. Comprehensive or collision coverage typically includes towing when your car is undriveable after a crash. State Farm's Emergency Road Service add-on covers towing for breakdowns too. If the other driver was at fault, their liability coverage may pay instead. Call State Farm at the number on your insurance card immediately.
 

@@ -19,7 +19,6 @@ faq:
   - q: "What if I slid off the road in the mountains west of Denver and I'm in a remote area?"
     a: "Call 911 first if you're injured or in danger. If you're safe but stuck, call Colorado State Patrol and give your mile marker on the specific highway (US-6 through Clear Creek Canyon, US-285, or wherever you are). Mountain tow recovery takes longer, costs more, and requires specialized equipment. Do not attempt to hike out in winter conditions unless you're in immediate danger where you are."
 ---
-```
 
 > **Quick Answer:** Call a tow company directly or your roadside assistance provider. If you're on I-70, I-25, or another state highway, you can also call 511 to report your location. A ditch recovery in Denver typically runs $150 to $300 depending on how deep you're stuck and how far the truck has to travel. Stay in your car with hazards on until help arrives.
 

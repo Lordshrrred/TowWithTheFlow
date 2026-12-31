@@ -19,7 +19,6 @@ faq:
   - q: "Does AAA cover accident towing in Chicago or only mechanical breakdowns?"
     a: "AAA covers towing after accidents in most cases, not just mechanical failures. Coverage limits depend on your membership tier. Basic members get up to 5 miles free, Premier members up to 200 miles. Confirm your tier before the tow rolls so you know your exact benefit."
 ---
-```
 
 > **Quick Answer:** After an accident in Chicago, expect to pay $125 to $250 for a local tow of 5 to 10 miles. If your car is on the Dan Ryan (I-90/94) or the Eisenhower (I-290) and IDOT dispatches their own contracted tow, the rate is set by the city's towing schedule. If you call privately, prices vary and can spike. Your insurance's roadside coverage or AAA can cap your out-of-pocket cost significantly.
 

@@ -19,7 +19,6 @@ faq:
   - q: "Is there any free or low-cost towing available in Portland if I truly can't pay?"
     a: "Oregon's 211 line connects you to social services, and some community assistance programs occasionally cover emergency transportation costs, though it's not guaranteed. AAA emergency membership is around $60 to $70 per year and covers one tow immediately in some plans, worth knowing for next time."
 ---
-```
 
 Getting towed in Portland without insurance means you're paying every dollar out of pocket. That's not a disaster if you know what to expect, but it can turn into one if you call the wrong company or don't know the going rates.
 

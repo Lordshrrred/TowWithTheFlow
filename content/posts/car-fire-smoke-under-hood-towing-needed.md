@@ -18,7 +18,6 @@ faq:
   - q: "What do I tell the tow truck driver about a car that had hood smoke?"
     a: "Tell them exactly what happened: smoke from under the hood, whether you saw flame, and whether firefighters were on scene. They need to know if the vehicle may still be hot or if there is fire damage that affects how it gets loaded onto the flatbed."
 ---
-```
 
 > **Quick Answer:** Pull over immediately, shut off the engine, get everyone out, and move at least 100 feet from the vehicle. Do not open the hood. Call 911 first, then a tow truck. Smoke under the hood can become an open fire in under a minute. This car does not get driven again until a mechanic clears it. You need a tow.
 

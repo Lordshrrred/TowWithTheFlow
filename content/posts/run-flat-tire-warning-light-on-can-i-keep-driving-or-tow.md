@@ -18,7 +18,6 @@ faq:
   - q: "Can I put a regular spare on a car that came with run flats?"
     a: "A compact spare (donut) will physically fit most wheels, but check your owner's manual first. Some AWD and all-wheel-drive systems restrict or prohibit use of a compact spare because the size difference affects the drivetrain. If your car is AWD, call the dealer or a shop before mounting a donut."
 ---
-```
 
 Your run flat tire warning light just came on. You want to know if you can keep driving or if you need to pull over right now. The answer depends on one thing: how that warning light came on and what your tire actually looks like.
 

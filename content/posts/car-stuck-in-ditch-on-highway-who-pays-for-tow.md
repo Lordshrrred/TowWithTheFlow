@@ -18,7 +18,6 @@ faq:
   - q: "What if my car is totaled in the ditch, does insurance still pay for the tow?"
     a: "Yes. Even if the vehicle is a total loss, the insurance company needs it moved to a salvage yard or their authorized facility for the total-loss assessment. Towing to that location is typically covered under your collision or comprehensive claim, separate from the payout for the vehicle itself."
 ---
-```
 
 > **Quick Answer:** Who pays depends on how you ended up in the ditch. If another driver caused it, their liability insurance should cover the tow. If it was a single-car incident, your own roadside assistance or comprehensive/collision coverage typically applies. No coverage at all means you pay out of pocket, usually $150 to $400 or more for a ditch recovery. Call your insurer before you call a tow truck.
 

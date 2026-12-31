@@ -18,7 +18,6 @@ faq:
   - q: "Will GEICO pay to tow my car to any mechanic I choose after an accident?"
     a: "Generally yes, but GEICO may recommend or have agreements with certain shops. You have the right to choose your own repair facility in most states, though GEICO may only reimburse up to a reasonable towing distance."
 ---
-```
 
 > **Quick Answer:** Yes, GEICO covers towing after an accident, but the coverage comes from your collision or comprehensive policy, not your roadside assistance add-on. If you have either of those coverages, the tow is included as part of your claim. If you only carry liability, GEICO will not pay for your tow.
 

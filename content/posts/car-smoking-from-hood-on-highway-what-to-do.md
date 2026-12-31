@@ -18,7 +18,6 @@ faq:
   - q: "Is white smoke from the hood always coolant?"
     a: "Usually, but not always. White steam on a cold morning that clears quickly is often just condensation burning off the exhaust. Sustained white or gray smoke from under the hood while driving is almost always coolant or, less commonly, a burning plastic component near the engine bay."
 ---
-```
 
 > **Quick Answer:** Pull over immediately. Smoke from under the hood means something is overheating or burning, and driving even another mile can destroy your engine. Turn off the car, get everyone out and away from traffic, and call for a tow. Do not open the hood until the smoke stops. This is not a wait-and-see situation.
 

@@ -19,7 +19,6 @@ faq:
   - q: "Will a tow company charge me more because I mentioned I have no insurance?"
     a: "Legally they should not, but in practice some operators adjust their quote based on perceived urgency or payment type. Do not volunteer that you have no insurance upfront. Ask for their standard rate, then give your destination and vehicle type."
 ---
-```
 
 > **Quick Answer:** Without insurance in Phoenix, expect to pay $75 to $125 for a basic hookup fee, plus $5 to $10 per mile after the first few. A local tow across town, say from Ahwatukee to Glendale, can run $175 to $350 out of pocket. After hours or on a weekend, add $50 to $100 on top of that. Get the price in writing before the truck hooks up.
 

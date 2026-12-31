@@ -15,7 +15,6 @@ faq:
   - q: "Does it cost more to tow an AWD or 4WD vehicle in San Diego?"
     a: "Yes, most companies require a flatbed for all-wheel-drive vehicles to avoid drivetrain damage, which adds roughly $15 to $30 on top of the standard hook-up and per-mile fees. Confirm this when you call so there are no surprises when the truck arrives."
 ---
-```
 
 > **Quick Answer:** Local tows in San Diego run $75 to $150 for the first five miles, plus $3 to $5 per mile after that. Long-distance tows (50+ miles) shift to a flat per-mile rate of $4 to $7, putting a 100-mile haul between $400 and $700. After-hours, holiday, and freeway calls add surcharges. Get the total estimated cost confirmed before the truck moves.
 

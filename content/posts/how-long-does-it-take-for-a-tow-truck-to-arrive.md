@@ -18,7 +18,6 @@ faq:
   - q: "Does bad weather make tow trucks harder to reach or just slower to arrive?"
     a: "Both. Ice storms and floods increase the number of calls dramatically while also slowing trucks down on the road. During a major winter event, wait times can realistically hit two to three hours in cities that do not have heavy-duty tow capacity ready to scale up."
 ---
-```
 
 > **Quick Answer:** A tow truck typically arrives in 30 to 60 minutes under normal conditions. In a city during business hours, you might see one in 20 to 30 minutes. At night, in rural areas, or during bad weather, that stretches to 90 minutes or more. AAA and private companies both follow this same rough pattern. Call, get an ETA, then focus on staying safe while you wait.
 

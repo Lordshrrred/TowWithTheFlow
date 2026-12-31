@@ -14,7 +14,6 @@ faq:
   - q: "How long will I typically wait for a tow truck on a highway?"
     a: "In suburban areas, expect roughly 30 to 60 minutes; in rural stretches, waits of 90 minutes or more are common. Call for help as soon as you are safely off the road and away from traffic, since calling early is the single best way to shorten your wait time."
 ---
-```
 
 > **Quick Answer:** The shoulder is one of the most dangerous places to stand near a moving vehicle. Get your car as far right as possible, turn on hazards, and get everyone out of the car and behind the guardrail or up the embankment, away from traffic. Call for a tow immediately. Do not sit in the vehicle waiting. Distance from the travel lanes is the only thing keeping you safe.
 

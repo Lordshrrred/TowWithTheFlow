@@ -15,7 +15,6 @@ faq:
   - q: "Can I choose which shop my car gets towed to with Farmers roadside?"
     a: "Yes, you can direct the tow to a shop of your choosing, but the farther the destination, the more likely you will exceed your dollar limit. Choosing a closer shop reduces or eliminates any out-of-pocket overage."
 ---
-```
 
 > **Quick Answer:** Farmers Insurance roadside assistance does not publish a fixed mileage cap the way some competitors do. Coverage is typically tied to a dollar amount per tow, usually $75 to $100 depending on your policy and state. That dollar limit is what controls how far your car actually gets towed. Call the number on your insurance card to confirm your specific limit before the tow truck hooks up.
 

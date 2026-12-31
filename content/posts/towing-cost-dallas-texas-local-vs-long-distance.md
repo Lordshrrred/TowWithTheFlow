@@ -15,7 +15,6 @@ faq:
   - q: "Is it cheaper to call a tow truck during the day in Dallas?"
     a: "Daytime weekday rates are generally the lowest, with after-hours and weekend calls adding $50 to $100 to your total. Summer months also see higher demand and occasional rate increases, so timing your call during business hours can save you money if your situation is not urgent."
 ---
-```
 
 > **Quick Answer:** A local tow in Dallas (under 10 miles) typically costs $75 to $150 including the hookup fee. Long distance towing runs $3 to $7 per mile on top of that base charge. A 50-mile tow can cost $225 to $475. After-hours, weekend, and freeway calls push the number up. Get a price confirmed before the truck moves your car.
 

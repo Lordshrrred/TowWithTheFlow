@@ -18,7 +18,6 @@ faq:
   - q: "What if my car needs a tow after an accident, not a breakdown?"
     a: "If another driver was at fault, their liability coverage may pay for your tow. If you were at fault and you have collision coverage, that may apply. [This article on who pays towing costs after a not-at-fault accident](/who-pays-towing-costs-after-not-at-fault-accident/) breaks down how that works."
 ---
-```
 
 Your car is dead on the shoulder and you're staring at your GEICO app wondering if you're covered. Here's a straight answer.
 

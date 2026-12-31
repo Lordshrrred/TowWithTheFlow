@@ -18,7 +18,6 @@ faq:
   - q: "Does my car insurance cover the tow if my battery dies?"
     a: "Only if you have roadside assistance added to your policy. Standard liability or even full coverage does not include towing for a breakdown. Check your declarations page or your insurer's app. GEICO, State Farm, and USAA all offer roadside add-ons, but the specifics vary by policy. See [Does GEICO Cover Towing After Breakdown](/does-geico-cover-towing-after-breakdown/) for a breakdown of what that coverage actually pays."
 ---
-```
 
 > **Quick Answer:** A rapid clicking noise when you turn the key almost always means a dead or weak battery. A single loud clunk points to a bad starter. Try a jump start first. If the car still won't start after a jump, you need a tow. Expect to pay $75 to $125 for a local tow under 10 miles, more if you're on a highway or need flatbed service.
 

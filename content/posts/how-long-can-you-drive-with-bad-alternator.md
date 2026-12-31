@@ -18,7 +18,6 @@ faq:
   - q: "My alternator light came on but went off again. Am I okay?"
     a: "No, not necessarily. An intermittent warning light usually means the alternator is failing but hasn't fully given out yet. The voltage may be fluctuating. Get it tested at an auto parts store (most do this free) or a shop before your next long drive. An alternator that's borderline is not one to ignore."
 ---
-```
 
 > **Quick Answer:** With a failing alternator, most drivers get 30 minutes to 2 hours of drive time before the battery drains completely and the car dies. That window shrinks fast if you're running headlights, AC, or the radio. Turn off every non-essential electrical load, drive straight to a shop or safe location, and do not ignore the battery warning light.
 

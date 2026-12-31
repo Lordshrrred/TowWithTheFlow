@@ -14,7 +14,6 @@ faq:
   - q: "Will my roadside assistance or car insurance cover the tow for a transmission problem?"
     a: "Most roadside assistance plans cover towing regardless of the cause, so a transmission issue qualifies the same as a flat tire or dead battery. Call your insurer or roadside provider before paying out of pocket, since many plans include towing with no deductible."
 ---
-```
 
 > **Quick Answer:** No, a slipping transmission on the highway is not safe to keep driving. The risk of total failure, loss of power at speed, or overheating damage grows every mile you push it. Get off at the nearest exit, get the car off the road, and call for a tow. Driving it further almost always turns a repair into a rebuild.
 

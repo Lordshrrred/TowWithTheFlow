@@ -18,7 +18,6 @@ faq:
   - q: "How do I find my exact location to give the tow company?"
     a: "Look for the nearest green milepost marker on the highway edge or the nearest exit sign. If you have GPS on your phone, open Maps and read the coordinates or address from the screen. On your phone's Maps app, a long press on your location will show GPS coordinates you can read to a dispatcher."
 ---
-```
 
 > **Quick Answer:** Get as far off the road as possible, turn on your hazard lights, and keep the kids inside the car with seatbelts on. Do not let children out near traffic, even for a moment. Call 911 if you feel unsafe or cannot reach a tow service. Stay in the car with doors locked until help arrives. Your car is more visible to other drivers than you are standing outside at night.
 

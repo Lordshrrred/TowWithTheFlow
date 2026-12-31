@@ -18,7 +18,6 @@ faq:
   - q: "Is it okay to leave my car on the freeway shoulder overnight?"
     a: "Most state DOTs will ticket or tow an abandoned vehicle within 24 hours, sometimes sooner on high-traffic sections. If you can't get a tow truck that night, call your local highway patrol non-emergency line in the morning and let them know the vehicle is there and help is on the way."
 ---
-```
 
 > **Quick Answer:** Call 911 first if you're in a dangerous spot, then your roadside assistance provider (AAA, your insurance, or a direct tow company). Get as far off the road as possible, turn on hazard lights, and stay in your car with your seatbelt on until help arrives. Do not change the tire yourself on a live freeway at night.
 

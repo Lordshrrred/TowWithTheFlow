@@ -18,7 +18,6 @@ faq:
   - q: "How much does it cost to fix a brake shift interlock solenoid?"
     a: "Parts for a shift interlock solenoid typically run $20 to $60. Labor adds another $50 to $150 depending on how accessible the shifter assembly is in your vehicle. A broken shift cable costs more, usually $200 to $500 parts and labor combined."
 ---
-```
 
 > **Quick Answer:** Your car is stuck in park because of a failed brake shift interlock, a dead or weak battery, or a broken shift cable. First, make sure your foot is firmly on the brake pedal, then look for a small shift lock override slot near the shifter. Insert a key or small flathead screwdriver, push down, and try shifting again. If that fails, you likely need a tow.
 

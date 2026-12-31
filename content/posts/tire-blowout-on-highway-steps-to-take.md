@@ -18,7 +18,6 @@ faq:
   - q: "What should I tell the tow truck dispatcher after a blowout?"
     a: "Give them your direction of travel, the nearest mile marker or exit number, the lane side your car is on, and whether you're on the shoulder or still partially in the lane. That information gets a driver to you faster and tells them what equipment to bring."
 ---
-```
 
 > **Quick Answer:** Grip the wheel firmly with both hands, ease off the gas slowly, do not brake hard, and steer straight until the car slows on its own. Once below 30 mph, gently steer onto the shoulder. Get as far off the roadway as possible, turn on hazard lights, and call for help. Do not attempt to drive on a blown tire.
 

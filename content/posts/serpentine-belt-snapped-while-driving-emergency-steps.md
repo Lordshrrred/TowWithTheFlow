@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if my serpentine belt is about to fail before it snaps?"
     a: "Look for visible cracks, fraying on the edges, or a glazed shiny surface on the ribbed side. A squealing noise at startup, especially in cold or wet weather, is another common warning. Most manufacturers recommend inspection every 30,000 miles and replacement by 100,000 miles regardless of appearance."
 ---
-```
 
 > **Quick Answer:** Pull off the road immediately. A snapped serpentine belt kills your power steering, disables your alternator, and will cause your engine to overheat within minutes once the water pump stops spinning. Turn on your hazards, coast to a safe stop, and do not restart the engine. This car is not driveable. Call a tow.
 

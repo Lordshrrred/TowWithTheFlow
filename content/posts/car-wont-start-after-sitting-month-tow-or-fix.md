@@ -14,7 +14,6 @@ faq:
   - q: "Can I drive the car right away after getting it started with a jump?"
     a: "You should drive it continuously for at least 30 minutes so the alternator has time to recharge the battery. Avoid short trips immediately after, since stopping and restarting before the battery recovers may leave you stranded again."
 ---
-```
 
 > **Quick Answer:** A car that won't start after sitting a month is usually a dead battery. Try a jump start first. If it cranks slowly or not at all, jump it or charge it. If it cranks fine but won't fire, you may have a fuel, spark, or security issue. Most of these are fixable without a tow. But if the engine turns over and nothing happens after two tries, stop cranking and call for help.
 

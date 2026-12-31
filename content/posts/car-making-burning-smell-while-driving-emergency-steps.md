@@ -18,7 +18,6 @@ faq:
   - q: "How much will a tow cost if I have to call one?"
     a: "A local tow typically runs $75 to $150 for the first few miles, with per-mile charges after that. If your car insurance includes roadside assistance or you have AAA, the tow may be covered. Check your policy before you call a private tower."
 ---
-```
 
 > **Quick Answer:** Pull over safely as soon as you can. Turn off the engine. Get everyone out of the car and away from traffic. Do not open the hood if you see smoke coming from it. A burning smell while driving can mean an overheating engine, a dragging brake, burning oil, or an electrical fire. Some of these will strand you. One of them can kill you. Treat it seriously until you know which one you have.
 

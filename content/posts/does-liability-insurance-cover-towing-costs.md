@@ -18,7 +18,6 @@ faq:
   - q: "What's the cheapest way to get a tow right now if I have no coverage?"
     a: "Call your dealership if your car is still under warranty. Some manufacturers include roadside assistance. Otherwise, call a local independent tow company rather than a national dispatch service: you'll often get a lower rate and faster response."
 ---
-```
 
 > **Quick Answer:** Liability insurance covers damage you cause to other people and their property. It does not cover towing or any costs for your own vehicle. To get towing covered by your auto policy, you need either a roadside assistance add-on or comprehensive/collision coverage with a towing benefit. If you have neither, you're paying out of pocket.
 

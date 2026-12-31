@@ -14,7 +14,6 @@ faq:
   - q: "Can I just wait until morning instead of paying for an after-hours tow?"
     a: "Staying in a dark or unfamiliar area for several hours is a much bigger risk than the extra cost of a night tow. An after-hours surcharge is typically $25 to $50 on top of a normal rate, which is a reasonable price to get out of a vulnerable spot quickly. If you have roadside assistance through your insurance, it may cover the cost entirely regardless of the hour."
 ---
-```
 
 Your car just died in a spot you would not have chosen to stop. It is dark, you do not know the area well, and your stress level is climbing. Here is exactly what to do.
 

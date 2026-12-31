@@ -15,7 +15,6 @@ faq:
   - q: "How do I know if my insurance already covers a freeway tow in LA?"
     a: "Check your policy's declarations page or call your insurer directly and ask specifically whether roadside assistance or towing is included and if there is a mileage or dollar cap. Some policies bundle roadside assistance automatically, while others require you to add it as a separate rider, so the answer is not always obvious from the card in your wallet."
 ---
-```
 
 > **Quick Answer:** Get as far right as possible, turn on hazard lights immediately, and exit the vehicle from the passenger side if you're on the shoulder. Call 511 or *399 (Caltrans/Freeway Service Patrol) for free help on LA freeways during peak hours. If you need a tow, have your location ready: mile marker, nearest cross street visible from the overpass, and which freeway and direction.
 

@@ -15,7 +15,6 @@ faq:
   - q: "Can a dead battery permanently damage my power locks?"
     a: "A dead battery on its own is not usually what breaks a lock. Once the battery is jumped or replaced, check that the power locks work. If they still do not work after the battery is restored, there may be a separate electrical fault worth having a mechanic inspect."
 ---
-```
 
 > **Quick Answer:** A dead battery cuts power to your electric door locks. Most cars also have a way to open a door by hand, and your owner's manual shows where it is. Check the door panel for a physical lock tab or pull lever near the window. If you're in the cabin, try the interior door handle while lifting or pressing the manual lock. If you're outside, use your physical key in the door cylinder. If you cannot get out and it is hot, call 911 first.
 

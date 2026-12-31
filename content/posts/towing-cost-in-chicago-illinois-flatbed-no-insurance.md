@@ -19,7 +19,6 @@ faq:
   - q: "If I don't have roadside assistance or insurance, is AAA worth buying right now for this situation?"
     a: "No. AAA requires a waiting period (usually 24 to 72 hours) before you can use towing benefits. You cannot sign up mid-breakdown and use it today. Pay out of pocket this time, then consider [whether AAA or State Farm roadside assistance makes more sense](/state-farm-roadside-assistance-vs-aaa-which-is-better/) for future coverage."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Chicago without insurance runs $100 to $175 for a short local haul, typically 5 miles or less. Longer runs cost $3 to $5 per mile on top of a hook-up fee. Expect higher rates on the expressways, downtown, and anywhere a driver has to battle city traffic. You will pay out of pocket at the time of service. Cash or card, no exceptions.
 

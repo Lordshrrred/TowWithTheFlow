@@ -18,7 +18,6 @@ faq:
   - q: "Does AAA cover lockouts on highways the same as anywhere else?"
     a: "Yes. AAA does not restrict lockout coverage based on your location. Highway, parking lot, or driveway, lockout service is included in all AAA membership tiers. Response time may be longer in remote areas, but the service itself is covered."
 ---
-```
 
 > **Quick Answer:** A roadside lockout service on the highway costs $50 to $150 out of pocket, depending on your location and who you call. If you have AAA, State Farm, GEICO, or Progressive roadside assistance, this is usually covered at no charge. Get yourself off the travel lanes first, then call for help. Do not try to break in yourself on a highway shoulder.
 

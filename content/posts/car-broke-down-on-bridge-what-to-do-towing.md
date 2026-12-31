@@ -14,7 +14,6 @@ faq:
   - q: "How much more does it cost to get towed off a bridge compared to a regular breakdown?"
     a: "Most bridge tows cost between $150 and $300 in a typical metro area, compared to a standard roadside pickup that often runs $75 to $125. The difference comes from a difficulty or bridge premium the driver charges, plus any additional traffic control coordination required before the truck can safely position itself."
 ---
-```
 
 > **Quick Answer:** Stay in your car with seatbelt on unless there is a fire or structural hazard. Turn on hazard lights immediately. Call 911 first, then a tow truck. Do not stand on the bridge deck. Bridges have no safe shoulder in most cases, traffic is fast and close, and the margin for error is zero. Get professional help before you do anything else.
 

@@ -15,7 +15,6 @@ faq:
   - q: "How long does it take for a tow truck to arrive in Denver?"
     a: "Under normal conditions, most Denver tow companies arrive within 30 to 60 minutes. During active snowstorms or rush hour on I-25 or I-70, wait times can stretch to two hours or more, so calling as early as possible makes a real difference."
 ---
-```
 
 > **Quick Answer:** A tow truck in Denver typically costs $75 to $125 for a local tow under 10 miles. Add $3 to $7 per mile beyond that. After-hours, weekend, and winter surcharges can push a basic call to $150 to $250 or more. If you broke down in the foothills or on I-70 in the mountains, expect the high end of that range or higher.
 

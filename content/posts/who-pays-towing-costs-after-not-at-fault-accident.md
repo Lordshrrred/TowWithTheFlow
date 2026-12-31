@@ -18,7 +18,6 @@ faq:
   - q: "How long does it take to get reimbursed for towing after a not-at-fault accident?"
     a: "If the at-fault insurer accepts liability quickly, reimbursement can come within one to two weeks. If liability is disputed, it can drag out months. Filing through your own insurer first and letting subrogation handle recovery is usually the faster path to getting your money back."
 ---
-```
 
 > **Quick Answer:** The at-fault driver's liability insurance is supposed to cover your towing cost after a crash that wasn't your fault. In practice, you may need to pay out of pocket first, then get reimbursed. If their insurer stalls, your own collision or comprehensive coverage can step in, and you can later recover that cost through subrogation. Keep every receipt.
 

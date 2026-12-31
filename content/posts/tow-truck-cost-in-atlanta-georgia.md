@@ -15,7 +15,6 @@ faq:
   - q: "Will a GDOT free patrol tow get my car all the way to a repair shop?"
     a: "No, GDOT service patrols will only push or move your vehicle to the nearest safe exit point at no charge. You will need to call a private towing company to complete the haul to your shop of choice."
 ---
-```
 
 > **Quick Answer:** In Atlanta, expect to pay $75 to $125 for the hookup fee plus $3 to $7 per mile. A short in-city tow of 5 to 10 miles runs $90 to $195. A longer haul, say from I-285 to a shop in Marietta or Decatur, can hit $250 to $400. Rush hour on the Connector adds wait time that some companies bill separately.
 

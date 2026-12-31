@@ -15,7 +15,6 @@ faq:
   - q: "Why is my tow quote higher than what I expected based on the per-mile rate I was given?"
     a: "The per-mile rate is only part of the total. Hook-up fees, after-hours surcharges, and winter weather surcharges are added on top, which is why the final bill can look much higher than the mileage alone would suggest. Always ask for the full estimated total before the truck is dispatched."
 ---
-```
 
 > **Quick Answer:** Flatbed towing in Denver typically costs $125–$175 for a local drop (under 10 miles), with rates climbing to $250–$350 or more for longer hauls across the metro or into the foothills. Expect a $75–$125 hook-up fee plus $4–$7 per mile. Demand, time of day, and your exact location all move the number. Get a price confirmed before you say yes.
 

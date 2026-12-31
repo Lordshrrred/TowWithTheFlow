@@ -18,7 +18,6 @@ faq:
   - q: "Will AAA tow my car with a snapped timing chain?"
     a: "Yes. AAA responds to mechanical breakdowns, not just accidents. Depending on your membership level, they will tow you a set number of miles for free and charge a per-mile rate beyond that."
 ---
-```
 
 > **Quick Answer:** You cannot drive a car with a snapped timing chain. The engine will not run, and if it did run briefly, the damage would be catastrophic. Valves and pistons lose synchronization the moment the chain breaks, often bending valves or cracking pistons on interference engines. Shut the car off immediately if it is still running, get it off the road, and call a tow.
 

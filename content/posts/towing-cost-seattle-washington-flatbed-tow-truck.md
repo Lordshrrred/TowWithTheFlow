@@ -19,7 +19,6 @@ faq:
   - q: "If my car breaks down near Snoqualmie Pass on the way out of Seattle, does that count as a Seattle tow?"
     a: "No. Once you're past North Bend on US-2 or I-90 heading east, you're in mountain pass territory and towing costs change significantly. Mileage fees stack up fast and not all Seattle operators dispatch that far. Read more about what that scenario costs: [Towing Cost Seattle Mountain Pass Breakdown](/towing-cost-seattle-mountain-pass-breakdown/)."
 ---
-```
 
 > **Quick Answer:** A flatbed tow truck in Seattle typically runs $125 to $250 for a local tow under 10 miles. Hookup fees alone average $75 to $100, with per-mile rates of $4 to $7 after that. If you're stuck on I-5 through downtown or on the viaduct replacement corridor near SR-99, expect add-ons for traffic delays and difficult access. After hours, weekends, and AWD or low-clearance vehicles push costs toward the top of that range fast.
 

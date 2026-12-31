@@ -14,7 +14,6 @@ faq:
   - q: "Does my roadside assistance cover a flatbed tow after brake failure?"
     a: "Many policies do cover towing but cap reimbursement at $50 to $100, which may fall short of flatbed rates. Check your policy limits before calling a private tow company so you know what you will owe out of pocket."
 ---
-```
 
 > **Quick Answer:** Pump the brake pedal rapidly to build pressure. Downshift to slow the car. Use the parking brake gradually, not all at once. Steer toward a safe stop: grass, a runoff lane, or a guardrail as a last resort. Once stopped, do not drive the car. Call a tow truck. A vehicle with failed brakes cannot be safely driven to a shop.
 

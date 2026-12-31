@@ -18,7 +18,6 @@ faq:
   - q: "What should I keep in my car specifically for night breakdowns in unfamiliar areas?"
     a: "At minimum: a portable USB battery pack for your phone, LED road flares (they do not expire like chemical flares), a basic first aid kit, a car escape tool with a seatbelt cutter and window breaker, and a written list of emergency contacts in case your phone dies."
 ---
-```
 
 > **Quick Answer:** Get off the road as far as possible, turn on your hazard lights immediately, and stay in your locked car unless you smell smoke or fuel. Call 911 if you feel unsafe, then call a tow. Text your location to someone you trust. Do not stand behind or beside your car on any road. Your top priority is not getting hit by another vehicle.
 

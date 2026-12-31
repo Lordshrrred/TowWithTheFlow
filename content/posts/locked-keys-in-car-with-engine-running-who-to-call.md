@@ -18,7 +18,6 @@ faq:
   - q: "Can I unlock my car remotely using an app if the engine is running?"
     a: "Yes, if your vehicle is 2015 or newer and you set up the manufacturer's connected services app before this happened. Ford Pass, MyChevrolet, Hyundai BlueLink, and several others allow remote door unlock from your phone. If you never activated the app, it will not work now, but it is worth trying."
 ---
-```
 
 > **Quick Answer:** Call a locksmith or your roadside assistance provider first. A locksmith can reach you in 20 to 45 minutes and open the car without damage. If you have AAA, GEICO, State Farm, or Progressive roadside assistance, a lockout is almost always covered at no extra cost. Do not break a window unless a person or pet is trapped inside in dangerous heat.
 

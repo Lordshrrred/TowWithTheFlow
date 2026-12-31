@@ -18,7 +18,6 @@ faq:
   - q: "Should I disconnect the battery while I wait for things to dry out?"
     a: "Only if you see visible signs of a short, like sparking or a burning smell near the fuse box. Otherwise, leave the battery connected. Disconnecting resets ECU memory and can complicate diagnosis later."
 ---
-```
 
 > **Quick Answer:** Rain can short out ignition components, soak a distributor or spark plug wires, corrode battery terminals, or trip a ground fault that kills power to the starter. Try this in order: check battery terminals for corrosion, look for standing water in the engine bay, let the engine compartment air dry with the hood up 10 to 15 minutes, then attempt a restart. If it still won't fire, you likely need a mechanic or a tow.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Does calling 911 get me a free tow?"
     a: "No. Police can call a tow truck to clear a hazard, but you still pay for the tow. In some cases, a police-dispatched company charges more than one you called yourself, and you have less ability to shop around."
 ---
-```
 
 > **Quick Answer:** Without insurance, expect to pay $75 to $125 for a standard local tow under 5 miles, plus $3 to $7 per mile after that. A 10-mile tow typically runs $100 to $200. A long-distance tow of 50 miles or more can reach $400 to $600. After-hours calls, flatbed requirements, and urban markets all push prices higher. Get the rate confirmed before they hook up your car.
 

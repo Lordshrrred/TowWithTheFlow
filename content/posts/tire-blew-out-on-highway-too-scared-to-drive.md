@@ -14,7 +14,6 @@ faq:
   - q: "What if I do not have roadside assistance coverage through my insurance or AAA?"
     a: "You can still call a private tow company or mobile tire service directly, and they will come to you for a flat fee. Expect to pay roughly $75 to $125 for a tow hookup plus mileage, or $50 to $100 for a mobile tire change, paid out of pocket at the time of service."
 ---
-```
 
 > **Quick Answer:** Do not drive on a blown tire. If you already pulled over, you made the right call. Turn on your hazard lights, stay in the car if traffic is close, and call for roadside help. A tow or tire change service can come to you. You do not need to drive anywhere. Staying put is the correct decision.
 

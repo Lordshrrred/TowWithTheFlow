@@ -15,7 +15,6 @@ faq:
   - q: "Are there free towing options on Dallas highways I should try before paying out of pocket?"
     a: "TxDOT runs a free Incident Management program on major DFW interstates, where roving patrol trucks help disabled vehicles during peak hours. Call 511 or 911 to request assistance if you are stuck on a highway like I-35, I-30, or I-635. This service is limited to moving you to a nearby safe exit, not delivering your car to a shop."
 ---
-```
 
 > **Quick Answer:** In Dallas, a local tow with no insurance runs $75 to $125 for the hookup plus $3 to $5 per mile. A 5-mile tow lands around $100 to $150. A 20-mile tow hits $150 to $225. Rates go up 10 to 25 percent nights, weekends, and holidays. Get a price confirmed before the truck moves your car.
 

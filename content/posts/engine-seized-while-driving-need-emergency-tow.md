@@ -18,7 +18,6 @@ faq:
   - q: "What information should I give the tow company when I call?"
     a: "Your exact location (mile marker, exit number, cross street, or GPS coordinates from your phone), the year, make, model, and drivetrain type (front-wheel, rear-wheel, or all-wheel drive), and the fact that you need a flatbed because the engine is seized. AWD and 4WD vehicles especially require flatbed transport."
 ---
-```
 
 > **Quick Answer:** Pull over immediately and shut the engine off if it hasn't already died. Do not try to restart it. A seized engine means internal metal parts have stopped moving, either from oil starvation, overheating, or a thrown rod. The car cannot be driven. You need a flatbed tow truck, not a wheel-lift, because dragging a seized drivetrain on its wheels can damage the transmission or axle. Call for a tow now.
 

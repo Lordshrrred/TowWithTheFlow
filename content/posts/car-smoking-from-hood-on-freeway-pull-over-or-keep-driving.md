@@ -18,7 +18,6 @@ faq:
   - q: "How long does it take for an engine to be destroyed if I keep driving with smoke coming out?"
     a: "It varies by cause, but an engine running severely overheated can suffer permanent damage to the cylinder head or pistons in as little as three to five minutes. Some engines will seize entirely and stop moving. There is no safe distance to push it."
 ---
-```
 
 > **Quick Answer:** Pull over immediately. Hood smoke on the freeway is never a "wait and see" situation. White smoke usually means coolant burning off from an overheating engine. Blue or black smoke points to oil or fuel problems. Any of these can escalate to a seized engine or fire within minutes of continued driving. Get to the right shoulder, shut the engine off, and call for a tow.
 

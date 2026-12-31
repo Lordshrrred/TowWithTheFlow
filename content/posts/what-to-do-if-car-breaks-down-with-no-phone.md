@@ -18,7 +18,6 @@ faq:
   - q: "What if my car breaks down and I have kids with me and no phone?"
     a: "Get everyone out and behind a guardrail or away from the travel lanes immediately. Kids make you a higher priority to anyone who stops, and most motorists will stop faster when they see children. Flag down the first person you can and ask them to call 911. Your location and the fact that children are present will move you to the top of any dispatch queue. [More guidance on breaking down with kids is here.](/car-broke-down-with-kids-in-the-car-at-night-what-to-do/)"
 ---
-```
 
 Your car just died and your phone is dead, lost, or has no signal. Here is what to do right now.
 

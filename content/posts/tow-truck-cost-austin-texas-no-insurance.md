@@ -15,7 +15,6 @@ faq:
   - q: "Does not having car insurance affect whether a tow truck will come out to help me?"
     a: "No, tow companies will respond whether you have insurance or not. The difference is that you pay the full invoice directly to the driver instead of filing a claim, so confirming the total quote before they arrive is more important when you are paying out of pocket."
 ---
-```
 
 Your car is stuck in Austin and you have no roadside assistance, no insurance coverage, and no idea what this is going to cost. Here are the numbers and your fastest path to getting moving again.
 

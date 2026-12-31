@@ -18,7 +18,6 @@ faq:
   - q: "What should I do if my car is smoking or overheating while I'm waiting for the tow?"
     a: "Get everyone out of the vehicle immediately and move away from the car, especially if you see smoke from the engine bay or smell burning. Do not open the hood if you see steam. [Car Overheating White Smoke: When You Need a Tow Truck Right Now](/car-overheating-white-smoke-tow-truck-needed/) walks through exactly what to do while you wait in that situation."
 ---
-```
 
 > **Quick Answer:** Most tow trucks arrive within 30 to 90 minutes under normal conditions. Peak hours, bad weather, rural roads, and high-demand events can push that to 2 to 3 hours or longer. If you're on a high-speed highway shoulder, that wait becomes a genuine safety issue. Know your options before you call, and know what to do while you wait.
 

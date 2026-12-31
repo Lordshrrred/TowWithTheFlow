@@ -18,7 +18,6 @@ faq:
   - q: "The blowout also damaged my fender and wheel well. Does insurance cover that?"
     a: "Collision coverage will cover vehicle damage caused by a tire blowout if you hit something, like a guardrail. Comprehensive may cover it if road debris caused the blowout. A straight blowout with no collision is trickier and often falls on you unless you have specific tire and wheel protection added to your policy. Document all damage with photos before the tow."
 ---
-```
 
 > **Quick Answer:** Call your roadside assistance provider first: AAA, your insurance company's roadside line, or a local tow truck. If you have no coverage, search "tow truck near me" and call directly. While you wait, get everyone out of the car and behind the guardrail. A blown-out tire that won't roll means you need a tow, not a spare swap. Do not attempt to change it in a live traffic lane.
 

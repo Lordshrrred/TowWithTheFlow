@@ -18,7 +18,6 @@ faq:
   - q: "Does my insurance cover towing off a one way street in a city?"
     a: "Roadside assistance coverage under most policies covers the tow regardless of where you broke down. Check your policy's per-incident limit. If you carry [GEICO roadside assistance](/does-geico-cover-towing-after-breakdown/) or a similar add-on, the location type does not usually affect coverage as long as the vehicle is on a public road."
 ---
-```
 
 > **Quick Answer:** Put your hazards on immediately. If your car can roll, shift to neutral and push it to the curb with help from bystanders. If it can't move, stay inside with your seatbelt on, call 911 to report the blockage, then call a tow truck. On a one way street, traffic behind you has nowhere to go, so getting help dispatched fast is the priority.
 

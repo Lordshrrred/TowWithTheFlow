@@ -15,7 +15,6 @@ faq:
   - q: "Will a regular mechanic shop be open to receive my car if I get towed after midnight?"
     a: "Most shops will not have staff available, but many allow after-hours drop-offs in a secure lot. Confirm this with your destination shop before the tow, and ask the tow operator whether the lot charges storage fees for vehicles left overnight."
 ---
-```
 
 You broke down in Phoenix at night, you have no roadside coverage, and you need a tow. Here is what it is actually going to cost you and how to handle it without getting taken.
 

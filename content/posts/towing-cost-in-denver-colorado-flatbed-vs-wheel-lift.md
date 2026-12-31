@@ -15,7 +15,6 @@ faq:
   - q: "Will my car insurance cover the difference between a wheel lift and a flatbed tow?"
     a: "It depends on your policy. Some roadside assistance coverage caps reimbursement at a flat dollar amount that may not fully cover flatbed pricing, so confirm your limit with your insurer before authorizing the tow to avoid an unexpected out-of-pocket charge."
 ---
-```
 
 > **Quick Answer:** In Denver, a wheel lift tow runs roughly $75 to $125 for a local drop within 5 miles, then $3 to $5 per additional mile. A flatbed costs $100 to $150 for the same short haul, with per-mile rates of $4 to $7. All-wheel-drive vehicles, lowered cars, and anything that cannot roll freely need a flatbed. For a 10-mile tow across town, budget $115 to $200 depending on truck type and time of day.
 

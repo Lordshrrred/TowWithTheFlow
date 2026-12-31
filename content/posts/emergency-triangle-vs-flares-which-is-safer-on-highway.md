@@ -18,7 +18,6 @@ faq:
   - q: "Do LED emergency road flares replace both traditional flares and triangles?"
     a: "For most drivers, yes. A set of LED emergency discs gives you visibility in rain and darkness without combustion risk, they recharge via USB on many models, and they run for hours. They do not have the raw burn intensity of a traditional flare in extreme fog, but for the overwhelming majority of highway breakdowns, LED discs are the single best tool to keep in your car."
 ---
-```
 
 > **Quick Answer:** Reflective triangles are safer for most highway breakdowns. They last indefinitely, create no fire risk, and can be placed near fuel leaks without danger. Road flares burn brighter and are more visible in heavy rain or fog, but they ignite, they burn out, and they can start fires near spilled gas. Keep triangles in the car as your standard tool. Carry flares only if you drive in rural or low-visibility areas where extra intensity matters.
 

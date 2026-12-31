@@ -18,7 +18,6 @@ faq:
   - q: "What if a locksmith damages my door or lock trying to get in?"
     a: "A reputable locksmith carries liability insurance that covers incidental damage. Get their name, company, and insurance information before they start. If damage occurs and they refuse to cover it, you can file a complaint with your state's contractor licensing board."
 ---
-```
 
 > **Quick Answer:** Roadside assistance is almost always cheaper for a lockout. If you have AAA, your insurer's roadside add-on, or a credit card with roadside benefits, a lockout call costs you nothing or a small dispatch fee. A standalone locksmith runs $75 to $150 for a standard lockout, and more on nights and weekends. Use what you already pay for before you open your wallet.
 

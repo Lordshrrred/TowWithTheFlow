@@ -18,7 +18,6 @@ faq:
   - q: "Should I call 911 if my car is stuck in mud?"
     a: "Call 911 only if you or a passenger is injured, if the vehicle is blocking traffic and creating a collision hazard, or if conditions are worsening rapidly, like rising water. For a stable vehicle stuck on the shoulder, a tow company or roadside assistance line is the right call. 911 dispatchers will redirect non-emergency vehicle recoveries to local towing anyway."
 ---
-```
 
 > **Quick Answer:** Call a tow truck or roadside assistance service first. A standard tow company can handle most mud situations, but deep or off-road mud may need a recovery specialist with a winch. If you have AAA, your insurer's roadside line, or a roadside add-on through GEICO or Progressive, call them before paying out of pocket. Getting pulled out of mud typically runs $75 to $200 depending on how stuck you are.
 

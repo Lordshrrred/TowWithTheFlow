@@ -18,7 +18,6 @@ faq:
   - q: "If my car starts after a jump, how far can I safely drive?"
     a: "Drive directly to a shop or auto parts store for a battery test. Most auto parts chains test batteries for free. Do not park it and come back later expecting it to start again."
 ---
-```
 
 > **Quick Answer:** A rapid clicking noise in cold weather usually means your battery is too weak to crank the engine. Cold temperatures slow the chemical reaction inside the battery, cutting available power. A single loud click points to a failed starter solenoid. Try a jump start first. If the car starts and then dies again shortly after, the battery or alternator is the real problem.
 

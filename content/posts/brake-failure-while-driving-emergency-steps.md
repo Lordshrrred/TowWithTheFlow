@@ -14,7 +14,6 @@ faq:
   - q: "Will using the parking brake to stop the car damage it?"
     a: "Applying it gradually will slow you without major damage, but slamming it hard can lock the rear wheels and cause a spinout. Keep steady, increasing pressure and be ready to ease off if the rear of the car starts to slide."
 ---
-```
 
 > **Quick Answer:** Pump the brake pedal rapidly to rebuild hydraulic pressure. If that fails, downshift through the gears to scrub speed, apply the parking brake slowly and steadily, and steer toward an escape route like a shoulder, uphill grade, or grass median. Do not turn off the engine until you are stopped. Get the car towed. Do not drive it again until a mechanic confirms the cause.
 

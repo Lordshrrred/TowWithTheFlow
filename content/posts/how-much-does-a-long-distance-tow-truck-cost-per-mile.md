@@ -18,7 +18,6 @@ faq:
   - q: "Can I negotiate the per-mile rate with a tow company?"
     a: "Yes, especially for planned long-distance moves where the car is safely parked. Operators prefer steady work over dead time, so calling on a weekday morning and offering flexibility on pickup time gives you real leverage. Asking for a flat total rather than a per-mile calculation also works in your favor sometimes."
 ---
-```
 
 > **Quick Answer:** Long distance towing typically runs $2 to $4 per mile, plus a hookup fee of $35 to $100. A 100-mile tow lands around $250 to $500 before extras. A 300-mile tow can easily hit $700 to $1,300. Flatbed transport, oversized vehicles, and remote pickup locations all push the number higher. Get at least two quotes before you commit.
 

@@ -15,7 +15,6 @@ faq:
   - q: "Will roadside assistance cover me if I break down in the mountains west of Denver?"
     a: "Most plans will still dispatch help, but pay-per-use providers and direct tow companies often add a terrain surcharge and extra mileage fees in the foothills and mountain areas. Expect to pay 20-30% more than you would for the same service inside the metro, and confirm the total price before agreeing to anything."
 ---
-```
 
 # How Much Does Roadside Assistance Cost in Denver Colorado
 

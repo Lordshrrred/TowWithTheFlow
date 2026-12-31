@@ -19,7 +19,6 @@ faq:
   - q: "How long will it take for a tow truck to reach me in San Diego?"
     a: "In most San Diego neighborhoods and along major corridors like I-5 or I-15, expect 30 to 60 minutes. Congested periods on the 163 near Balboa Park or on I-8 near the Mission Valley merge can stretch that. For a broader look at wait times, see [How Long Does It Take for a Tow Truck to Arrive](/how-long-does-it-take-for-a-tow-truck-to-arrive/)."
 ---
-```
 
 > **Quick Answer:** In San Diego, most tow companies charge a hook-up fee of $75 to $125, then $3 to $7 per mile on top of that. A short local tow of 5 miles runs $90 to $160. A longer haul from the I-8 corridor out to El Cajon or from Mission Valley up to Mira Mesa can push $150 to $250 or more. Always get the per-mile rate confirmed before the truck hooks up.
 

@@ -14,7 +14,6 @@ faq:
   - q: "How do I move my car out of the intersection if I am alone with no one to steer?"
     a: "Open the driver's door, place one hand on the steering wheel to guide it, and push from the door frame with your other hand and your body weight. Move toward the nearest curb or parking lot entrance, keeping the wheel aimed where you want to go."
 ---
-```
 
 > **Quick Answer:** Put the car in neutral and push it to the curb or a parking lot. Turn on your hazard lights immediately. Try restarting once you're clear of traffic. If it won't start after two or three attempts, stop cranking. Check for a dead battery, empty fuel tank, or failed fuel pump. If nothing obvious shows up, call for a tow.
 

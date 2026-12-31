@@ -19,7 +19,6 @@ faq:
   - q: "Is towing more expensive from the Seattle mountains or passes?"
     a: "Yes, significantly. A breakdown on US-2 near Stevens Pass or on I-90 near Snoqualmie Pass involves long distances, difficult terrain, and specialized equipment. Those tows can run $400 to $800 or more. See [Towing Cost Seattle Mountain Pass Breakdown](/towing-cost-seattle-mountain-pass-breakdown/) for specifics."
 ---
-```
 
 > **Quick Answer:** A local tow in Seattle runs $75 to $175 for the first five miles, with a per-mile rate of $3 to $7 after that. Flatbed trucks, after-hours calls, and pickups from tight spots like a Capitol Hill parking garage or a breakdown on I-5 through downtown will push the number higher. Expect $150 to $250 for most real-world tows within the city.
 

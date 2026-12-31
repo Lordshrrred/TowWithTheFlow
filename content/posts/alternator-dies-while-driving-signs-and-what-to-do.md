@@ -18,7 +18,6 @@ faq:
   - q: "Is it the battery or the alternator causing my car to die while driving?"
     a: "A dead battery causes a no-start condition when the car is parked. If the car starts fine but dies while you are driving, the alternator is almost always the culprit because it is the only component responsible for maintaining charge while the engine runs. A mechanic can confirm with a simple load test on both components."
 ---
-```
 
 > **Quick Answer:** A dying alternator will dim your headlights, flicker your dashboard lights, and trigger the battery warning light before the car goes dead. You have minutes, not hours. Turn off every non-essential electrical load, get to the right shoulder or nearest exit immediately, and call for a tow. Do not attempt to restart the car once it stalls.
 

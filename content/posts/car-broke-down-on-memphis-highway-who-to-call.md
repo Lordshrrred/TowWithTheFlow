@@ -19,7 +19,6 @@ faq:
   - q: "Will my auto insurance cover the tow if I have roadside assistance on my policy?"
     a: "Most roadside assistance add-ons cover one tow per incident up to a set mileage limit, typically 15 to 25 miles. Check your declarations page or call your insurer while you wait for the truck. Anything beyond the covered miles usually comes out of pocket."
 ---
-```
 
 Your car just died on a Memphis highway. Traffic is moving, it's hot, and you need to know who to call right now, not after reading a five-paragraph intro.
 

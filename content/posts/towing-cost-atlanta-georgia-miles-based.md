@@ -15,7 +15,6 @@ faq:
   - q: "Does my car insurance cover towing in Atlanta, or do I have to pay out of pocket?"
     a: "Many policies through providers like GEICO, State Farm, Allstate, and AAA include towing benefits that cover 10 to 25 miles at no cost to you. Call your insurer or roadside assistance provider while you wait for the truck, before agreeing to any cash rate."
 ---
-```
 
 > **Quick Answer:** In Atlanta, expect to pay a hook-up fee of $75 to $125, plus $3 to $7 per mile towed. A 10-mile tow typically runs $105 to $195. A 30-mile tow to a dealership or preferred shop can hit $250 to $335. Flatbeds, after-hours calls, and I-285 corridor pickups push rates toward the top of those ranges.
 

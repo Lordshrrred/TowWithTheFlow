@@ -19,7 +19,6 @@ faq:
   - q: "What information should I have ready when I call for help?"
     a: "Garage name and street address, the level or floor you are parked on, your stall number if marked, your car make, model, and year, and whether the battery is completely dead or just slow to crank. That last detail tells the tech whether to bring a jump pack or plan for a full battery swap."
 ---
-```
 
 > **Quick Answer:** Call a mobile jump-start service or roadside assistance provider, not a tow truck. Most garages in Denver, including multi-story structures downtown and at Denver Pavilions or Cherry Creek Shopping Center, are too low-clearance for a flatbed. A mobile service can reach you in 30 to 60 minutes, jump-start or swap your battery on the spot, and get you out without a tow at all.
 

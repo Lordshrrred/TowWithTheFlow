@@ -18,7 +18,6 @@ faq:
   - q: "Will roadside assistance help with a stuck door if the car itself isn't broken down?"
     a: "Some plans cover it under lockout service, especially if accessing the interior handle is the issue. Call your provider and describe it as a lockout-type situation. AAA technicians in particular carry tools to manipulate door latches. If you're paying out of pocket, a mobile locksmith is usually faster and cheaper than a tow for this specific problem. See [locked keys in car on highway: roadside help cost](/locked-keys-in-car-on-highway-roadside-help-cost/) for cost expectations."
 ---
-```
 
 > **Quick Answer:** Pull the interior door handle firmly and hold it while pushing the door outward with your shoulder. If that fails, try the child lock switch on the door edge, roll down the window and use the exterior handle, or climb out through another door. If you're on a highway shoulder, exit toward the guardrail side, away from traffic. Do not stay trapped in the car longer than necessary.
 

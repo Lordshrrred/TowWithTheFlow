@@ -18,7 +18,6 @@ faq:
   - q: "Is Progressive's towing limit higher if my car is totaled in an accident?"
     a: "If the tow follows a covered accident, it may fall under your collision or comprehensive claim rather than your roadside add-on, and the reimbursement rules differ. Ask your claims adjuster specifically which coverage is paying the tow."
 ---
-```
 
 > **Quick Answer:** Progressive's Roadside Assistance add-on covers towing up to a set dollar limit per incident, typically $75 to $100 for basic plans. If your tow costs more than your limit, you pay the difference out of pocket. The exact cap on your policy depends on which tier you selected and your state. Check your declarations page now, before you need a tow.
 

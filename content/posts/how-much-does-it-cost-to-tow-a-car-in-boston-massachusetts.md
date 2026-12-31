@@ -19,7 +19,6 @@ faq:
   - q: "How do I find a reputable tow company in Boston without getting overcharged?"
     a: "Call two or three companies and ask for a quote including the hook-up fee and per-mile rate before anyone rolls a truck. Check that the company is licensed in Massachusetts. If your insurer has a preferred provider list, start there, those companies have agreed to controlled rates."
 ---
-```
 
 > **Quick Answer:** A local tow in Boston runs $75 to $175 for the first 5 miles, with most drivers paying $100 to $150 for a standard wheel-lift truck in the city. Flatbeds cost more, usually $125 to $200 for the same distance. On I-93, the Mass Pike (I-90), or the Southeast Expressway, expect towing fees to climb fast once per-mile charges kick in, typically $3 to $6 per mile after the base hook-up fee.
 

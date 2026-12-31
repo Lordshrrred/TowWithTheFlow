@@ -18,7 +18,6 @@ faq:
   - q: "What if the tow truck arrives and charges more than my card covers?"
     a: "You pay the balance directly to the driver, usually by card or cash. Get an itemized receipt, note the exact mileage, and contact your card issuer if the charge seems inflated. Some issuers will assist with disputes on roadside services billed through their network."
 ---
-```
 
 > **Quick Answer:** Most credit cards with roadside assistance do cover towing, but coverage varies sharply by card. Some cards pay the full tow cost as a free benefit. Others work as dispatch services only, meaning they find you a truck but charge your card for the actual bill. Check your card's benefits guide before you assume you're covered.
 

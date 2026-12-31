@@ -18,7 +18,6 @@ faq:
   - q: "Can cold weather cause temporary transmission slipping that goes away on its own?"
     a: "Yes, thick cold fluid can cause a brief slip at startup in low temperatures. This should clear up within a minute or two of gentle driving as the fluid warms. If slipping continues past the warm-up period or happens at operating temperature, it is not a cold-weather issue."
 ---
-```
 
 > **Quick Answer:** Yes, pull over now if your transmission is slipping repeatedly, the engine is revving high while the car barely moves, or you smell burning. A slipping transmission can fail completely with no warning, leaving you stranded in a live lane. Get to a safe stop, turn on your hazards, and call a tow. Driving further risks destroying the transmission entirely, turning a repair into a replacement.
 

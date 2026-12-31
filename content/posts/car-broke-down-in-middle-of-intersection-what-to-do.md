@@ -14,7 +14,6 @@ faq:
   - q: "Will my insurance cover a tow if my car breaks down in an intersection?"
     a: "It depends on your policy. Many standard auto insurance plans include roadside assistance as an add-on, but not by default. Check your coverage before an emergency happens, and look into standalone roadside assistance plans if you are not already covered."
 ---
-```
 
 > **Quick Answer:** Put your hazards on immediately. If the car will roll, shift to neutral and push or steer it to the nearest curb or parking lot. If it won't move, get out on the passenger side away from traffic and stand behind a barrier. Call 911 first if traffic is dangerous, then call a tow truck. Do not stand between your car and moving vehicles.
 

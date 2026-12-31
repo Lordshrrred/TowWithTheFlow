@@ -18,7 +18,6 @@ faq:
   - q: "Is it safe to leave my car in the parking garage while I wait for help?"
     a: "Yes. A parking garage is one of the better places to break down because you're off the road, out of weather, and not creating a traffic hazard. Lock the car, keep your valuables with you, and wait near the vehicle so you can flag down the technician when they arrive."
 ---
-```
 
 > **Quick Answer:** A dead battery in a parking garage usually does not require a tow. A jump start call costs $50 to $100 out of pocket, or it's free with roadside coverage. If your battery is truly dead and won't hold a charge, a tow from a garage to a shop runs $75 to $150 for a local haul. The tight clearances inside garages can add a difficulty fee of $25 to $50 on top of that.
 

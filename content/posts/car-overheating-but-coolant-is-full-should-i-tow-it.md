@@ -18,7 +18,6 @@ faq:
   - q: "Will my roadside assistance cover the tow if the car is not broken down but just overheating?"
     a: "Yes. An overheating vehicle that cannot safely be driven is a covered breakdown under virtually every roadside assistance plan, including AAA, GEICO, Progressive, and State Farm. You do not need the engine to be fully seized or non-starting to qualify."
 ---
-```
 
 > **Quick Answer:** Yes, tow it. A full coolant reservoir with an overheating engine means the cooling system has a deeper failure, such as a blown head gasket, a stuck thermostat, a failed water pump, or a blocked radiator. Driving further cooks the engine. Pull over safely, shut it off, and call a tow. Do not let it cool and try to drive it to the shop yourself.
 

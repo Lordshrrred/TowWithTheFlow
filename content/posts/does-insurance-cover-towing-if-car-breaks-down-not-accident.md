@@ -18,7 +18,6 @@ faq:
   - q: "Can I add roadside assistance to my policy after my car already broke down?"
     a: "No. You cannot add coverage mid-breakdown and then use it immediately. Insurers treat that as a pre-existing incident. Add it before you need it, the same way you would not buy flood insurance while your basement is flooding."
 ---
-```
 
 > **Quick Answer:** Standard liability insurance does not cover breakdown towing. You need either a roadside assistance add-on or comprehensive coverage with towing included. Check your policy's declarations page for "roadside assistance," "emergency road service," or "towing and labor." If you have AAA, that covers it regardless of your auto policy. Without one of these, you are paying out of pocket.
 

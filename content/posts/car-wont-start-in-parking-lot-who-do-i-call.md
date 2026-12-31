@@ -18,7 +18,6 @@ faq:
   - q: "Can I call 911 if my car won't start in a parking lot?"
     a: "Only if there is a genuine emergency, like a medical situation or safety threat. A no-start in a parking lot is a roadside assistance call, not a 911 call. Dispatchers need that line clear for real emergencies."
 ---
-```
 
 > **Quick Answer:** Call your roadside assistance provider first, whether that's AAA, your insurance company's hotline, or a plan through your car manufacturer. No coverage? Call a local tow company directly. Before you dial anyone, try one jump-start attempt if someone nearby can help. A dead battery is the most common cause, and a jump takes five minutes. If the car still won't start, you need a tow.
 

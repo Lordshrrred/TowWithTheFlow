@@ -18,7 +18,6 @@ faq:
   - q: "How long does a replacement car battery typically last in cold climates?"
     a: "Three to five years is the typical lifespan. Cold climates shorten that because the battery works harder every winter. If yours is past three years and struggled this morning, have it load-tested at any auto parts store. Most do it free, and it tells you exactly how much life is left."
 ---
-```
 
 > **Quick Answer:** On a cold morning, a dead or weak battery is the most likely cause. If you turn the key and hear rapid clicking or nothing at all, try a jump start first. If the engine cranks slowly but won't fire, it could still be the battery or a bad starter. If it cranks normally but won't run, the battery is probably fine and you're dealing with a fuel or ignition problem instead.
 

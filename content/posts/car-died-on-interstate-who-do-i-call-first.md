@@ -18,7 +18,6 @@ faq:
   - q: "Is it safe to accept a tow from a truck that pulls up without being called?"
     a: "Be cautious. Some unsolicited tow trucks at breakdowns are legitimate highway service patrols, but others are predatory operators who overcharge and take your car to a lot you did not choose. If a truck shows up unbidden, ask where they will take the car and get the price in writing before agreeing. [Here is what you need to know about tow trucks that show up without being called](/car-accident-tow-truck-showed-up-without-being-called-scam/)."
 ---
-```
 
 > **Quick Answer:** Get to the shoulder, turn on your hazards, and call 911 if you're in a dangerous spot. If you're safely off the road, call your roadside assistance provider first (AAA, your insurer, or a direct tow service). Save insurance for after the tow is arranged. The order matters: safety, then tow, then insurance.
 

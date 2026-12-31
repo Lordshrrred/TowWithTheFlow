@@ -18,7 +18,6 @@ faq:
   - q: "Does State Farm roadside cover my car if someone else is driving it?"
     a: "State Farm's ERS coverage typically follows the vehicle, not the driver. If a permissive driver (someone you gave permission to use the car) breaks down in your insured vehicle, the roadside benefit should apply. Confirm this with your agent, because policy language can vary."
 ---
-```
 
 Your State Farm roadside assistance policy has a towing coverage limit, and if you're broken down right now, you need to know that number before the truck shows up.
 

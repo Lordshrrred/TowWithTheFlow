@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if my engine is actually seized and not just a dead battery or bad starter?"
     a: "Try to turn the engine by hand using a breaker bar on the crankshaft pulley bolt at the front of the engine. If it will not rotate at all, it is seized. A dead battery gives you clicks or silence from the starter; a bad starter gives you a single heavy clunk or nothing. A seized engine gives you a starter that strains and stalls immediately, or a belt that snaps, because there is nothing for the crankshaft to turn against."
 ---
-```
 
 > **Quick Answer:** A seized engine while driving means your car is done moving under its own power. You need a flatbed tow, not a wheel-lift. Expect to pay $100 to $250 for a local tow, more for highway distance. Roadside assistance through your insurer or AAA is your best play. Standard liability insurance will not cover the tow or the repair. You need comprehensive/collision or a specific roadside rider.
 

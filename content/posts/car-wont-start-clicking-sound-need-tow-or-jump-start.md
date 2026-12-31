@@ -18,7 +18,6 @@ faq:
   - q: "How much does a tow cost if the jump start does not work?"
     a: "A local tow of 5 to 10 miles typically runs $75 to $150 depending on your city. Prices vary by region and time of day. Calling multiple companies and asking for a flat-rate quote upfront is the fastest way to avoid surprise charges."
 ---
-```
 
 > **Quick Answer:** A rapid clicking sound when you turn the key almost always means a dead or weak battery. A single loud click usually points to a bad starter solenoid. In most cases, try a jump start first. If the car starts and runs, you likely just need a new battery. If it won't jump or dies again immediately, call a tow.
 

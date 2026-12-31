@@ -19,7 +19,6 @@ faq:
   - q: "How long will I wait for a tow truck at night in Houston?"
     a: "Expect 45 minutes to an hour and a half in most parts of Houston between 10 p.m. and 4 a.m. Outlying areas along the Grand Parkway or in unincorporated Harris County can push past 90 minutes. Call as soon as you know you need a tow, not after you have sat there for 20 minutes trying to fix it yourself."
 ---
-```
 
 > **Quick Answer:** A nighttime tow in Houston typically runs $95 to $175 for the first 5 miles, with per-mile rates of $4 to $7 after that. After-hours surcharges, usually $25 to $75 on top of the base rate, are standard from most private towers. If your car needs a flatbed, add another $20 to $50. Get a price confirmed before the truck rolls.
 

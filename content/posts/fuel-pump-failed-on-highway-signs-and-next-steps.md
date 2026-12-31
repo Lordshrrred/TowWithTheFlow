@@ -18,7 +18,6 @@ faq:
   - q: "What causes a fuel pump to fail suddenly instead of warning me first?"
     a: "Most pumps do give warnings: intermittent stumbling at highway speed, hard hot-starts, or a whining noise that gets louder over time. These are easy to miss or dismiss. The pump motor itself wears out from heat, debris in the fuel, and simply running low on gas frequently (fuel cools and lubricates the pump). When the motor finally seizes or the brushes wear out, it stops without a dramatic warning."
 ---
-```
 
 > **Quick Answer:** A failing fuel pump on the highway typically feels like sudden power loss, engine sputtering, or the car dying and refusing to restart. Pull safely to the right shoulder immediately, turn on your hazard lights, and call for a tow. You cannot drive on a dead fuel pump, and attempting to restart it repeatedly can burn out the pump entirely if it hasn't already.
 

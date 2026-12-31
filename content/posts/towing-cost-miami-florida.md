@@ -15,7 +15,6 @@ faq:
   - q: "Is it faster to call a private tow company or wait for Florida Road Rangers on the highway?"
     a: "Road Rangers are free and patrol major state highways like I-95 and SR-836 regularly, but they handle minor issues like flat tires and fuel rather than full tows. For a complete vehicle tow, calling a private company directly is usually the faster option, though wait times during peak hours can still run 45 minutes or more."
 ---
-```
 
 > **Quick Answer:** Miami towing runs $125-200 for the base hookup fee, plus $4-7 per mile. After-hours service (nights, weekends, holidays) adds $50-100 to your bill. Highway tows cost more due to safety equipment requirements. Miami-Dade has aggressive impound policies, so act fast when your car breaks down.
 

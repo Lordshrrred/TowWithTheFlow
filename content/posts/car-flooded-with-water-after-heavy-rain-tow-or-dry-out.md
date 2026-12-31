@@ -19,7 +19,6 @@ faq:
   - q: "What does a hydrolocked engine sound like?"
     a: "You turn the key and hear a heavy clunk, a rapid knocking, or the starter strains but the engine does not turn over. In some cases it simply will not crank at all. Any of those sounds after a flood means stop immediately and do not try again."
 ---
-```
 
 > **Quick Answer:** Do not try to start a flooded car. If water reached the floorboards or higher, tow it to a shop before attempting anything. If only the carpet got damp from a leaking seal or window, you can dry it out yourself. The engine is the deciding factor: water in the cylinders causes hydrolocking, which destroys connecting rods in one crank attempt.
 

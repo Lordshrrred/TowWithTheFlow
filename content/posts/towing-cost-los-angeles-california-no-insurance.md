@@ -19,7 +19,6 @@ faq:
   - q: "How long does it take for a tow truck to arrive in LA?"
     a: "Typical wait times run 45 minutes to 90 minutes during normal traffic. During heavy congestion on corridors like the 405, 101, or 10, waits of two hours are not unusual."
 ---
-```
 
 > **Quick Answer:** Without insurance in Los Angeles, expect to pay $75 to $125 for a hook-up fee plus $4 to $7 per mile after the first few miles. A short local tow across town runs $100 to $200. A longer haul from the 405/10 interchange in West LA out to the San Fernando Valley can push $250 to $400. Always ask for the total estimate before they hook up your car.
 

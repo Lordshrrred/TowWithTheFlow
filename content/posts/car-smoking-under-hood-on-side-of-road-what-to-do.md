@@ -18,7 +18,6 @@ faq:
   - q: "Should I call the police when my car breaks down with smoke on the highway?"
     a: "You do not have to unless there is an injury or a fire. If you are in a dangerous spot, on a blind curve or blocking a lane, call 911 and they can send a trooper to manage traffic. Otherwise, hazards on, get clear of the car, and call a tow service directly."
 ---
-```
 
 > **Quick Answer:** Pull as far off the road as you can, shut the engine off immediately, and get everyone out of the car and away from traffic. Do not open the hood. White or gray smoke usually means coolant; blue smoke means oil; both are serious. Call for a tow. Do not try to drive it. Starting a hot, smoking engine again can destroy it in minutes.
 

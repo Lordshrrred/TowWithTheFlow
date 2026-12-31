@@ -16,7 +16,6 @@ faq:
   - q: "What if my car still will not start after the fuel delivery arrives?"
     a: "A car that ran completely dry can sometimes fail to start right away because the fuel pump needs a moment to reprime. Try turning the key to the \"on\" position without cranking for a few seconds, then attempt to start. If it still will not fire after a couple of tries, the fuel pump may be damaged and you will likely need a tow rather than just more gas."
 ---
-```
 
 Ran out of gas in Denver and your car is sitting on the side of the road. Here is who to call and what to do next.
 

@@ -14,7 +14,6 @@ faq:
   - q: "How do I pay for a tow if I do not have roadside assistance?"
     a: "You can call a local tow company directly and pay out of pocket, which typically runs $75 to $175 for a short local tow. Some credit cards also include roadside assistance as a benefit, so it is worth checking your wallet before assuming you have no coverage."
 ---
-```
 
 > **Quick Answer:** Pull completely off the road, turn on hazard lights, and keep kids in their seats with seatbelts on. Do not let them out near traffic. Call 911 if you are on a highway with no safe exit. Call a tow truck or roadside assistance next. Your job is to stay calm and stay put until help arrives.
 

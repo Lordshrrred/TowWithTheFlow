@@ -18,7 +18,6 @@ faq:
   - q: "Can a car that stalled in an intersection be jump started, or does it need a tow?"
     a: "Depends on the cause. If a dead battery or bad alternator caused the stall, a jump start might get you moving long enough to reach a shop, but the car will likely stall again. If the fuel pump failed or a sensor died, jumping it will not help and you need a tow. [This article covers exactly when a dead battery situation needs a tow versus a jump.](/car-battery-died-in-parking-garage-tow-or-jump/)"
 ---
-```
 
 > **Quick Answer:** Put it in neutral and push or coast to the nearest curb immediately. If you cannot move the car, turn on your hazard lights, stay inside with your seatbelt on, and call 911. Do not stand behind or beside the car in moving traffic. Once you are clear of traffic, call a tow truck and figure out why it stalled.
 

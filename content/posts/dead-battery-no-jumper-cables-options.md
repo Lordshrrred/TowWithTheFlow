@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if it is the battery or the alternator that killed my car?"
     a: "If the car starts fine after a jump but the battery warning light comes on while driving, suspect the alternator. If it starts and runs fine with no warning lights but dies again after sitting, the battery itself is usually the problem. A voltmeter test at idle should show 13.5 to 14.5 volts if the alternator is charging properly."
 ---
-```
 
 > **Quick Answer:** Without jumper cables, you have four realistic options: call a roadside assistance service (AAA, your insurer, or a pay-per-use app), flag down another driver who has cables, use a portable jump starter if one is in your car, or call a tow. If you drive a manual transmission, a push start on a flat or downhill stretch is also on the table. Pick based on where you are and how fast you need to move.
 

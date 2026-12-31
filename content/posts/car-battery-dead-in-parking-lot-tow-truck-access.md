@@ -18,7 +18,6 @@ faq:
   - q: "How long should I wait before giving up on a jump start and calling a tow?"
     a: "If two jump attempts with cables connected for at least 5 minutes each don't produce even a weak crank, stop trying. A battery that far gone won't start the car and you're wasting time. Call roadside assistance and get the battery tested or the car towed."
 ---
-```
 
 > **Quick Answer:** A dead battery in a parking lot is usually fixable on the spot with a jump start. Move your car to an accessible spot if you can push it, or flag down another driver. If jumping fails or the battery won't hold a charge, call roadside assistance. Access is rarely blocked unless you're in a tight structure. Most tow trucks can reach standard surface lots without issue.
 

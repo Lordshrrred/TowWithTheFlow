@@ -18,7 +18,6 @@ faq:
   - q: "Will my car start again after the alternator dies?"
     a: "Only if the battery still has enough charge, and only briefly. After the alternator has stopped charging, every start attempt drains the battery further. If the car sat for more than an hour after failure, the battery may be too low to crank the engine at all."
 ---
-```
 
 Your alternator died while you were moving, and your car is running on borrowed time from the battery. You have minutes, not hours, to act before everything shuts off completely.
 

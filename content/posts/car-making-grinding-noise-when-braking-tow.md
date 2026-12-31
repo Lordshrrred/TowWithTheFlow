@@ -18,7 +18,6 @@ faq:
   - q: "Is the grinding noise when braking always the brakes?"
     a: "Usually, but not always. A failing wheel bearing can also grind, though it typically changes pitch with speed rather than pressure on the pedal. A CV joint issue can produce grinding during turns. Either way, get it looked at the same day."
 ---
-```
 
 > **Quick Answer:** A grinding noise when braking almost always means metal-on-metal contact, usually worn brake pads grinding against the rotor. If the grinding is severe, the pedal feels soft or pulls to one side, or you smell burning, stop driving and call a tow. Mild grinding that just started may get you to a nearby shop, but do not push it. Brakes are not a "see how it goes" situation.
 

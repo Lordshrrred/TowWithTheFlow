@@ -16,7 +16,6 @@ faq:
   - q: "Is TxDOT's free roadside help available all weekend, or only during business hours?"
     a: "TxDOT's free Highway Emergency Response Operators (HERO) patrol runs 24 hours a day, 7 days a week on major Houston freeways. They can push your car to the nearest exit or safe location, but they do not tow to a repair shop, so you may still need a private tow after that."
 ---
-```
 
 > **Quick Answer:** A local tow in Houston on a weekend typically runs $95 to $175 for the first 5 miles, then $3 to $5 per mile after that. Weekend and after-hours calls usually add a $25 to $75 surcharge on top of the base rate. If you're going from a Houston highway breakdown to a shop across town, budget $150 to $250 out of pocket before insurance.
 

@@ -14,7 +14,6 @@ faq:
   - q: "How long do I have to submit a towing receipt for reimbursement if I paid out of pocket?"
     a: "Most insurers allow you to submit towing invoices for reimbursement within 30 to 60 days of the incident. Contact your insurer as soon as possible after the accident, get a claim number, and keep your original receipt from the towing company to support the submission."
 ---
-```
 
 > **Quick Answer:** Whether your insurer covers towing after an accident depends on your coverage type. Comprehensive and collision policies often include towing, but your deductible usually applies to the overall claim, not just the tow. A separate roadside assistance add-on typically covers towing with no deductible at all. Check your policy type before you call a tow truck.
 

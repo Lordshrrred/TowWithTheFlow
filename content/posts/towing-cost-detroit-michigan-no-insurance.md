@@ -19,7 +19,6 @@ faq:
   - q: "Should I call my bank or credit card company before calling a tow truck?"
     a: "Check first. Some credit cards, particularly Visa Signature and certain Chase cards, include roadside assistance as a cardholder benefit. A quick check of your card's benefits page could save you the entire tow cost."
 ---
-```
 
 > **Quick Answer:** Without insurance in Detroit, expect to pay $85 to $125 for a local hookup fee plus $3 to $5 per mile after the first few. A short in-city tow, say from I-94 near the Conner Avenue exit to a shop in Eastpointe, runs $100 to $175 total. Longer hauls or after-hours calls push that to $250 or more. Get a price confirmed before the truck hooks up.
 

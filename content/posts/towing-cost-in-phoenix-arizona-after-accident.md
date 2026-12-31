@@ -15,7 +15,6 @@ faq:
   - q: "If the other driver caused the accident, do I still have to pay the tow truck driver upfront?"
     a: "You may need to pay upfront and seek reimbursement, since the at-fault driver's insurer will not cut a check on the spot. Get the other driver's insurance information and claim number at the scene, then file for reimbursement with their liability carrier or let your own insurer subrogate on your behalf."
 ---
-```
 
 > **Quick Answer:** Accident towing in Phoenix typically runs $150 to $350 for a local tow under 10 miles. If police dispatch the truck, expect a hookup fee of $75 to $125 plus $5 to $10 per mile. If you have roadside assistance or comprehensive/collision coverage, your insurer may cover most or all of it. Call your insurer before accepting a tow from any company that shows up uninvited.
 

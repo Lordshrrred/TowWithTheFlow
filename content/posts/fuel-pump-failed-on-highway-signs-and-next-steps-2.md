@@ -18,7 +18,6 @@ faq:
   - q: "How long will a tow truck take to reach me on a highway?"
     a: "In a metro area, typically 30 to 60 minutes. On a rural interstate stretch, plan for 60 to 90 minutes or longer. Call dispatch and ask for an estimated arrival time, then use 511 or your state DOT app to check if there are incidents that might delay them."
 ---
-```
 
 > **Quick Answer:** A failing fuel pump usually gives you warning: engine sputtering at highway speed, loss of power on acceleration, a whining noise from the rear of the car, or the engine dying and refusing to restart. When it quits completely, coast to the right shoulder immediately, turn on your hazards, stay in the car, and call for a tow. This is not a roadside fix.
 

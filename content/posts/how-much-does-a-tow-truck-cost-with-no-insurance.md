@@ -18,7 +18,6 @@ faq:
   - q: "Can I get roadside assistance without having car insurance?"
     a: "Yes. AAA memberships, motor club plans, and some credit card benefits are entirely separate from auto insurance. You can sign up for AAA today and use it for future breakdowns, though most programs have a short waiting period before full benefits activate."
 ---
-```
 
 > **Quick Answer:** Without insurance, expect to pay $75 to $150 for a short local tow under 5 miles. Longer hauls add $3 to $7 per mile on top of a $50 to $100 hook-up fee. After-hours, highway, or flatbed service pushes costs toward $250 to $400 or more. You pay the driver directly, usually cash or card, before they drop your car.
 

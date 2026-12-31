@@ -15,7 +15,6 @@ faq:
   - q: "What if I need a flatbed tow instead of a regular tow truck?"
     a: "Flatbed towing generally adds $25 to $50 to the total cost. It is usually required for all-wheel drive vehicles, low-clearance cars, and any vehicle that cannot roll freely on its own wheels."
 ---
-```
 
 > **Quick Answer:** A tow truck in Houston typically runs $75 to $125 for the hookup plus $3 to $5 per mile after the first few miles. A local tow of 5 to 10 miles usually lands between $100 and $175. Summer heat calls can push that higher if dispatch is busy, but most local tows stay under $200. Call now, get the price confirmed before they hook up, then get out of the heat.
 

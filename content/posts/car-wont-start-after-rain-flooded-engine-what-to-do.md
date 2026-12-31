@@ -18,7 +18,6 @@ faq:
   - q: "Can I dry out a flooded engine myself?"
     a: "A mechanic can remove spark plugs and crank the engine by hand to expel water, then inspect for damage before reassembly. This is not a safe DIY job unless you know exactly what you are doing. Skipping a step and then cranking a still-wet engine causes the exact damage you are trying to avoid."
 ---
-```
 
 > **Quick Answer:** Do not crank the engine again. If your car sat in standing water or stalled in heavy rain and won't restart, you may have a hydrolocked engine. Cranking it forces water through the cylinders and can bend connecting rods, turning a recoverable situation into a totaled engine. Get out safely, call a tow, and let a mechanic inspect it before anyone touches the ignition.
 

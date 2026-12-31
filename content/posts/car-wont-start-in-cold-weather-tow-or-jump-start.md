@@ -14,7 +14,6 @@ faq:
   - q: "Can a frozen fuel line stop my car from starting even if the battery and starter are both fine?"
     a: "Yes, in extreme cold, moisture in the fuel line can freeze and block fuel delivery entirely. The engine will crank normally but refuse to fire, which can be mistaken for an ignition or battery problem."
 ---
-```
 
 > **Quick Answer:** Cold weather kills weak batteries and thickens oil, making starts hard. If you hear a slow crank or clicking, try a jump start first. If the engine cranks fine but won't fire, or if you get nothing at all after a jump attempt, you likely need a tow. Do not keep cranking. You will make things worse.
 

@@ -17,7 +17,6 @@ faq:
 aliases:
   - "/car-broke-down-on-freeway-los-angeles-what-to-do/"
 ---
-```
 
 > **Quick Answer:** Get as far right as possible, turn on your hazards immediately, and exit the vehicle from the passenger side if you can safely reach the shoulder. Call 511 (SoCal's freeway service patrol) or a tow truck. Do not stand between your car and traffic. LA freeways are among the deadliest breakdown spots in the country. Distance from lanes equals survival.
 

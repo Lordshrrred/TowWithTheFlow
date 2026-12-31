@@ -18,7 +18,6 @@ faq:
   - q: "Can I choose which shop AAA tows my car to after a crash?"
     a: "Yes, you can request any destination within your covered mileage. You are not required to use an AAA-approved repair facility. Tell the dispatcher the exact address of the shop you want before the truck arrives."
 ---
-```
 
 > **Quick Answer:** Yes, AAA will tow a non-driveable car after a crash, but only up to your membership's mileage limit: 5 miles for Classic, 100 miles for Plus, and 200 miles for Premier. That tow counts as one of your four annual service calls. If the at-fault driver has liability insurance, their insurer should cover the tow instead. Use AAA as a backup, not your first call.
 

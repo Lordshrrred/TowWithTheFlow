@@ -18,7 +18,6 @@ faq:
   - q: "Will my check engine light come on after running out of gas?"
     a: "Possibly. Low fuel pressure caused by a starved pump can trigger codes related to the fuel system, like P0087 (fuel rail pressure too low). If the light stays on after the car is running normally, a scan tool will tell you exactly what was tripped."
 ---
-```
 
 > **Quick Answer:** Running a fuel tank dry can air-lock the fuel lines, clog the fuel filter with sediment that settled at the bottom of the tank, or burn out the fuel pump, which needs fuel around it to stay cool. Add at least two gallons, wait two minutes, then try cranking in short five-second bursts. If it still won't catch after three or four tries, stop cranking. You likely have a bigger problem than an empty tank.
 

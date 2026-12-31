@@ -15,7 +15,6 @@ faq:
   - q: "What should I ask before a tow truck hooks up my car in Portland?"
     a: "Ask for the exact base fee, the per-mile rate, and whether any surcharges apply for after-hours service, fuel, or flatbed use. Get a confirmed total price before the driver touches your vehicle, not an estimate after the fact."
 ---
-```
 
 > **Quick Answer:** In Portland, expect to pay $75 to $125 for the hookup fee, plus $3 to $7 per mile after that. A short local tow of 5 to 10 miles typically runs $100 to $175. Flatbed service costs more. If you need a tow across the metro area, budget $150 to $300 out of pocket. No insurance or roadside plan means you pay the full rate at time of service.
 

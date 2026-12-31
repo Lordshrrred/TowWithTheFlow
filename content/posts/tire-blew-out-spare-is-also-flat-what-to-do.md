@@ -14,7 +14,6 @@ faq:
   - q: "How do I find a tire shop that is open late or right now?"
     a: "Search Google Maps for \"tire shop open now\" with your current location enabled, or ask your tow truck driver directly. Tow operators work with local shops daily and often know which ones have extended hours or a 24-hour bay."
 ---
-```
 
 > **Quick Answer:** You are stranded and cannot drive. Do not attempt to limp on a flat spare. Get off the roadway completely, turn on your hazards, and call for a tow or roadside assistance. A tow to the nearest tire shop is your fastest path out of this. Most roadside assistance programs cover a flat tire change, but if both tires are unusable, you need a tow, not just a service call.
 

@@ -18,7 +18,6 @@ faq:
   - q: "How do I find out which tow company the police called so I can contact them?"
     a: "Ask the responding officer directly. They are required to provide you the name of the company dispatched. You can also call the non-emergency line for that police department's dispatch and request the information from the incident report number."
 ---
-```
 
 > **Quick Answer:** You usually have the right to choose your own tow truck after a highway accident, but police can override that if your car is blocking traffic and you can't reach a company fast enough. If the officer calls a rotation tow, you can often redirect to your preferred shop before it gets to an impound lot. Act quickly, call your choice first, and know that "police-called" does not automatically mean you lose control of where your car goes.
 

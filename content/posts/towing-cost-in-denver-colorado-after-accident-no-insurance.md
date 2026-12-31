@@ -15,7 +15,6 @@ faq:
   - q: "How much will I owe if my car sits in the Denver impound lot for several days?"
     a: "Storage fees in Denver run $35 to $60 per day on top of the original tow charge. Waiting just three days can add $105 to $180 to your bill, so retrieving your car the same day it is impounded will save you a significant amount."
 ---
-```
 
 > **Quick Answer:** After an accident in Denver with no insurance, expect to pay $125 to $250 for a local tow of 5 to 10 miles. Hook-up fees run $75 to $125, plus $3 to $7 per mile. If your car gets impounded by police, daily storage fees start at $35 and stack up fast. Pay the tow directly and get your car to a shop the same day.
 

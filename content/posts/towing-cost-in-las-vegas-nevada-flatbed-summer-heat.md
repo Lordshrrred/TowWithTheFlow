@@ -19,7 +19,6 @@ faq:
   - q: "What should I do if a tow company quotes me a price that seems way too high?"
     a: "Get the quote in writing via text, then call one or two other companies for comparison. Nevada has consumer protection rules against price gouging, but enforcement is slow. If you are in a safe location, waiting for a better quote is worth it. If you are in a dangerous spot on I-15 or US-95, prioritize safety and dispute the charge later through your credit card or the Nevada Transportation Authority."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Las Vegas during summer runs $95 to $175 for a local haul up to 5 miles. Longer runs on I-15 or US-95 add $4 to $7 per mile. Heat affects your car and the tow truck driver's timeline. Expect longer waits in July and August, especially on the Strip and around Summerlin. Demand spikes when temperatures hit 110°F or above.
 

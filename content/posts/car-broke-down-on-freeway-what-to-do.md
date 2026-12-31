@@ -14,7 +14,6 @@ faq:
   - q: "How do I tell the tow truck driver exactly where I am on the freeway?"
     a: "Give the dispatcher your highway number, the direction you are traveling, and the nearest mile marker or exit number, all of which are posted on small green signs along the shoulder. If you cannot find a mile marker, share your phone's GPS coordinates, which most smartphone map apps display when you tap your current location."
 ---
-```
 
 > **Quick Answer:** Get as far right as possible and stop completely off the travel lanes. Turn on your hazard lights immediately. Stay in the car with your seatbelt on if you cannot get fully off the road. Call 911 if you feel unsafe, then call a tow truck or roadside assistance. Do not stand between your car and moving traffic for any reason.
 

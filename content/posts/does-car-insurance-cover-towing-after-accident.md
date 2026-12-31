@@ -18,7 +18,6 @@ faq:
   - q: "Does comprehensive insurance cover the tow if I hit a deer?"
     a: "Yes. A deer strike is a comprehensive claim, not a collision claim, and the tow to a repair shop is included as part of that covered loss. Your comprehensive deductible applies to the overall repair cost, not to the tow separately."
 ---
-```
 
 > **Quick Answer:** Yes, car insurance can cover towing after an accident, but only if you have the right coverage. Liability-only policies do not pay for your tow. Collision coverage, comprehensive coverage, or a separate roadside assistance add-on are what actually foot the bill. Check your declarations page right now. If you do not have one of those, you are paying out of pocket.
 

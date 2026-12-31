@@ -19,7 +19,6 @@ faq:
   - q: "Can I negotiate the tow price in Houston if I'm paying cash?"
     a: "Sometimes. Independents have more flexibility than franchise operators. Offering cash upfront and asking for a \"cash price\" occasionally gets you $20 to $40 off. It does not always work, but it costs nothing to ask before they hook up."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Houston without insurance runs $100 to $175 for a local haul under 10 miles, plus a $75 to $125 hook-up fee. Longer hauls add $3 to $5 per mile after the base distance. No coverage means you're paying every dollar out of pocket, so call at least two companies before you commit. Prices spike overnight and on weekends.
 

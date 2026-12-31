@@ -15,7 +15,6 @@ faq:
   - q: "Is a flatbed tow more expensive, and do I actually need one?"
     a: "Flatbeds typically add $50 to $100 to the base cost. You generally need one if you drive an all-wheel-drive vehicle, a low-clearance car, or a luxury model, since wheel-lift towing on those vehicles can cause drivetrain or bumper damage."
 ---
-```
 
 > **Quick Answer:** Without insurance in Atlanta, expect to pay $75 to $125 for the hookup fee plus $3 to $7 per mile. A local tow across town runs $100 to $200. A longer haul, say 20 or 30 miles, can reach $250 to $350. Prices jump nights, weekends, and holidays. Call at least two companies before you commit. Do not sign anything until you confirm the total price.
 

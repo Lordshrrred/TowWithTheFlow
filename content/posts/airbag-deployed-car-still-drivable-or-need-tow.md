@@ -14,7 +14,6 @@ faq:
   - q: "How much does it cost to fix a car after the airbags deploy?"
     a: "Airbag replacement alone typically runs $1,000 to $2,000 per bag, and that does not include the crash sensor module, clock spring, or any structural or mechanical damage from the impact. Get a full inspection at a shop before agreeing to any repair estimate."
 ---
-```
 
 > **Quick Answer:** If your airbag deployed, assume the car needs a tow until you confirm otherwise. Deployment means a serious impact occurred. The car may steer and run, but critical safety systems are disabled and sensors may be damaged. Do not drive it if the windshield is cracked badly, any wheel is misaligned, fluid is leaking, or you feel any handling pull. When in doubt, call a tow.
 

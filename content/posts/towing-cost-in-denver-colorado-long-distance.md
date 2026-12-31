@@ -15,7 +15,6 @@ faq:
   - q: "Can I ride in the tow truck with my car on a long distance haul?"
     a: "Most carriers allow one passenger in the cab, but policies vary and some insurance or licensing rules restrict it on certain routes. Confirm this directly with the driver before the tow begins, especially on longer trips over mountain passes."
 ---
-```
 
 > **Quick Answer:** Long distance towing from Denver typically runs $2.50 to $5.00 per mile, plus a hookup fee of $75 to $150. A 100-mile tow costs roughly $325 to $650. Mountain routes, flatbed requirements, after-hours calls, and AWD/4WD vehicles push that number higher. Get two quotes before you commit.
 

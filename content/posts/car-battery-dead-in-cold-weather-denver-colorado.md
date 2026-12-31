@@ -19,7 +19,6 @@ faq:
   - q: "Does AAA cover battery replacement roadside in Denver, or just a jump start?"
     a: "AAA will jump start your car as part of a standard call. Battery replacement is available through their mobile battery service at an additional charge, typically around retail cost for the battery plus a service fee. Coverage details depend on your membership tier."
 ---
-```
 
 > **Quick Answer:** Cold Denver mornings kill weak batteries fast, especially below 20°F along the Front Range. If your car won't crank or clicks but won't start, you need a jump start or a new battery, not a tow, unless jumping it twice fails to hold a charge. Call a local roadside service, use AAA, or ask a neighbor with jumper cables. If the battery won't hold after two jumps, call a tow.
 

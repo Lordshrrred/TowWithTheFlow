@@ -19,7 +19,6 @@ faq:
   - q: "Does my location in Atlanta affect the tow price?"
     a: "Yes. Highway breakdowns, especially on I-285, I-75, or I-85, often carry a higher hookup fee due to the traffic risk and quicker required response. Towing within dense areas like Midtown or Little Five Points may also take longer due to traffic, potentially adding wait-time charges."
 ---
-```
 
 > **Quick Answer:** A standard local tow in Atlanta runs $75 to $175, covering the hookup fee plus the first few miles. Per-mile rates typically fall between $3 and $7. If you break down on I-285 or I-75 and need a flatbed to a shop in Buckhead or Midtown, expect to land closer to $125 to $175. Add 20 to 40 percent for night calls, weekends, or rush-hour delays on the connector.
 

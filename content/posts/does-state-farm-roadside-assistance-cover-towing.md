@@ -18,7 +18,6 @@ faq:
   - q: "What if the tow costs more than State Farm's coverage limit?"
     a: "You pay the difference directly to the tow company. This comes up most often when the nearest qualified shop is far away or when you request a specific shop outside the dispatch network. Ask the dispatcher upfront what the policy maximum is so you are not surprised at the drop-off."
 ---
-```
 
 > **Quick Answer:** Yes, State Farm roadside assistance covers towing, but it is not automatic. You need to have either the Roadside Assistance add-on on your auto policy or a Select Service membership. Coverage typically pays to tow your car to the nearest qualified repair shop. Dollar limits and mileage caps depend on your specific policy, so pull up your declarations page or call State Farm directly before assuming you are fully covered.
 

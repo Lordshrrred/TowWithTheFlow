@@ -19,7 +19,6 @@ faq:
   - q: "Can I negotiate the tow price after my car is already on the truck?"
     a: "Legally, once the vehicle is hooked and moving, you're in a weak position. Always ask for the rate before hookup. If you only learn the price after the fact and it seems excessive, paying by credit card gives you a dispute option. In Miami-Dade, you can also file a complaint with the county consumer services department if you believe a consent tow was fraudulent."
 ---
-```
 
 > **Quick Answer:** A local breakdown tow in Miami runs $75 to $125 for the hookup plus $3 to $5 per mile after the first few. A mid-distance tow, say from I-95 near the Midtown interchange down to a shop in Kendall, will land between $150 and $250. Flatbed service costs $20 to $40 more than a wheel-lift. After hours, weekends, or during storm season, expect a 20 to 30 percent bump on top of those figures.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Is there an emergency release inside the car for a stuck door?"
     a: "Most passenger vehicles do not have a dedicated emergency door release beyond the standard interior handle. Some newer vehicles, particularly Teslas and certain EVs, have a manual release pull tab near the door latch area specifically for power failure situations. Check your owner's manual for your specific model."
 ---
-```
 
 > **Quick Answer:** Pull the interior handle firmly while pushing outward on the door panel with your shoulder. If it still won't move, try the child lock lever on the door edge (it's a small flat switch, often orange or red), roll down the window and use the exterior handle, or climb out through another door. If you are truly trapped and cannot exit, call 911.
 

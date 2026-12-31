@@ -19,7 +19,6 @@ faq:
   - q: "What happens if I can't pay the tow truck driver in Los Angeles?"
     a: "In California, a tow operator can legally hold your vehicle until the bill is paid. If your car goes into storage, fees accumulate daily, typically $50 to $75 per day. Call your insurance company immediately and ask about direct billing to the tow company to avoid letting that clock run."
 ---
-```
 
 > **Quick Answer:** A standard tow in Los Angeles runs $75 to $150 for a short local haul, typically the first 5 miles. After that, expect $3 to $7 per additional mile. Freeway breakdowns on the 405, 10, or 101 almost always cost more because of CHP protocols and mandatory dispatch fees. Flatbeds, after-hours calls, and rush-hour pickups push the total higher, sometimes past $250.
 

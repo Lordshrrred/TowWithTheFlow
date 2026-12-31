@@ -18,7 +18,6 @@ faq:
   - q: "Does roadside assistance cover a tow for a broken axle?"
     a: "Most roadside assistance plans cover the tow but not the repair. AAA, for example, will tow you to a shop of your choice within their mileage limit. Call your provider, confirm they are sending a flatbed, and ask about mileage limits before they dispatch."
 ---
-```
 
 > **Quick Answer:** No. A broken axle cannot be driven to the shop. If your axle snapped while moving, you have lost control of that wheel's ability to steer, rotate, or stay attached to the car. Driving on it risks the wheel folding under the vehicle, a crash, or a wheel separating entirely. Pull over immediately if you have not already, get off the road, and call a tow truck.
 

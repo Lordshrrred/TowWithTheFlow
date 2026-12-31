@@ -14,7 +14,6 @@ faq:
   - q: "How do I know if a tow company is legitimate when I am stranded on the highway?"
     a: "Call your insurance roadside assistance line or a shop you already know to get a dispatched tow truck rather than accepting help from a driver who approaches you unsolicited. If you call a tow company directly, ask for the total cost and a company name before they hook up your vehicle, since some predatory operators charge surprise fees once your car is on their truck."
 ---
-```
 
 > **Quick Answer:** If your transmission is slipping at highway speed, get off the road immediately. Do not try to push through it. Signal, slow down smoothly, and exit at the nearest ramp or pull onto the shoulder. Turn on hazard lights. Do not rev the engine to compensate for the slip. Once stopped, call for a tow. A slipping transmission can fail completely without warning and leave you stranded in traffic.
 

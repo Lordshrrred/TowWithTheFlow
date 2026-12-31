@@ -19,7 +19,6 @@ faq:
   - q: "What if I do not have roadside assistance and cannot afford a tow right now?"
     a: "Call 511 and ask about Freeway Service Patrol if you are in their service window. Otherwise, 911 can request a CHP-arranged tow. Be aware that CHP-contracted tows are not free and can be expensive. If you have a credit card with travel benefits, many Visa and Mastercard products include roadside assistance at no extra cost."
 ---
-```
 
 Your car just died on the 405, the 10, or the 101, and traffic is flying past at 70 mph. Here is exactly what to do.
 

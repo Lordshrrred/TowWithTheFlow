@@ -18,7 +18,6 @@ faq:
   - q: "Does Allstate roadside cover a dead battery if my car broke down in a parking garage?"
     a: "Yes, battery jump starts are a covered service and location type is not an exclusion. Dispatch may take longer in a covered structure. If you need more detail on that situation, see [car battery died in parking garage: who to call](/car-battery-died-in-parking-garage-who-to-call/)."
 ---
-```
 
 > **Quick Answer:** Allstate's roadside assistance through its auto policy covers up to 3 service calls per 6-month policy period per covered vehicle. That resets when your policy renews. Allstate's standalone Motor Club plan works differently and typically allows more calls. Check your declarations page or the Allstate app to see exactly which plan you have and how many calls remain.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Should I move my car out of the ditch before the police arrive?"
     a: "No, not if anyone was injured or if the location is on a public road. Police may need to document the scene for an accident report, which your insurance will want. If you move the car first, you lose that documentation. Wait unless the car is a safety hazard to passing traffic."
 ---
-```
 
 > **Quick Answer:** Call 911 first if anyone is hurt or the car is blocking traffic. Then call your insurance company before you call a tow truck. That one-sentence order matters because your insurer may dispatch their own approved tower, cover the cost directly, and start your claim with documentation that protects you. If you call a random tow first, you may pay out of pocket and complicate reimbursement.
 

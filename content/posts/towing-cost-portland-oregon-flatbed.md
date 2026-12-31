@@ -19,7 +19,6 @@ faq:
   - q: "Will a flatbed tow company in Portland take me to any shop I choose?"
     a: "Yes. The tow company transports your car where you direct them. They may suggest a shop, but you are not obligated to use it. Know your destination before the driver loads your car, because changing it mid-tow can cost extra."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Portland runs $95 to $175 for the first five miles, with a per-mile rate of $4 to $7 after that. After-hours and weekend calls add $25 to $50 on top. If you're going from the Pearl District to a shop in Lake Oswego, expect to pay $150 to $225 out of pocket without insurance.
 

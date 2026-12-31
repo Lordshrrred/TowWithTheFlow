@@ -19,7 +19,6 @@ faq:
   - q: "How long does it take for a flatbed tow truck to arrive in Dallas?"
     a: "In most Dallas neighborhoods, 30 to 45 minutes is typical during business hours. On congested highways like I-635 or US-75 during rush hour, plan for 45 to 60 minutes. Early morning and late night calls usually come in faster."
 ---
-```
 
 > **Quick Answer:** A flatbed tow truck in Dallas typically runs $95 to $175 for a local tow under 10 miles. Per-mile rates beyond the base distance land between $3.50 and $6.00. Where you're stranded matters: a pickup on I-35E near the downtown mixmaster costs more than one in a quiet Oak Cliff parking lot. Expect to pay more after hours, on weekends, and if your car requires wheel lifts or extra rigging.
 

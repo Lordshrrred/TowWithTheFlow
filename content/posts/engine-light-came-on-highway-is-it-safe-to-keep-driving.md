@@ -18,7 +18,6 @@ faq:
   - q: "Do I need a tow truck if the check engine light is on but the car drives fine?"
     a: "Not immediately. A steady check engine light with normal driving behavior means drive to a shop, not call a tow. If the light starts flashing or other symptoms appear before you get there, [knowing how long a tow truck actually takes to arrive](/how-long-does-it-take-for-a-tow-truck-to-arrive/) can help you decide whether to wait roadside or limp to the nearest exit first."
 ---
-```
 
 > **Quick Answer:** A steady check engine light on the highway usually means keep driving cautiously to the nearest exit and get it checked soon, not necessarily right now. A flashing check engine light means pull over as soon as it is safe to do so. Flashing means the engine is actively misfiring and you risk destroying the catalytic converter, which turns a $200 repair into a $1,500 one fast.
 

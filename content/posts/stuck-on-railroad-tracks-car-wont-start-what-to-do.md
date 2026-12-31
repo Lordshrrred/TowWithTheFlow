@@ -18,7 +18,6 @@ faq:
   - q: "What if I break down on the highway at night and not on railroad tracks? Is the process similar?"
     a: "The core rule is the same: get out and away from traffic first. The specific steps differ because you are not in immediate train danger, but the urgency of getting clear of moving vehicles is equally real. [Here is a full breakdown for highway breakdowns at night.](/what-to-do-if-car-breaks-down-on-highway-at-night-alone/)"
 ---
-```
 
 > **Quick Answer:** Get everyone out of the car immediately and move away from the tracks at a 45-degree angle in the direction the train is coming from. Do not try to restart the car. Call 911, then look for the Emergency Notification System (ENS) blue sign posted near the crossing. That sign has a direct number to stop train traffic at that specific crossing. Your car is replaceable. You are not.
 

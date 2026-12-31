@@ -14,7 +14,6 @@ faq:
   - q: "How do I know if I need a flatbed tow truck versus a regular one?"
     a: "If any wheel is sitting at an angle, the car will not roll at all, or you suspect a bent control arm or broken CV axle, you need a flatbed. A standard wheel-lift tow drags the drive or steer wheels along the road, which can cause additional damage when the suspension geometry is already compromised."
 ---
-```
 
 > **Quick Answer:** Get the car out of traffic immediately if you can move it at all. Turn on your hazards, call a tow truck, and do not try to drive it further. Bottoming out hard enough to stop a car usually means a bent control arm, destroyed CV axle, punctured oil pan, or a tire that has separated from the rim. Any of these can cause total loss of steering or engine seizure if you push it.
 

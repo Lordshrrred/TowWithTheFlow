@@ -18,7 +18,6 @@ faq:
   - q: "What counts as a legitimate towing charge versus an overcharge?"
     a: "Legitimate charges include a hookup or dispatch fee, per-mile rate, after-hours fees if clearly posted, and storage fees after the first day. Overcharges include mileage inflation, undisclosed administrative fees added after the fact, storage charges for time the car was not actually in their lot, and rates above what the company has filed with state regulators."
 ---
-```
 
 > **Quick Answer:** Call the tow company first and ask for an itemized invoice. If the charge still looks wrong, file a complaint with your state's consumer protection office or public utilities commission, and dispute it with your insurance or credit card company simultaneously. Most overcharges get resolved within two to four weeks if you document everything and push on multiple fronts at once.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Does my insurance or roadside plan cover a highway breakdown tow, and do I have to pay anything upfront?"
     a: "Most roadside assistance plans, including AAA and insurer-provided plans from companies like Progressive and USAA, cover highway tows up to a mileage limit. You may owe the difference if the shop is farther than the plan's limit. Check your coverage before you call so you are not surprised at the scene."
 ---
-```
 
 > **Quick Answer:** Get as far off the road as possible, turn on your hazard lights immediately, and exit the vehicle on the passenger side. Stand behind the guardrail if one exists, never beside your car. Call for a tow, then stay away from the travel lanes entirely. At night, a reflective triangle or flares placed 200 feet behind your car give approaching drivers more time to react.
 

@@ -18,7 +18,6 @@ faq:
   - q: "How long will I be waiting on the side of the road for a tow truck?"
     a: "On a busy highway during business hours, 30 to 60 minutes is typical. At night or in a rural area, plan for 60 to 90 minutes or longer. Tell the dispatcher your exact location using mile markers or cross streets, not just a general highway name, to speed up dispatch."
 ---
-```
 
 > **Quick Answer:** Call 911 first, especially if you're on a highway or if anyone is hurt. Then call a tow truck. A car missing a wheel cannot be driven, period. The wheel hub, brake rotor, and sometimes the CV axle are likely damaged. You need a flatbed tow to a shop. Check your insurance or AAA for towing coverage before you pay out of pocket.
 

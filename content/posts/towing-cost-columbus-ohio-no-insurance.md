@@ -19,7 +19,6 @@ faq:
   - q: "Is it cheaper to tow in Columbus than in other nearby cities?"
     a: "Columbus rates are comparable to Indianapolis and lower than Chicago. A local tow here typically runs $100 to $175 out of pocket, while cities like Chicago can push $200 to $300 for a similar distance."
 ---
-```
 
 > **Quick Answer:** Without insurance, a local tow in Columbus runs $75 to $150 for the hookup fee plus $3 to $7 per mile after the first few. A short haul from Easton to a shop near I-270 might land around $100 to $130. A longer pull from the outerbelt into Downtown can push $175 to $250. Flatbeds cost more. After-hours calls add another $25 to $75 on top.
 

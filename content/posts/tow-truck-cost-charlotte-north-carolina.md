@@ -15,7 +15,6 @@ faq:
   - q: "What if I cannot afford the tow bill on the spot?"
     a: "Most Charlotte tow operators accept credit cards, so having a card on you covers the majority of situations. If you have no payment method at all, some companies will hold your vehicle until payment is arranged, so it is worth calling your insurance, a family member, or your bank before the truck arrives to sort out payment in advance."
 ---
-```
 
 Getting stranded in Charlotte is no fun whether you're on I-77 near Uptown, stuck on Independence Boulevard, or broken down somewhere out past Matthews. Before you call the first tow truck you find, know what the numbers look like so nobody takes advantage of you.
 

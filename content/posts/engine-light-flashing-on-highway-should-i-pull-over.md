@@ -18,7 +18,6 @@ faq:
   - q: "Can a bad gas cap cause the check engine light to flash?"
     a: "No. A loose or missing gas cap triggers a steady check engine light related to the EVAP system, never a flashing one. A flashing light is always a misfire code. Do not waste time checking the gas cap if the light is flashing."
 ---
-```
 
 > **Quick Answer:** Yes, pull over now. A flashing check engine light is not the same as a steady one. It means your engine is misfiring badly enough to damage the catalytic converter in real time. Every mile you drive risks turning a $300 repair into a $1,500 one. Get off the highway at the nearest exit or onto the shoulder, shut the engine off, and assess.
 

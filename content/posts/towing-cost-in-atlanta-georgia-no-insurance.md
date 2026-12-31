@@ -19,7 +19,6 @@ faq:
   - q: "Does the type of tow truck affect my out-of-pocket cost?"
     a: "Yes. A flatbed costs more than a wheel-lift tow, typically $25 to $50 extra. AWD vehicles, sports cars with low clearance, and cars with transmission damage usually require a flatbed, so factor that in when you get a quote."
 ---
-```
 
 > **Quick Answer:** Without insurance, a local tow in Atlanta runs $75 to $125 for the hook-up fee plus $3 to $6 per mile after the first few. A short in-city tow, say from Midtown to a shop in Decatur, typically lands between $100 and $175 out of pocket. Highway calls on I-285 or I-85 cost more. You pay at drop-off. Cash or card, your choice.
 

@@ -19,7 +19,6 @@ faq:
   - q: "What's the fastest way to find a reputable tow company near the Strip right now?"
     a: "Search \"tow truck Las Vegas\" and call two or three companies for a quote before you agree. Ask for the total price including hookup fee and per-mile rate before they dispatch. Avoid any company that won't give you a price over the phone."
 ---
-```
 
 > **Quick Answer:** Call 911 if you're blocking traffic or in danger. If you're safely off the road, call your roadside assistance provider first (AAA, your insurer, or your automaker's app). If you have none, call a licensed tow company directly. On the Strip, expect to pay $75 to $150 for a local tow. Do not accept a ride from anyone who approaches your car uninvited.
 

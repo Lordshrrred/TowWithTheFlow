@@ -18,7 +18,6 @@ faq:
   - q: "Can I use Progressive roadside assistance more than once in a year?"
     a: "Progressive's roadside add-on does not publicly advertise a per-year use cap the way some insurers do. However, frequent claims can affect your renewal terms. Call your agent if you expect to need it repeatedly."
 ---
-```
 
 > **Quick Answer:** Progressive's roadside assistance add-on covers towing to the nearest qualified repair facility, with no hard mileage cap written into the base benefit. In practice, "nearest facility" language is the real limit: if you want your car towed further than that, you pay the overage. Costs beyond what Progressive approves are billed directly to you by the tow company.
 

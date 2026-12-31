@@ -14,7 +14,6 @@ faq:
   - q: "Can a run flat tire be repaired instead of replaced after going flat?"
     a: "In most cases, no. Once a run flat has operated at zero PSI, the reinforced sidewall compresses under the vehicle's weight and often cracks internally. Most tire shops will not repair a run flat that has gone completely flat and will recommend a full replacement instead."
 ---
-```
 
 > **Quick Answer:** Yes, run flat tires are designed to be driven on after losing pressure, but only up to 50 miles at no more than 50 mph. Once a run flat goes completely flat (zero PSI), that window shrinks fast. If you have any sidewall damage, heard a loud pop, or the car is pulling hard, stop and call for a tow. Do not assume you have the full 50 miles just because the tire looks intact.
 

@@ -18,7 +18,6 @@ faq:
   - q: "How much does it cost to repair a car after airbag deployment?"
     a: "Budget $1,000 to $3,000 for airbag and pretensioner replacement alone on a typical sedan, not counting body or structural repairs. On some vehicles with side curtain airbags and complex modules, total SRS repair costs can reach $5,000 or more. Many insurers total the vehicle if the airbags deployed and the car has significant mileage or pre-existing value loss."
 ---
-```
 
 > **Quick Answer:** Do not drive it. A deployed airbag means your car was in a significant impact. Even if the engine runs fine, the steering column may be compromised, the airbag system is now useless, seat belt pretensioners have fired and won't restrain you in a second crash, and there may be fuel system or structural damage you can't see from the driver's seat. Get it towed.
 

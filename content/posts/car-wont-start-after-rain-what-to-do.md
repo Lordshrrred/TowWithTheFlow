@@ -18,7 +18,6 @@ faq:
   - q: "What does it mean if my engine cranked hard and then stopped completely after driving through a puddle?"
     a: "That is a hydrolocked engine. Water entered the cylinder through the air intake, and since water does not compress, the piston stopped moving mid-stroke. Do not crank it again. Have it flatbed-towed to a shop. The mechanic will pull the spark plugs to release the water and inspect the connecting rods for bending before attempting a restart."
 ---
-```
 
 > **Quick Answer:** Rain kills car starts in a few predictable ways: wet spark plug wires, a flooded engine from driving through standing water, a soaked distributor cap (on older vehicles), or a battery that was already weak and got pushed over the edge by humidity. Try cranking it once, note how it responds, then work through the checklist below before calling a tow.
 

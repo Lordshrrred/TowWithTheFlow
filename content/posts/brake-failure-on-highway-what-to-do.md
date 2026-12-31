@@ -18,7 +18,6 @@ faq:
   - q: "How much will it cost to fix brake failure after the tow?"
     a: "A burst brake line repair runs roughly $150 to $300 in parts and labor. A failed master cylinder is $300 to $600 installed. If a caliper failure damaged the rotor and pads as well, expect $500 to $900 or more per axle. Get it diagnosed before agreeing to any repair estimate."
 ---
-```
 
 > **Quick Answer:** Pump the brake pedal fast and hard to build hydraulic pressure. If that does not work, downshift through your gears to scrub speed, then apply the parking brake slowly and steadily. Steer toward the right shoulder or an uphill runaway ramp if one is available. Do not turn the engine off. Get as far right as possible and get out of traffic before anything else.
 

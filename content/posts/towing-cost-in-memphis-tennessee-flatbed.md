@@ -19,7 +19,6 @@ faq:
   - q: "Is it cheaper to use the tow company recommended by the police at the scene?"
     a: "Not usually. Police-dispatched tow companies in Memphis rotate on a contract list and are not required to be the cheapest option. You have the right to call your own company. The police-dispatched truck may already be hooked up before you realize you had a choice, so act fast."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Memphis runs $95 to $175 for a local haul under 10 miles. Longer trips add $3 to $5 per mile after the base. If you're stranded on I-40 near the I-240 interchange or down in Whitehaven, expect to pay toward the higher end because of traffic delays and hook-up time. AWD vehicles, lowered cars, and anything that can't roll always need a flatbed.
 

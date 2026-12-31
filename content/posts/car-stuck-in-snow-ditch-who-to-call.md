@@ -18,7 +18,6 @@ faq:
   - q: "What if my car is damaged after being pulled out of the ditch?"
     a: "Inspect it before the tow truck leaves. Check for bent wheels, fluid leaks under the car, and damage to the undercarriage. If there is obvious suspension or drivetrain damage, do not drive it. Have it towed to a shop and document everything with photos. If the slide was caused by another driver, get a police report at the scene."
 ---
-```
 
 > **Quick Answer:** Call a tow truck or roadside assistance first. If you have AAA or roadside coverage through your insurer, call them now. If not, search for a local tow company and expect to pay $75 to $150 for a basic winch-out. If the car is on a highway or your situation feels unsafe, call 911 before anything else. Stay inside the vehicle with your hazards on until help arrives.
 

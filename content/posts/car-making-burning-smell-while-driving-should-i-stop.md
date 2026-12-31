@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if the burning smell is an electrical fire vs something else?"
     a: "Electrical burning has a sharp, acrid, synthetic smell, like hot plastic or a burning circuit board. It is distinct from the sweeter smell of coolant or the dirtier smell of burning oil. If you smell that sharp synthetic odor, get out of the car and stay out until a professional checks it."
 ---
-```
 
 > **Quick Answer:** Yes, pull over safely as soon as you can. A burning smell while driving is almost never harmless. The most dangerous causes, including an electrical fire, overheating brakes, or a coolant leak near hot engine parts, can escalate fast. Get off the road, turn off the engine, and stay out of the car if you see smoke. Then diagnose before you drive another mile.
 

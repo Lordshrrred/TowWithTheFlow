@@ -18,7 +18,6 @@ faq:
   - q: "What should I keep in my car for exactly this situation?"
     a: "A portable jump starter, a basic tire repair kit or full spare, a reflective triangle or road flares, a gallon of water, a phone charger with a battery bank, and a paper map of the states you are crossing. That kit handles the majority of roadside situations without waiting for a tow."
 ---
-```
 
 > **Quick Answer:** Pull completely off the road, turn on your hazards, and stay in the car with your seatbelt on if traffic is near. Check for cell signal or use an app like Google Maps offline to find your location. Call your roadside assistance provider or 911. A tow from a remote location can run $200 to $500 or more depending on distance to the nearest shop. Do not start walking unless you are certain help is not coming.
 

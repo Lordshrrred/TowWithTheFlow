@@ -14,7 +14,6 @@ faq:
   - q: "How do I know if I need a flatbed tow truck instead of a regular tow?"
     a: "If your rim is damaged, the tire is completely shredded, or the wheel cannot roll freely, request a flatbed. A standard wheel-lift truck will drag the damaged rim along the ground and can cause additional costly damage to your vehicle."
 ---
-```
 
 > **Quick Answer:** Do not brake hard. Do not jerk the wheel. Grip the steering wheel firmly with both hands, ease off the gas, and let the car slow down on its own. Steer smoothly toward the shoulder. Once you are well off the road and stopped, turn on your hazard lights. Call for a tow if you cannot safely change the tire where you have stopped.
 

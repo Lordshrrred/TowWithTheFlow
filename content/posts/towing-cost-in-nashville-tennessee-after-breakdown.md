@@ -19,7 +19,6 @@ faq:
   - q: "What if my car breaks down on I-24 in Nashville late at night?"
     a: "Call 911 if you are in a dangerous spot and cannot safely exit the highway. Otherwise call a tow company and wait behind the guardrail. Expect after-hours rates to be 10 to 20 percent higher than daytime pricing, and expect slower response with fewer trucks available after midnight."
 ---
-```
 
 > **Quick Answer:** A breakdown tow in Nashville runs $75 to $125 for a local haul under 10 miles. Hook-up fees start around $50 to $75, then add $3 to $5 per mile after that. Where you break down matters: a tow from I-24 near Murfreesboro Road costs less than a recovery from the shoulder of I-65 near the Wedgewood interchange during rush hour. If you have roadside assistance, use it. If not, expect to pay out of pocket and negotiate before they hook up.
 

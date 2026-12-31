@@ -19,7 +19,6 @@ faq:
   - q: "How long will I wait for a flatbed tow in Dallas during rush hour?"
     a: "On I-35E, I-635, or US-75 during peak hours (7 to 9 a.m. and 4 to 7 p.m.), wait times of 45 to 90 minutes are common. Calling during off-peak hours cuts that to 20 to 40 minutes for most parts of the city."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Dallas with no insurance runs $95 to $175 for a short local haul (first 5 miles), then $3 to $5 per mile after that. On major corridors like I-35E or LBJ Freeway, after-hours calls and highway service fees can push that base rate to $200 or more. Pay out of pocket and get a written quote before the truck hooks up.
 

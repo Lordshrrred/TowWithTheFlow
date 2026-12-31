@@ -18,7 +18,6 @@ faq:
   - q: "Can a mobile tire service come to me instead of towing?"
     a: "Yes. Mobile tire shops exist in most metro areas and many suburbs. Search \"mobile tire repair near me.\" They carry common tire sizes and can mount and balance on the spot, which is often faster and cheaper than a tow plus shop visit. They typically cannot help with rim damage or sidewall blowouts."
 ---
-```
 
 > **Quick Answer:** If you have a flat tire, no spare, and no roadside assistance membership, your best immediate moves are: get fully off the road, turn on hazard lights, then call a pay-per-use tow service or tire shop directly. Some areas have state-run highway patrol assist programs. If your car has a tire mobility kit (foam sealant and compressor), that may get you to a shop. Do not drive on a flat rim.
 

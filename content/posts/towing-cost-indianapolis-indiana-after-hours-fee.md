@@ -15,7 +15,6 @@ faq:
   - q: "How long does a tow truck usually take to arrive in Indianapolis at night?"
     a: "Wait times in Indianapolis after hours typically range from 30 to 60 minutes, though high-demand periods like bad weather or Friday nights can push that to 90 minutes or more. Calling multiple companies at once and taking the fastest confirmed arrival is the best way to reduce your wait."
 ---
-```
 
 > **Quick Answer:** A standard local tow in Indianapolis runs $75 to $125 for the hookup plus $3 to $5 per mile. After hours, nights, weekends, and holidays typically add a $25 to $75 surcharge on top of that base rate. A 10-mile tow at 2 a.m. will likely cost you $130 to $225 out of pocket depending on the company. Call at least two operators before agreeing to anything.
 

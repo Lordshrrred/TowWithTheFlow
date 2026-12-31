@@ -18,7 +18,6 @@ faq:
   - q: "Does a flashing check engine light and shaking always mean a misfire?"
     a: "Almost always, yes. On rare occasions a severe sensor failure or a fuel system fault can trigger both symptoms, but the OBD-II protocol is specifically designed to flash the check engine light when misfire rates are high enough to damage the catalytic converter. The fix pathway is the same: stop driving and get it diagnosed."
 ---
-```
 
 > **Quick Answer:** Yes, pull over immediately and safely. A flashing check engine light combined with shaking is almost always a severe engine misfire. Raw fuel is being dumped into your exhaust and can destroy your catalytic converter within minutes. This is not a "drive to the shop tomorrow" situation. Get off the road, shut the engine off, and call for a tow.
 

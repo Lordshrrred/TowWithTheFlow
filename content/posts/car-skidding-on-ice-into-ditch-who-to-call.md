@@ -18,7 +18,6 @@ faq:
   - q: "Is a winch-out covered by AAA if I slid off the road?"
     a: "Yes. AAA covers winch-out service as part of standard membership when your car is stuck off the road. It counts as one of your annual service calls. The tow that follows, if needed, also applies toward your annual tow benefit."
 ---
-```
 
 > **Quick Answer:** Call 911 first if anyone is hurt or if the car is a traffic hazard. If everyone is safe and the car is off the road, call your roadside assistance provider or a tow truck directly. Do not try to drive out of a ditch on ice. You need a tow with a winch, not a push. Keep your hazard lights on and stay inside the car until help arrives.
 

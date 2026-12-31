@@ -18,7 +18,6 @@ faq:
   - q: "Is roadside assistance worth buying as an add-on to my car insurance right now?"
     a: "If you don't have it already, yes. At $5 to $15 per year, a single use pays for itself five to ten times over. Call your insurer and add it today, not after your next breakdown."
 ---
-```
 
 > **Quick Answer:** Without AAA, roadside assistance costs $75 to $250+ out of pocket depending on the service. A tow runs $100 to $200 for a short local haul. A jump start or gas delivery from a private operator typically costs $50 to $100. Lockout service runs $50 to $150. Pay-per-use apps like Urgent.ly or Honk can cut these prices by 20 to 40 percent compared to calling a random tow company directly.
 

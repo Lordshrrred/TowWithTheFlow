@@ -18,7 +18,6 @@ faq:
   - q: "My check engine light also came on at the same time as the oil pressure light. What does that mean?"
     a: "On many vehicles, severe oil pressure loss triggers both lights simultaneously. The ECU logs the low-pressure event as a fault code. The shop will pull those codes, but do not let the check engine light distract from the primary issue. Oil pressure is the critical one to address first. See [check engine light flashing and car shaking](/check-engine-light-flashing-car-shaking-emergency/) if you are also experiencing rough running alongside the warning."
 ---
-```
 
 > **Quick Answer:** Pull over immediately and shut the engine off. The oil pressure warning light means your engine may not be getting lubrication. Running it even a few more miles can cause permanent, expensive damage. Check the oil level with the dipstick after the engine cools slightly. If oil is low, add oil and check pressure again. If the light stays on with normal oil level, do not drive. Call a tow.
 

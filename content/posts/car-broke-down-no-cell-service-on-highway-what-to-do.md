@@ -18,7 +18,6 @@ faq:
   - q: "Does AAA or roadside assistance work without cell service?"
     a: "Not directly. AAA and most roadside apps require a data or voice connection to dispatch help. However, if a passing driver or highway patrol contacts dispatch on your behalf and gives your location, a tow can still be sent. Once you are near a signal or a call box, contacting your roadside plan immediately is the right move. See [how long you can expect to wait for a AAA tow truck](/how-long-can-you-wait-for-aaa-tow-truck/) for realistic timing."
 ---
-```
 
 > **Quick Answer:** Pull completely off the road, turn on your hazard lights, and stay in your car with your seatbelt on. Walk to the nearest emergency call box if one is visible, or tie something bright to your antenna and raise your hood to signal passing motorists and highway patrol. Do not walk along the travel lanes. Help will come faster than you think if you signal correctly.
 

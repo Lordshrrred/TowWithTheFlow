@@ -18,7 +18,6 @@ faq:
   - q: "What if GEICO's locksmith can't open my car model without damaging it?"
     a: "Modern vehicles, especially those with push-button ignitions and no physical key slot, sometimes require dealer-level equipment to unlock remotely. If the locksmith cannot open it, GEICO will typically arrange a tow to a dealership or authorized shop as the next step. Confirm this option with GEICO dispatch before assuming you are stuck."
 ---
-```
 
 Locked out of your car and wondering if your GEICO policy will cover a locksmith. Here is what you need to know right now.
 

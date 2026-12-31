@@ -18,7 +18,6 @@ faq:
   - q: "Will stop-leak products like Bar's Leaks fix a radiator crack enough to drive to the shop?"
     a: "They can seal small pinholes and hairline cracks temporarily. Pour the product into the overflow reservoir, idle for 15 minutes per the label, and check for the drip. If it slows or stops and the temp holds steady, you may have enough of a temporary fix to get to a mechanic. Treat it as a patch only, not a repair."
 ---
-```
 
 > **Quick Answer:** It depends on how bad the leak is. A slow seep from a hose clamp or pinhole might let you drive a short distance if your temperature gauge stays normal and coolant level holds. A steady drip, puddle under the car, or rising temp gauge means stop now and call a tow. Driving an overheating engine even a few miles can warp the cylinder head or seize the engine completely.
 

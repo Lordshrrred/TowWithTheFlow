@@ -18,7 +18,6 @@ faq:
   - q: "Can I drive slowly to a shop after a stuck throttle if the car seems fine now?"
     a: "No. If the throttle stuck once, the underlying cause is still there. Drive-by-wire faults in particular can re-trigger without warning. The risk of a second stuck-throttle event in traffic is not worth the money you save on a tow."
 ---
-```
 
 > **Quick Answer:** Shift into neutral immediately, steer to the shoulder, and brake to a stop. Do not turn the engine off while moving at speed. Once stopped safely, turn it off. A stuck throttle means the car should not be driven again until a mechanic finds the cause. Call a tow truck. This is not a situation to diagnose roadside and drive to a shop.
 

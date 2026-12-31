@@ -18,7 +18,6 @@ faq:
   - q: "How much does towing cost if I'm paying out of pocket?"
     a: "A local tow of 5 to 10 miles typically runs $75 to $125. Longer hauls go up from there, with many companies charging $3 to $5 per mile after the first few miles. A 20-mile flatbed tow in most cities lands between $125 and $200. See [how much a 100-mile interstate tow costs](/how-much-to-tow-car-100-miles-interstate/) if you're dealing with a long-distance breakdown."
 ---
-```
 
 > **Quick Answer:** Comprehensive insurance does not automatically cover towing. It covers the damage to your car from non-collision events like floods, fire, theft, and falling objects. Towing reimbursement requires a separate roadside assistance or towing endorsement on your policy. Check your declarations page for "Roadside Assistance" or "Towing and Labor" as a listed coverage. If it's not there, it's not covered.
 

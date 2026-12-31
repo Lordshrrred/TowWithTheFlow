@@ -18,7 +18,6 @@ faq:
   - q: "Is roadside assistance through my car dealership worth it as a no-membership alternative?"
     a: "It depends on the terms. Dealer plans are often bundled into a new-car purchase and cover the first few years, but the per-incident coverage limits can be low. [Roadside assistance through a dealership](/roadside-assistance-through-car-dealership-worth-it/) is worth checking if you bought your car recently, since you may already be covered without knowing it."
 ---
-```
 
 > **Quick Answer:** Without a membership, expect to pay $50 to $125 for a jump start, $50 to $100 for a lockout, $75 to $125 for a tire change, and $75 to $200 or more for a local tow. Prices spike on nights, weekends, and holidays. If you have comprehensive or full-coverage auto insurance, your policy may already cover one or more of these services. Check before you call a private tow company.
 

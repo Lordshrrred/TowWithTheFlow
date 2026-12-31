@@ -19,7 +19,6 @@ faq:
   - q: "What if my car broke down in a lane and I cannot move it to the shoulder?"
     a: "Call 911 immediately. Turn on hazards, stay in your car with your seatbelt on until CHP arrives if exiting safely is not possible, or exit on the passenger side and get behind a barrier. Do not attempt to push the car alone in live traffic."
 ---
-```
 
 > **Quick Answer:** On any Los Angeles freeway, call 511 for Caltrans Freeway Service Patrol (free tows on many corridors during peak hours), your roadside assistance provider if you have one, or a private tow truck if you don't. Turn on hazards immediately, move as far right as possible, and stay behind the guardrail. Do not stand between your car and traffic.
 

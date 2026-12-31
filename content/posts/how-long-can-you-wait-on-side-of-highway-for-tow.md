@@ -18,7 +18,6 @@ faq:
   - q: "Does my insurance roadside assistance cover a long-distance tow if the nearest shop is far away?"
     a: "It depends on your policy. Many standard roadside plans cap towing at 15 to 25 miles. GEICO, State Farm, and others have specific mileage limits, and anything beyond that comes out of pocket. Check your coverage before you need it. [GEICO Roadside Assistance Towing Distance Limit: What You're Actually Covered For](/geico-roadside-assistance-towing-distance-limit/) breaks this down clearly."
 ---
-```
 
 > **Quick Answer:** You can physically wait as long as needed, but you should not stay in or near your car on a highway shoulder for more than 10 to 15 minutes if traffic is fast and close. Get behind a guardrail or up a bank if possible. Average tow truck response times run 30 to 60 minutes, sometimes longer in rural areas or heavy traffic. Call for help immediately, then get yourself to a safe distance from the road.
 

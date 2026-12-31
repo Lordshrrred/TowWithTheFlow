@@ -18,7 +18,6 @@ faq:
   - q: "What if the first tow company dropped my car at the wrong place by mistake?"
     a: "Call the company immediately and state clearly that they delivered to the wrong location. Many operators will send a driver back at no charge to correct the error rather than deal with a dispute or chargeback. Get the resolution confirmed in writing or via text before you accept it."
 ---
-```
 
 > **Quick Answer:** A second tow on the same day costs just as much as the first one: $75 to $125 for a local tow under 5 miles, plus $3 to $7 per mile after that. Tow companies don't give same-day discounts. If you have roadside assistance through insurance or AAA, check whether your policy limits the number of calls per day before you request the second truck.
 

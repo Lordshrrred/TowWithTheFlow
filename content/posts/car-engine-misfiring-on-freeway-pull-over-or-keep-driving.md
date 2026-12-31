@@ -18,7 +18,6 @@ faq:
   - q: "Will my insurance or roadside plan cover a tow for a misfire?"
     a: "Yes, a misfire counts as a mechanical breakdown, which is covered under standard roadside assistance. Check whether your plan covers the full distance to a shop or just a few miles, since [GEICO's towing distance limits](/geico-roadside-assistance-towing-distance-limit/) and other insurers vary on how far they will tow you."
 ---
-```
 
 > **Quick Answer:** Pull over if your check engine light is flashing, the car is shaking hard, you smell burning, or power is dropping fast. A steady misfire with no other warning signs gives you a short window to exit safely, but do not push past the next exit hoping it clears up. Engine misfires can turn into catalytic converter damage or a full breakdown within minutes of ignoring them.
 

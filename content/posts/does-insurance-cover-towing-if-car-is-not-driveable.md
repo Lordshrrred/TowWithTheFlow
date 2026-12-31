@@ -18,7 +18,6 @@ faq:
   - q: "Does using roadside assistance count as a claim on my insurance?"
     a: "Usually not in the traditional sense. Most insurers classify roadside and towing calls as service events, not claims, so they typically do not affect your premium or your claims history the way an accident would."
 ---
-```
 
 > **Quick Answer:** Yes, insurance can cover towing a non-driveable car, but only if you have the right add-on. Roadside assistance or towing coverage (sometimes called Emergency Road Service) pays the tow directly or reimburses you later. Liability-only policies cover nothing. Comprehensive and collision cover the accident itself but not always the tow unless you added roadside. Check your declarations page right now.
 

@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if the damage is already done?"
     a: "Rough idle, white smoke from the exhaust, milky brown oil on the dipstick (coolant mixing with oil), or a knocking sound after it cools are all signs of serious internal damage. Any of those means a tow to a mechanic, not a drive to one."
 ---
-```
 
 > **Quick Answer:** Yes, pull over immediately. An overheating engine can seize or warp the cylinder head within minutes of the temperature gauge hitting the red. Turn on your hazard lights, move to the right shoulder as quickly and safely as you can, and shut the engine off. Do not open the radiator cap. Call for a tow.
 

@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if my catalytic converter is already damaged from the misfire?"
     a: "A sulfur or rotten egg smell from the exhaust is a strong sign. You may also notice a rattling sound from under the car when you accelerate, which is the converter substrate breaking apart. At that point the repair cost goes up significantly."
 ---
-```
 
 > **Quick Answer:** Yes, pull over immediately. A flashing check engine light is not the same as a steady one. It signals an active misfire severe enough to damage your catalytic converter within minutes of continued driving. Get off the road, shut the engine off, and call for a tow. Do not drive to a shop unless the light goes steady and the car feels normal.
 

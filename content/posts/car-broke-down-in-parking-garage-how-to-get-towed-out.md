@@ -18,7 +18,6 @@ faq:
   - q: "Do I have to pay the parking garage fees while I wait for the tow?"
     a: "Usually yes, though some garages will waive or reduce fees if you explain you had a breakdown and show the tow receipt. Ask the attendant before you leave. Airport garages are the least flexible. Private garages run by a management company are more likely to work with you."
 ---
-```
 
 > **Quick Answer:** Call a tow company and tell them immediately that you are in a parking garage. Clearance height, ramp angles, and tight turns rule out most standard tow trucks. You need a low-profile or flatbed with a winch, and the operator needs to know the garage's height restriction before they roll. Most garages run 6 to 7 feet of clearance. Standard tow trucks often top 8 feet.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Will a rental car breakdown affect my personal insurance rates?"
     a: "If you file a roadside-only claim (tow, jump start, lockout), it typically does not affect your premium the way a collision claim would. But if there is a damage dispute with the rental company that flows through your liability coverage, that is treated more like a standard claim."
 ---
-```
 
 > **Quick Answer:** Who pays depends on what coverage you have active. The rental company's own roadside plan covers you if you bought it at the counter. Your personal auto insurance may extend to rentals. Many travel credit cards include rental car roadside assistance as a cardholder benefit. Call the rental company first: they have a 24/7 line and will direct the response while you sort out reimbursement later.
 

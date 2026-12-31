@@ -18,7 +18,6 @@ faq:
   - q: "Can I add coolant or water to stop the overheating and drive to a shop?"
     a: "Only if the engine is fully cold and you can do so safely. Adding cold water to a hot engine can crack the block due to thermal shock. If the engine is cool, topping off the coolant may get you to a nearby shop, but have it looked at the same day. Do not skip the diagnosis."
 ---
-```
 
 > **Quick Answer:** Pull over immediately. Smoke under the hood means something is burning or boiling, and continuing to drive can destroy your engine or start a fire. Get fully off the road, turn off the engine, get out and stand away from the car. Do not open the hood right away. Call for a tow. Do not try to drive it to a shop.
 

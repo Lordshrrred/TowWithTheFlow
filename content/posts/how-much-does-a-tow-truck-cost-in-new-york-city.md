@@ -19,7 +19,6 @@ faq:
   - q: "Is it cheaper to call a private tow company or wait for the NYPD to handle it on the highway?"
     a: "Private is usually faster and can be cheaper if it's a short tow. An NYPD-dispatched tow on a highway like the Van Wyck or the BQE goes to a city-contracted company at a fixed rate, which is around $185 plus storage. A private company you call yourself might do the same tow for $100 to $140 and take the car exactly where you want it."
 ---
-```
 
 > **Quick Answer:** A tow truck in New York City typically costs $75 to $175 for a short local tow of 5 to 10 miles. Cross-borough tows, flatbed service, or getting pulled off the Cross Bronx Expressway or the BQE during rush hour can push that to $250 or more. If the NYPD calls the tow, you're looking at a different fee schedule entirely.
 

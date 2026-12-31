@@ -18,7 +18,6 @@ faq:
   - q: "Does AAA cover towing for a rental car after an accident?"
     a: "Standard AAA membership covers the member, not the vehicle, so technically you can call AAA for a rental car you are driving. However, rental companies have their own roadside programs and your rental agreement may require you to use theirs. Check your rental contract first, then call AAA if the rental company cannot respond quickly. See [roadside assistance for rental car: who pays](/roadside-assistance-rental-car-who-pays/) for the full breakdown."
 ---
-```
 
 > **Quick Answer:** AAA covers towing after both accidents and mechanical breakdowns. Your membership does not distinguish between the two causes. What matters is that your car cannot be driven. The tow goes toward your annual mileage limit (100 miles per tow for Classic, 100 miles for Plus, 200 miles for Premier), and you get up to four towing calls per membership year regardless of why the car is disabled.
 

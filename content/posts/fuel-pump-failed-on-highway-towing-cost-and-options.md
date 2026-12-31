@@ -18,7 +18,6 @@ faq:
   - q: "Is it safe to wait in my car on the highway shoulder for the tow truck?"
     a: "Staying in the car is safer than standing in traffic lanes, but if you are on a narrow shoulder with fast-moving trucks passing close, exit from the passenger side and stand behind the guardrail. Turn hazard lights on and leave them on the entire time you wait."
 ---
-```
 
 > **Quick Answer:** A failed fuel pump means your car is not going anywhere under its own power. You need a tow. Expect to pay $75 to $150 for a local tow of 5 to 10 miles, and $3 to $7 per mile beyond that. If you have roadside assistance through your insurer or AAA, this is exactly what it covers. Get safely off the road first, then make calls.
 

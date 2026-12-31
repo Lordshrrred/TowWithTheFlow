@@ -19,7 +19,6 @@ faq:
   - q: "Can I negotiate the per-mile rate on the spot in Portland?"
     a: "Sometimes. If you call multiple companies before agreeing, you have more leverage. Once the truck is hooked up, your negotiating position drops sharply. Get quotes from at least two operators if you have time and are in a safe location."
 ---
-```
 
 > **Quick Answer:** Portland tow companies charge $3 to $7 per mile after a hook-up fee of $75 to $125. A short local tow of 5 miles runs $90 to $160. A longer haul, say 20 miles from the I-205/I-84 interchange out to Gresham or Hillsboro, will cost $135 to $265. No insurance, no roadside plan, expect to pay cash or card on the spot.
 

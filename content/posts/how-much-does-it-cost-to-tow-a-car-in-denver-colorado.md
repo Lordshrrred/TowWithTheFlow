@@ -19,7 +19,6 @@ faq:
   - q: "Is towing more expensive in winter in Denver?"
     a: "Yes. Snow emergencies, icy roads, and increased call volume all drive prices up. Companies may charge surge pricing, and wait times extend significantly during major storms. Budget an extra $50 to $100 during winter events."
 ---
-```
 
 > **Quick Answer:** A local tow in Denver costs $75 to $150 for the first 5 miles, plus $3 to $5 per mile after that. Flatbed trucks run $25 to $50 more than wheel-lift. After-hours, accident scenes, and mountain pickups all push the price higher. Without insurance or a membership, expect to pay out of pocket on the spot.
 

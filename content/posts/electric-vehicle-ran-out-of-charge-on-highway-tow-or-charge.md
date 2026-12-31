@@ -18,7 +18,6 @@ faq:
   - q: "How do I find the nearest DC fast charger from the highway?"
     a: "Open the navigation app built into your EV before the car fully shuts down. Alternatively, PlugShare and the Department of Energy's Alternative Fuels Station Locator both work from a phone. Search \"DC fast charger\" not just \"EV charger,\" since Level 2 chargers take hours and are not useful in an emergency."
 ---
-```
 
 > **Quick Answer:** Get off the road completely if you can, then call your EV manufacturer's roadside line or AAA. In most cases you need a flatbed tow to the nearest DC fast charger or dealership. Mobile EV charging trucks exist but are not widely deployed yet. Do not let a hook-and-chain truck drag your EV. A flatbed is the only safe option.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Do I owe anything if the police call a tow truck for me?"
     a: "Yes. A police-dispatched tow is still a paid tow, billed to you unless your insurer covers it. Rates vary by city and contracted vendor. You can ask the tow operator for their rate before they hook up if you want to compare, but in a blocked-intersection situation, speed matters more than price shopping."
 ---
-```
 
 > **Quick Answer:** Turn on your hazard lights immediately. If the car will roll, shift to neutral and push or steer it out of traffic. If it won't move, stay belted inside unless you're in immediate danger, then exit away from traffic and stand behind the guardrail or on the sidewalk. Call 911 if traffic is heavy. Never stand between your car and moving vehicles.
 

@@ -19,7 +19,6 @@ faq:
   - q: "Are Chicago tow truck rates regulated or can companies charge whatever they want?"
     a: "IDOT-contracted expressway tow companies operate under regulated rate schedules. Private tow companies called directly by the driver are not subject to the same caps and can set their own rates. Always ask for the total cost before authorizing a private tow."
 ---
-```
 
 > **Quick Answer:** A tow truck in Chicago costs $75 to $150 for a short local haul under 5 miles. Cross-town tows from Wicker Park to the South Loop or beyond run $150 to $300. Add $50 to $100 for nights, weekends, or winter calls. Flatbed service costs more than a wheel-lift. If you have no insurance or roadside plan, expect to pay out of pocket at the higher end of every range.
 

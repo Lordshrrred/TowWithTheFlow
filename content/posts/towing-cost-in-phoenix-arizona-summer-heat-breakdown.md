@@ -15,7 +15,6 @@ faq:
   - q: "What if my car overheated and I am not sure if it is safe to tow?"
     a: "A car that overheated but is not leaking fluid or showing visible damage can usually be towed normally once it cools down. If the engine was running hot for an extended period, let the tow driver know so they can use a flatbed rather than a wheel-lift, which reduces stress on a potentially damaged drivetrain."
 ---
-```
 
 > **Quick Answer:** A standard tow in Phoenix during summer runs $75 to $150 for the first 5 miles, then $3 to $6 per mile after that. Flatbed rates and after-hours calls run higher, often $150 to $250 base. Heat-related demand surges in June through September, so expect premium pricing and longer wait times. Call your roadside assistance first, then a private tow company if coverage is maxed out.
 

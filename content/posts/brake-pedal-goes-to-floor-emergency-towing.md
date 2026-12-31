@@ -18,7 +18,6 @@ faq:
   - q: "What if my brakes failed after I heard a loud bang or grinding noise right before?"
     a: "A loud bang followed by immediate pedal loss strongly suggests a brake line rupture or a catastrophic caliper failure. Check the ground under the car. Fresh brake fluid is clear to slightly yellow and has a faint chemical smell. If you see fluid pooling, stay clear of it and do not attempt to pump the brakes further. Call for a tow and let the shop know what you heard so they can inspect all four corners. Also look at [car making squealing noise emergency towing](/car-making-squealing-noise-emergency-towing-needed/) for context on what brake noises mean before failure happens."
 ---
-```
 
 > **Quick Answer:** A brake pedal that sinks to the floor means you have little to no hydraulic pressure in your brake system. Do not keep driving. Use your parking brake and downshift to slow the car, get off the road, and call for a tow. This is not a "drive it to the shop" situation. A car with no brakes needs a flatbed tow truck, period.
 

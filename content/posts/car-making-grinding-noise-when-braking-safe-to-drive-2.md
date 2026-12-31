@@ -18,7 +18,6 @@ faq:
   - q: "Is grinding always the brakes, or could it be something else?"
     a: "Grinding that happens only when you press the brake pedal is almost always a brake issue. Grinding that happens while driving regardless of braking could be a wheel bearing. A bad wheel bearing usually produces a constant hum or growl that changes pitch with vehicle speed, not a sharp metallic grind tied to braking."
 ---
-```
 
 > **Quick Answer:** No, it is not safe to drive on grinding brakes for more than a short distance to reach a shop. Grinding almost always means your brake pads are completely worn through and metal is contacting metal on your rotors. Every mile you drive makes the damage worse, increases stopping distance, and raises your repair bill. Get it looked at today, not this weekend.
 

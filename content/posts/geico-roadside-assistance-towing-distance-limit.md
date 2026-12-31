@@ -18,7 +18,6 @@ faq:
   - q: "Does GEICO roadside assistance cover towing after an accident or only breakdowns?"
     a: "GEICO ERS is primarily for mechanical breakdowns. If the vehicle is disabled after an accident, that tow is typically handled under your collision or comprehensive coverage, not ERS. The reimbursement process and limits are different."
 ---
-```
 
 > **Quick Answer:** GEICO's roadside assistance towing benefit does not specify a fixed mileage cap in most standard policies. Instead, it covers towing to the nearest qualified repair facility. If you want a tow to a shop farther away, you'll pay the difference out of pocket. The exact terms depend on whether your coverage comes through GEICO's own Emergency Road Service or a partner like Agero. Check your declarations page or call GEICO directly before assuming you're covered for a long haul.
 

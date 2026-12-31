@@ -18,7 +18,6 @@ faq:
   - q: "Can a transmission slipping at highway speed suddenly lock up and cause an accident?"
     a: "In severe cases, yes. A failed output shaft or a transmission that seizes can cause a sudden drag effect on the drive wheels. This is uncommon but not rare enough to ignore. It is one of the main reasons mechanics advise against driving a slipping transmission at speed."
 ---
-```
 
 > **Quick Answer:** A transmission slipping at highway speed means the transmission is losing its grip on the drivetrain while you are doing 65 mph or more. That is a tow situation, not a drive-home situation. Get to the right shoulder, turn on your hazards, and call for a tow. Driving further risks a full transmission failure, which can lock up a drive wheel or leave you stranded in the fast lane.
 

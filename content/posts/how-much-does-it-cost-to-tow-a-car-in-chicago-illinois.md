@@ -19,7 +19,6 @@ faq:
   - q: "Does my car insurance cover towing in Chicago?"
     a: "Only if you have roadside assistance coverage added to your policy. Check your declarations page or call your insurer before you pay out of pocket. If you have State Farm, their towing coverage comes with dollar limits worth knowing in advance."
 ---
-```
 
 > **Quick Answer:** A standard local tow in Chicago runs $75 to $175 for the first 5 miles, plus $3 to $5 per mile after that. Downtown, expressways like the Dan Ryan (I-90/94), or overnight calls push that higher. If you're stuck on the Kennedy or Eisenhower and need a flatbed, budget $150 to $250 before any extras. Knowing the base rate before you call saves you from getting overcharged in a bad moment.
 

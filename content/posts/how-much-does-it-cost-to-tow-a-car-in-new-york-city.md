@@ -19,7 +19,6 @@ faq:
   - q: "What happens to my car if I can't pay the NYC impound fees?"
     a: "The car stays in the lot and fees keep adding up. After a certain period, the city can move to auction the vehicle. Get to the pound as fast as you can, bring your title and ID, and ask about any hardship payment options before walking away."
 ---
-```
 
 > **Quick Answer:** A private tow in New York City costs $75 to $175 for a short local haul of 5 miles or fewer. Cross-borough tows, flatbed service, or after-hours calls push that to $200 to $300 or more. If the city tows your car for a parking violation or accident, the NYPD rotation tow rate is capped by the city, but storage fees start stacking immediately.
 

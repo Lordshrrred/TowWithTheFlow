@@ -19,7 +19,6 @@ faq:
   - q: "How much does a flatbed tow cost versus a wheel-lift in Nashville?"
     a: "A flatbed runs roughly $20 to $40 more than a wheel-lift for the same distance. If your vehicle is AWD, has a low front air dam, or has transmission damage, a flatbed is not optional. Driving on a wheel-lift with a bad transmission can cause additional drivetrain damage."
 ---
-```
 
 > **Quick Answer:** A local tow in Nashville runs $75 to $150 for the first few miles, with a per-mile rate of $3 to $5 after that. Flatbed service, after-hours calls, and downtown pickups push prices higher. Expect $125 to $200 for a mid-distance tow across the city, and $250 or more if you're stranded far out on I-40 or I-65 heading toward the suburbs.
 

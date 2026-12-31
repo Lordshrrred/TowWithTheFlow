@@ -18,7 +18,6 @@ faq:
   - q: "What's the fastest way to get a tow when my fuel pump dies on the highway?"
     a: "Call your roadside assistance provider first (AAA, your insurance's roadside line, or your automaker's roadside number if your car is under warranty). If you have none of those, search \"tow truck near me\" and call directly. Dispatchers need your exact location, so use your GPS or note the nearest mile marker or exit number."
 ---
-```
 
 > **Quick Answer:** A dead fuel pump on the highway means the car must be towed. Expect $75 to $150 for a local tow of 5 to 10 miles, or $200 to $400+ if you're far from a shop. The fuel pump itself costs $150 to $600 for parts, plus $100 to $200 in labor. Total repair bill typically lands between $300 and $900 depending on your vehicle and where you take it.
 

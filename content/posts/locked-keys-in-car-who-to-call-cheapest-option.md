@@ -14,7 +14,6 @@ faq:
   - q: "What if I locked my keys in the car and it is running?"
     a: "Call your insurance roadside line or a locksmith and tell them upfront that the engine is running, since some tools and methods differ for this situation. Do not leave the vehicle unattended in a public area, and prioritize getting service quickly to avoid fuel waste or a safety risk."
 ---
-```
 
 > **Quick Answer:** Check your insurance app or glove box card first. Many auto insurance policies include free lockout service under roadside assistance. AAA members get it free. If you have neither, a locksmith runs $50-$100 and is usually cheaper than a tow truck. Calling 911 is free but only appropriate if a child or pet is trapped inside.
 

@@ -19,7 +19,6 @@ faq:
   - q: "How can I lower my towing cost per mile in Portland?"
     a: "Know your destination before you call, choose a nearby shop to reduce mileage, ask for an itemized quote upfront, and check whether your auto insurance or a membership program like AAA covers any portion of the bill. Even partial coverage cuts the out-of-pocket cost sharply."
 ---
-```
 
 > **Quick Answer:** Portland tow companies typically charge $3 to $7 per mile on top of a hookup fee that runs $75 to $125. A short 5-mile tow across town lands somewhere between $90 and $160. Longer hauls from outer East Portland or near the I-205/I-84 interchange push that figure to $150 or more depending on truck type and time of day.
 

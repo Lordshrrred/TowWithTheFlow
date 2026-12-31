@@ -18,7 +18,6 @@ faq:
   - q: "Does AAA cover a snow ditch extraction, or is that considered off-road recovery?"
     a: "AAA covers standard winch-outs from ditches adjacent to public roads under all membership tiers. True off-road recovery in a field or remote terrain may fall outside standard coverage. Call your AAA regional dispatch to confirm before the truck hooks up."
 ---
-```
 
 > **Quick Answer:** Getting a car pulled out of a snow ditch costs $75 to $200 for a straightforward extraction on flat ground near a main road. If the truck needs a winch, the terrain is steep, or you're on a rural highway far from town, expect $150 to $400 or more. Your roadside assistance plan may cover it entirely. Call them first before agreeing to any price.
 

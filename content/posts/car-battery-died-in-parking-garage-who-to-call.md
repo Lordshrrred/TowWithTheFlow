@@ -14,7 +14,6 @@ faq:
   - q: "If my car starts after the jump, is it safe to just drive home?"
     a: "It depends on how old your battery is and whether the charge holds. If the battery is over four years old or the car stalls again shortly after the jump, drive directly to an auto parts store or mechanic rather than risking a second dead battery on the road."
 ---
-```
 
 Your car battery is dead, you're stuck inside a parking garage, and you need to figure out who can actually reach you in there. The good news: this is one of the most solvable roadside problems. The bad news: not every service handles garages well. Here is how to get moving again fast.
 

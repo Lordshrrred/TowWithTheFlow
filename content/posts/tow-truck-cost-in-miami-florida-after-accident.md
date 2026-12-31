@@ -19,7 +19,6 @@ faq:
   - q: "What if the other driver was at fault? Do I still pay for the tow upfront?"
     a: "Yes, you pay the tow driver upfront. Save every receipt. You then submit the tow bill to the at-fault driver's liability insurance as part of your property damage claim. Reimbursement is not instant."
 ---
-```
 
 > **Quick Answer:** A tow truck in Miami after an accident costs $100 to $200 for a short local haul, and $250 to $400 or more if you're on I-95 near the Golden Glades interchange, the Palmetto Expressway (SR-826), or anywhere that requires a flatbed and a longer run. If police dispatch the tow, expect the higher end. Your insurance or AAA can cut that bill significantly.
 

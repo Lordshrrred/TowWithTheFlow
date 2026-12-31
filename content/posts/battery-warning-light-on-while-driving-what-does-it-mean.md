@@ -18,7 +18,6 @@ faq:
   - q: "Does the battery warning light mean my car will fail emissions or inspection?"
     a: "Not directly because of the light itself, but if there is an active fault code stored in the system and your check engine light is also on, that can cause an emissions failure. Fix the charging system first and the codes may clear on their own after a few drive cycles."
 ---
-```
 
 > **Quick Answer:** The battery warning light means your car's charging system is not keeping the battery topped up. The most common cause is a failing alternator, not the battery itself. You have roughly 20 to 60 minutes of drive time before the car dies completely, depending on what's running. Turn off everything non-essential, skip the highway if you can, and get to a shop or safe stopping point now.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Do I have to pay the tow driver on the spot even if it's not my fault?"
     a: "Yes, almost always. Tow companies do not bill third-party insurers directly. You pay at pickup or when your car is released from the lot, then submit the receipt for reimbursement through the property damage claim."
 ---
-```
 
 > **Quick Answer:** The at-fault driver's liability insurance is supposed to cover your tow truck cost after an accident that isn't your fault. In practice, you may need to pay the tow company up front and get reimbursed through a property damage claim. Save every receipt. A typical post-accident tow runs $75 to $250 depending on distance and truck type. Do not let urgency push you into an overpriced police-dispatched tow without asking first.
 

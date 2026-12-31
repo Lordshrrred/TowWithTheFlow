@@ -19,7 +19,6 @@ faq:
   - q: "How do I find a cheap tow in Atlanta without getting scammed?"
     a: "Call at least two companies, get an itemized quote including hookup fee and per-mile rate before the truck rolls, and confirm the destination address upfront. Avoid any company that refuses to give a price estimate over the phone."
 ---
-```
 
 > **Quick Answer:** Without insurance, a tow in Atlanta runs $75 to $125 for a local hookup fee, plus $3 to $7 per mile after the first few. A 5-mile tow inside the city costs roughly $90 to $150. A longer haul, say from I-285 out to Marietta or Decatur, can push $200 to $300. You pay everything out of pocket, so knowing the numbers before the truck rolls matters.
 

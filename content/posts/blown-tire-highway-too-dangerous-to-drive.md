@@ -14,7 +14,6 @@ faq:
   - q: "What if my car has no spare tire at all?"
     a: "Many newer vehicles come with only a tire inflation kit and no physical spare. If that kit cannot seal a blowout, your only safe option is to call a tow truck and have the car transported to a shop for a full tire replacement."
 ---
-```
 
 > **Quick Answer:** Do not try to drive on a blown tire at highway speed. Steer firmly, ease off the gas, and coast to the shoulder without braking hard. Once stopped, get everyone out of the car on the guard-rail side, away from traffic. If the tire is shredded or the rim is damaged, you need a tow. Call roadside assistance or a tow truck before you attempt anything else.
 

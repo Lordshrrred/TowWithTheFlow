@@ -18,7 +18,6 @@ faq:
   - q: "Can a blown head gasket happen just from one overheating event?"
     a: "Yes. A single severe overheat event, especially one where coolant boiled out entirely, is enough to blow a head gasket or warp an aluminum cylinder head. Modern engines use aluminum heads that are more heat-sensitive than the old cast-iron ones. That is not a scare tactic, it is just how the metallurgy works."
 ---
-```
 
 > **Quick Answer:** Yes, in most cases you need a tow. Pull over immediately, shut the engine off, and do not drive further until the temperature gauge drops and you know why it overheated. If the gauge hit the red, coolant is leaking, or steam is coming from the hood, call a tow truck. Driving a hot engine even a few miles can turn a $300 repair into a $5,000 engine replacement.
 

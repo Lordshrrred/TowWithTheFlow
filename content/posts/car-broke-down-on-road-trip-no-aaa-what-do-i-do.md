@@ -18,7 +18,6 @@ faq:
   - q: "What if I can't afford the tow right now?"
     a: "Most tow companies take credit cards. If you genuinely have no way to pay, call 911 and explain the situation. State police can sometimes connect you with resources, or will at least document your location for safety. Some states also operate free motorist assistance patrols on certain interstates during peak travel periods."
 ---
-```
 
 > **Quick Answer:** Pull completely off the road, turn on your hazards, and stay in the car if you're on a highway. You don't need AAA. Call a local tow company directly using Google Maps or a towing app. Expect to pay $75 to $150 for a short local tow out of pocket. Check your auto insurance policy right now, many include roadside assistance you forgot you had.
 

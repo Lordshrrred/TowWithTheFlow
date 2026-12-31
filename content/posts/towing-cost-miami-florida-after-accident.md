@@ -19,7 +19,6 @@ faq:
   - q: "If the other driver caused the accident, who pays for my tow in Miami?"
     a: "The at-fault driver's property damage liability insurance is responsible for your tow cost. Contact their insurer directly or go through your own carrier, which can subrogate the claim against the at-fault policy. Either way, save your receipt."
 ---
-```
 
 > **Quick Answer:** After an accident in Miami, expect to pay $125 to $250 for a local tow of 5 to 10 miles. Longer hauls run $4 to $7 per mile on top of a $75 to $100 hook-up fee. If your insurer has roadside coverage, that may wipe out most or all of the bill. Do not sign anything at the scene before calling your insurance company.
 

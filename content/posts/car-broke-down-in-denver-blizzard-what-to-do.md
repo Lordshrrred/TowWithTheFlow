@@ -19,7 +19,6 @@ faq:
   - q: "How much will a tow cost during a Denver blizzard?"
     a: "A local tow within the metro runs $100 to $200 during a snow event, sometimes more with a blizzard surcharge. Tows from the foothills or I-70 mountain corridor into Denver can run $300 or higher depending on distance and road conditions."
 ---
-```
 
 > **Quick Answer:** Pull completely off the road if you can, turn on your hazards, and stay inside the car. In a Denver blizzard, the car is your shelter. Call for a tow immediately because wait times spike during storms. If you're on I-70, I-25, or C-470, expect delays of 60 to 90 minutes or longer. Keep the exhaust pipe clear of snow if you run the heat.
 

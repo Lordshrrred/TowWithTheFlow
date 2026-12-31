@@ -18,7 +18,6 @@ faq:
   - q: "Should I replace just the blown tire or all four?"
     a: "If the other three tires have significant tread remaining and are the same model, replacing just the one blown tire is usually fine for most cars. All-wheel-drive vehicles often require matching tread depth across all four tires to protect the differential, so check your owner's manual or ask your tire shop before replacing only one."
 ---
-```
 
 > **Quick Answer:** Grip the wheel firmly, ease off the gas gradually, and do not slam the brakes. Let the car slow on its own, steer toward the right shoulder, and get as far off the road as possible before stopping. Turn on your hazard lights immediately. Once stopped and safe, call for roadside help. Do not attempt to change the tire on an active highway lane or in a travel lane.
 

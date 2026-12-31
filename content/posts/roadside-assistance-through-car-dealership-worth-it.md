@@ -18,7 +18,6 @@ faq:
   - q: "Is it worth adding dealership roadside assistance on top of AAA?"
     a: "No. There is almost no benefit to carrying both. If you have AAA, it covers more mileage, gives you more destination flexibility, and works on any vehicle in your household. Paying extra for a dealer plan on top of that is wasted money."
 ---
-```
 
 > **Quick Answer:** Dealership roadside assistance is usually bundled with a new vehicle purchase or extended warranty and covers basics like towing, jump-starts, and lockouts. It is worth it only if the coverage limits match your actual driving habits and you do not already have duplicate coverage through your insurance, credit card, or AAA. Most drivers are paying for overlap they do not need.
 

@@ -19,7 +19,6 @@ faq:
   - q: "Does airbag deployment change what kind of tow truck is needed?"
     a: "Yes. A car with deployed airbags is typically considered unsafe to tow on a wheel-lift because of unpredictable frame or suspension damage. Most Denver tow operators will put it on a flatbed, which costs $50 to $100 more. Your insurer should cover the difference if you have the right coverage."
 ---
-```
 
 > **Quick Answer:** Accident towing in Denver typically runs $150 to $300 for a local tow. If your car is totaled or undrivable, expect a flatbed, which adds $50 to $100 over a standard wheel-lift rate. Your auto insurance likely covers this through roadside or comprehensive coverage, but you may pay out of pocket first and get reimbursed. If police dispatch the tow truck, you have no choice in company and could face higher rates.
 

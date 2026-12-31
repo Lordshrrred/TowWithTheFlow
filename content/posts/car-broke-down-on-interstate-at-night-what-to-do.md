@@ -18,7 +18,6 @@ faq:
   - q: "What should I keep in my car for a night interstate breakdown?"
     a: "At minimum: a phone charger, LED road triangles (not flares), a flashlight with fresh batteries, a reflective safety vest, and a phone number for a tow service saved in your contacts before you need it. A basic first aid kit and a warm layer round out a practical emergency kit for any season."
 ---
-```
 
 > **Quick Answer:** Get your car as far right as possible, turn on your hazard lights immediately, and get every person out of the vehicle and behind the guardrail or up an embankment away from traffic. Call 911 if anyone is in danger, then call a tow truck. Stay off the road itself. Night multiplies every risk on an interstate shoulder, so distance from the travel lanes is your only real protection.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Does my insurance cover a tow for a mechanical breakdown like this?"
     a: "Only if you have roadside assistance coverage added to your policy. Collision coverage does not apply here since this is not an accident. Log into your insurance app or call your insurer before calling a tow company. Many plans reimburse you after the fact if you pay out of pocket, so keep the receipt either way."
 ---
-```
 
 > **Quick Answer:** Yes, call a tow truck. Transmission slipping combined with violent shaking means the transmission is failing under load, and every mile you drive risks turning a repair into a full replacement. Pull over safely, turn on your hazards, and get it towed to a transmission shop. Do not limp it home.
 

@@ -15,7 +15,6 @@ faq:
   - q: "Is a flatbed tow truck always required for crossing Seattle bridges, or only for certain vehicles?"
     a: "A flatbed is not always required, but it is strongly recommended for AWD vehicles, sports cars, and anything with low ground clearance. Bridge expansion joints and Seattle's steep approach grades can cause damage to vehicles towed on a wheel-lift."
 ---
-```
 
 > **Quick Answer:** Towing in Seattle runs $75 to $125 for a hook-up fee plus $4 to $7 per mile. If your tow crosses the SR-520 or I-90 floating bridges, expect the driver to add toll costs to your invoice. A 10-mile tow from Capitol Hill to a shop in Bellevue can land at $175 to $250 after tolls. Crossing a bridge does not automatically mean a surcharge on top of tolls. It means you pay the actual toll.
 

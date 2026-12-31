@@ -18,7 +18,6 @@ faq:
   - q: "What if I already paid and then realized I should have called USAA dispatch first?"
     a: "Submit the reimbursement claim anyway. USAA's policy allows for reimbursement when you arrange your own tow. You did not forfeit the benefit by not calling dispatch first, though going through dispatch is easier and guarantees direct payment."
 ---
-```
 
 > **Quick Answer:** If you paid a tow company out of pocket, USAA will reimburse you through their roadside assistance benefit. Submit your claim online or through the USAA mobile app, attach the original receipt and the tow company's invoice, and USAA will pay up to your policy's covered limit. The process typically resolves within a few business days. Keep every piece of paper from the tow.
 

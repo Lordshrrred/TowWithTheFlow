@@ -15,7 +15,6 @@ faq:
   - q: "What happens if I need a tow on I-485 or another Charlotte interstate late at night?"
     a: "NCDOT Road Rangers patrol major Charlotte interstates but are less frequent overnight. If no Ranger appears within 15 to 20 minutes, call a private tow company directly and expect to pay a late-night surcharge of roughly $25 to $75 on top of standard rates."
 ---
-```
 
 > **Quick Answer:** In Charlotte, NC, most tow companies charge a hookup fee of $50 to $100, then $3 to $6 per mile after that. A short local tow of 5 miles typically runs $75 to $130. A longer haul across Mecklenburg County, say 20 miles, lands between $110 and $220. After-hours, weekends, and heavy vehicles push those numbers higher. Get at least two quotes before agreeing.
 

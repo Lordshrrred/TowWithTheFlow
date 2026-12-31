@@ -18,7 +18,6 @@ faq:
   - q: "Can I call roadside assistance if my tire isn't completely flat, just very low?"
     a: "Yes. Most plans cover tire inflation as a service. If the tire holds air after being filled, you drive away. If it doesn't, they swap your spare or tow you. Either way, make the call."
 ---
-```
 
 > **Quick Answer:** Most roadside assistance plans cover a flat tire by sending someone to swap your flat for your spare. If you're riding on the rim with no usable spare, they'll tow you instead. What they don't cover is tire repair or replacement itself. The service is the labor and the tow. The tire cost comes out of your pocket.
 

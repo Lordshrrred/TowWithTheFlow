@@ -18,7 +18,6 @@ faq:
   - q: "Can a tow truck get into a drive thru lane to hook up my car?"
     a: "Most flatbed trucks can maneuver into a drive thru area, but the operator may need to winch the car out to an open space first. Tell the dispatcher the location is a tight drive thru lane so they send the right equipment."
 ---
-```
 
 > **Quick Answer:** Put your car in neutral and push it out of the lane with help from bystanders or staff. Then call your roadside assistance provider or a local tow truck. A short local tow will run $75 to $125. If your battery died, a jump start may get you moving in minutes. If the engine seized or the fuel pump quit, you need a tow, full stop.
 

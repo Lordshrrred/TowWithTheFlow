@@ -18,7 +18,6 @@ faq:
   - q: "Will my insurance cover a tow if I have a coolant leak?"
     a: "If you have roadside assistance coverage through your auto insurer, a mechanical breakdown tow is typically covered up to a certain mileage limit. Check your policy or call your insurer's roadside line before paying out of pocket."
 ---
-```
 
 > **Quick Answer:** It depends on how bad the leak is. A slow seep with a full coolant reservoir and no temperature gauge movement means you might have a short window to get home carefully. A fast drip, rising temp gauge, or steam from the hood means stop now and call a tow. Driving an overheating engine even five miles can destroy a head gasket or seize the block. That repair costs thousands.
 

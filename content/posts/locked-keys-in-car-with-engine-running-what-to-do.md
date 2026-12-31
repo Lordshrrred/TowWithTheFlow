@@ -15,7 +15,6 @@ faq:
   - q: "Can a locksmith open my car without damaging it?"
     a: "Yes, a licensed locksmith uses tools designed to open car doors without scratching paint or damaging the lock mechanism. The risk of damage comes from inexperienced or unlicensed individuals, which is why using a verified shop with real reviews matters."
 ---
-```
 
 > **Quick Answer:** Keys locked in a running car is urgent. If a child, pet or person is inside, call 911 now. If the car is in a garage or another enclosed space, get out into fresh air and call 911: a running engine gives off carbon monoxide. Otherwise call your roadside plan or a locksmith and stay with the car.
 

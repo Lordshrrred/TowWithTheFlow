@@ -18,7 +18,6 @@ faq:
   - q: "Can I damage my transmission by forcing the shifter out of park?"
     a: "Yes. Forcing a stuck shifter can snap the shift cable, crack the shift mechanism housing, or damage the park pawl inside the transmission itself. The manual override is the right tool for this. Brute force is not."
 ---
-```
 
 > **Quick Answer:** Your car won't shift out of park because of a failed brake-transmission shift interlock (BTSI), a dead battery, a broken brake light switch, or a damaged shift cable. Before calling a tow, try pressing the brake pedal firmly and locating the manual shift lock override slot near your shifter. If none of that works, you need a tow. Do not force the shifter.
 

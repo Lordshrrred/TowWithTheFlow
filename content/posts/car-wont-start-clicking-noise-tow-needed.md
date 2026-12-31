@@ -14,7 +14,6 @@ faq:
   - q: "What if my car starts after a jump but then dies again a few minutes later?"
     a: "That pattern means either your battery can no longer hold a charge or your alternator is not working properly. Neither problem will fix itself on the road, so drive directly to a shop if you can or call for a tow before the car dies somewhere less convenient."
 ---
-```
 
 > **Quick Answer:** A clicking noise when you turn the key almost always means a dead or failing battery, a bad starter, or loose battery connections. Try jump-starting first. If the jump fails or the car dies again within minutes, you need a tow. Do not keep cranking. You will not restart a car with a failed starter by grinding the key repeatedly.
 

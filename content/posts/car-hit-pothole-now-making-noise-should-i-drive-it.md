@@ -18,7 +18,6 @@ faq:
   - q: "Is it okay to drive slowly on a rim if the tire is flat and there is no spare?"
     a: "No. Driving on a flat destroys the tire, damages the rim, and can damage the brake rotor and caliper. Even at 5 mph, a flat tire on a rim for more than a block can turn a $200 tire replacement into a $1,000 repair. Call for a tow or roadside assistance instead."
 ---
-```
 
 > **Quick Answer:** Stop driving if you hear a new grinding, clunking, or thumping noise after hitting a pothole. A one-time clunk that goes away is usually just the suspension compressing hard. A noise that continues means something is damaged, possibly a bent wheel, blown tire, broken tie rod, or damaged CV axle. Any of those can cause you to lose control. Pull over safely and assess before driving further.
 

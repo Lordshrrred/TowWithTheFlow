@@ -18,7 +18,6 @@ faq:
   - q: "If I call roadside assistance and they say I actually need a tow, do I pay twice?"
     a: "Usually no. Most providers will dispatch a tow truck at that point and apply the service call toward the tow, or waive the initial fee. Confirm this before agreeing to any additional charges. Get the dispatcher's name and write down what they promised."
 ---
-```
 
 > **Quick Answer:** If your car is stuck in snow but undamaged and on a flat surface, roadside assistance can usually pull or push you free with a winch or traction service. If the car is in a ditch, buried past the rocker panels, or has suspension or drivetrain damage, you need a tow truck. When in doubt, call roadside assistance first. They will escalate to a tow truck if the situation is beyond a simple extraction.
 

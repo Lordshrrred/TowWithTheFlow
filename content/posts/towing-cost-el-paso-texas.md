@@ -15,7 +15,6 @@ faq:
   - q: "Does my AAA membership or car insurance cover towing in El Paso?"
     a: "AAA has contracted local providers in El Paso and can significantly reduce or eliminate your out-of-pocket towing costs, though wait times can stretch 45-90 minutes during busy periods. Many auto insurance policies and credit cards also include roadside assistance benefits, so check those before paying out of pocket."
 ---
-```
 
 > **Quick Answer:** Towing costs in El Paso typically range from $75-120 for the base hookup fee, plus $3-5 per mile. After-hours service adds $25-50 to your bill. Highway calls often cost more due to safety requirements and specialized equipment. Most local tows within city limits run $100-150 total, while longer hauls to repair shops can reach $200-300 depending on distance.
 

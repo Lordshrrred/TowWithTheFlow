@@ -18,7 +18,6 @@ faq:
   - q: "My car slid on ice and hit a curb before getting stuck. Does insurance cover that damage too?"
     a: "Curb damage from sliding on ice is typically covered under collision coverage, not comprehensive. You'd pay your collision deductible. The tow is a separate line item, usually handled under roadside assistance. For more on what happens after an ice slide, see [car sliding on ice hit curb: what to do and when you need a tow](/car-sliding-on-ice-hit-curb-need-tow/)."
 ---
-```
 
 > **Quick Answer:** Who pays depends on your coverage. If you have roadside assistance through your insurer, AAA, or your car manufacturer, they typically cover a snow extraction or tow. Without that, you pay out of pocket: expect $75 to $150 for a local tow, more if you're in a ditch or on a rural road. Check your policy before you call a random tow truck.
 

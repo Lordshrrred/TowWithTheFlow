@@ -18,7 +18,6 @@ faq:
   - q: "Is AAA worth calling for a dead battery in cold weather versus a tow company?"
     a: "If you have AAA, call them. They can test and replace the battery on-site if it's failed, which saves you the tow cost entirely. A mobile battery replacement in a parking lot beats a tow to a shop and a wait for parts every time."
 ---
-```
 
 > **Quick Answer:** In extreme cold, try a jump start first if the battery is less than four years old and the car has no other symptoms. If the battery won't hold a charge after running the engine for 15 minutes, or if you're seeing grinding, sluggish cranking, or warning lights, you need a tow. Cold doesn't just drain batteries. It can mask bigger electrical and charging system failures you won't catch until you're stranded again.
 

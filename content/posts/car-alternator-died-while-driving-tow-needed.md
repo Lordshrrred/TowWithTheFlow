@@ -18,7 +18,6 @@ faq:
   - q: "Can a bad serpentine belt cause my alternator to stop working?"
     a: "Yes. The alternator is driven by the serpentine belt. If that belt snaps or slips off, the alternator stops generating power instantly. If your belt failed, you will also lose power steering on older hydraulic systems. See [serpentine belt snapped on highway: tow or wait](/serpentine-belt-snapped-on-highway-tow-or-wait/) for what to do in that situation."
 ---
-```
 
 Your alternator just quit. The battery warning light is blazing, your headlights are dimming, the radio cut out, and the car is starting to feel sluggish. You have minutes, not hours, before the engine dies completely. Here is exactly what to do.
 

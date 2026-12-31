@@ -19,7 +19,6 @@ faq:
   - q: "What if my car breaks down inside the Ted Williams Tunnel?"
     a: "Do not exit the vehicle in the tunnel. Turn on your hazards and call 911. Tunnel incidents are handled by Massachusetts State Police and MassDOT with their own equipment. Your private tow truck cannot access the tunnel interior."
 ---
-```
 
 > **Quick Answer:** A breakdown tow in Boston typically runs $85 to $175 for the first five miles, with mileage charges of $3 to $6 per mile after that. Hook-up fees alone often hit $75 to $100 before the truck moves an inch. If you're stuck on the Mass Pike or I-93, expect the higher end of those ranges. Insurance or a roadside plan cuts that bill dramatically.
 

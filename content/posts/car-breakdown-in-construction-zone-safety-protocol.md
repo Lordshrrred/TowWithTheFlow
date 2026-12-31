@@ -18,7 +18,6 @@ faq:
   - q: "Does my roadside assistance cover a tow out of a construction zone?"
     a: "Yes, a tow is a tow as far as most plans are concerned. The zone itself does not affect coverage. What may affect it is the extra time or a potential police-assisted tow, which some services bill differently. Check your plan details before you're in this situation."
 ---
-```
 
 > **Quick Answer:** Get as far right as possible, ideally past the active work zone. Turn on hazards immediately. Stay in your vehicle with your seatbelt on unless fire or smoke forces you out. Call 911 first, not a tow truck. Construction zones have designated traffic control, and emergency services there can respond faster and more safely than anywhere else on a highway.
 

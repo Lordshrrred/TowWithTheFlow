@@ -18,7 +18,6 @@ faq:
   - q: "What warning lights might have predicted this breakdown?"
     a: "A flashing check engine light combined with shaking, a battery warning light, or an oil pressure warning light are all signs a breakdown is coming soon. If you see any of these before entering a tunnel, pull over before you go in. Entering a tunnel with an active warning light is a gamble worth avoiding. The [engine oil pressure warning light](/engine-oil-pressure-warning-light-came-on-while-driving/) post explains exactly what that light means and how fast you need to act."
 ---
-```
 
 > **Quick Answer:** Stay in your car with your seatbelt on, turn on your hazard lights immediately, and call 911. Most highway tunnels have emergency phones mounted on the walls every 150 to 200 feet. Do not get out and walk unless there is fire or visible smoke inside the vehicle. Tunnel operators monitor with cameras and will dispatch help fast.
 

@@ -19,7 +19,6 @@ faq:
   - q: "What is the cheapest way to get towed in Austin with no coverage?"
     a: "Compare quotes from at least two companies before anyone shows up. Avoid tows that originate from a police-dispatched accident scene if you can, since those rates are often higher. If a friend or family member can come with a tow strap and a suitable vehicle, a short pull to a safe parking lot is free."
 ---
-```
 
 Stuck on the side of the road in Austin with no roadside coverage is a stressful spot to be in. You're paying out of pocket, and without knowing the going rates, it's easy to get overcharged. Here's exactly what towing costs in Austin when you're on your own.
 

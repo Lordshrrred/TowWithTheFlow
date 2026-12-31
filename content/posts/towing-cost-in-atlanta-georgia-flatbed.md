@@ -19,7 +19,6 @@ faq:
   - q: "Does the type of car affect flatbed towing cost in Atlanta?"
     a: "Yes. Larger vehicles like trucks and full-size SUVs typically cost $20 to $40 more to load on a flatbed. Vehicles requiring special strapping, like sports cars with body kits, may also carry a handling fee."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Atlanta typically costs $100 to $250 for a local haul under 10 miles. Longer runs add $3 to $7 per mile on top of the base hookup fee. Expect the higher end if you're stuck on I-285, I-75, or I-85 during rush hour, or if you're towing a low-clearance, AWD, or luxury vehicle that won't go on a wheel-lift safely.
 

@@ -18,7 +18,6 @@ faq:
   - q: "What happens if State Farm can't find a tow truck in my area?"
     a: "In remote areas, State Farm may authorize you to arrange your own tow and submit for reimbursement. Get that authorization confirmed on the call and keep every receipt. Reimbursement without prior authorization is often denied."
 ---
-```
 
 > **Quick Answer:** Yes, State Farm roadside assistance covers towing, but only if you've added Emergency Road Service (ERS) to your policy. Coverage typically pays for a tow to the nearest qualified repair facility. What it does not do is write you a blank check: there are per-incident dollar limits, and some tows cost more than the plan covers. Know your limit before you call.
 

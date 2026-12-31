@@ -19,7 +19,6 @@ faq:
   - q: "Does Charlotte have any city-regulated tow rates?"
     a: "Charlotte and Mecklenburg County do not cap rates for private-call tows the way some cities do for police-ordered tows. For a police-dispatched tow after an accident, regulated rates may apply. For a private call you make yourself, rates are set by the individual company, so getting quotes from more than one dispatcher is worth doing."
 ---
-```
 
 > **Quick Answer:** A local tow in Charlotte runs $75 to $125 for the first five miles, with a hook-up fee of $50 to $75 plus $3 to $5 per mile after that. Flatbed service costs more, typically $100 to $175 for a short haul. Where you break down in the city matters: a tow from I-485 out near Steele Creek will cost more than one from Uptown.
 

@@ -18,7 +18,6 @@ faq:
   - q: "How do I know if my rim is damaged after a blowout?"
     a: "Visually inspect the rim for cracks, deep gouges, or a bent lip. If the rim looks straight but the car pulls or vibrates when you drive on the spare, have the wheel and hub inspected before assuming it is fine. A bent rim often cannot be reliably repaired and needs replacement."
 ---
-```
 
 > **Quick Answer:** Do not brake hard. Grip the wheel firmly with both hands, ease off the gas, and let the car slow naturally. Steer straight or slightly toward the shoulder. Once under 30 mph, gently brake and pull completely off the road. Turn on hazards, get out on the passenger side if possible, and call for help. Do not try to drive on a blown tire.
 

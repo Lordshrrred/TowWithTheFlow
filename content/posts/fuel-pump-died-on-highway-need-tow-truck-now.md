@@ -14,7 +14,6 @@ faq:
   - q: "Will my car insurance cover the tow if my fuel pump dies?"
     a: "Standard liability insurance does not cover towing, but many comprehensive policies and add-on roadside assistance plans do. Check your policy documents or call your insurer from the shoulder to confirm coverage before you commit to a tow company, since reimbursement rules vary by provider."
 ---
-```
 
 > **Quick Answer:** If your fuel pump just died on the highway, you cannot drive it. The engine will stall and will not restart no matter how long you wait. Get the car fully off the road onto the shoulder, turn on your hazard lights, stay in the car if traffic is close, and call a tow truck. This is a flatbed job. Do not let anyone talk you into a wheel-lift if your car is all-wheel drive or has low ground clearance.
 

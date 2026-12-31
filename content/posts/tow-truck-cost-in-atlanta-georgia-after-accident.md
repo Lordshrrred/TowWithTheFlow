@@ -19,7 +19,6 @@ faq:
   - q: "Is a flatbed required after an accident, or can they use a wheel-lift?"
     a: "If the car has front-end or suspension damage, or if it's an AWD or 4WD vehicle, a flatbed is required to avoid additional drivetrain damage during transport. A wheel-lift on a damaged car can snap tie rods or bend control arms. Insist on a flatbed if there's any visible suspension or steering damage."
 ---
-```
 
 > **Quick Answer:** After an accident in Atlanta, expect to pay $100 to $250 for a standard tow within the city. Add $50 to $100 more if your car needs a flatbed (common after a collision), you're stuck on I-285, or it's after midnight. If another driver caused the crash, their liability insurance typically covers the tow. If it's your fault, your collision or comprehensive coverage usually applies, depending on your policy.
 

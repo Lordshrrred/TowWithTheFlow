@@ -15,7 +15,6 @@ faq:
   - q: "Is it safe to wait outside my car in Phoenix while I wait for a tow?"
     a: "Safer than waiting inside, but you still need to take it seriously. Find shade from a building, wall, or covered area, drink water, and go inside a nearby business if the heat feels dangerous. Never wait inside a parked car with the windows up, as interior temperatures can climb above 150 degrees within minutes."
 ---
-```
 
 > **Quick Answer:** Phoenix summer heat routinely kills batteries, warps fuel vapor pressure, and cooks electrical connections. If your car won't start after sitting in the sun, start with the battery. Check for a clicking noise, dim lights, or total silence. Most heat-related no-starts in Phoenix are battery failures or vapor lock. Try a jump first before calling a tow.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Does insurance cover the tow for a mechanical breakdown like this?"
     a: "Standard collision or comprehensive insurance does not cover mechanical breakdowns. Roadside assistance coverage, either through your insurer as an add-on or through a membership like AAA, is what pays for a tow in this situation. Without coverage, expect to pay the tow company directly, typically $75 to $150 for a local tow."
 ---
-```
 
 A flashing check engine light combined with shaking is not a "get it checked next week" situation. That combination is your engine telling you it is actively misfiring and dumping raw fuel into the exhaust. Keep driving and you risk destroying your catalytic converter, which turns a few-hundred-dollar repair into a thousand-dollar-plus one.
 

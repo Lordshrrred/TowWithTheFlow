@@ -18,7 +18,6 @@ faq:
   - q: "Is it safe to stay in my car while waiting for the tow on a highway?"
     a: "If you are on a busy highway shoulder, no. Get out and stand behind the guardrail, away from the car on the traffic side. If you are on a low-traffic road at night with no guardrail and the area feels unsafe, staying belted inside the car may be the better call. Use judgment based on traffic speed and visibility."
 ---
-```
 
 > **Quick Answer:** If your spare is already flat, you cannot drive the car. Period. Get off the road as far as possible, turn on your hazards, and call for a tow. Request a flatbed if the flat spare is on a drive axle or if the car is all-wheel drive. A wheel-lift tow works if the flat is on a non-driven wheel and the other tires are solid.
 

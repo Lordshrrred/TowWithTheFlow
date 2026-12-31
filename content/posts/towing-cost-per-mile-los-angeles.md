@@ -15,7 +15,6 @@ faq:
   - q: "What if my insurance roadside coverage caps out before covering the full tow?"
     a: "You pay the difference out of pocket at the time of the tow. Call your insurer before the truck arrives if possible to confirm your exact reimbursement limit, so you know what to budget for upfront."
 ---
-```
 
 > **Quick Answer:** In Los Angeles, towing typically costs $3 to $7 per mile, plus a hookup or base fee of $75 to $150. A 10-mile tow runs $105 to $220 before any extras. Rush hour, freeway breakdowns, and after-hours calls all push that number higher. Get a total price estimate before the truck hooks up your car.
 

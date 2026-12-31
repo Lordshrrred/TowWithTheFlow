@@ -16,7 +16,6 @@ faq:
   - q: "What if an unmarked tow truck pulls up and offers to help before I called anyone?"
     a: "Do not use them. Unlicensed towers on Denver highways sometimes charge far above normal rates and may not take your car where you want it to go. Wait for a truck dispatched by Colorado State Patrol or a company you contacted yourself."
 ---
-```
 
 Your car just died on I-25, I-70, I-270, or C-470 and traffic is flying past you. Here is what to do in the next five minutes.
 

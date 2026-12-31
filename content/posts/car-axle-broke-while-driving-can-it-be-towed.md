@@ -18,7 +18,6 @@ faq:
   - q: "What do I tell the tow company when I call?"
     a: "Say \"I have a broken axle, the wheel is not sitting correctly, and I need a flatbed. Do not send a wheel-lift.\" Give your exact location, including the road name, direction of travel, and any nearby mile marker or landmark you can see."
 ---
-```
 
 > **Quick Answer:** Yes, a car with a broken axle can be towed, but it must go on a flatbed. A wheel-lift or dolly setup will drag the damaged axle along the ground and destroy your wheel hub, bearing, and brake components. Call for a flatbed specifically. Do not try to drive it, even a few feet to a "better spot." The wheel can collapse or separate completely.
 

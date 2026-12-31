@@ -18,7 +18,6 @@ faq:
   - q: "How long will I be stuck waiting in a tunnel after calling 911?"
     a: "Response times vary, but tunnel incidents are high priority. In a major metro tunnel with on-site staff, you may see a response vehicle in under five minutes. In a rural mountain tunnel, it could be fifteen to thirty minutes. Stay calm, stay visible, and do not leave your phone."
 ---
-```
 
 > **Quick Answer:** Call 911 immediately. Tunnels are one of the few places where a non-injury breakdown warrants a 911 call every time, because tunnel operators and emergency responders need to know fast. After you call, turn on your hazard lights, stay in your car if traffic is moving, and get out on the right side and move to the emergency walkway if you smell smoke or fuel.
 

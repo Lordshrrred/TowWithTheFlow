@@ -18,7 +18,6 @@ faq:
   - q: "Should I call 911 if I have a flat on the freeway?"
     a: "Only if you are in immediate danger, such as partially in a travel lane, injured, or unable to safely exit the vehicle. Otherwise, call your roadside assistance provider or a tow company directly. 911 is for emergencies, not flat tires. State police may stop to check on you regardless."
 ---
-```
 
 > **Quick Answer:** Pull off the freeway completely, get as far onto the shoulder or an exit ramp as possible, and turn on your hazards. Without a spare, your options are: run the tire on a run-flat if your car has them (up to 50 miles at 50 mph max), use a can of tire inflator foam for small punctures, call roadside assistance, or call a tow truck. Do not drive on a flat rim.
 

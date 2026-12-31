@@ -18,7 +18,6 @@ faq:
   - q: "What if I can't afford the tow or the repair right now?"
     a: "Tell the tow company upfront and ask about payment options. For repairs, ask the shop if they accept payment plans or financing through services like Synchrony or Snap Finance. Read [what happens if you can't pay the tow truck driver](/what-happens-if-i-cant-pay-the-tow-truck-driver/) before the truck arrives so you understand your options and risks."
 ---
-```
 
 > **Quick Answer:** Pull completely off the road, turn on your hazard lights, and stay in the car with your seatbelt on if you're on a highway. Find your exact location using your phone's map app, then call roadside assistance or search "tow truck near me" for local options. Do not let a random tow truck that shows up unsolicited take your car anywhere until you know the destination and the price.
 

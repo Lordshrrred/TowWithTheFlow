@@ -14,7 +14,6 @@ faq:
   - q: "What if I cannot afford a tow right now?"
     a: "Check whether your auto insurance policy includes roadside assistance, since many do at no extra cost per call. Your cell carrier or a credit card may also offer the benefit. If you are truly stuck, call local police non-emergency line and they can often connect you with options or help manage traffic while you wait."
 ---
-```
 
 > **Quick Answer:** Stop driving. An active oil leak on the highway can destroy your engine in minutes if the oil pressure drops low enough. Pull to the right shoulder immediately, kill the engine, and check your oil level. If the dipstick reads low or you see a puddle forming under the car, do not restart. Call a tow truck. Driving on is a gamble with a $4,000 to $10,000 engine replacement.
 

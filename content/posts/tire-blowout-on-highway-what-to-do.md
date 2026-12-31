@@ -18,7 +18,6 @@ faq:
   - q: "Is a blowout covered by roadside assistance or car insurance?"
     a: "Roadside assistance covers the service call: tire change or tow. The tire itself is not covered by standard auto insurance unless you have specific tire and wheel protection. Collision or comprehensive won't pay for the tire, only for damage caused by the resulting accident if one occurred."
 ---
-```
 
 > **Quick Answer:** Don't brake hard. Grip the wheel firmly, keep the gas steady for a second or two, then ease off gradually while steering straight. Let the car slow on its own, signal, and coast to the shoulder. A blowout feels violent but the car is still controllable if you don't panic-brake. Once stopped, get as far off the road as possible and call for help.
 

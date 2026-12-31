@@ -18,7 +18,6 @@ faq:
   - q: "Will my insurance company tow my car from a bad neighborhood, or will they refuse the location?"
     a: "Licensed tow operators dispatch to the address you give, period. Your insurance's roadside partner cannot refuse a pickup based on neighborhood. If a dispatcher gives you pushback, ask to escalate or call a local tow company directly and submit for reimbursement afterward."
 ---
-```
 
 > **Quick Answer:** Stay in your locked car with hazards on. Call 911 if you feel threatened, then call a tow truck. Do not get out to look under the hood, do not accept help from strangers, and do not leave your vehicle unattended. Your car can be replaced. Get yourself to safety first, vehicle second.
 

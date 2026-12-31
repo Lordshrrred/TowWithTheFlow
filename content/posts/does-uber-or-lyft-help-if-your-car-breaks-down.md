@@ -18,7 +18,6 @@ faq:
   - q: "Can I leave my car on the highway shoulder while I take a rideshare to get help?"
     a: "For a short time, yes, but you need to know your state's rules. Most states allow a disabled vehicle on a shoulder temporarily, but police can call a tow after a certain window, often one to two hours on interstates. [How long can you leave a broken down car on the highway](/how-long-can-you-leave-broken-down-car-on-highway/) covers the specifics."
 ---
-```
 
 Your car just died on the side of the road and you're wondering if you can just call an Uber or Lyft and be done with it. Here's the real answer.
 

@@ -19,7 +19,6 @@ faq:
   - q: "Can I negotiate the tow truck price in Miami?"
     a: "You can try, especially for longer tows. Most operators will not budge on the hookup fee, but some will reduce the per-mile rate or waive a small surcharge if you pay cash. Always negotiate before the truck moves, not after your car is already on the hook."
 ---
-```
 
 > **Quick Answer:** A local tow in Miami runs $75 to $125 for the first five miles, then $3 to $5 per mile after that. Flatbeds cost $20 to $40 more than wheel-lift trucks. After-hours, weekend, and highway calls on I-95 or the 836 Dolphin Expressway regularly push the bill to $150 or higher before you hit the shop.
 

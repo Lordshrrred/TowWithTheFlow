@@ -19,7 +19,6 @@ faq:
   - q: "What if I can't afford the tow cost in Miami right now?"
     a: "Some operators accept partial payment or will hold the car at their yard briefly. Ask before you commit. AAA same-day membership is worth pricing against the tow quote. Your other option is a friend with a tow hitch and a rented dolly, though that carries its own risks on Miami highways."
 ---
-```
 
 > **Quick Answer:** Without insurance in Miami, expect to pay $75 to $125 for a hook-up fee plus $4 to $7 per mile towed. A local breakdown near Brickell or Wynwood to a nearby shop typically runs $100 to $175 total. A longer haul, say from the Palmetto Expressway (SR-826) all the way south to Homestead, can push $250 to $400 or more. Get a price in writing before the truck moves.
 

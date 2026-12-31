@@ -15,7 +15,6 @@ faq:
   - q: "Can I speed up my tow truck response time in Denver?"
     a: "Giving the dispatcher a precise location including the mile marker and direction of travel is the single biggest thing you can do. Calling back at the halfway mark also helps confirm your truck is still on the way and flags any delays early."
 ---
-```
 
 > **Quick Answer:** In Denver, most tow truck response times run 30 to 60 minutes under normal conditions. During rush hour on I-25 or I-70, plan for 60 to 90 minutes. Remote areas like mountain foothills west of the city can push past two hours. Call immediately, give your exact location, and stay in your vehicle with hazards on while you wait.
 

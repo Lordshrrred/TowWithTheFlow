@@ -15,7 +15,6 @@ faq:
   - q: "Does my car insurance cover towing costs in Boston?"
     a: "Many auto insurance policies include roadside assistance as an optional add-on, which can cover part or all of a tow. Check your policy declarations page or call your insurer before paying out of pocket, since filing a small claim may or may not be worth it depending on your deductible."
 ---
-```
 
 > **Quick Answer:** In Boston, expect to pay $75 to $125 for a hookup fee plus $5 to $10 per mile after the first few miles. A typical 5-mile urban tow runs $100 to $175. Night calls, narrow streets, and permit-required neighborhoods push that higher. If your car is being towed after an accident or by police order, impound and administrative fees stack on top.
 

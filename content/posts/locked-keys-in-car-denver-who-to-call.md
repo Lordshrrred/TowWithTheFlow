@@ -19,7 +19,6 @@ faq:
   - q: "Can a locksmith make me a replacement key on the spot if mine is lost?"
     a: "A locksmith can open your door on the spot. Cutting or programming a replacement key, especially a transponder or smart key, usually requires either a mobile key programmer or a trip to a dealer. Some mobile locksmiths carry programming equipment, but confirm that capability before they come if a new key is what you need."
 ---
-```
 
 > **Quick Answer:** Call a local Denver locksmith or roadside assistance service. A locksmith is usually faster and cheaper than a tow truck for a lockout. Expect to pay $65 to $120 for a basic slim-jim or wedge unlock in the Denver metro. If you have AAA or roadside coverage through your insurance or credit card, call that first. Help typically arrives in 20 to 45 minutes depending on where you are.
 

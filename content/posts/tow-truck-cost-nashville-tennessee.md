@@ -15,7 +15,6 @@ faq:
   - q: "Do Nashville tow truck drivers take credit cards, or do I need cash?"
     a: "Most established Nashville tow operators accept credit cards, but some smaller or budget companies are cash only. Confirm the payment method before the truck is dispatched so you are not caught off guard on the side of the road."
 ---
-```
 
 > **Quick Answer:** In Nashville, expect to pay $75 to $125 for the hookup fee plus $3 to $7 per mile. A local tow of 5 to 10 miles typically runs $100 to $175. After hours, weekends, and highway calls on I-40 or I-65 push that higher. If you have roadside assistance through your insurer, your out-of-pocket may be zero or close to it.
 

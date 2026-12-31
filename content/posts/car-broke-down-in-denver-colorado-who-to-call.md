@@ -19,7 +19,6 @@ faq:
   - q: "Is it safe to wait in my car if I broke down on a Denver freeway?"
     a: "No, not on an active freeway shoulder. Exit the vehicle from the passenger side, move behind the guardrail, and wait there. Staying inside a stopped car on I-25 or I-70 puts you at serious risk from distracted or drifting drivers."
 ---
-```
 
 Your car just died in Denver and you need to know who to call and what happens next. Here is the short version, then the details.
 

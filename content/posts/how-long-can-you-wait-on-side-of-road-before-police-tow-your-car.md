@@ -18,7 +18,6 @@ faq:
   - q: "Who pays for the impound tow if police called the truck?"
     a: "You do. Police-ordered impound tows are the vehicle owner's financial responsibility. Your roadside assistance or auto insurance may reimburse part of it, but you pay the lot directly to get the car released."
 ---
-```
 
 > **Quick Answer:** Police can tow your car in as little as 1 hour on an active freeway or in a no-parking zone. On a regular road shoulder, most jurisdictions wait 24 to 72 hours before calling it abandoned. The specific road type, state law, and whether your hazards are on all affect how fast that clock runs. Active freeways move fastest.
 

@@ -18,7 +18,6 @@ faq:
   - q: "Who do I call first when my engine seizes on the highway?"
     a: "Call 911 first if you are in an unsafe position on the road. Otherwise, call a tow truck directly or your roadside assistance provider. Check out [who to call first when your car dies on the interstate](/car-died-on-interstate-who-do-i-call-first/) for a clear call-order breakdown."
 ---
-```
 
 > **Quick Answer:** If your engine seized on the highway, get off the road immediately. Shift to neutral if it's still rolling, coast to the shoulder, turn on your hazards, and stay in the car until it's safe to exit. Do not try to restart it. A seized engine means internal metal contact has stopped the rotating assembly. You need a flatbed tow to a shop. There is no roadside fix for this.
 

@@ -19,7 +19,6 @@ faq:
   - q: "Does my insurance cover a tow from a Denver highway breakdown?"
     a: "Many policies include roadside assistance as an add-on. Check your declarations page or call your insurer's claims line before you call a private tow. If you're covered, that call also starts the reimbursement process automatically."
 ---
-```
 
 > **Quick Answer:** Get as far right as possible, turn on your hazards, and exit the vehicle from the passenger side if you can do it safely. Call 911 if you're in a live lane, or *67 + 511 to reach CDOT's traffic line. Denver's major highways, especially I-25 through downtown and I-70 near the Mousetrap, move fast. Distance from traffic is your first priority, not your car.
 

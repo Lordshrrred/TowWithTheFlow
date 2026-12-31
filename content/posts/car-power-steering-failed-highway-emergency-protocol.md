@@ -18,7 +18,6 @@ faq:
   - q: "My steering felt stiff for a few days before it failed completely. Was that a warning sign?"
     a: "Yes. Progressive stiffness almost always means low or leaking power steering fluid, or a pump that is wearing out. If you had caught it at the stiff-but-working stage, you likely would have avoided a highway emergency entirely. Any change in steering feel is worth diagnosing immediately."
 ---
-```
 
 > **Quick Answer:** Don't panic. Keep both hands firmly on the wheel. The car still steers, it just takes much more effort. Ease off the gas gradually, signal, and work your way to the right shoulder lane by lane. Do not yank the wheel. Once safely stopped, turn on hazards, call for a tow, and do not attempt to drive further. Power steering failure at highway speed is manageable if you stay controlled.
 

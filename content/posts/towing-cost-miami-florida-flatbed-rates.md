@@ -19,7 +19,6 @@ faq:
   - q: "Can I negotiate the flatbed rate after the truck arrives?"
     a: "It is much harder after the truck is hooked up. Negotiate before they touch your car. Once it is loaded, you have very little leverage. Lock in the total price by phone before dispatch."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Miami runs $95 to $175 for a local haul of 5 to 10 miles. Expect a hook-up fee of $75 to $100 on top of a per-mile rate of $3 to $5. Longer runs on I-95 or the Palmetto Expressway push that higher fast. After-hours, weekends, and hurricane season all add surcharges. Get a price confirmed before the truck rolls.
 

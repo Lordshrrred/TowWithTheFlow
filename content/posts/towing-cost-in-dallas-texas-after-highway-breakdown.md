@@ -19,7 +19,6 @@ faq:
   - q: "Are after-hours tow rates higher in Dallas?"
     a: "Yes. Most Dallas towing companies add a surcharge for calls between roughly 10 PM and 6 AM, on weekends, and on major holidays. That premium runs $25 to $75 depending on the company. For a full breakdown of after-hours pricing, see [Tow Truck Cost in Dallas Texas After Business Hours](/tow-truck-cost-dallas-texas-after-business-hours/)."
 ---
-```
 
 > **Quick Answer:** A highway tow in Dallas typically runs $75 to $125 for the hook-up fee, plus $4 to $7 per loaded mile. A breakdown on I-35E near downtown to a shop in Oak Cliff or Deep Ellum will usually land between $100 and $180 out of pocket. After-hours, expect to add $25 to $75 on top of that. Call your insurance first to check if roadside assistance is included before you commit to anything.
 

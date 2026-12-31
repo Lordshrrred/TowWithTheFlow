@@ -18,7 +18,6 @@ faq:
   - q: "How do I tell if my battery terminals are causing the no-start rather than the battery itself?"
     a: "Look for white or blue-green powder or crust around the terminals. That corrosion increases resistance and can prevent enough current from reaching the starter even when the battery is charged. Clean the terminals with a wire brush, reconnect them firmly, and try again before assuming you need a new battery."
 ---
-```
 
 > **Quick Answer:** In hot weather, a no-start is most often the battery, not the alternator. Heat accelerates battery fluid evaporation and internal corrosion, and a battery that was borderline in spring fails outright in August. If you get a click or nothing when you turn the key, start with the battery. If the car starts but dies shortly after, suspect the alternator.
 

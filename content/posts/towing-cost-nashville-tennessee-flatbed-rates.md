@@ -19,7 +19,6 @@ faq:
   - q: "Does AAA cover flatbed towing specifically, or just standard tows?"
     a: "AAA covers flatbed towing if that's the appropriate method for your vehicle. The key detail is distance: basic AAA membership covers up to 5 miles per tow, while Plus and Premier tiers extend that to 100 miles. Distance beyond your plan's limit is billed at the standard per-mile rate."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Nashville runs $95 to $175 for a short local haul under 10 miles. Longer trips add $3 to $5 per mile after the base. Expect the higher end of that range on I-440, I-65, or I-24 corridors during rush hour, nights, or weekends. Get a price confirmed before the truck hooks up.
 

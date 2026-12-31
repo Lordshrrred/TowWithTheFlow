@@ -19,7 +19,6 @@ faq:
   - q: "If I turn my car off and back on, will power steering come back?"
     a: "Sometimes, on electric power steering systems. A temporary fault can clear after a restart. If steering returns after a restart, drive carefully to a shop and get the fault code read. On hydraulic systems, a restart changes nothing. If fluid is low or the belt is broken, the problem will not fix itself."
 ---
-```
 
 > **Quick Answer:** No, it is not safe to drive normally with failed power steering, but you can steer the car without it. The wheel will feel extremely heavy, especially at low speeds and in parking lots. Get to a safe spot, pull over, and assess before going further. On a highway, slow down, signal early, and exit. Do not ignore it and keep driving as if nothing happened.
 

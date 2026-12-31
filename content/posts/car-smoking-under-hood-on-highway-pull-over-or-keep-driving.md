@@ -14,7 +14,6 @@ faq:
   - q: "What if I cannot safely reach the right shoulder and have to stop in a travel lane?"
     a: "Turn on your hazards immediately, call 911 first so they can alert traffic control, and stay in your car with your seatbelt on until help arrives. Getting out into a live travel lane is usually more dangerous than remaining inside the vehicle."
 ---
-```
 
 > **Quick Answer:** Pull over immediately. Smoke under the hood means something is overheating, leaking, or burning. Continuing to drive risks a seized engine, a fire, or a dangerous breakdown at speed. Get to the right shoulder, turn off the engine, get out of the car, and call for help. Do not lift the hood right away. Distance from traffic matters more than diagnosing the problem.
 

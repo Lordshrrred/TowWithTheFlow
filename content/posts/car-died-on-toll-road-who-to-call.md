@@ -18,7 +18,6 @@ faq:
   - q: "Is it safe to wait in my car on a toll road shoulder?"
     a: "No. Get out of the car and move behind the guardrail. Vehicles stopped on highway shoulders are struck by passing traffic with alarming regularity. Distance from the car is your best protection while you wait for help."
 ---
-```
 
 > **Quick Answer:** Call the toll authority first, not 911 (unless you are in immediate danger). Every major toll road in the U.S. has its own incident response team, and they can reach you faster than a private tow truck. After that call, contact your roadside assistance provider or a tow company. Get off the travel lanes and stay behind a guardrail while you wait.
 

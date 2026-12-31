@@ -19,7 +19,6 @@ faq:
   - q: "What if the tow company charges more than the quote once they arrive?"
     a: "Get the price confirmed in writing or by text before they hook up the car. In Washington, tow companies are required by state law (RCW 46.55) to provide a written or verbal price disclosure before towing a non-consent vehicle. If you called them, demand a written quote. If the driver quotes a higher price on arrival, you can dispute it or call another company before they touch your vehicle."
 ---
-```
 
 > **Quick Answer:** In Seattle, a standard tow with no insurance runs $85 to $125 for the hook-up, plus $4 to $7 per mile after that. A short in-city tow of 5 miles costs roughly $110 to $160. If your car is on I-5 or I-90 and needs impound-level clearance, expect $200 or more before storage fees start. Always get a price in writing before the truck hooks up.
 

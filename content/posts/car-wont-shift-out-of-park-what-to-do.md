@@ -18,7 +18,6 @@ faq:
   - q: "Will a mechanic be able to tell me why my car got stuck in park?"
     a: "Yes. A scan tool will usually show brake switch faults immediately, and checking fuses and solenoid function is straightforward. This is not a difficult diagnosis. Most shops can pinpoint the cause in under 30 minutes."
 ---
-```
 
 > **Quick Answer:** Your car is probably stuck in park because the brake-shift interlock isn't releasing. Press the brake pedal firmly and try again. If that fails, find the shift lock override slot near your shifter (check your owner's manual for its location), insert a key or small flathead screwdriver, press down, and you can manually release the shifter. Common causes include a blown fuse, a faulty brake light switch, or low battery voltage.
 

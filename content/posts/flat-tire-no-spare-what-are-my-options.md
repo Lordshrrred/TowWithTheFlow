@@ -18,7 +18,6 @@ faq:
   - q: "What if I have a flat and no phone to call for help?"
     a: "Stay with your car, turn on hazards, and use whatever you have to signal: hood up, white cloth tied to the antenna or door handle, or flashing your brake lights. [How to signal for help without a phone](https://towwiththeflow.com/how-to-signal-for-help-car-breaks-down-no-phone/) walks through your best options step by step."
 ---
-```
 
 > **Quick Answer:** Without a spare, you have four options: use the inflation kit or run-flat capability your car may already have, call roadside assistance to plug or change the tire on the spot, get a tow to the nearest tire shop, or as a last resort use a mobile tire service that comes to you. Which one works depends on how badly the tire is damaged and where you're stuck.
 

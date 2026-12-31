@@ -19,7 +19,6 @@ faq:
   - q: "Does no-fault insurance or liability-only coverage pay for a tow in Texas?"
     a: "No. Liability-only coverage pays for damage you cause to others. It does not cover your own vehicle, towing, or roadside help. You need comprehensive coverage or a separate roadside assistance add-on to get tow reimbursement. See [Tow Truck Cost in Dallas Texas With No Insurance](/tow-truck-cost-dallas-texas-no-insurance/) for more on what coverage gaps look like in practice."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Dallas with no insurance coverage runs $100 to $175 for a short local haul of 5 to 10 miles. Longer trips cost more: expect $200 to $350 for 20 to 30 miles. You pay the full invoice out of pocket. Prices spike after hours, on weekends, and if you're stranded on I-635 or I-35E where hookup is harder. Get at least two quotes before agreeing.
 

@@ -18,7 +18,6 @@ faq:
   - q: "What is the difference between GEICO roadside assistance and GEICO's towing and labor coverage?"
     a: "They are the same add-on described differently in some policy documents. Both refer to the optional roadside service rider on your auto policy that covers towing, jump-starts, lockouts, flat tires, and fuel delivery up to a per-incident dollar limit."
 ---
-```
 
 > **Quick Answer:** Yes, GEICO roadside assistance covers towing, but it is an optional add-on, not automatic on every policy. Coverage typically reimburses towing to the nearest qualified repair facility. The dollar limit depends on your plan tier, and if the tow costs more than that limit, you pay the difference out of pocket. Check your declarations page right now for the exact cap.
 

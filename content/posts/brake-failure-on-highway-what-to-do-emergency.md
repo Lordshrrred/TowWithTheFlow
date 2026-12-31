@@ -18,7 +18,6 @@ faq:
   - q: "What does a tow cost after a brake failure, and does insurance cover it?"
     a: "A local tow typically runs $75 to $150 for the first few miles, more for longer distances. Whether your policy covers it depends on whether you carry roadside assistance or comprehensive coverage. [Check what your car insurance actually covers for towing after an accident or breakdown](/does-car-insurance-cover-towing-after-accident/) before you assume you are covered."
 ---
-```
 
 > **Quick Answer:** Pump the brake pedal rapidly to rebuild hydraulic pressure. If that fails, downshift hard through your gears (or shift an automatic to a lower range), use the parking brake slowly and steadily, and steer toward a runoff area, guardrail, or uphill grade. Do not turn the engine off while moving. Get the car stopped, get out, and call for help.
 

@@ -14,7 +14,6 @@ faq:
   - q: "What if my hazard lights stop working because the battery is completely dead?"
     a: "If your battery is fully dead and hazards will not work, turn on your interior dome light if it has any power left, and use a flashlight, phone screen, or emergency flares placed from inside the vehicle to signal other drivers while you call 911."
 ---
-```
 
 Your car just died on a bridge. There is no shoulder, no guardrail gap to pull into, and traffic is right behind you. This is one of the worst spots to break down, but you can get through it without anyone getting hurt.
 

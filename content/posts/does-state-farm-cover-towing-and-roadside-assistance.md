@@ -18,7 +18,6 @@ faq:
   - q: "Will using State Farm roadside assistance raise my insurance rates?"
     a: "A single ERS claim typically does not trigger a rate increase the way an at-fault accident would. However, multiple claims in a short period can draw scrutiny. State Farm treats ERS claims differently from collision or liability claims, but there is no absolute guarantee repeated use has zero impact at renewal."
 ---
-```
 
 > **Quick Answer:** State Farm covers towing and roadside assistance only if you've added their Emergency Road Service (ERS) endorsement to your policy. It is not included in standard liability, collision, or comprehensive coverage. The add-on typically costs $5 to $10 per vehicle per year and covers towing, jump starts, flat tire changes, fuel delivery, and lockout service up to a per-incident dollar limit.
 

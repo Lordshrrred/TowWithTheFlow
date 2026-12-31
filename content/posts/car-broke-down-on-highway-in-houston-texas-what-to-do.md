@@ -19,7 +19,6 @@ faq:
   - q: "What's a Houston highway breakdown tow actually going to cost me at night or on a weekend?"
     a: "Expect to pay a premium. After-hours and weekend rates in Houston add $25 to $75 on top of standard rates. See the detailed breakdown at [tow truck cost Houston Texas weekend rates](/tow-truck-cost-houston-texas-weekend-rates/) so you know what to expect before you're on the phone with a dispatcher."
 ---
-```
 
 > **Quick Answer:** Get as far right as possible, turn on your hazards, and get out of the car on the passenger side if you're on a high-speed freeway. Call 911 if you're in a dangerous spot or TxDOT's Highway Emergency Response Operators (HERO) are already patrolling and may find you first. Then call a tow. On Houston freeways, staying inside your car in a live lane is how people get killed.
 

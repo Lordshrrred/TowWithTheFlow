@@ -14,7 +14,6 @@ faq:
   - q: "How far can I drive on a flat before I have to stop?"
     a: "You should not drive on a flat at all. Even a short distance at low speed can destroy the rim, the brake rotor, and suspension components, turning a single tire replacement into a repair bill of several thousand dollars. Pull over as soon as it is safe to do so."
 ---
-```
 
 A tire blowout at highway speed is one of the fastest ways a normal drive turns into a fatality. The car will pull hard toward the blown tire. Every instinct you have will tell you to brake and steer away from the pull. Both of those instincts will make things worse.
 

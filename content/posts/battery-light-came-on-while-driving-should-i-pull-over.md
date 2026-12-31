@@ -18,7 +18,6 @@ faq:
   - q: "What if the battery light comes on and then goes off?"
     a: "An intermittent battery light usually means a loose connection at the battery terminals, a slipping serpentine belt, or an alternator that is starting to fail but has not gone completely yet. Do not ignore it. The next time it comes on it may not go back off, and you want to catch a loose belt or corroded terminal before it leaves you stranded."
 ---
-```
 
 > **Quick Answer:** Yes, pull over as soon as it is safe to do so. The battery light means your alternator has stopped charging the battery. You are running on stored battery power only, and once that runs out, the engine dies. Most cars give you 15 to 30 minutes of driving time after the light comes on, sometimes less if you have the AC, headlights, and radio all running.
 

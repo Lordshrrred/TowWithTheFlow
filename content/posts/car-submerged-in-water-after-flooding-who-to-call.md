@@ -18,7 +18,6 @@ faq:
   - q: "Does my comprehensive insurance also cover a rental car while my flooded vehicle is being assessed?"
     a: "Only if you added rental reimbursement coverage to your policy. This is a separate optional add-on. Check your declarations page or call your insurer directly to confirm before renting."
 ---
-```
 
 > **Quick Answer:** If your car is submerged or partially submerged after flooding, do not attempt to start it. Call 911 first if anyone is still inside or in danger. Once you are safe, call a tow company to extract the vehicle, then call your insurance company to open a flood claim. Do not try to drive it out or start the engine. Water in the cylinders will destroy the engine instantly.
 

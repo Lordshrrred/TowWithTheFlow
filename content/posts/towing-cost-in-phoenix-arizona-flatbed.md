@@ -19,7 +19,6 @@ faq:
   - q: "Does AAA cover flatbed towing specifically in Phoenix?"
     a: "AAA covers towing up to a set mileage limit based on your membership tier (3 miles for Classic, 100 miles for Plus, 200 miles for Premier). They will dispatch a flatbed if your vehicle requires one, but miles beyond your limit cost extra at the standard per-mile rate."
 ---
-```
 
 > **Quick Answer:** A flatbed tow in Phoenix typically runs $100 to $175 for the first 5 to 10 miles, then $3 to $5 per mile after that. Heavier vehicles, after-hours calls, and freeway pickups push that higher. No insurance? Budget $150 to $250 for a local haul. Get the price confirmed before they hook up.
 

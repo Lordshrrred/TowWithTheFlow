@@ -19,7 +19,6 @@ faq:
   - q: "Is there anything I can do after the fact if I think I was overcharged?"
     a: "File a complaint with the California Bureau of Automotive Repair (BAR) and the LA County Department of Consumer and Business Affairs. Both agencies track towing complaints and can investigate overcharging. Keep your invoice."
 ---
-```
 
 > **Quick Answer:** Without insurance, a tow in Los Angeles runs $75 to $125 for a hook-up fee, plus $5 to $10 per mile after the first few miles. A typical 10-mile tow from the 405 to a shop in West LA lands between $150 and $225. Freeway impound tows ordered by CHP cost more and come with storage fees on top. Get the price in writing before they hook up your car.
 

@@ -19,7 +19,6 @@ faq:
   - q: "What if I have no insurance and need a tow after a crash in Atlanta?"
     a: "You pay cash or card out of pocket. Rates without any coverage are the same as listed rates, $200 to $400 for a flatbed in the Atlanta metro. There is no discount for being uninsured. See [Towing Cost Atlanta Georgia No Insurance](/towing-cost-atlanta-georgia-no-insurance/) for the full breakdown."
 ---
-```
 
 > **Quick Answer:** After an accident in Atlanta, expect to pay $150 to $350 for a standard tow of 5 to 10 miles. Flatbed tows, which are required for most collision-damaged vehicles, run $200 to $400 or more. If police call the tow, you lose price control entirely. If your car is not driveable and you have roadside coverage, call your insurer before the tow truck hooks up.
 
