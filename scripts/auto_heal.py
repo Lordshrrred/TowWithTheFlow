@@ -24,6 +24,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 import claude_utils
+import spend_guard
 import drafts
 import requests
 
@@ -265,9 +266,22 @@ Rules:
         print(f"[Claude] {e}; not calling")
         return None
 
+    payload = {
+        "model": CLAUDE_MODEL,
+        "thinking": {"type": "disabled"},
+        "output_config": {"effort": "medium"},
+        "max_tokens": 1500,
+        "messages": [{"role": "user", "content": prompt}],
+    }
     max_retries = 3
     r = None
     for attempt in range(1, max_retries + 1):
+        try:
+            unguarded = sum(row["estimated_usd"] for row in drafts.month_rows() if not row.get("guarded"))
+            ticket = spend_guard.reserve(spend_guard.max_cost(payload), claude_utils.monthly_cap(), unguarded, "auto-heal")
+        except spend_guard.Refused as e:
+            print(f"[Claude] {e}; not calling")
+            return None
         try:
             r = requests.post(
                 "https://api.anthropic.com/v1/messages",
@@ -276,29 +290,27 @@ Rules:
                     "anthropic-version": "2023-06-01",
                     "content-type": "application/json",
                 },
-                json={
-                    "model": CLAUDE_MODEL,
-                    "thinking": {"type": "disabled"},
-                    "output_config": {"effort": "medium"},
-                    "max_tokens": 1500,
-                    "messages": [{"role": "user", "content": prompt}],
-                },
+                json=payload,
                 timeout=90,
             )
         except Exception as e:
             print(f"[Claude] call failed (attempt {attempt}/{max_retries}): {e}")
-            r = None
+            r = None  # the outcome is unknown, so the reservation stays counted
         else:
             if r.ok:
                 reply = r.json()
                 used = reply.get("usage", {})
-                drafts.record_cost("auto-heal", SimpleNamespace(model=reply.get("model", CLAUDE_MODEL),
-                                   usage=SimpleNamespace(input_tokens=used.get("input_tokens", 0), output_tokens=used.get("output_tokens", 0))))
+                cost = drafts.record_cost("auto-heal", SimpleNamespace(model=reply.get("model", CLAUDE_MODEL),
+                                          usage=SimpleNamespace(input_tokens=used.get("input_tokens", 0), output_tokens=used.get("output_tokens", 0))), guarded=True)
+                spend_guard.settle(ticket, cost)
                 break
             if r.status_code == 429 or r.status_code >= 500:
                 print(f"[Claude] API error {r.status_code} (attempt {attempt}/{max_retries}): {r.text[:200]}")
+                if r.status_code == 429:
+                    spend_guard.settle(ticket, 0.0)
             else:
                 print(f"[Claude] API error {r.status_code}: {r.text[:200]}")
+                spend_guard.settle(ticket, 0.0)
                 return None
 
         if attempt < max_retries:

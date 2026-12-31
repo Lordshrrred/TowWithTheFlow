@@ -1,8 +1,12 @@
+import os
 import unittest
 from unittest import mock
 from types import SimpleNamespace
 from claude_utils import prepare_message, message_text, create_message
 from consolidate_articles import plan, repeated_body
+
+
+os.environ["SPEND_GUARD"] = "off"  # these tests spend nothing and have no remote
 
 
 class ModelMigrationTests(unittest.TestCase):

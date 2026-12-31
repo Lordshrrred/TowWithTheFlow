@@ -23,21 +23,25 @@ def estimate(model: str, usage) -> float:
     return (tokens_in * rate_in + (getattr(usage, "output_tokens", 0) or 0) * rate_out) / 1_000_000
 
 
-def record_cost(purpose: str, message, keyword: str = "") -> float:
+def record_cost(purpose: str, message, keyword: str = "", guarded: bool = False) -> float:
     cost = estimate(message.model, message.usage)
     with open(LEDGER, "a", encoding="utf-8") as f:
         f.write(json.dumps({"date": date.today().isoformat(), "purpose": purpose, "model": message.model,
                             "input": message.usage.input_tokens, "output": message.usage.output_tokens,
-                            "estimated_usd": round(cost, 5), "keyword": keyword}) + "\n")
+                            "estimated_usd": round(cost, 5), "keyword": keyword, **({"guarded": True} if guarded else {})}) + "\n")
     return cost
 
 
-def month_spend(today: str | None = None) -> float:
+def month_rows(today: str | None = None) -> list[dict]:
     month = (today or date.today().isoformat())[:7]
     if not LEDGER.exists():
-        return 0.0
+        return []
     rows = (json.loads(line) for line in LEDGER.read_text(encoding="utf-8").splitlines() if line.strip())
-    return sum(r["estimated_usd"] for r in rows if r["date"].startswith(month))
+    return [r for r in rows if r["date"].startswith(month)]
+
+
+def month_spend(today: str | None = None) -> float:
+    return sum(r["estimated_usd"] for r in month_rows(today))
 
 
 def draft_path(keyword: str) -> Path:

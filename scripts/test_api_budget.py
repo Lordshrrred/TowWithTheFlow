@@ -1,3 +1,4 @@
+import os
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -14,6 +15,9 @@ def client(model="claude-haiku-5-5"):
     made = mock.Mock()
     made.messages.create.return_value = reply
     return made
+
+
+os.environ["SPEND_GUARD"] = "off"  # these tests spend nothing and have no remote
 
 
 class Budget(unittest.TestCase):
@@ -35,7 +39,7 @@ class Budget(unittest.TestCase):
         bad = [p.name for p in here.glob("*.py") if p.name not in allowed and not p.name.startswith("test_")
                and ("messages.create(" in p.read_text("utf-8") or "api.anthropic.com" in p.read_text("utf-8"))]
         self.assertEqual(bad, [])
-        self.assertIn("check_budget()", (here / "auto_heal.py").read_text("utf-8"))
+        self.assertIn("spend_guard.reserve(", (here / "auto_heal.py").read_text("utf-8"))
 
 
 if __name__ == "__main__":

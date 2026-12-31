@@ -1,0 +1,19 @@
+name: Spend guard check
+
+# Proves a runner can reserve and settle against the shared spend record. Calls no paid service.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reserve nothing and settle it
+        run: python -c "import sys; sys.path.insert(0,'scripts'); import spend_guard as g; t=g.reserve(0.0, 1.0, 0.0, 'check'); g.settle(t, 0.0); print('spend guard works')"

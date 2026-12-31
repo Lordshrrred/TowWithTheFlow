@@ -8,6 +8,7 @@ runaway loop is visible instead of silently burning API spend.
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -15,6 +16,7 @@ from pathlib import Path
 import anthropic
 
 import drafts
+import spend_guard
 
 MAX_RETRIES = 3
 BACKOFF_BASE_SECONDS = 2
@@ -60,30 +62,54 @@ def check_budget() -> None:
 
 
 def make_client(api_key: str) -> anthropic.Anthropic:
-    """Anthropic client with the SDK's built-in retry/backoff capped at 3 attempts."""
-    return anthropic.Anthropic(api_key=api_key, max_retries=MAX_RETRIES)
+    """The SDK's own retries are off: create_message retries, reserving money for each attempt."""
+    return anthropic.Anthropic(api_key=api_key, max_retries=0)
+
+
+RETRYABLE = (anthropic.RateLimitError, anthropic.APIConnectionError, anthropic.InternalServerError)
+
+
+def guarded(request: dict, purpose: str, send):
+    """Run one paid request under a reservation for its worst case. Returns (reply, ticket)."""
+    if os.environ.get("SPEND_GUARD") == "off":  # offline tests only
+        return send(), None
+    unguarded = sum(r["estimated_usd"] for r in drafts.month_rows() if not r.get("guarded"))
+    try:
+        ticket = spend_guard.reserve(spend_guard.max_cost(request), monthly_cap(), unguarded, purpose)
+    except spend_guard.Refused as refused:
+        raise BudgetExceeded(str(refused)) from refused
+    try:
+        return send(), ticket
+    except anthropic.APIStatusError as error:
+        if error.status_code < 500:  # refused outright, so nothing was billed
+            spend_guard.settle(ticket, 0.0)
+        raise
 
 
 def create_message(client: anthropic.Anthropic, *, log=print, purpose: str = "", keyword: str = "", **kwargs):
-    """client.messages.create with logging around transient failures.
-
-    The SDK already retries 429/5xx/connection errors internally (max_retries
-    set via make_client). This wrapper just makes final failures visible in
-    our own logs instead of surfacing only as a bare stack trace.
-    """
-    check_budget()  # every paid call passes here, so no script can spend past the limit
-    try:
-        message = client.messages.create(**prepare_message(kwargs))
-        dump = getattr(getattr(message, "usage", None), "model_dump", None)
-        usage = dump() if dump else {}
-        log("CLAUDE_USAGE " + json.dumps({"model": message.model, "usage": usage, "stop_reason": message.stop_reason}))
-        # Test doubles are not spending; only real models reach the ledger.
-        if str(getattr(message, "model", "")).startswith("claude-") and getattr(message, "usage", None):
-            drafts.record_cost(purpose or Path(sys.argv[0]).stem or "unlabelled", message, keyword)
-        return message
-    except (anthropic.RateLimitError, anthropic.APIConnectionError, anthropic.InternalServerError) as e:
-        log(f"CLAUDE_API | giving up after {MAX_RETRIES} retries: {e}")
-        raise
-    except anthropic.APIStatusError as e:
-        log(f"CLAUDE_API | request failed: {e.status_code} {e.message}")
-        raise
+    """The one door for paid calls: reserved against the shared monthly cap, retried, recorded and settled."""
+    check_budget()  # cheap refusal before anything else
+    request = prepare_message(kwargs)
+    name = purpose or Path(sys.argv[0]).stem or "unlabelled"
+    for attempt in range(1, MAX_RETRIES + 2):
+        try:
+            message, ticket = guarded(request, name, lambda: client.messages.create(**request))
+            break
+        except RETRYABLE as error:
+            if attempt > MAX_RETRIES:
+                log(f"CLAUDE_API | giving up after {MAX_RETRIES} retries: {error}")
+                raise
+            log(f"CLAUDE_API | attempt {attempt} failed, retrying: {error}")
+            time.sleep(BACKOFF_BASE_SECONDS ** attempt)
+        except anthropic.APIStatusError as error:
+            log(f"CLAUDE_API | request failed: {error.status_code} {error.message}")
+            raise
+    dump = getattr(getattr(message, "usage", None), "model_dump", None)
+    usage = dump() if dump else {}
+    log("CLAUDE_USAGE " + json.dumps({"model": message.model, "usage": usage, "stop_reason": message.stop_reason}))
+    # Test doubles are not spending; only real models reach the ledger.
+    if str(getattr(message, "model", "")).startswith("claude-") and getattr(message, "usage", None):
+        cost = drafts.record_cost(name, message, keyword, guarded=ticket is not None)
+        if ticket:
+            spend_guard.settle(ticket, cost)
+    return message
