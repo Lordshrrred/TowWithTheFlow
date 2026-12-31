@@ -12,7 +12,7 @@ faq:
   - q: "Will my car be damaged by being winched or pulled out?"
     a: "It can be if done carelessly. A reputable operator attaches to the frame or dedicated tow points, not the bumper. Before they hook up, ask where they plan to attach and make sure they use proper straps or chains, not just a hook on plastic trim."
   - q: "How long does it usually take for a tow truck to arrive in winter weather?"
-    a: "During a storm, expect 45 minutes to two hours or more. Demand spikes fast when roads are bad, and tow trucks are often dealing with multiple calls at once. Call early, stay in the car, and keep the engine running in short intervals to stay warm while you wait. ![roadside assistance highway](/images/car-stuck-in-snow-how-much-tow-truck-cost/bottom.jpg) *Photo: Pexels*"
+    a: "During a storm, expect 45 minutes to two hours or more. Demand spikes fast when roads are bad, and tow trucks are often dealing with multiple calls at once. Call early, stay in the car, and keep the engine running in short intervals to stay warm while you wait."
 ---
 > **Quick Answer:** Tow truck costs for snow extraction range from $75-200 for basic pullouts, $150-400 for winching from ditches, and $200-500+ for severe situations. Distance, truck type, and time of day affect pricing. Try digging out first, check for roadside assistance coverage, then call local tow services for quotes.
 

@@ -12,7 +12,7 @@ faq:
   - q: "What if I slid off the road but the car is still drivable?"
     a: "If the car drives safely and you can get it back on the road without a tow, you do not need to file any claim at all. Only call for a tow if the vehicle is stuck, damaged, or unsafe to drive. Unnecessary claims are never worth the potential rate impact."
   - q: "Does AAA cover winching, or just towing?"
-    a: "AAA covers winching as part of their standard towing service in most situations, as long as the vehicle is accessible from a public road. Severe off-road recovery or situations requiring special equipment may fall outside standard coverage, so confirm with AAA dispatch before they send a truck. ![roadside assistance highway](/images/car-slides-off-road-ice-who-pays-towing/bottom.jpg) *Photo: Pexels*"
+    a: "AAA covers winching as part of their standard towing service in most situations, as long as the vehicle is accessible from a public road. Severe off-road recovery or situations requiring special equipment may fall outside standard coverage, so confirm with AAA dispatch before they send a truck."
 ---
 > **Quick Answer:** Your comprehensive auto insurance typically covers towing after an ice-related accident if you have collision coverage. Roadside assistance through insurance or AAA may also apply. Without coverage, you pay out of pocket, usually $75-200 depending on distance and complexity.
 

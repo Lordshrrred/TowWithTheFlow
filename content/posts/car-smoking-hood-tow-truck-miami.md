@@ -13,7 +13,7 @@ faq:
   - q: "How long do I have to wait before it is safe to open the hood?"
     a: "At least 15 to 20 minutes after shutting the engine off, and longer if smoke is still rising. Test the hood surface with the back of your hand before unlatching it. If it is still very hot to the touch, wait another 10 minutes."
   - q: "Is white smoke from under the hood always a coolant problem?"
-    a: "Almost always, yes. The one exception is condensation burning off the exhaust manifold on a cold morning, which disappears within a minute or two. If white steam keeps coming or smells sweet, you have a coolant leak somewhere and the engine needs to cool completely before you investigate further. ![roadside assistance highway](/images/car-smoking-hood-tow-truck-miami/bottom.jpg) *Photo: Pexels*"
+    a: "Almost always, yes. The one exception is condensation burning off the exhaust manifold on a cold morning, which disappears within a minute or two. If white steam keeps coming or smells sweet, you have a coolant leak somewhere and the engine needs to cool completely before you investigate further."
 ---
 > **Quick Answer:** Pull over immediately and turn off the engine. Do not open the hood if you see flames or heavy smoke. Call 911 for fire, or a tow truck for mechanical issues. In Miami's heat, engine overheating is common and can cause serious damage if you keep driving.
 

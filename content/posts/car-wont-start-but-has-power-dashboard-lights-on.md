@@ -12,7 +12,7 @@ faq:
   - q: "Can I tap the starter with a hammer to get it going?"
     a: "Yes, sometimes. If the starter motor brushes are worn, a firm tap with a hammer or wrench handle on the starter body can shift them enough to make contact and get one more start out of it. This is a temporary fix only and works maybe once or twice before the starter needs full replacement."
   - q: "Why does the car sometimes start fine and other times do nothing?"
-    a: "Intermittent no-start with good dashboard power usually means a failing starter solenoid, a worn ignition switch, or a loose battery cable that makes contact sometimes and not others. Corrosion at the battery terminals is the most common cause and the easiest to rule out first. ![roadside assistance car](/images/car-wont-start-but-has-power-dashboard-lights-on/bottom.jpg) *Photo: Pexels*"
+    a: "Intermittent no-start with good dashboard power usually means a failing starter solenoid, a worn ignition switch, or a loose battery cable that makes contact sometimes and not others. Corrosion at the battery terminals is the most common cause and the easiest to rule out first."
 ---
 > **Quick Answer:** If your dashboard lights work but the car won't start, you likely have a bad starter, ignition switch, or loose battery connections. Check for clicking sounds when turning the key. If you hear nothing or rapid clicking, the starter motor has failed and needs replacement.
 

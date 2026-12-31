@@ -12,7 +12,7 @@ faq:
   - q: "I added oil and the knocking stopped. Is it safe to drive now?"
     a: "Not necessarily. If the knock faded immediately after adding oil, you may have caught it early and avoided bearing damage. But if it took a minute or two to quiet down, the bearings ran dry and the surfaces are already scored. Have the oil pressure tested and the engine inspected before putting miles on it."
   - q: "How do I know if the knock is coming from the engine or somewhere else, like a heat shield or exhaust?"
-    a: "Engine knock is deep, rhythmic, and changes with RPM and load. A loose heat shield rattles at specific speeds and often disappears when you tap the brakes or shift weight. Exhaust ticks are usually sharper and located toward the front of the engine. If you are not sure, have a mechanic listen before assuming the worst. ![tow truck road](/images/car-making-loud-knocking-sound-while-driving/bottom.jpg) *Photo: Pexels*"
+    a: "Engine knock is deep, rhythmic, and changes with RPM and load. A loose heat shield rattles at specific speeds and often disappears when you tap the brakes or shift weight. Exhaust ticks are usually sharper and located toward the front of the engine. If you are not sure, have a mechanic listen before assuming the worst."
 ---
 > **Quick Answer:** A loud knocking sound from your engine while driving usually means bearing failure, rod damage, or severe engine knock. Pull over immediately and turn off the engine. Continuing to drive can cause complete engine destruction requiring replacement instead of repair.
 

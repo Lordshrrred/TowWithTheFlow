@@ -12,7 +12,7 @@ faq:
   - q: "Why did my key break in the ignition in the first place?"
     a: "Keys wear down and develop stress fractures over years of use, especially if you carry a heavy keychain that puts constant side-load on the key blank. Cold weather makes metal more brittle, so breaks happen more often in winter. If your key was already bent or visibly worn, that's the likely cause."
   - q: "Will my car insurance cover a broken key in the ignition?"
-    a: "Standard liability or collision coverage won't help here, but if you have a roadside assistance rider or comprehensive coverage that includes lockout services, you may be covered for the locksmith call and sometimes partial key replacement. Call your insurer before paying out of pocket so you know what to submit. ![roadside assistance highway](/images/car-key-broke-in-ignition-need-tow-truck/bottom.jpg) *Photo: Pexels*"
+    a: "Standard liability or collision coverage won't help here, but if you have a roadside assistance rider or comprehensive coverage that includes lockout services, you may be covered for the locksmith call and sometimes partial key replacement. Call your insurer before paying out of pocket so you know what to submit."
 ---
 > **Quick Answer:** You don't always need a tow truck when your key breaks in the ignition. If part of the key is sticking out, you might extract it yourself. If the key is completely stuck inside or the ignition is damaged, call a locksmith first. Only tow if the locksmith can't fix it on-site.
 

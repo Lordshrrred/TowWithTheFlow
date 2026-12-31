@@ -12,7 +12,7 @@ faq:
   - q: "Why is my car overheating but the coolant level looks fine?"
     a: "A full overflow tank does not rule out a problem. A faulty thermostat stuck closed, a failed water pump, a clogged radiator, or a blown head gasket can all cause overheating even when coolant is present. A stuck thermostat is the most common culprit and one of the cheaper fixes, so start there when a mechanic diagnoses it."
   - q: "How do I know if I have a blown head gasket from overheating?"
-    a: "Look for white smoke from the exhaust, a milky or frothy appearance on the oil dipstick, or coolant that bubbles in the overflow tank while the engine runs. Any of these signs mean stop driving immediately. A head gasket repair is serious and gets worse the more you run the engine in that condition. ![tow truck highway](/images/car-overheating-in-traffic-what-to-do/bottom.jpg) *Photo: Pexels*"
+    a: "Look for white smoke from the exhaust, a milky or frothy appearance on the oil dipstick, or coolant that bubbles in the overflow tank while the engine runs. Any of these signs mean stop driving immediately. A head gasket repair is serious and gets worse the more you run the engine in that condition."
 ---
 > **Quick Answer:** Turn on your heater full blast, pull over safely when possible, turn off the engine, and wait 30 minutes before checking coolant. Never remove the radiator cap when hot. Call for help if coolant is low or the problem persists after cooling down.
 

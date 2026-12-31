@@ -13,7 +13,7 @@ faq:
   - q: "Why is my car overheating only in stop-and-go traffic but fine on the highway?"
     a: "At low speeds you lose the airflow that helps the radiator shed heat, so the cooling fan has to do all the work. If your electric cooling fan has a bad relay, motor, or temperature sensor, it may not kick on when it should. This is a common failure in Phoenix where fan motors wear out faster due to constant use during hot months."
   - q: "How do I know if my head gasket is already damaged from overheating?"
-    a: "Watch for white sweet-smelling smoke from the exhaust, coolant that looks milky or brownish, or the engine overheating again immediately after a proper coolant refill. Any of those signs mean coolant is leaking into the combustion chamber and the car should not be driven until a mechanic confirms the extent of the damage. ![tow truck highway](/images/car-overheating-in-traffic-what-to-do-in-phoenix/bottom.jpg) *Photo: Pexels*"
+    a: "Watch for white sweet-smelling smoke from the exhaust, coolant that looks milky or brownish, or the engine overheating again immediately after a proper coolant refill. Any of those signs mean coolant is leaking into the combustion chamber and the car should not be driven until a mechanic confirms the extent of the damage."
 ---
 > **Quick Answer:** Turn off your AC immediately, turn on the heater full blast, and safely pull over as soon as possible. Never remove the radiator cap while hot. Phoenix heat makes overheating deadly serious for your engine. Call for help rather than risk severe damage.
 

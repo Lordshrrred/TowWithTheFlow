@@ -12,7 +12,7 @@ faq:
   - q: "What if the other driver was at fault? Do I still pay a deductible for towing?"
     a: "If the other driver is clearly at fault and their liability coverage pays out, you should recover towing costs from their insurer with no deductible on your end. If you go through your own collision coverage first to move faster, you can often get your deductible refunded once fault is settled through subrogation."
   - q: "Can I refuse the tow truck called by police and wait for my own?"
-    a: "Yes, in most cases you can. If the vehicle is not blocking traffic or creating a hazard, you can ask the officer for a short window to call your insurer or a preferred company. Police-dispatched tow trucks are legitimate but often more expensive, and you have no obligation to use them if the situation is not an immediate safety issue. ![roadside assistance highway](/images/car-accident-towing-cost-insurance-deductible-applies/bottom.jpg) *Photo: Pexels*"
+    a: "Yes, in most cases you can. If the vehicle is not blocking traffic or creating a hazard, you can ask the officer for a short window to call your insurer or a preferred company. Police-dispatched tow trucks are legitimate but often more expensive, and you have no obligation to use them if the situation is not an immediate safety issue."
 ---
 > **Quick Answer:** Your collision coverage deductible typically applies to accident towing costs, but roadside assistance coverage may pay for towing without a deductible. Check your policy details immediately. Some insurers waive the deductible for total loss vehicles or cover towing separately under different policy sections.
 

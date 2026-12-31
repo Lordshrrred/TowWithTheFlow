@@ -12,7 +12,7 @@ faq:
   - q: "How long do I have before the tow yard can sell or auction my vehicle?"
     a: "It varies by state, but most states require the yard to notify the registered owner and lienholder within 3-10 days and then wait 15-30 days before initiating a lien sale. Check your state's motor vehicle or consumer protection statutes for the exact timeline, and act quickly because fees keep growing every day the car sits."
   - q: "What if the tow company damaged my car during transport?"
-    a: "File a written damage claim with the tow company immediately and send a copy to your insurance company. The photos you took at the scene before loading are your evidence. Tow companies carry cargo liability insurance, and legitimate operators will have a claims process. If they refuse to engage, your own insurer can subrogate the claim against them. ![roadside assistance highway](/images/tow-truck-cost-accident-scene-police-report-required/bottom.jpg) *Photo: Pexels*"
+    a: "File a written damage claim with the tow company immediately and send a copy to your insurance company. The photos you took at the scene before loading are your evidence. Tow companies carry cargo liability insurance, and legitimate operators will have a claims process. If they refuse to engage, your own insurer can subrogate the claim against them."
 ---
 > **Quick Answer:** When police order a tow from an accident scene, expect $100-300 for the tow plus daily storage fees of $20-50. You need the police report number, tow receipt, and storage documentation for your insurance claim. The towing company is chosen by police, not you.
 

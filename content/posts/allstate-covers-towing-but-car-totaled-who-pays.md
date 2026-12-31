@@ -12,7 +12,7 @@ faq:
   - q: "Can Allstate make me accept their first total loss offer?"
     a: "No. You can negotiate the actual cash value before signing. Provide written evidence of comparable vehicles in your area and any documentation of recent repairs or upgrades, and request a revised offer in writing."
   - q: "What happens if I still owe more on the car than Allstate will pay?"
-    a: "If you do not have gap insurance, you are responsible for the remaining loan balance after Allstate pays out the actual cash value. Contact your lender immediately to discuss payment options for the shortfall. ![roadside assistance highway](/images/allstate-covers-towing-but-car-totaled-who-pays/bottom.jpg) *Photo: Pexels*"
+    a: "If you do not have gap insurance, you are responsible for the remaining loan balance after Allstate pays out the actual cash value. Contact your lender immediately to discuss payment options for the shortfall."
 ---
 > **Quick Answer:** If Allstate covers your towing and later totals your car, they typically pay both the towing bill and your total loss settlement according to your policy limits. The towing cost usually comes from your roadside assistance coverage, while the total loss payment comes from your comprehensive or collision coverage minus your deductible.
 

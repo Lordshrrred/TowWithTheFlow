@@ -12,7 +12,7 @@ faq:
   - q: "If my insurance denies the claim because the tow happened at 1 AM, can I appeal?"
     a: "You can, and it is worth doing if you have solid documentation. Submit a written appeal with your photos, timestamped receipts, and a clear description of why the situation was a safety emergency. Some insurers reverse the denial, especially if the exclusion language in your policy is ambiguous or if you can show you had no reasonable alternative."
   - q: "Will filing a reimbursement claim for an after-hours tow raise my insurance rates?"
-    a: "A single roadside assistance or towing claim typically does not affect your premium the way an at-fault accident does. However, multiple claims in a short period can flag your account for review. Check your policy's claims history terms if you are concerned, but one claim for a late-night tow is rarely worth skipping on financial grounds. ![roadside assistance highway](/images/insurance-covers-towing-but-not-after-midnight/bottom.jpg) *Photo: Pexels*"
+    a: "A single roadside assistance or towing claim typically does not affect your premium the way an at-fault accident does. However, multiple claims in a short period can flag your account for review. Check your policy's claims history terms if you are concerned, but one claim for a late-night tow is rarely worth skipping on financial grounds."
 ---
 > **Quick Answer:** Some insurance policies have time restrictions on towing coverage, typically excluding service between midnight and 6 AM. Check your policy details immediately. If you're stranded after midnight, you'll likely pay out of pocket, then seek reimbursement if your policy allows it.
 

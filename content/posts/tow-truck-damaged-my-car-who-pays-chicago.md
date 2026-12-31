@@ -13,7 +13,7 @@ faq:
   - q: "Can I refuse to pay the towing bill if they damaged my car?"
     a: "In Illinois, tow companies can hold your vehicle until fees are paid, even if there is a damage dispute. Pay under protest, put that in writing on any receipt you sign, and then pursue the damage claim separately. Withholding payment typically costs you access to your car and does not speed up your claim."
   - q: "How long do I have to file a claim against a Chicago tow company?"
-    a: "Illinois has a 2-year statute of limitations for property damage claims. That said, file as fast as possible. Evidence disappears, drivers move on, and insurance companies are harder to deal with on cold claims. Start the process within 48 hours if you can. ![roadside assistance highway](/images/tow-truck-damaged-my-car-who-pays-chicago/bottom.jpg) *Photo: Pexels*"
+    a: "Illinois has a 2-year statute of limitations for property damage claims. That said, file as fast as possible. Evidence disappears, drivers move on, and insurance companies are harder to deal with on cold claims. Start the process within 48 hours if you can."
 ---
 > **Quick Answer:** The towing company is liable for damage they cause to your vehicle. In Chicago, tow truck operators must carry insurance and are responsible for damages during transport. Document everything immediately and file claims with both the towing company and your insurance.
 

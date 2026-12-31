@@ -12,7 +12,7 @@ faq:
   - q: "My spare is in the trunk but the shoulder is tight. Should I still change it myself?"
     a: "If you have less than about 4-5 feet of clearance between your car and live traffic, do not attempt a roadside change. Call a tow instead. No tire is worth the risk of being struck while crouched next to a wheel."
   - q: "Will my car insurance cover the tow after a blowout?"
-    a: "Standard liability policies do not cover towing. You need either a roadside assistance add-on, comprehensive coverage with towing benefits, or a separate roadside plan. Check your declarations page or call your insurer before you need a tow so you know exactly what is covered. ![roadside assistance highway](/images/tire-blowout-highway-emergency-tow-cost/bottom.jpg) *Photo: Pexels*"
+    a: "Standard liability policies do not cover towing. You need either a roadside assistance add-on, comprehensive coverage with towing benefits, or a separate roadside plan. Check your declarations page or call your insurer before you need a tow so you know exactly what is covered."
 ---
 > **Quick Answer:** Pull over safely, turn on hazards, and exit away from traffic. If the tire destroyed the wheel or damaged suspension, you need a tow. Emergency highway tows typically cost $150-400 depending on distance and time of day. Don't attempt repairs on busy highways.
 

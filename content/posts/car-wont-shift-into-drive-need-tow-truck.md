@@ -12,7 +12,7 @@ faq:
   - q: "Can a dead or weak battery cause the car to not shift out of park?"
     a: "Absolutely. The shift interlock system is electrically operated on most modern vehicles, so a battery that is too weak to power it will lock the shifter in place even if the transmission itself is fine. Try jump-starting first before assuming the transmission is the problem."
   - q: "How do I know if I need a full transmission rebuild or just a minor repair?"
-    a: "If the car moves in at least one gear and the fluid is not burnt, you are likely looking at a cable, solenoid, or sensor issue in the $150-400 range. If the car will not move in any gear, fluid is dark and burnt, or you hear grinding and clunking, expect internal damage and budget for $1,500 or more. ![roadside assistance highway](/images/car-wont-shift-into-drive-need-tow-truck/bottom.jpg) *Photo: Pexels*"
+    a: "If the car moves in at least one gear and the fluid is not burnt, you are likely looking at a cable, solenoid, or sensor issue in the $150-400 range. If the car will not move in any gear, fluid is dark and burnt, or you hear grinding and clunking, expect internal damage and budget for $1,500 or more."
 ---
 > **Quick Answer:** Check your brake pedal, shift lock release, and fluid levels first. If the shifter is physically stuck or the car won't move in any gear, you need a tow. Simple electrical issues might have quick fixes.
 

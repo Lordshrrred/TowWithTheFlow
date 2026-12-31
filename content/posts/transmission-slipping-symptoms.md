@@ -12,7 +12,7 @@ faq:
   - q: "Is it safe to drive a few miles to the shop if the slipping is minor?"
     a: "Technically possible, but every mile increases the damage. Minor slipping can turn into a complete failure with no warning, leaving you stranded mid-route or, worse, in an intersection. If you must move the vehicle, keep speeds under 35 mph, avoid highway ramps, and have roadside assistance on standby. A tow is the safer and usually cheaper choice in the long run."
   - q: "How do I know if it's the transmission slipping or just the engine misfiring?"
-    a: "Rev the engine in Park and watch for RPM spikes without any load. If it revs cleanly, the engine is likely fine. Then put it in Drive on a slight incline and accelerate gently. If RPMs climb but the car barely moves, that confirms the transmission is not transferring power. A misfire typically shows up as rough idle, hesitation, or a check engine light with misfire-specific codes. ![tow truck road](/images/transmission-slipping-symptoms/bottom.jpg) *Photo: Pexels*"
+    a: "Rev the engine in Park and watch for RPM spikes without any load. If it revs cleanly, the engine is likely fine. Then put it in Drive on a slight incline and accelerate gently. If RPMs climb but the car barely moves, that confirms the transmission is not transferring power. A misfire typically shows up as rough idle, hesitation, or a check engine light with misfire-specific codes."
 ---
 > **Quick Answer:** A slipping transmission shows these symptoms: engine RPMs spike without speed increase, delayed gear engagement, rough or hard shifting, burning smell, and unusual noises during acceleration. Stop driving immediately and get professional diagnosis to prevent total transmission failure.
 

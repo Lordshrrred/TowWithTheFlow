@@ -13,7 +13,7 @@ faq:
   - q: "What happens if there's no repair shop within my towing distance limit?"
     a: "Liberty Mutual will tow you to the nearest facility capable of handling your vehicle type. If nothing qualified exists within your limit, they typically extend coverage to reach the closest appropriate shop, but confirm this with a rep before assuming it applies to your specific policy."
   - q: "Can I upgrade my towing distance limit mid-policy without waiting for renewal?"
-    a: "In most cases yes. You can call Liberty Mutual and add or upgrade roadside assistance coverage at any time, with the change taking effect immediately or within a day. Do this before a trip if you know you'll be traveling in a remote area. ![roadside assistance highway](/images/liberty-mutual-roadside-assistance-towing-distance-limits/bottom.jpg) *Photo: Pexels*"
+    a: "In most cases yes. You can call Liberty Mutual and add or upgrade roadside assistance coverage at any time, with the change taking effect immediately or within a day. Do this before a trip if you know you'll be traveling in a remote area."
 ---
 > **Quick Answer:** Liberty Mutual's standard roadside assistance covers towing up to 15 miles from your breakdown location. Enhanced coverage may extend this to 100 miles or more, depending on your specific policy. Check your policy documents or call Liberty Mutual directly to confirm your exact towing distance limit.
 

@@ -12,7 +12,7 @@ faq:
   - q: "Can I refuse a tow and just wait for a friend to pull me out?"
     a: "Yes, you can wait for help from someone you know, and in a shallow ditch with solid footing that can work fine. Do not let anyone attempt a pull without a proper recovery strap rated for your vehicle's weight. A tow rope or bungee cord under load can snap and cause serious injury."
   - q: "How long will I wait for a tow truck during a snowstorm?"
-    a: "Response times during active winter storms typically run one to four hours, sometimes longer in rural areas. Call early, give your exact mile marker or GPS coordinates, and stay in the vehicle with hazards on so the driver can find you quickly. ![roadside assistance highway](/images/car-stuck-snow-ditch-towing-cost-who-pays/bottom.jpg) *Photo: Pexels*"
+    a: "Response times during active winter storms typically run one to four hours, sometimes longer in rural areas. Call early, give your exact mile marker or GPS coordinates, and stay in the vehicle with hazards on so the driver can find you quickly."
 ---
 > **Quick Answer:** You typically pay for snow ditch towing yourself unless you have roadside assistance coverage or comprehensive insurance. Costs range from $75-300 depending on location, equipment needed, and how stuck you are. Some insurance policies cover weather-related incidents.
 

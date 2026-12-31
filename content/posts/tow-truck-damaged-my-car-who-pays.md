@@ -12,7 +12,7 @@ faq:
   - q: "Can I take them to small claims court if their insurance won't pay?"
     a: "Yes. Most states allow small claims filings for vehicle damage up to $5,000 to $10,000. Bring your photos, written account, repair estimates, and any receipts. Judges handle these cases regularly and towing liability claims are straightforward when documentation is solid."
   - q: "My car was towed without my permission and came back damaged. Does that change anything?"
-    a: "It strengthens your case. Unauthorized tows, often called predatory or wrongful tows, are regulated in most states, and companies performing them face stricter liability. Contact your state's consumer protection office in addition to filing an insurance claim. ![roadside assistance highway](/images/tow-truck-damaged-my-car-who-pays/bottom.jpg) *Photo: Pexels*"
+    a: "It strengthens your case. Unauthorized tows, often called predatory or wrongful tows, are regulated in most states, and companies performing them face stricter liability. Contact your state's consumer protection office in addition to filing an insurance claim."
 ---
 > **Quick Answer:** The towing company is responsible for damage they cause to your vehicle. Document everything immediately, take photos, get the driver's information, and file a claim with their insurance. You may need to pursue legal action if they refuse to pay.
 

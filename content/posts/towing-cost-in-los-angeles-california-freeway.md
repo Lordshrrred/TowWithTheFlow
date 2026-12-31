@@ -13,7 +13,7 @@ faq:
   - q: "Does my credit card cover freeway towing in Los Angeles?"
     a: "Some premium credit cards, including certain Visa Signature and Amex Platinum products, include roadside assistance that covers towing up to a set dollar amount, typically $50-100 per incident. Check your card benefits before assuming you have no coverage. The reimbursement process usually requires you to pay upfront and submit a receipt."
   - q: "Why does the same tow cost more on the I-405 than on surface streets?"
-    a: "Freeway tows involve higher liability, slower truck positioning in live traffic, and in LA specifically, longer average distances to the nearest exit. Tow companies also factor in the time their driver and equipment are blocked in traffic. On the I-405 through the Sepulveda Pass or the I-10 near the interchange, that wait time can add 30-45 minutes to a job. ![roadside assistance highway](/images/towing-cost-in-los-angeles-california-freeway/bottom.jpg) *Photo: Pexels*"
+    a: "Freeway tows involve higher liability, slower truck positioning in live traffic, and in LA specifically, longer average distances to the nearest exit. Tow companies also factor in the time their driver and equipment are blocked in traffic. On the I-405 through the Sepulveda Pass or the I-10 near the interchange, that wait time can add 30-45 minutes to a job."
 ---
 > **Quick Answer:** Freeway towing in Los Angeles costs $150-400+ for standard distances. Base rates start at $100-150, plus $4-8 per mile. Add $50-100 for nights/weekends, $25-75 for freeway hazards, and up to $150 for rush hour surcharges. Heavy traffic zones like I-405 and I-10 cost more.
 

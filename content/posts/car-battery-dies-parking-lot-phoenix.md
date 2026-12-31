@@ -13,7 +13,7 @@ faq:
   - q: "Can Phoenix heat actually cause a battery to die even when the car is parked?"
     a: "Yes. Heat above 100 degrees accelerates sulfation and fluid loss inside the battery, which permanently reduces its capacity over time. A battery that was borderline weak going into summer can fail completely after sitting in a hot parking lot for a few hours."
   - q: "What if my car starts but the battery light stays on after the jump?"
-    a: "That usually points to a failing alternator rather than just a weak battery. The alternator charges the battery while you drive, so if it's not working, your battery will drain again within 20 to 40 minutes of driving. Get to a shop or auto parts store quickly and don't shut the engine off until a technician can test the charging system. ![auto repair shop mechanic](/images/car-battery-dies-parking-lot-phoenix/bottom.jpg) *Photo: Pexels*"
+    a: "That usually points to a failing alternator rather than just a weak battery. The alternator charges the battery while you drive, so if it's not working, your battery will drain again within 20 to 40 minutes of driving. Get to a shop or auto parts store quickly and don't shut the engine off until a technician can test the charging system."
 ---
 > **Quick Answer:** Turn on hazard lights, pop the hood, and try to jump start with cables or a portable booster. In Phoenix heat, work fast to avoid overheating. Call roadside assistance if you can't get help from other drivers or don't have equipment.
 

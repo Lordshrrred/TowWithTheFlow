@@ -13,7 +13,7 @@ faq:
   - q: "Will my car insurance actually cover a holiday tow, or do I have to pay first?"
     a: "It depends on your policy. Some insurers dispatch and pay the tower directly, meaning you pay nothing at the scene. Others require you to pay out of pocket and submit a receipt for reimbursement, which can take 1-3 weeks. Call your insurer from the roadside before you agree to anything so you know exactly which situation you are in."
   - q: "What is the fastest way to get a tow truck on a busy holiday weekend in Atlanta?"
-    a: "Call your insurance or AAA first, then immediately call one or two local independents while you wait for a callback. Do not wait for a single company to confirm before reaching out to a backup. On peak holiday weekends, the drivers who are available get claimed within minutes. ![roadside assistance highway](/images/towing-cost-atlanta-georgia-holiday-weekend/bottom.jpg) *Photo: Pexels*"
+    a: "Call your insurance or AAA first, then immediately call one or two local independents while you wait for a callback. Do not wait for a single company to confirm before reaching out to a backup. On peak holiday weekends, the drivers who are available get claimed within minutes."
 ---
 > **Quick Answer:** Holiday weekend towing in Atlanta costs $150-400+ depending on distance and company. Expect 25-50% surge pricing above normal rates. AAA members pay less, but wait times stretch 2-4 hours during peak holiday travel.
 

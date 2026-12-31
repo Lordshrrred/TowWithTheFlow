@@ -12,7 +12,7 @@ faq:
   - q: "What happens if the nearest repair facility can't fix my car and I need a second tow to a different shop?"
     a: "That second tow is treated as a new incident, so you're eligible for another $100 in coverage. Call the roadside number again, explain the situation, and a new dispatch gets created. Keep your original claim number handy to speed things up."
   - q: "Will using roadside assistance raise my Costco insurance rates?"
-    a: "Roadside assistance claims are generally not counted as at-fault incidents and typically don't affect your premium directly. That said, excessive claims in a short period can flag your account for review at renewal. One or two tows a year won't move the needle. ![roadside assistance highway](/images/costco-auto-insurance-covers-towing-how-much/bottom.jpg) *Photo: Pexels*"
+    a: "Roadside assistance claims are generally not counted as at-fault incidents and typically don't affect your premium directly. That said, excessive claims in a short period can flag your account for review at renewal. One or two tows a year won't move the needle."
 ---
 > **Quick Answer:** Costco auto insurance through CONNECT by American Family covers up to $100 per towing incident with their roadside assistance package. This covers towing to the nearest qualified repair facility within 15 miles. You pay nothing out of pocket for covered services, but longer distances or multiple tows in short periods may cost extra.
 

@@ -12,7 +12,7 @@ faq:
   - q: "What happens if the tow truck takes my car somewhere I didn't want it to go?"
     a: "You have the right to specify the destination before they hook up your car. If a tow company takes your vehicle to an unauthorized location, they can be liable under most state consumer protection laws. Always confirm the destination out loud and make sure the driver acknowledges it before they start loading."
   - q: "Does using roadside assistance raise my insurance rates?"
-    a: "Using a roadside assistance add-on through your auto insurance policy can count as a claim in some states, which may affect your rates at renewal. Using a standalone membership like AAA or a credit card benefit has no effect on your insurance at all. Ask your insurer how they classify roadside claims before you call it in. ![roadside assistance highway](/images/roadside-assistance-vs-calling-tow-truck-direct/bottom.jpg) *Photo: Pexels*"
+    a: "Using a roadside assistance add-on through your auto insurance policy can count as a claim in some states, which may affect your rates at renewal. Using a standalone membership like AAA or a credit card benefit has no effect on your insurance at all. Ask your insurer how they classify roadside claims before you call it in."
 ---
 > **Quick Answer:** Roadside assistance is usually cheaper and includes multiple services, but direct tow truck calls get faster response times and let you choose your destination. Use roadside assistance for minor issues and direct calls for urgent situations or when you need specific towing services.
 

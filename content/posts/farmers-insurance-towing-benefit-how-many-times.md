@@ -13,7 +13,7 @@ faq:
   - q: "What happens if I need a tow after I have already used all my calls for the year?"
     a: "You will pay out of pocket at the tow company's standard rate, typically $75-150 for a local tow depending on distance. You can also request reimbursement if you pay a provider directly, but you will not receive it unless you have a separate reimbursement-style endorsement. Calling Farmers first to confirm your remaining balance before requesting service avoids this surprise."
   - q: "Can I use Farmers roadside assistance for a vehicle I borrowed or rented?"
-    a: "No. Farmers roadside assistance is tied to the insured vehicle listed on your policy, not to you as a driver. If you are driving a vehicle that is not on your policy, you would need to use that vehicle's own coverage or a membership service like AAA. ![roadside assistance highway](/images/farmers-insurance-towing-benefit-how-many-times/bottom.jpg) *Photo: Pexels*"
+    a: "No. Farmers roadside assistance is tied to the insured vehicle listed on your policy, not to you as a driver. If you are driving a vehicle that is not on your policy, you would need to use that vehicle's own coverage or a membership service like AAA."
 ---
 > **Quick Answer:** Farmers Insurance typically allows 3-4 towing service calls per policy year, depending on your coverage level. Basic roadside assistance usually covers 3 calls, while enhanced plans may offer 4 or more. Check your policy declarations page for exact limits.
 

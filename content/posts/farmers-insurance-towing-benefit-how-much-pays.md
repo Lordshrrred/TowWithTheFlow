@@ -13,7 +13,7 @@ faq:
   - q: "Does roadside assistance through Farmers count as a claim and raise my rates?"
     a: "Roadside assistance calls are generally not treated as at-fault claims and should not affect your premium. That said, excessive service use in a short period can sometimes flag your account, so it is worth confirming with your agent if you have concerns."
   - q: "What if the tow costs more than my coverage limit?"
-    a: "You pay the difference directly to the tow operator at the time of service. If you are towed 40 miles and your plan covers $75, and the bill comes to $180, you owe $105 on the spot. Have a payment method ready before the truck arrives. ![roadside assistance highway](/images/farmers-insurance-towing-benefit-how-much-pays/bottom.jpg) *Photo: Pexels*"
+    a: "You pay the difference directly to the tow operator at the time of service. If you are towed 40 miles and your plan covers $75, and the bill comes to $180, you owe $105 on the spot. Have a payment method ready before the truck arrives."
 ---
 > **Quick Answer:** Farmers Insurance typically pays $75-100 per towing incident if you have their roadside assistance coverage. Without it, you pay out of pocket. Coverage varies by policy, so check your declarations page for exact limits.
 

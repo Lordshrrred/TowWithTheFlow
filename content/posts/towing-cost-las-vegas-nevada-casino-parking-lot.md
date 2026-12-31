@@ -13,7 +13,7 @@ faq:
   - q: "What happens if I can't afford to pay the tow yard right away?"
     a: "Storage fees keep stacking daily, so waiting makes it worse. Some yards will accept partial payment or a payment plan to release the vehicle, but they are not required to. If you have roadside assistance through your insurer or a service like AAA, call them first as they sometimes cover or partially offset impound retrieval costs."
   - q: "Do Las Vegas casinos tow rental cars differently than personal vehicles?"
-    a: "The tow process is identical, but retrieving a rental is more complicated. You'll need your rental agreement as proof of possession since you won't have a title. Contact the rental company immediately because many require you to notify them of any impound within 24 hours, and failing to do so can result in additional fees or a theft flag on the vehicle. ![roadside assistance highway](/images/towing-cost-las-vegas-nevada-casino-parking-lot/bottom.jpg) *Photo: Pexels*"
+    a: "The tow process is identical, but retrieving a rental is more complicated. You'll need your rental agreement as proof of possession since you won't have a title. Contact the rental company immediately because many require you to notify them of any impound within 24 hours, and failing to do so can result in additional fees or a theft flag on the vehicle."
 ---
 > **Quick Answer:** Casino parking lot towing in Las Vegas typically costs $150-400 for the initial tow, plus $20-50 daily storage fees. Major Strip casinos contract with specific tow companies that set their own rates. You'll need ID, proof of ownership, and cash or card to retrieve your vehicle.
 

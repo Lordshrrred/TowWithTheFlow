@@ -12,7 +12,7 @@ faq:
   - q: "What if the tow truck arrives before I reach my insurer?"
     a: "Pay out of pocket and save every receipt. Your insurer can reimburse you after the fact, but they need documentation. Get the tow company's name, invoice number, and itemized receipt before the driver leaves."
   - q: "Does AAA roadside assistance work the same way as insurance roadside coverage?"
-    a: "The end result is similar, no deductible and a mileage cap per call, but AAA is a separate membership program, not insurance. It does not interact with your auto policy at all, so using it will never affect your premiums or claims history. ![roadside assistance highway](/images/insurance-deductible-applies-to-towing-costs-when/bottom.jpg) *Photo: Pexels*"
+    a: "The end result is similar, no deductible and a mileage cap per call, but AAA is a separate membership program, not insurance. It does not interact with your auto policy at all, so using it will never affect your premiums or claims history."
 ---
 > **Quick Answer:** Your insurance deductible applies to towing costs when the tow is part of a covered claim (like after an accident or comprehensive damage). It does NOT apply to roadside assistance towing, which is usually a separate no-deductible benefit with dollar limits.
 

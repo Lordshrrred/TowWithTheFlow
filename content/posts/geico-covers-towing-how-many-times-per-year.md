@@ -13,7 +13,7 @@ faq:
   - q: "What happens if my tow costs more than $100?"
     a: "You pay the difference directly to the tow operator at the time of service. GEICO reimburses up to the $100 limit, so if your bill is $160, you owe the tow company $60 out of pocket. Always confirm the total cost with the driver before they start loading your vehicle."
   - q: "Can I use roadside assistance for a rental car covered under my GEICO policy?"
-    a: "Generally yes, if the rental is covered under your policy's terms, but confirm with GEICO before calling for service. Coverage on rentals can vary depending on how your policy is written and whether you declined the rental company's own coverage. ![roadside assistance highway](/images/geico-covers-towing-how-many-times-per-year/bottom.jpg) *Photo: Pexels*"
+    a: "Generally yes, if the rental is covered under your policy's terms, but confirm with GEICO before calling for service. Coverage on rentals can vary depending on how your policy is written and whether you declined the rental company's own coverage."
 ---
 > **Quick Answer:** GEICO typically covers towing 4 times per year with their Emergency Road Service (ERS) coverage. Each service call has a maximum benefit amount, usually around $100 per incident. Coverage resets annually on your policy renewal date.
 

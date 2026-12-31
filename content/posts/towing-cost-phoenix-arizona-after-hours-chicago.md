@@ -13,7 +13,7 @@ faq:
   - q: "Can I negotiate the price once the driver arrives?"
     a: "You can try, but you have almost no leverage at that point. The time to negotiate is before dispatch, when you can still call a competitor. Ask for a firm flat-rate quote over the phone and get the dispatcher's name before agreeing to anything."
   - q: "Does AAA really take longer than a local company after hours?"
-    a: "In busy periods, yes. AAA contracts out to local providers and adds a dispatch layer, which routinely pushes wait times to 45-90 minutes in Phoenix and Chicago on weekend nights. A direct call to a local company cuts out that middleman and typically gets a truck to you in 20-45 minutes, though you pay out of pocket. ![roadside assistance highway](/images/towing-cost-phoenix-arizona-after-hours-chicago/bottom.jpg) *Photo: Pexels*"
+    a: "In busy periods, yes. AAA contracts out to local providers and adds a dispatch layer, which routinely pushes wait times to 45-90 minutes in Phoenix and Chicago on weekend nights. A direct call to a local company cuts out that middleman and typically gets a truck to you in 20-45 minutes, though you pay out of pocket."
 ---
 > **Quick Answer:** After hours towing in Phoenix runs $150-400 depending on distance and truck type. Chicago costs $175-450 for the same service. Both cities charge premiums for nights, weekends, and holidays. Local tow companies often beat AAA response times but cost more upfront.
 

@@ -12,7 +12,7 @@ faq:
   - q: "Is it cheaper to call a tow truck myself or let the police call one after an accident?"
     a: "Call one yourself. Police-dispatched tows come from a rotation list of contracted companies that often charge premium rates, and your car may end up at an impound lot with daily storage fees on top. A company you call yourself can take the car directly to your mechanic or home."
   - q: "How long does a Sunday tow truck usually take to arrive in winter?"
-    a: "Expect 45 minutes to 2 hours in most markets during winter weekends. Ice storms or heavy snow can push that to 3 hours or more. If a company quotes you under 30 minutes on a bad weather Sunday, ask if they actually have a driver available or if they're just trying to secure your booking. ![roadside assistance highway](/images/cheapest-tow-truck-service-near-me-sunday-winter/bottom.jpg) *Photo: Pexels*"
+    a: "Expect 45 minutes to 2 hours in most markets during winter weekends. Ice storms or heavy snow can push that to 3 hours or more. If a company quotes you under 30 minutes on a bad weather Sunday, ask if they actually have a driver available or if they're just trying to secure your booking."
 ---
 > **Quick Answer:** Sunday winter towing costs 25-50% more than weekdays, but you can save money by calling multiple local operators, avoiding highway companies, checking with your insurance or AAA, and being flexible with timing if safe to wait.
 

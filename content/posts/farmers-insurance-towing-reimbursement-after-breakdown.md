@@ -13,7 +13,7 @@ faq:
   - q: "What if I already paid the tow truck driver and didn't know insurance would cover it?"
     a: "You can still file for reimbursement after the fact. Submit your paid receipt with the claim and note that you were unaware coverage applied at the time. Farmers processes retroactive reimbursements regularly as long as you file within a reasonable window and have documentation."
   - q: "Does Farmers cover towing if my car broke down due to mechanical failure and there was no accident?"
-    a: "Yes, but only if you have roadside assistance coverage added to your policy. Comprehensive and collision coverage only pay for towing when the vehicle needs to be moved as part of a covered loss, such as a crash or weather damage. A straight mechanical breakdown with no other coverage means you pay out of pocket. ![roadside assistance highway](/images/farmers-insurance-towing-reimbursement-after-breakdown/bottom.jpg) *Photo: Pexels*"
+    a: "Yes, but only if you have roadside assistance coverage added to your policy. Comprehensive and collision coverage only pay for towing when the vehicle needs to be moved as part of a covered loss, such as a crash or weather damage. A straight mechanical breakdown with no other coverage means you pay out of pocket."
 ---
 > **Quick Answer:** Farmers Insurance covers towing up to your policy limits if you have comprehensive or collision coverage, or purchased roadside assistance. File your claim within 24-72 hours with receipts, photos, and incident details. Reimbursement typically takes 5-10 business days after approval.
 

@@ -12,7 +12,7 @@ faq:
   - q: "Will getting pulled out of mud damage my car?"
     a: "It can if done wrong. A proper winch attached to the frame or a designated tow point is safe. The risk comes from improper attachment points like bumpers, axles, or tow balls, which can crack plastic, bend metal, or cause sudden strap snap-back. Ask the operator where they plan to hook up before they start."
   - q: "How long does mud extraction usually take?"
-    a: "A straightforward pull on firm ground nearby typically takes 15-30 minutes from the time the operator arrives. If the vehicle is buried past the wheel wells, the ground is very soft, or access is difficult, it can run 45-90 minutes. That extra time is why mud jobs cost more than a simple roadside tire change. ![roadside assistance highway](/images/car-stuck-mud-towing-cost/bottom.jpg) *Photo: Pexels*"
+    a: "A straightforward pull on firm ground nearby typically takes 15-30 minutes from the time the operator arrives. If the vehicle is buried past the wheel wells, the ground is very soft, or access is difficult, it can run 45-90 minutes. That extra time is why mud jobs cost more than a simple roadside tire change."
 ---
 > **Quick Answer:** You typically pay towing costs when stuck in mud unless you have roadside assistance coverage through AAA, your auto insurance, or your car manufacturer. Most basic auto insurance doesn't cover getting unstuck from mud since it's not considered an accident.
 

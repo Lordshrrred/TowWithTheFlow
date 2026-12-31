@@ -12,7 +12,7 @@ faq:
   - q: "What if I don't have a spare tire at all?"
     a: "You will need a full tow to a tire shop or your home. Some roadside providers carry a portable tire inflator and plug kit, which can handle a simple puncture in the tread for around $20-40 extra, but a blowout or sidewall damage cannot be plugged and requires a tow."
   - q: "Is it safe to wait in my car for the tow truck on a Sunday night?"
-    a: "If you are on a highway shoulder, stay inside with your seatbelt on and doors locked. If you are on a side street with no moving traffic, waiting outside the vehicle away from the road is reasonable. Either way, keep your hazard lights running the entire time. ![roadside assistance highway](/images/tow-truck-cost-flat-tire-sunday-night/bottom.jpg) *Photo: Pexels*"
+    a: "If you are on a highway shoulder, stay inside with your seatbelt on and doors locked. If you are on a side street with no moving traffic, waiting outside the vehicle away from the road is reasonable. Either way, keep your hazard lights running the entire time."
 ---
 > **Quick Answer:** Sunday night tow truck service for a flat tire costs $125-250 depending on distance and location. If you just need a tire change, roadside assistance runs $75-150. Always call multiple companies and ask about flat tire service before requesting a full tow.
 
