@@ -1,8 +1,8 @@
 name: Fetch Analytics
 
 on:
-  schedule:
-    - cron: '15 6 * * *'   # 6:15 UTC daily (~midnight MDT)
+  # No schedule: the site stopped sending data to GA4 on 2027-01-01, and a rolling window would
+  # overwrite the last full snapshot in static/data/analytics.json with empty weeks.
   workflow_dispatch:        # manual trigger from dashboard
 
 permissions:

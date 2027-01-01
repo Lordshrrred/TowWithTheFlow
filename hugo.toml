@@ -16,7 +16,8 @@ enableRobotsTXT = true
   author = "Tow With The Flow"
   siteName = "Tow With The Flow"
   siteUrl = "https://towwiththeflow.com"
-  googleAnalytics = "G-WLVMQG7X44"
+  # Google Analytics removed 2027-01-01: it ran before any consent and the owner wants no banner.
+  # History stays in GA4 property G-WLVMQG7X44. Re-adding the ID also needs a consent step.
   # LocalBusiness/AutomotiveBusiness schema on local posts (see serviceArea
   # frontmatter). Left blank deliberately — do not fill in a fake phone
   # number or address. Only set businessPhone/businessAddress once there's

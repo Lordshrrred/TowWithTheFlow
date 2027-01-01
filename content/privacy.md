@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
 type: "page"
-description: "Read the Tow With The Flow privacy policy, including analytics, cookies, and how to contact us about your information."
+description: "Read the Tow With The Flow privacy policy, including cookies, measurement, and how to contact us about your information."
 ---
 
 Tow With The Flow respects your privacy. This policy explains what information may be collected when you use the site and how that information is used.
@@ -10,7 +10,6 @@ Tow With The Flow respects your privacy. This policy explains what information m
 
 We may collect limited information such as:
 
-- basic analytics data about page visits, device types, and general traffic patterns
 - information you choose to send us directly by email
 - technical information automatically sent by your browser, such as IP address, browser type, and referring page
 
@@ -25,7 +24,9 @@ We use this information to:
 
 ## Analytics and cookies
 
-We use Google Analytics 4 to count visits and see which guides and tools are used. It sets cookies in your browser and sends Google information such as the pages you view, the address that brought you here, your device and browser type, your approximate location, and events such as using a tool. We do not send Google your name or email address, and we do not sell personal information. See [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites). You can block Google Analytics with your browser's cookie settings or [Google's opt-out add-on](https://tools.google.com/dlpage/gaoptout).
+This site no longer loads Google Analytics or any other analytics script, and it sets no analytics or advertising cookies. We learn how people find the site from the reports Google and Bing provide about their own search results, which describe searches and clicks in totals and do not identify you to us. We do not sell personal information.
+
+Information Google Analytics collected before January 2027 remains in our Google Analytics account and is handled under [Google's terms for sites that use its services](https://policies.google.com/technologies/partner-sites). Cookies it left in your browser are no longer read by this site, and you can delete them in your browser settings.
 
 Some tools and checklists save your answers in your own browser so they are there when you come back. Pages load fonts from Google Fonts, which receives your IP address. Our hosting provider processes requests and keeps technical logs.
 
