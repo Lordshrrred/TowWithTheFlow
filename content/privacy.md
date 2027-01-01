@@ -10,6 +10,7 @@ Tow With The Flow respects your privacy. This policy explains what information m
 
 We may collect limited information such as:
 
+- basic analytics data about page visits, device types, and general traffic patterns
 - information you choose to send us directly by email
 - technical information automatically sent by your browser, such as IP address, browser type, and referring page
 
@@ -24,9 +25,9 @@ We use this information to:
 
 ## Analytics and cookies
 
-This site no longer loads Google Analytics or any other analytics script, and it sets no analytics or advertising cookies. We learn how people find the site from the reports Google and Bing provide about their own search results, which describe searches and clicks in totals and do not identify you to us. We do not sell personal information.
+We use Google Analytics 4 to count visits and see which guides, tools and links are used. It sets cookies in your browser and sends Google information such as the pages you view, the address that brought you here, your device and browser type, your approximate location, and events such as using a tool or following a shop link. We do not send Google your name or email address, advertising features are switched off, and we do not sell personal information. See [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 
-Information Google Analytics collected before January 2027 remains in our Google Analytics account and is handled under [Google's terms for sites that use its services](https://policies.google.com/technologies/partner-sites). Cookies it left in your browser are no longer read by this site, and you can delete them in your browser settings.
+Visitors whose browser is set to a time zone in the European Economic Area, the United Kingdom, Switzerland or eastern Canada are asked first, and nothing from Google loads unless they accept. Elsewhere it is on until you turn it off with "Privacy choices" at the bottom of any page. A Global Privacy Control signal is treated as a no.
 
 Some tools and checklists save your answers in your own browser so they are there when you come back. Pages load fonts from Google Fonts, which receives your IP address. Our hosting provider processes requests and keeps technical logs.
 
