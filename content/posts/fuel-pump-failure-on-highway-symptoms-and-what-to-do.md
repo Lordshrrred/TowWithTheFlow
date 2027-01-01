@@ -46,7 +46,7 @@ Turn on your hazard lights immediately and steer toward the right shoulder while
 5. **Coast as far onto the shoulder as you can.** Get all four wheels past the white line.
 6. **Park, set the parking brake, and keep the hazards running.**
 
-Don't try to restart on the live lane. If the car dies in traffic with no shoulder, stay buckled in, keep the hazards on, and call 911 before you consider getting out. If you're stuck wondering whether to leave the car, read [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/)
+Don't try to restart on the live lane. If the car dies in traffic with no shoulder, stay buckled in, keep the hazards on, and call 911 before you consider getting out. If you're stuck wondering whether to leave the car, read [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow/)
 
 ## How Can I Tell It's the Fuel Pump and Not Something Else?
 

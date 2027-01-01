@@ -14,7 +14,7 @@ faq:
   - q: "Can I use cat litter or salt to get traction?"
     a: "Yes. Cat litter, sand, gravel, and road salt all add grip. Pour them in front of and behind the drive wheels, or push floor mats under the tires if you have nothing else."
   - q: "Does roadside assistance cover getting pulled out of snow?"
-    a: "Many plans cover winching or extraction, but limits vary by provider and plan, and some cap it by distance or time. Check your coverage, and if you're a member, see [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/)."
+    a: "Many plans cover winching or extraction, but limits vary by provider and plan, and some cap it by distance or time. Check your coverage, and if you're a member, see [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/)."
   - q: "Should I leave the car and walk for help?"
     a: "Almost never. A car shelters you from wind and cold and is easier for rescuers to spot than a person on foot. Walk only if you can see a safe destination very close by and conditions are clear."
 ---
@@ -25,7 +25,7 @@ faq:
 
 Stay inside unless your car is clearly in danger of being hit. A car on the shoulder in snow is hard to see, and a driver on foot next to a travel lane is at far more risk than one sitting in a vehicle with the hazards on.
 
-Turn on your hazard lights and call 911 if you're on a highway shoulder, in a blind curve, or in whiteout conditions and you feel unsafe. If you do have to leave the car, exit on the side away from traffic and stand well off the road behind a guardrail. For more on shoulder safety, see [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/). If you are on a highway, see [who to call when you are stuck in snow on a highway shoulder](/car-stuck-in-snow-on-highway-shoulder-who-to-call/).
+Turn on your hazard lights and call 911 if you're on a highway shoulder, in a blind curve, or in whiteout conditions and you feel unsafe. If you do have to leave the car, exit on the side away from traffic and stand well off the road behind a guardrail. For more on shoulder safety, see [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/). If you are on a highway, see [who to call when you are stuck in snow on a highway shoulder](/car-stuck-in-snow-on-highway-shoulder-who-to-call/).
 
 ## What Do I Do First Before Trying to Dig Out?
 
@@ -85,7 +85,7 @@ A: No. Hard spinning melts and polishes the snow into ice, then digs you down to
 A: Yes. Cat litter, sand, gravel, and road salt all add grip. Pour them in front of and behind the drive wheels, or push floor mats under the tires if you have nothing else.
 
 **Q: Does roadside assistance cover getting pulled out of snow?**
-A: Many plans cover winching or extraction, but limits vary by provider and plan, and some cap it by distance or time. Check your coverage, and if you're a member, see [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/).
+A: Many plans cover winching or extraction, but limits vary by provider and plan, and some cap it by distance or time. Check your coverage, and if you're a member, see [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/).
 
 **Q: Should I leave the car and walk for help?**
 A: Almost never. A car shelters you from wind and cold and is easier for rescuers to spot than a person on foot. Walk only if you can see a safe destination very close by and conditions are clear.

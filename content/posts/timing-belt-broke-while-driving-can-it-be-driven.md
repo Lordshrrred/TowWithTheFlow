@@ -37,7 +37,7 @@ Turn on your hazards, coast to the safest spot you can reach, and switch the car
 1. **Signal and coast.** Aim for the right shoulder or the nearest exit ramp. Use your momentum, because you won't get more.
 2. **Hazards on, parking brake set, key out.** Keep the key out of the ignition so nobody reflexively tries to restart it.
 3. **If you can get out safely,** use the side away from traffic on a highway shoulder and stand well clear, ideally behind a guardrail. Otherwise stay belted inside.
-4. **Call for a tow.** Tell the dispatcher it's a broken timing belt and you need a flatbed. If you want the full picture on waiting safely, read [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/)
+4. **Call for a tow.** Tell the dispatcher it's a broken timing belt and you need a flatbed. If you want the full picture on waiting safely, read [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow/)
 
 If you're stuck at night, [Car Broke Down on Interstate at Night: What to Do Right Now](/car-broke-down-on-interstate-at-night-what-to-do/) covers visibility and exit strategy.
 
@@ -60,7 +60,7 @@ On an older, high-mileage car, that bill can exceed what the car is worth. Get t
 
 Ask the shop to replace the water pump, tensioner, and idler pulleys at the same time if they sit behind the belt. They share the labor, so adding them then can save paying for the same labor twice.
 
-For the tow itself, rates vary by city. [How Much Does It Cost to Tow a Car in San Diego](/how-much-does-it-cost-to-tow-a-car-in-san-diego/) and [How Much Does a Tow Truck Cost in Houston Texas?](/how-much-does-a-tow-truck-cost-in-houston-texas/) cover those markets. Ask a local company for a quote.
+For the tow itself, rates vary by city. [How Much Does It Cost to Tow a Car in San Diego](/how-much-does-it-cost-to-tow-a-car-in-san-diego-california/) and [How Much Does a Tow Truck Cost in Houston Texas?](/how-much-does-a-tow-truck-cost-in-houston-texas/) cover those markets. Ask a local company for a quote.
 
 ## Is Towing a Car With a Broken Timing Belt Safe?
 

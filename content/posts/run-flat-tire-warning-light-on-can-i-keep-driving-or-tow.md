@@ -63,7 +63,7 @@ Call a tow if any of these apply:
 ![tow truck loading car](/images/run-flat-tire-warning-light-on-can-i-keep-driving-or-tow/mid.jpg)
 *Photo: Pexels*
 
-On an open freeway, driving 50 mph in a 70 mph zone is a real hazard to yourself and other drivers. If you cannot get right safely, call a tow. A flatbed is the right call for a run flat with a zero-pressure reading or any visible damage since a wheel-lift truck can stress the tire further dragging it. If you are unsure whether you need a flatbed, [here is how to tell which type of tow truck fits your situation](/how-do-i-know-if-my-car-needs-a-flatbed-tow/).
+On an open freeway, driving 50 mph in a 70 mph zone is a real hazard to yourself and other drivers. If you cannot get right safely, call a tow. A flatbed is the right call for a run flat with a zero-pressure reading or any visible damage since a wheel-lift truck can stress the tire further dragging it. If you are unsure whether you need a flatbed, [here is how to tell which type of tow truck fits your situation](/how-to-know-if-my-car-needs-a-flatbed-tow/).
 
 If the tire failed from a blowout rather than a slow leak, that is a different situation entirely. A blowout at speed means you stop immediately, full stop. [What to do after a tire blowout on the highway](/tire-blowout-on-highway-70-mph-what-to-do-immediately/) covers those steps in detail.
 

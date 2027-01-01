@@ -36,7 +36,7 @@ On San Diego streets, flatbeds are also the smarter call if your car broke down 
 
 If your car is simply dead and rolls freely, all four wheels intact, and it's a standard front-wheel-drive or rear-wheel-drive sedan or SUV, a wheel lift is fine and will save you $30 to $50.
 
-For a deeper look at whether your specific situation requires a flatbed, see [how to know if your car needs a flatbed tow](/how-do-i-know-if-my-car-needs-a-flatbed-tow/).
+For a deeper look at whether your specific situation requires a flatbed, see [how to know if your car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/).
 
 ## Are San Diego Towing Rates Regulated, or Can Companies Charge Whatever They Want?
 

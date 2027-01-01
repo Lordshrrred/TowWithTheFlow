@@ -26,7 +26,7 @@ faq:
 
 A post-accident tow in Atlanta typically runs $100 to $175 for a short in-city haul, say from a fender-bender on Peachtree Street to a shop in Midtown or Buckhead. If the car is disabled and needs a flatbed, budget $150 to $250. Add a hook-up fee of $50 to $75 on top of a per-mile rate that usually lands between $3 and $5 per mile. Longer hauls, like dragging a wrecked vehicle from the I-285/I-20 interchange out to a body shop in Smyrna or Decatur, push the total past $300 without much trouble.
 
-Heavy-duty tows for trucks, SUVs, and AWD vehicles that must ride a flatbed to avoid drivetrain damage cost more. [If you're not sure whether your car needs a flatbed after an accident, this breakdown explains when it's required](/how-do-i-know-if-my-car-needs-a-flatbed-tow/).
+Heavy-duty tows for trucks, SUVs, and AWD vehicles that must ride a flatbed to avoid drivetrain damage cost more. [If you're not sure whether your car needs a flatbed after an accident, this breakdown explains when it's required](/how-to-know-if-my-car-needs-a-flatbed-tow/).
 
 ## Who Actually Pays the Tow Bill After a Crash in Atlanta?
 

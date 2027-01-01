@@ -84,7 +84,7 @@ One specific tip: on a freeway, ask whether the call is a CHP rotation tow. CHP-
 
 Often yes, up to a mileage cap, so check before you pay out of pocket. Many auto policies with roadside add-ons cover 5 to 100 miles, and AAA tiers differ widely in how far they'll tow.
 
-If your breakdown is on a freeway, stay safe first. Get fully off the road if you can, exit the vehicle on the passenger side, and wait behind the guardrail. Our guide on [what to do when your car breaks down on a Los Angeles freeway](/car-broke-down-on-los-angeles-freeway-what-to-do/) covers the first minutes step by step. For coverage limits, see [how far insurance will tow your car](/how-far-will-insurance-tow-my-car-after-breakdown/).
+If your breakdown is on a freeway, stay safe first. Get fully off the road if you can, exit the vehicle on the passenger side, and wait behind the guardrail. Our guide on [what to do when your car breaks down on a Los Angeles freeway](/car-broke-down-on-los-angeles-freeway-what-to-do/) covers the first minutes step by step. For coverage limits, see [how far insurance will tow your car](/how-far-will-insurance-tow-my-car-after-a-breakdown/).
 
 
 ![roadside assistance highway](/images/towing-cost-los-angeles-per-mile/bottom.jpg)

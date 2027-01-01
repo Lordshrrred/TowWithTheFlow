@@ -38,7 +38,7 @@ Steer to the shoulder and shut the engine off. You'll feel the steering get heav
 3. **Shift to park, kill the engine, hazards on.**
 4. **Don't restart it** to "see if it's fine." A restart gives you nothing and costs you battery.
 
-If you're stopped in a lane or on a narrow shoulder, get everyone out the passenger side and behind a guardrail. See [what to do when your car dies on the highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) for how long you can safely sit there.
+If you're stopped in a lane or on a narrow shoulder, get everyone out the passenger side and behind a guardrail. See [what to do when your car dies on the highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) for how long you can safely sit there.
 
 ## Can I Drive a Short Distance on a Snapped Belt?
 

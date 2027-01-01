@@ -47,7 +47,7 @@ Do these in order:
 3. Ask whether the tow goes to the nearest shop or the shop you choose. This matters more than people expect.
 4. Get the dispatcher to confirm the destination and your out-of-pocket cost before the driver hooks up.
 
-Our breakdowns of [State Farm mileage limits](/does-state-farm-roadside-assistance-have-mileage-limits/) and [AAA mileage limits by plan](/how-far-will-aaa-tow-my-car-for-free/) show how different carriers word this.
+Our breakdowns of [State Farm mileage limits](/does-state-farm-roadside-assistance-have-mileage-limits/) and [AAA mileage limits by plan](/how-far-will-aaa-tow-your-car-for-free/) show how different carriers word this.
 
 ## What Happens If My Tow Is Longer Than My Limit?
 
@@ -62,7 +62,7 @@ Two ways to avoid overage:
 - **Tow to the nearest reputable shop,** then decide. A later move may be at your own cost, so compare before choosing.
 - **Pay the difference to reach your preferred shop.** Ask the driver for the total in advance, in writing or by text.
 
-If you're deciding between a short tow and a long one, [how far insurance will tow after a breakdown](/how-far-will-insurance-tow-my-car-after-breakdown/) covers the real-world limits.
+If you're deciding between a short tow and a long one, [how far insurance will tow after a breakdown](/how-far-will-insurance-tow-my-car-after-a-breakdown/) covers the real-world limits.
 
 ![tow truck loading car](/images/towing-limit-roadside-assistance-policy-how-many-miles/mid.jpg)
 *Photo: Pexels*

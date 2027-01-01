@@ -17,7 +17,7 @@ faq:
   - q: "How long does a flatbed take to arrive in NYC?"
     a: "Commonly 30 to 90 minutes, longer in rush hour, bad weather, or on congested expressways. Ask for an honest estimate when you call."
   - q: "Will my insurance pay for a flatbed tow in New York City?"
-    a: "If your policy includes roadside assistance, often yes up to a mileage or dollar limit. Check your coverage first; [how far will insurance tow my car](/how-far-will-insurance-tow-my-car-after-breakdown/) explains typical limits."
+    a: "If your policy includes roadside assistance, often yes up to a mileage or dollar limit. Check your coverage first; [how far will insurance tow my car](/how-far-will-insurance-tow-my-car-after-a-breakdown/) explains typical limits."
 ---
 
 > **Quick Answer:** A local flatbed tow in New York City typically costs $125 to $300, with a hook-up fee plus a per-mile charge. Manhattan, bridge and tunnel tolls, nights, and weekends push it higher. Long-distance jobs out of the five boroughs can run $500 or more. Get the total in writing before the truck leaves. Ask whether tolls and storage are included.
@@ -99,7 +99,7 @@ A: Usually yes. The company passes bridge and tunnel tolls through to you, and t
 A: Commonly 30 to 90 minutes, longer in rush hour, bad weather, or on congested expressways. Ask for an honest estimate when you call.
 
 **Q: Will my insurance pay for a flatbed tow in New York City?**
-A: If your policy includes roadside assistance, often yes up to a mileage or dollar limit. Check your coverage first; [how far will insurance tow my car](/how-far-will-insurance-tow-my-car-after-breakdown/) explains typical limits.
+A: If your policy includes roadside assistance, often yes up to a mileage or dollar limit. Check your coverage first; [how far will insurance tow my car](/how-far-will-insurance-tow-my-car-after-a-breakdown/) explains typical limits.
 
 ---
 

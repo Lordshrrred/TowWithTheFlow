@@ -48,7 +48,7 @@ You pay the difference, usually per mile past your limit. Say you break down 40 
 
 The smart move is to ask the dispatcher before the truck is sent: "What will I owe beyond my covered miles?" Get the number up front.
 
-You can also pick a closer shop. Don't plan on a second AAA call to finish the trip, though: AAA member guides say two or more calls can't be used to extend the tow mileage benefit for the same breakdown. For a fuller breakdown of distance tiers, read [how far will AAA tow my car for free](/how-far-will-aaa-tow-my-car-for-free/).
+You can also pick a closer shop. Don't plan on a second AAA call to finish the trip, though: AAA member guides say two or more calls can't be used to extend the tow mileage benefit for the same breakdown. For a fuller breakdown of distance tiers, read [how far will AAA tow my car for free](/how-far-will-aaa-tow-your-car-for-free/).
 
 ## Does AAA Pay Me Back If I Already Called My Own Tow Truck?
 

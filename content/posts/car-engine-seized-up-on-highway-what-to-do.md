@@ -39,7 +39,7 @@ Call 911 if you are in a dangerous spot and cannot exit the vehicle. Otherwise, 
 
 No. Do not attempt to restart a seized engine. If the crankshaft or connecting rods have locked, the starter motor will either do nothing or snap something else. If the engine stopped due to oil starvation, running it again without oil pressure will destroy the cylinder walls and pistons in seconds. The next exit is not worth the difference between a repairable engine and a total engine replacement.
 
-This is different from a stall caused by a fuel issue or a [fuel pump failure](/fuel-pump-failed-on-highway-signs-and-next-steps-2/), where restarting may be possible. A true seizure has physical resistance. You often cannot even turn the engine over by hand. That physical lock is your signal to stop trying.
+This is different from a stall caused by a fuel issue or a [fuel pump failure](/fuel-pump-failed-on-highway-signs-and-next-steps/), where restarting may be possible. A true seizure has physical resistance. You often cannot even turn the engine over by hand. That physical lock is your signal to stop trying.
 
 ## Do I Need a Flatbed or Will a Regular Tow Truck Work?
 

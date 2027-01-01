@@ -43,7 +43,7 @@ Call your roadside assistance provider first, then a mobile tire service if you 
 Check these in order:
 
 1. **Your auto insurance app or card.** Many policies include roadside add-ons. See [whether car insurance covers roadside assistance if you add it](/does-car-insurance-cover-roadside-assistance-if-i-add-it/).
-2. **AAA or a similar club.** They'll tow you to a shop, though coverage limits vary. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/).
+2. **AAA or a similar club.** They'll tow you to a shop, though coverage limits vary. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/).
 3. **Your credit card.** Some cards include roadside dispatch. See [whether your credit card covers roadside assistance towing](/does-my-credit-card-cover-roadside-assistance-towing/).
 4. **Your car's manufacturer roadside program,** often free for the first few years on a new vehicle.
 5. **A mobile tire service.** Search "mobile tire repair near me." They carry tires and mount them on the shoulder or in a parking lot.

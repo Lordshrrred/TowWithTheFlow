@@ -39,7 +39,7 @@ The one exception: if you're a few hundred yards from an exit with a safe place 
 
 ## What Should I Do After I've Pulled Over?
 
-Get everyone out of the car and away from traffic, standing well off the shoulder, behind a guardrail if there is one. Highway shoulders are dangerous. [Staying safe while waiting for a tow on the shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) matters more than saving your engine.
+Get everyone out of the car and away from traffic, standing well off the shoulder, behind a guardrail if there is one. Highway shoulders are dangerous. [Staying safe while waiting for a tow on the shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) matters more than saving your engine.
 
 Then wait. Don't pop the hood immediately. Steam and superheated coolant can come out at you. Give it 30 minutes minimum before you touch anything under the hood, and longer in summer heat. If you do open it:
 
@@ -64,7 +64,7 @@ Also check the oil dipstick. Milky, tan oil means coolant is mixing in, and you 
 
 Call a tow if you see steam you can't explain, hear knocking or ticking, find coolant pooling under the car, or the engine overheats again after a cooldown and refill. Also tow it if you smell burning oil or the oil looks milky.
 
-A tow costs far less than a ruined engine. If you have roadside coverage, start there, since many plans include a tow of several miles. [AAA's towing mileage limits](/how-far-will-aaa-tow-my-car-for-free/) vary by plan, so confirm yours before you agree to a long haul. If the tow company quotes a price, get it in writing or by text, because [overcharges after a phone quote](/tow-company-charged-more-than-quoted-on-phone/) happen more than they should.
+A tow costs far less than a ruined engine. If you have roadside coverage, start there, since many plans include a tow of several miles. [AAA's towing mileage limits](/how-far-will-aaa-tow-your-car-for-free/) vary by plan, so confirm yours before you agree to a long haul. If the tow company quotes a price, get it in writing or by text, because [overcharges after a phone quote](/tow-company-charged-more-than-quoted-on-phone/) happen more than they should.
 
 For a general rundown of this situation, our guide on [car overheating on the highway](/car-overheating-on-highway-what-to-do-now/) covers the common causes.
 

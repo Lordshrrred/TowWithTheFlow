@@ -38,7 +38,7 @@ Get the car as far off the road as safely possible, then call for help before yo
 3. **Share your location.** Text your GPS pin to someone, or note the nearest mile marker or exit. Many desert stretches, like long gaps on I-10 between Phoenix and Tucson or US-95 near Mojave, have little cell coverage, so move to higher ground if you have no bars.
 4. **Save your battery.** Lower screen brightness and close apps. If you have a few bars, send a text, which goes through more easily than a call.
 
-Check your coverage limits now: [how far AAA will tow](/how-far-will-aaa-tow-my-car-for-free/) matters a lot when the nearest shop is 60 miles away.
+Check your coverage limits now: [how far AAA will tow](/how-far-will-aaa-tow-your-car-for-free/) matters a lot when the nearest shop is 60 miles away.
 
 ## How Do I Stay Cool Without Running the Car?
 

@@ -11,7 +11,7 @@ faq:
   - q: "How much does a tow cost per mile in Denver?"
     a: "Most companies charge about $3 to $7 per mile after the included miles in the base fee. Some quote a flat rate for the whole trip instead, which is often easier to compare."
   - q: "Is it cheaper to call a tow truck or use AAA in Denver?"
-    a: "If you already have AAA, the tow is usually covered up to your plan's mileage limit, so it costs you nothing extra for a standard tow. Without it, a roadside plan can pay for itself after one tow. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/)."
+    a: "If you already have AAA, the tow is usually covered up to your plan's mileage limit, so it costs you nothing extra for a standard tow. Without it, a roadside plan can pay for itself after one tow. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/)."
   - q: "Does Denver towing cost more in the snow?"
     a: "Yes. Expect surcharges and longer waits during storms, plus extra if your car is stuck off the road and needs winching. A stuck-in-snow recovery can add $75 to $200 on top of the tow."
   - q: "How long does it take for a tow truck to arrive in Denver?"
@@ -81,7 +81,7 @@ Full breakdown here: [towing cost in Denver without insurance](/towing-cost-in-d
 A: Most companies charge about $3 to $7 per mile after the included miles in the base fee. Some quote a flat rate for the whole trip instead, which is often easier to compare.
 
 **Q: Is it cheaper to call a tow truck or use AAA in Denver?**
-A: If you already have AAA, the tow is usually covered up to your plan's mileage limit, so it costs you nothing extra for a standard tow. Without it, a roadside plan can pay for itself after one tow. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/).
+A: If you already have AAA, the tow is usually covered up to your plan's mileage limit, so it costs you nothing extra for a standard tow. Without it, a roadside plan can pay for itself after one tow. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/).
 
 **Q: Does Denver towing cost more in the snow?**
 A: Yes. Expect surcharges and longer waits during storms, plus extra if your car is stuck off the road and needs winching. A stuck-in-snow recovery can add $75 to $200 on top of the tow.

@@ -38,7 +38,7 @@ On high-speed Atlanta corridors like the I-75/I-85 Downtown Connector or the I-2
 
 If you cannot exit the vehicle safely because of traffic on both sides, stay belted in with hazards running and call 911 immediately.
 
-For more on staying safe while you wait, [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) covers the specifics in detail.
+For more on staying safe while you wait, [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) covers the specifics in detail.
 
 ## How Long Will a Tow Truck Take to Reach Me on an Atlanta Highway?
 

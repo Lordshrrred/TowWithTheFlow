@@ -78,7 +78,7 @@ Look for these in order:
 
 If none apply, you're paying out of pocket. Our guide on [towing cost in Columbus with no insurance](/towing-cost-columbus-ohio-no-insurance/) covers ways to keep the bill down.
 
-If the wait drags on, read [what to do when the tow truck is taking too long](/tow-truck-taking-too-long-what-are-my-options-roadside/). And if you're stopped on a freeway shoulder, safety comes before price. See [whether it's safe to wait on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/).
+If the wait drags on, read [what to do when the tow truck is taking too long](/tow-truck-taking-too-long-what-are-my-options-roadside/). And if you're stopped on a freeway shoulder, safety comes before price. See [whether it's safe to wait on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/).
 
 
 ![roadside assistance highway](/images/towing-cost-in-columbus-ohio-near-me/bottom.jpg)

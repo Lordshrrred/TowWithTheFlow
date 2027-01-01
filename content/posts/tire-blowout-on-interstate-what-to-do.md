@@ -54,7 +54,7 @@ Stay buckled inside with your hazards on until you've judged the situation, then
 
 If you do exit, use the passenger side, away from traffic. Move everyone well off the shoulder, behind the guardrail if there is one. Don't stand between your car and the lane.
 
-If you're on a narrow shoulder with fast traffic, staying inside with your seatbelt on is a reasonable call while you wait for help. Our guide on [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) covers positioning and what to do if a car drifts toward you.
+If you're on a narrow shoulder with fast traffic, staying inside with your seatbelt on is a reasonable call while you wait for help. Our guide on [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) covers positioning and what to do if a car drifts toward you.
 
 ## Can I Change the Tire Myself on the Interstate?
 

@@ -27,7 +27,7 @@ No. AAA roadside service is a membership benefit, not an insurance claim, so fau
 
 What matters is your membership, not your driving record. You also don't need to report anything to AAA about who hit whom. The dispatcher asks where you are, what happened to the car, and whether it's drivable. Nothing more.
 
-One catch: your membership has to be active and the service has to be requested for a vehicle you're covered on. AAA membership follows the person, not the car, but confirm your tier before you promise a destination to anyone. For the accident-versus-breakdown question in more detail, see [Does AAA Cover Towing After an Accident or Only Breakdowns?](/does-aaa-cover-towing-cost-after-accident-or-only-breakdowns/)
+One catch: your membership has to be active and the service has to be requested for a vehicle you're covered on. AAA membership follows the person, not the car, but confirm your tier before you promise a destination to anyone. For the accident-versus-breakdown question in more detail, see [Does AAA Cover Towing After an Accident or Only Breakdowns?](/does-aaa-cover-towing-after-accident-or-only-breakdowns/)
 
 ## What Do I Do Right After an At-Fault Crash Before Calling AAA?
 

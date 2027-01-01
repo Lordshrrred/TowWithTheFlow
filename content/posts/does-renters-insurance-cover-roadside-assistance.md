@@ -31,7 +31,7 @@ One partial overlap: if someone breaks into your car and steals belongings like 
 
 ## What Do I Do Right Now If I'm Stranded?
 
-Get to safety first, then work through your actual coverage options in this order. If you're on a highway shoulder, stay out of the vehicle on the side away from traffic, and read [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
+Get to safety first, then work through your actual coverage options in this order. If you're on a highway shoulder, stay out of the vehicle on the side away from traffic, and read [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 
 Check these, fastest first:
 

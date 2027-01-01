@@ -41,7 +41,7 @@ Once stopped, put it in park, shut the engine off, and pop the hood release from
 
 No. Leave the radiator cap closed until the engine has cooled for at least 30 minutes, and longer is better. A hot cooling system is under pressure. Opening the cap can spray scalding coolant at your face and hands, and the burns are severe.
 
-Opening the hood itself is fine once you're out of traffic, and it helps heat escape. Stay clear of any visible steam. If you're on a narrow shoulder with cars passing close, stand well off the road on the passenger side, away from traffic. Our guide on [staying safe while waiting on a highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) covers where to stand and when to stay in the car.
+Opening the hood itself is fine once you're out of traffic, and it helps heat escape. Stay clear of any visible steam. If you're on a narrow shoulder with cars passing close, stand well off the road on the passenger side, away from traffic. Our guide on [staying safe while waiting on a highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) covers where to stand and when to stay in the car.
 
 ## What Should I Check Once the Engine Has Cooled?
 

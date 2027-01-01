@@ -32,7 +32,7 @@ Once you are stopped and the engine is off:
 3. Wait five to ten minutes before even considering looking under the hood.
 4. If you see flames rather than smoke, do not open the hood at all. Call 911 immediately.
 
-If you are stopped on a highway shoulder, stay behind the guardrail and well back from the travel lane while you wait. Read more about staying safe in this situation at [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/).
+If you are stopped on a highway shoulder, stay behind the guardrail and well back from the travel lane while you wait. Read more about staying safe in this situation at [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow/).
 
 ## What Is Actually Causing the Smoke?
 

@@ -42,7 +42,7 @@ Get safe first, then confirm coverage, then call:
 4. Note your exact location: highway, direction, nearest mile marker or exit.
 5. Ask for an estimated arrival time and a confirmation number.
 
-If someone is hurt or you're in a live lane, call 911 first. More here: [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
+If someone is hurt or you're in a live lane, call 911 first. More here: [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 
 ## What If I Called My Own Tow Truck Already?
 

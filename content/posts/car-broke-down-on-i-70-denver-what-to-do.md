@@ -41,7 +41,7 @@ Get out only if you can reach safety in a few steps, and stay in the car if you 
 
 If you exit, use the passenger side, move well off the shoulder, and stand behind the guardrail or up the embankment. Never stand between your car and traffic or behind the vehicle. If it's dark, snowing, or foggy, the safer choice is usually buckled in with hazards flashing, especially if you have no safe place to stand.
 
-More on this in [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
+More on this in [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 
 ## Who Do I Call When My Car Breaks Down on I-70 in Denver?
 

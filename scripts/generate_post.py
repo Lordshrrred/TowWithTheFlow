@@ -829,6 +829,9 @@ def publish(keyword: str, content: str, sources: list[dict], post_index: list[tu
         raise ValueError(f"Repeated article body blocked before saving: {repeated}")
     slug = extract_slug(content, keyword)
     filename = POSTS_DIR / f"{slug}.md"
+    retired = json.loads((Path(__file__).parent / "article-redirects.json").read_text(encoding="utf-8"))
+    if slug in retired:
+        raise ValueError(f"Retired article slug blocked; update {retired[slug]} instead: {slug}")
 
     # Avoid overwriting existing posts. Hugo builds the live URL from the
     # frontmatter `slug:` field, not the filename — so the disambiguated

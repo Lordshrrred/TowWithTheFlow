@@ -33,7 +33,7 @@ Then:
 4. If you're on a narrow shoulder with fast traffic, get out the passenger side and stand well behind the guardrail or far off the road.
 5. Call for help. If you feel unsafe or you're blocking a lane, call 911.
 
-If you're stuck waiting, read [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/). Rear-end hits on shoulders are a real danger, and where you stand matters more than most people think.
+If you're stuck waiting, read [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/). Rear-end hits on shoulders are a real danger, and where you stand matters more than most people think.
 
 ## How Do I Know It's the Fuel Pump and Not Something Else?
 
@@ -67,7 +67,7 @@ Expect a tow of roughly $75 to $200 for a local distance, more for long hauls, a
 
 Why the repair swings so much: on many vehicles the pump sits inside the fuel tank, so a shop has to drop the tank or lift the rear seat to reach it. Some cars have an access panel under the rear seat and the job is quick. Others, like many trucks and SUVs, need the tank lowered, which adds hours. Parts also vary: a basic aftermarket pump costs far less than an OEM module with the sending unit built in.
 
-Check coverage before you pay out of pocket. Your insurer, a card, or a membership may cover the tow even if the repair is on you. Start with [how far will insurance tow my car after a breakdown](/how-far-will-insurance-tow-my-car-after-breakdown/) and [does AAA plus cover towing more than 100 miles](/does-aaa-plus-cover-towing-more-than-100-miles/). If you have neither, see [how much does emergency roadside assistance cost without insurance](/how-much-does-emergency-roadside-assistance-cost-without-insurance/).
+Check coverage before you pay out of pocket. Your insurer, a card, or a membership may cover the tow even if the repair is on you. Start with [how far will insurance tow my car after a breakdown](/how-far-will-insurance-tow-my-car-after-a-breakdown/) and [does AAA plus cover towing more than 100 miles](/does-aaa-plus-cover-towing-more-than-100-miles/). If you have neither, see [how much does emergency roadside assistance cost without insurance](/how-much-does-emergency-roadside-assistance-cost-without-insurance/).
 
 Tell the dispatcher the car cranks but won't start and you suspect fuel delivery. Ask for a flatbed if you drive an all-wheel-drive vehicle, since dragging it on two wheels can damage the drivetrain.
 

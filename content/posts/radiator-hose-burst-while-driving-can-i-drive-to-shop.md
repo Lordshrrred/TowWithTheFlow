@@ -39,7 +39,7 @@ Get off the road and shut the engine off. Every second it runs without coolant i
 4. Get everyone out on the side away from traffic if you're on a highway.
 5. Do not open the hood right away. Steam and scalding coolant can burn you badly.
 
-If you're on a busy road at night, the shoulder itself is a hazard. Read [is it safe to wait for a tow truck on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) before you decide whether to stay in the car or stand clear of it.
+If you're on a busy road at night, the shoulder itself is a hazard. Read [is it safe to wait for a tow truck on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) before you decide whether to stay in the car or stand clear of it.
 
 ## Can I Just Add Water and Drive a Few Miles?
 

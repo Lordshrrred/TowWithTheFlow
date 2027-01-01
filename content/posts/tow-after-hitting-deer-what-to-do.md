@@ -53,8 +53,8 @@ Then work through this:
 1. **Call 911 if anyone is hurt**, the car is blocking a lane, or the deer is a road hazard. Many states require a police report for a deer strike above a certain damage threshold.
 2. **Get a report number** if an officer comes. Insurers often want it.
 3. **Don't move the deer** or take it home without checking local law. In many states you need a permit to keep roadkill.
-4. **Call your insurer or roadside provider.** If you have a membership, check your limits first. [How far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/) depends on your plan tier.
-5. **Wait somewhere safe.** If you're on a highway shoulder, [here's how to stay safe waiting for a tow truck](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
+4. **Call your insurer or roadside provider.** If you have a membership, check your limits first. [How far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/) depends on your plan tier.
+5. **Wait somewhere safe.** If you're on a highway shoulder, [here's how to stay safe waiting for a tow truck](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 
 ![tow truck loading car](/images/tow-after-hitting-deer-what-to-do/mid.jpg)
 *Photo: Pexels*

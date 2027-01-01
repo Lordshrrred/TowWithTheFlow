@@ -66,7 +66,7 @@ No. You choose who tows your car, with one exception: when police or the state p
 
 Be careful with unsolicited trucks that pull up on the shoulder of I-25 or I-225 without you calling anyone. Get the price in writing or by text before you agree to anything. A driver who won't state a price up front is a red flag.
 
-If you're on a highway shoulder waiting, read [how to stay safe waiting for a tow truck](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/). Stay out of the vehicle only if it's safe to do so, and stand well away from traffic, ideally behind the guardrail.
+If you're on a highway shoulder waiting, read [how to stay safe waiting for a tow truck](/how-to-stay-safe-waiting-for-tow-truck-on-highway/). Stay out of the vehicle only if it's safe to do so, and stand well away from traffic, ideally behind the guardrail.
 
 ## Can I Get Towed for Less or for Free?
 

@@ -26,7 +26,7 @@ faq:
 
 AAA Plus covers up to 100 miles of towing per service call, not unlimited distance. If your destination is farther than that, the first 100 miles are covered and you pay for the rest.
 
-Plus is the middle tier. Classic covers about 3 to 7 miles, depending on the club. Premier covers up to 200 miles on one tow per household each membership year and up to 100 on other tows. Those figures are standard, but each regional AAA club sets its own details, so confirm your tier on your membership card or in the AAA app. For a full breakdown by plan, see [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/).
+Plus is the middle tier. Classic covers about 3 to 7 miles, depending on the club. Premier covers up to 200 miles on one tow per household each membership year and up to 100 on other tows. Those figures are standard, but each regional AAA club sets its own details, so confirm your tier on your membership card or in the AAA app. For a full breakdown by plan, see [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/).
 
 ## How Much Will I Pay for the Miles Over 100?
 
@@ -46,7 +46,7 @@ Your best move is to split the trip or change the destination so the covered por
 
 **Upgrade before you need it.** Premier extends one tow per household each membership year to 200 miles; its other tows still stop at 100. If you drive long highway stretches, such as Denver to Salt Lake City or Dallas to Houston, the upgrade can pay for itself in one breakdown. You generally cannot upgrade in the middle of a breakdown and have it apply to that call, so do it before the trip.
 
-**Check other coverage.** Your auto insurer, warranty, or credit card may pay for part of the long tow. See [how far your insurance will tow your car after a breakdown](/how-far-will-insurance-tow-my-car-after-breakdown/) and [whether your car warranty covers towing](/does-car-warranty-cover-towing-cost-breakdown/).
+**Check other coverage.** Your auto insurer, warranty, or credit card may pay for part of the long tow. See [how far your insurance will tow your car after a breakdown](/how-far-will-insurance-tow-my-car-after-a-breakdown/) and [whether your car warranty covers towing](/does-car-warranty-cover-towing-cost-breakdown/).
 
 ## Does the 100-Mile Limit Reset or Use Up My Annual Calls?
 

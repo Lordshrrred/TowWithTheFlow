@@ -43,7 +43,7 @@ Ease off the gas, get to a safe spot, and stop. Do not floor it to force the car
 
 Healthy transmission fluid is bright red or pink and smells slightly sweet. Dark brown or black fluid that smells burnt means the clutches are already cooking. Low fluid is the one case where a top-off might get you moving, but low fluid means a leak, so it's a temporary fix at best.
 
-If you're on a freeway shoulder, get away from traffic and read [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) before you settle in to wait.
+If you're on a freeway shoulder, get away from traffic and read [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) before you settle in to wait.
 
 ## Does the Type of Transmission Change the Answer?
 

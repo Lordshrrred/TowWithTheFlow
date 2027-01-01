@@ -38,7 +38,7 @@ Stay inside with your seatbelt on unless the car is on fire or you can see a cle
 
 If you're stuck in the lane, getting out means walking across lanes of moving traffic to reach the right side, or standing in a narrow gap against the median wall. Both are worse than staying belted in. A seatbelt and headrest protect you in a rear-end hit. Standing outside the car does not.
 
-Exceptions: smoke or flames from under the hood, a strong fuel smell, or a stall right on a blind curve or hill crest where cars can't see you. In those cases, exit away from traffic, climb over the median barrier if there's a low one, and get as far from the vehicle as you can. For more on staying alive while you wait, read [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
+Exceptions: smoke or flames from under the hood, a strong fuel smell, or a stall right on a blind curve or hill crest where cars can't see you. In those cases, exit away from traffic, climb over the median barrier if there's a low one, and get as far from the vehicle as you can. For more on staying alive while you wait, read [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 
 ## Who Do I Call When I'm Stalled in a Live Lane?
 

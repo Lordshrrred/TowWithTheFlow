@@ -44,7 +44,7 @@ If you're somewhere unsafe, like a tight shoulder or a blind curve, call 911 fir
 
 Distance limits depend on the roadside plan on your policy, so confirm the exact mileage in your own coverage documents. Most insurer roadside programs cap towing by miles or by dollar amount per event, and anything past the cap is billed to you.
 
-A practical move: tell the dispatcher your preferred repair shop before the truck loads up. If the shop is past your limit, you can ask what the overage will cost, or have the car taken to the nearest qualified shop and moved later. For how these caps work across carriers, see [How Far Will Insurance Tow My Car After a Breakdown?](/how-far-will-insurance-tow-my-car-after-breakdown/).
+A practical move: tell the dispatcher your preferred repair shop before the truck loads up. If the shop is past your limit, you can ask what the overage will cost, or have the car taken to the nearest qualified shop and moved later. For how these caps work across carriers, see [How Far Will Insurance Tow My Car After a Breakdown?](/how-far-will-insurance-tow-my-car-after-a-breakdown/).
 
 ## What Does Allstate Roadside Cover Besides Towing?
 

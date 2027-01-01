@@ -71,7 +71,7 @@ Call a tow if:
 - You smell fuel, rotten eggs, or burning.
 - Power loss gets worse with each mile.
 
-Look at your coverage before you pay out of pocket. If you have a membership or policy, check [how far insurance will tow your car for free](/how-far-will-insurance-tow-my-car-for-free/) or [how far AAA will tow your car](/how-far-will-aaa-tow-my-car-for-free/) so you pick a destination within your mileage limit. Tell the dispatcher you're on a highway shoulder. That moves you up the priority list.
+Look at your coverage before you pay out of pocket. If you have a membership or policy, check [how far insurance will tow your car for free](/how-far-will-insurance-tow-my-car-for-free/) or [how far AAA will tow your car](/how-far-will-aaa-tow-your-car-for-free/) so you pick a destination within your mileage limit. Tell the dispatcher you're on a highway shoulder. That moves you up the priority list.
 
 ## How Do I Stay Safe While Waiting on the Shoulder?
 

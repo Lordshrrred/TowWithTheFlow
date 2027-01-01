@@ -33,7 +33,7 @@ After-hours calls, including nights and weekends, may carry a surcharge. If you 
 
 ## Why Does My Car Need a Flatbed Instead of a Regular Tow Truck?
 
-A flatbed is often needed when your wheels cannot roll freely, the vehicle is all-wheel drive or four-wheel drive, it's badly damaged after an accident, or the car sits too low for wheel-lift arms. A front-wheel-drive car with a damaged transmission may need one too. If you're unsure, [check this guide on whether your car needs a flatbed tow](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) before calling.
+A flatbed is often needed when your wheels cannot roll freely, the vehicle is all-wheel drive or four-wheel drive, it's badly damaged after an accident, or the car sits too low for wheel-lift arms. A front-wheel-drive car with a damaged transmission may need one too. If you're unsure, [check this guide on whether your car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/) before calling.
 
 A flatbed may cost more than a wheel-lift because of the equipment involved.
 

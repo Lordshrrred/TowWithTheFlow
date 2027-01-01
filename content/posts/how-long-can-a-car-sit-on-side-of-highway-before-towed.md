@@ -75,7 +75,7 @@ Expect these costs to stack up:
 
 To get the car back, you'll need proof of ownership, ID, and usually proof of insurance. Call the yard the same day. Every extra day costs you. Our breakdown of [how much an impound lot charges per day](/how-much-does-impound-lot-charge-per-day/) shows what to expect, and if the bill looks inflated, here is [how to dispute a towing charge](/how-to-dispute-a-towing-charge-if-overcharged/).
 
-Patrol-ordered tows are often not covered like a normal breakdown tow, so check what your plan does allow. Our guide on [how far insurance will tow your car after a breakdown](/how-far-will-insurance-tow-my-car-after-breakdown/) explains the usual limits.
+Patrol-ordered tows are often not covered like a normal breakdown tow, so check what your plan does allow. Our guide on [how far insurance will tow your car after a breakdown](/how-far-will-insurance-tow-my-car-after-a-breakdown/) explains the usual limits.
 
 
 ![roadside assistance highway](/images/how-long-can-a-car-sit-on-side-of-highway-before-towed/bottom.jpg)

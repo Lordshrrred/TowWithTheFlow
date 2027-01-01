@@ -41,7 +41,7 @@ Usually it's capacity, not a problem with you. Roadside networks dispatch to con
 Other common causes:
 
 - **Bad location data.** A vague pin or "somewhere on the highway" gets bounced between drivers. Give a mile marker, exit number, or cross street.
-- **Coverage limits.** You've used your yearly calls, or the tow distance exceeds your plan. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/).
+- **Coverage limits.** You've used your yearly calls, or the tow distance exceeds your plan. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/).
 - **Vehicle mismatch.** Lifted trucks, AWD vehicles, and low sports cars often need a flatbed, which is a smaller pool of trucks. See [towing a car with all wheel drive](/towing-a-car-with-all-wheel-drive-damage-risks/).
 
 Ask the dispatcher which of these applies. The answer tells you whether waiting will ever work.
@@ -50,7 +50,7 @@ Ask the dispatcher which of these applies. The answer tells you whether waiting 
 
 Safety comes before the phone calls. If you can still roll, get the car fully off the road, onto the right shoulder or into a parking lot, and put it in park with hazards on.
 
-On a highway, exit the vehicle on the passenger side and stand well behind the guardrail or far up the embankment, not beside the car. A parked car on a shoulder gets struck often enough that standing next to it is the real danger. Full steps are in [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
+On a highway, exit the vehicle on the passenger side and stand well behind the guardrail or far up the embankment, not beside the car. A parked car on a shoulder gets struck often enough that standing next to it is the real danger. Full steps are in [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 
 If the car is stuck in a live lane or on railroad tracks, skip everything above and call 911. Don't wait on a roadside provider for that.
 

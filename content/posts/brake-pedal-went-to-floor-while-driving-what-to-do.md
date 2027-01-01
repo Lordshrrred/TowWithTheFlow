@@ -71,7 +71,7 @@ Same rule applies to every sudden system failure: if you can't trust it to stop,
 
 Yes, tow it. A car with a pedal that hit the floor has a compromised hydraulic system, and driving it even a short distance to a shop risks a collision. A tow costs far less than a crash.
 
-Ask for a flatbed if you can. It's the cleanest way to move a car with a hydraulic fault, since there's no concern about brake drag or a loose wheel. If you're stuck waiting, get out of the car if you're on a busy shoulder and stand well away from traffic. Our guide on [whether it's safe to wait on the highway shoulder for a tow truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) covers where to stand and what to do.
+Ask for a flatbed if you can. It's the cleanest way to move a car with a hydraulic fault, since there's no concern about brake drag or a loose wheel. If you're stuck waiting, get out of the car if you're on a busy shoulder and stand well away from traffic. Our guide on [whether it's safe to wait on the highway shoulder for a tow truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) covers where to stand and what to do.
 
 Expect repair costs to vary widely. A replaced brake hose or a bled system is a modest job. A master cylinder or multiple calipers costs more. A shop should pressure-test the system and find the leak before quoting you.
 

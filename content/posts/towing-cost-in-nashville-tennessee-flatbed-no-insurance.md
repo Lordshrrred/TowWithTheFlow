@@ -59,7 +59,7 @@ Here's the order to work in:
 4. Call two or three private towing companies and get a total price, not just a base rate.
 5. Share your exact location using the nearest mile marker or exit number.
 
-If you're on a Tennessee interstate and can't tell what's safe, TDOT's SmartWay program and the 511 line provide road conditions, and Tennessee Highway Patrol may dispatch help to disabled vehicles in a travel lane. Don't rely on that for a fast tow, though. For more on staying safe while you wait, read [what to do when your car dies on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/).
+If you're on a Tennessee interstate and can't tell what's safe, TDOT's SmartWay program and the 511 line provide road conditions, and Tennessee Highway Patrol may dispatch help to disabled vehicles in a travel lane. Don't rely on that for a fast tow, though. For more on staying safe while you wait, read [what to do when your car dies on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/).
 
 ## How Do I Avoid Getting Overcharged on a Nashville Tow?
 

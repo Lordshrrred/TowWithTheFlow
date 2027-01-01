@@ -63,7 +63,7 @@ Once stopped:
 ![tow truck loading car](/images/how-long-does-it-take-for-a-tow-truck-to-arrive-on-highway/mid.jpg)
 *Photo: Pexels*
 
-We cover the details in [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) and [Car Broke Down on Interstate at Night: What to Do Right Now](/car-broke-down-on-interstate-at-night-what-to-do/).
+We cover the details in [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) and [Car Broke Down on Interstate at Night: What to Do Right Now](/car-broke-down-on-interstate-at-night-what-to-do/).
 
 ## What Can I Do If the Tow Truck Is Taking Too Long?
 

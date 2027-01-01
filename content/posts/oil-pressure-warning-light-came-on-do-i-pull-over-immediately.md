@@ -34,7 +34,7 @@ Do this in order:
 4. Stop, put it in park, and turn the engine off.
 5. Set the parking brake and stay clear of traffic.
 
-If you're on a freeway, look for a wide shoulder or an off-ramp. Do not stop in a live lane if you can roll to a safe spot nearby; safety comes before the engine. If you're stuck in a spot with no shoulder, see [what to do if your car dies on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/).
+If you're on a freeway, look for a wide shoulder or an off-ramp. Do not stop in a live lane if you can roll to a safe spot nearby; safety comes before the engine. If you're stuck in a spot with no shoulder, see [what to do if your car dies on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/).
 
 ## Is It a Real Problem or Just a Bad Sensor?
 

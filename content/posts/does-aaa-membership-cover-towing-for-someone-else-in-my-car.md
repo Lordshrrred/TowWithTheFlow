@@ -48,7 +48,7 @@ If the stranded person is on a highway shoulder, tell them to leave the hazards 
 
 Lending your car does not make the borrower a member. If a household member drives it often, consider adding them as an Associate Member so they can request help on their own. Roadside benefits begin three days after dues are paid, so do it ahead of time.
 
-Towing distance depends on the plan level. Check [How Far Will AAA Tow My Car for Free?](/how-far-will-aaa-tow-my-car-for-free/) and confirm the figure with your club.
+Towing distance depends on the plan level. Check [How Far Will AAA Tow My Car for Free?](/how-far-will-aaa-tow-your-car-for-free/) and confirm the figure with your club.
 
 ![roadside assistance highway](/images/does-aaa-membership-cover-towing-for-someone-else-in-my-car/bottom.jpg)
 *Photo: Pexels*

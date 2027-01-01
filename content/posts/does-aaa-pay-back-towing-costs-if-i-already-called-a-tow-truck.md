@@ -31,7 +31,7 @@ What decides the outcome:
 - **Whether you're an active member at the time.** A membership that lapsed or started after the breakdown won't qualify.
 - **Whether AAA had a chance to respond.** Clubs are far more generous when you called them and the wait was long than when you skipped them entirely.
 
-Check your plan's mileage limit before you file. [How far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/) covers the limits by tier.
+Check your plan's mileage limit before you file. [How far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/) covers the limits by tier.
 
 ## What Do I Need to File an AAA Towing Reimbursement Claim?
 

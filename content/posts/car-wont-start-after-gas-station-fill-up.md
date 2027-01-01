@@ -67,7 +67,7 @@ Call a tow if you used the wrong fuel, if you hear no pump hum, or if the car wi
 
 Ask the tow company to take the car to a shop, not your driveway, if you suspect misfueling or contamination. The shop needs to test the fuel. Keep your fuel receipt and note the station name and time. If the fuel was bad, that record supports a claim against the station.
 
-Check your coverage before paying out of pocket. Many drivers already have towing through insurance or a membership, and [how far insurance will tow your car](/how-far-will-insurance-tow-my-car-after-breakdown/) explains what to expect.
+Check your coverage before paying out of pocket. Many drivers already have towing through insurance or a membership, and [how far insurance will tow your car](/how-far-will-insurance-tow-my-car-after-a-breakdown/) explains what to expect.
 
 
 ![roadside assistance car](/images/car-wont-start-after-gas-station-fill-up/bottom.jpg)

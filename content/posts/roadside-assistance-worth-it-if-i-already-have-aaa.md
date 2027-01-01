@@ -26,7 +26,7 @@ faq:
 
 For most drivers, no. AAA already covers the big four: towing, jump-starts, lockouts, and tire changes. A second plan means paying twice for the same truck.
 
-The exception is tier. AAA Classic only includes a short free tow, about 3 to 7 miles depending on the club, which may not get you to the shop you want. If you're on Classic, an insurance add-on can be worth more than upgrading, depending on its tow limit. Compare the numbers in [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/) before you decide.
+The exception is tier. AAA Classic only includes a short free tow, about 3 to 7 miles depending on the club, which may not get you to the shop you want. If you're on Classic, an insurance add-on can be worth more than upgrading, depending on its tow limit. Compare the numbers in [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/) before you decide.
 
 ## When Does a Second Roadside Plan Actually Make Sense?
 

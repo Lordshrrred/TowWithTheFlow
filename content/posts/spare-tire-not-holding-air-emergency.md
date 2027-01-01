@@ -27,7 +27,7 @@ Get the car as far off the road as you can, turn on your hazards, and stop tryin
 
 Do these in order:
 
-1. **Check your surroundings.** If you're on a highway shoulder, stay out of the car on the side away from traffic. Our guide on [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) covers positioning.
+1. **Check your surroundings.** If you're on a highway shoulder, stay out of the car on the side away from traffic. Our guide on [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) covers positioning.
 2. **Listen and feel.** A hiss near the valve stem, tread, or sidewall tells you where the air is going.
 3. **Spray soapy water or even a splash of your drinking water** on the valve stem and tread. Bubbles mark the leak.
 4. **Decide.** Valve stem leak or a nail in the tread is fixable on the spot. A sidewall crack is not.

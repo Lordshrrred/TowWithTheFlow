@@ -39,7 +39,7 @@ Get off the road, shut the engine off, and stay away from the radiator cap. Do t
 4. Never open the radiator cap or coolant reservoir cap on a hot engine. The system runs under pressure, and the spray can cause serious burns.
 5. Look under the car. A puddle of green, orange, pink, or yellow fluid with a sweet smell is coolant. A steady drip or stream means a fast leak.
 
-If you're on a highway, get everyone out of the car and away from traffic if the shoulder is narrow. Our guide on [how to wait safely when a car dies on the highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) covers where to stand and what to do while you wait.
+If you're on a highway, get everyone out of the car and away from traffic if the shoulder is narrow. Our guide on [how to wait safely when a car dies on the highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) covers where to stand and what to do while you wait.
 
 ## Can I Just Add Water or Coolant and Keep Going?
 

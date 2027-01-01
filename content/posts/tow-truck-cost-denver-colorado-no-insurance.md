@@ -87,7 +87,7 @@ Get safely off the travel lanes first, then call for a tow. Price comes second t
 3. Stay in the vehicle on a busy highway unless traffic makes it unsafe. Standing next to a car on I-25 or I-70 is dangerous.
 4. Call for quotes from inside the car while you wait.
 
-Waiting on the shoulder has its own risks, covered in [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/). For the full highway sequence, use [car broke down on highway in Denver: what to do](/car-broke-down-on-highway-in-denver-what-to-do/).
+Waiting on the shoulder has its own risks, covered in [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/). For the full highway sequence, use [car broke down on highway in Denver: what to do](/car-broke-down-on-highway-in-denver-what-to-do/).
 
 
 ![roadside assistance highway](/images/tow-truck-cost-denver-colorado-no-insurance/bottom.jpg)

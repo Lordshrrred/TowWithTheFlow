@@ -59,7 +59,7 @@ With the engine off, wear eye protection and gloves, and don't let a metal tool 
 
 If you are in a parking lot or driveway, you are fine. Stay with the car, make your calls, and wait.
 
-If you stalled in traffic or on a highway, turn your hazards on and call 911 if you are in a travel lane. If you can get out safely, leave on the side away from traffic and move well clear. If there is no safe way out, stay inside with your seatbelt on. If you are on a busy interstate at night, read [car died on highway shoulder: is it safe to wait for a tow truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) before you make a decision about staying near the vehicle.
+If you stalled in traffic or on a highway, turn your hazards on and call 911 if you are in a travel lane. If you can get out safely, leave on the side away from traffic and move well clear. If there is no safe way out, stay inside with your seatbelt on. If you are on a busy interstate at night, read [car died on highway shoulder: is it safe to wait for a tow truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) before you make a decision about staying near the vehicle.
 
 If you are stuck somewhere unfamiliar after dark, [stranded in an unfamiliar area at night](/stranded-in-unfamiliar-area-at-night-car-broke-down-safety-tips/) has specific guidance on keeping yourself safe while you wait for help.
 

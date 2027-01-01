@@ -73,7 +73,7 @@ If the leak is fast and the engine is already hot, [this article on driving to t
 
 ## What Should I Do If I'm Stuck on a Busy Highway Shoulder?
 
-Get out on the passenger side, stand well off the road behind the guardrail, and call for help. Busy shoulders are dangerous, and a cooling engine is not worth being hit by passing traffic. Turn on your hazards and keep the hood closed until you have a safe place to stand. If you have a long wait ahead, [this guide on whether it is safe to wait for a tow truck on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) lays out the safest way to do it.
+Get out on the passenger side, stand well off the road behind the guardrail, and call for help. Busy shoulders are dangerous, and a cooling engine is not worth being hit by passing traffic. Turn on your hazards and keep the hood closed until you have a safe place to stand. If you have a long wait ahead, [this guide on whether it is safe to wait for a tow truck on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) lays out the safest way to do it.
 
 
 ![tow truck road](/images/car-leaking-coolant-on-side-of-road-can-i-add-water-and-drive/bottom.jpg)

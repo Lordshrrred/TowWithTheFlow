@@ -38,7 +38,7 @@ WSDOT's Incident Response Team monitors many of the state's busiest highways and
 
 ## Should I Ask for a Flatbed or a Wheel-Lift Truck?
 
-Ask for both prices. All-wheel-drive, low or front-damaged vehicles may need a flatbed; your owner's manual says how yours should be towed. See [How Do I Know If My Car Needs a Flatbed Tow](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) and [Towing Cost in Seattle Washington Flatbed vs Wheel Lift](/towing-cost-seattle-washington-flatbed-vs-wheel-lift/).
+Ask for both prices. All-wheel-drive, low or front-damaged vehicles may need a flatbed; your owner's manual says how yours should be towed. See [How Do I Know If My Car Needs a Flatbed Tow](/how-to-know-if-my-car-needs-a-flatbed-tow/) and [Towing Cost in Seattle Washington Flatbed vs Wheel Lift](/towing-cost-seattle-washington-flatbed-vs-wheel-lift/).
 
 ## Why Is My Seattle Tow Quote Higher Than I Expected?
 

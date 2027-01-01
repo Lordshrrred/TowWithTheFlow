@@ -38,7 +38,7 @@ Work through it in this order:
 1. **Try neutral once.** Foot on the brake, shift to N. If it goes, leave it there and don't drive further.
 2. **Try restarting.** Turn the car off, wait a minute, and restart. Some electronic shift faults clear temporarily, but this is not a fix. A car that frees up is still a car that needs a tow.
 3. **Check the shifter and brake pedal.** On many automatics, a failed brake light switch or shift interlock keeps the car from leaving park. That's a cheap part, but it still means the car isn't driving anywhere reliable.
-4. **Get everyone out safely.** If you're on a highway shoulder, passengers should exit on the side away from traffic and wait behind the guardrail. Our guide on [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) covers this.
+4. **Get everyone out safely.** If you're on a highway shoulder, passengers should exit on the side away from traffic and wait behind the guardrail. Our guide on [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) covers this.
 
 If the car won't move at all and you're blocking a lane, call 911. A stalled vehicle in a travel lane is an emergency.
 
@@ -61,7 +61,7 @@ A local flatbed tow typically runs $75 to $200 for the first few miles, plus a p
 
 Who pays depends on your coverage:
 
-- **Roadside assistance through your insurer or AAA** usually covers a tow to the nearest qualified shop, up to a mileage limit. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/) for plan limits.
+- **Roadside assistance through your insurer or AAA** usually covers a tow to the nearest qualified shop, up to a mileage limit. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/) for plan limits.
 - **Your warranty** may cover the tow if the transmission failure is a covered repair. Check [whether your car warranty covers towing](/does-car-warranty-cover-towing-cost-breakdown/).
 - **No coverage?** Ask the tow company for a full price including mileage before they hook up, then compare against [what roadside assistance costs without insurance](/how-much-does-roadside-assistance-cost-without-insurance/).
 

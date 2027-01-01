@@ -65,7 +65,7 @@ Once stopped on the shoulder, turn the engine off. Do not open the hood if steam
 
 For more on that decision, [car overheating on highway: should I pull over now](/car-overheating-on-highway-should-i-pull-over-now/) covers the symptoms and when driving further is never the right call.
 
-A smoking or leaking car needs a flatbed on most modern vehicles, not a wheel-lift. If you're not sure which type of tow you need, [how do I know if my car needs a flatbed tow](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) will sort that out for you.
+A smoking or leaking car needs a flatbed on most modern vehicles, not a wheel-lift. If you're not sure which type of tow you need, [how do I know if my car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/) will sort that out for you.
 
 ## What Happens If I Just Leave My Car on the Shoulder and Come Back Later?
 

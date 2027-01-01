@@ -47,7 +47,7 @@ On a busy highway, usually no. Vehicles hit stopped cars on shoulders far more t
 
 If you are on a low-speed street or in a parking lot, staying inside with doors locked is fine. In extreme cold or heat, a running engine with working hazards can be reasonable, but only if the engine is not damaged and there is no fuel smell.
 
-Don't set up cones or flares in live lanes unless police are present. Our guide on [staying safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) covers positioning in more detail.
+Don't set up cones or flares in live lanes unless police are present. Our guide on [staying safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) covers positioning in more detail.
 
 ![tow truck loading car](/images/car-accident-no-tow-truck-nearby-how-long-to-wait/mid.jpg)
 *Photo: Pexels*
@@ -64,7 +64,7 @@ If a company shows up and wants payment before it will move your car, read [tow 
 
 Your collision coverage often pays for the tow as part of the claim, and roadside assistance may cover a set number of miles on its own. The at-fault driver's liability coverage can also be responsible for the other car. See [does car insurance pay for a tow after an accident](/does-car-insurance-pay-for-tow-after-accident/) for how this plays out.
 
-If you have to pay out of pocket to get off the road, keep every receipt and photo. File them with your claim. For provider caps and mileage rules, check [how far insurance will tow my car after a breakdown](/how-far-will-insurance-tow-my-car-after-breakdown/).
+If you have to pay out of pocket to get off the road, keep every receipt and photo. File them with your claim. For provider caps and mileage rules, check [how far insurance will tow my car after a breakdown](/how-far-will-insurance-tow-my-car-after-a-breakdown/).
 
 
 ![roadside assistance highway](/images/car-accident-no-tow-truck-nearby-how-long-to-wait/bottom.jpg)

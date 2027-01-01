@@ -66,7 +66,7 @@ Pull the truck's company name and license info off the door before it arrives. S
 
 ## How Do I Keep My Miami Tow Cost Down?
 
-Check what you already have before paying out of pocket. Many auto policies and credit cards include roadside coverage, and AAA covers tows up to a set mileage depending on your plan. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/).
+Check what you already have before paying out of pocket. Many auto policies and credit cards include roadside coverage, and AAA covers tows up to a set mileage depending on your plan. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/).
 
 If you have nothing, the cheapest move is choosing a close destination. Tow to a nearby shop and arrange a second move later if needed, since every mile is billable. Paying cash without coverage is covered in [towing cost Miami Florida no insurance](/towing-cost-miami-florida-no-insurance/).
 

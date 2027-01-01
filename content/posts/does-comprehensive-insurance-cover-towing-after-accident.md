@@ -14,7 +14,7 @@ faq:
   - q: "What if the other driver was at fault and their insurance is slow to respond? Am I stuck waiting?"
     a: "No. Use your own collision coverage to get the car moved immediately, then your insurer pursues the at-fault driver's carrier through subrogation. You should get your deductible back once liability is confirmed."
   - q: "Can AAA cover my tow after an accident even if I don't have the right insurance coverage?"
-    a: "Yes, AAA membership covers towing regardless of fault or insurance status. It is one of the most reliable backups for accident towing, especially if your policy has gaps. See [does AAA cover towing after an accident or just breakdowns](/does-aaa-cover-towing-after-accident-or-just-breakdowns/) for the specifics."
+    a: "Yes, AAA membership covers towing regardless of fault or insurance status. It is one of the most reliable backups for accident towing, especially if your policy has gaps. See [does AAA cover towing after an accident or just breakdowns](/does-aaa-cover-towing-after-accident-or-only-breakdowns/) for the specifics."
   - q: "Is there a deductible for a towing claim after an accident?"
     a: "If the tow is billed through your collision claim, your collision deductible applies. If it is billed separately as a towing and labor endorsement claim, many policies cover it with no deductible. Check your declarations page for the towing endorsement details specifically."
 ---
@@ -73,7 +73,7 @@ A: Collision coverage alone does not include towing at most insurers. You typica
 A: No. Use your own collision coverage to get the car moved immediately, then your insurer pursues the at-fault driver's carrier through subrogation. You should get your deductible back once liability is confirmed.
 
 **Q: Can AAA cover my tow after an accident even if I don't have the right insurance coverage?**
-A: Yes, AAA membership covers towing regardless of fault or insurance status. It is one of the most reliable backups for accident towing, especially if your policy has gaps. See [does AAA cover towing after an accident or just breakdowns](/does-aaa-cover-towing-after-accident-or-just-breakdowns/) for the specifics.
+A: Yes, AAA membership covers towing regardless of fault or insurance status. It is one of the most reliable backups for accident towing, especially if your policy has gaps. See [does AAA cover towing after an accident or just breakdowns](/does-aaa-cover-towing-after-accident-or-only-breakdowns/) for the specifics.
 
 **Q: Is there a deductible for a towing claim after an accident?**
 A: If the tow is billed through your collision claim, your collision deductible applies. If it is billed separately as a towing and labor endorsement claim, many policies cover it with no deductible. Check your declarations page for the towing endorsement details specifically.

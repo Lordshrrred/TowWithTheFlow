@@ -30,7 +30,7 @@ Do this in order:
 1. Turn on your hazards and signal toward the right shoulder or the nearest exit ramp.
 2. Turn the cabin heat to full hot and the fan to max while you look for a place to stop. This pulls heat off the engine and buys you a few seconds.
 3. Stop, shift to park, and shut the engine off. Don't idle it to "cool down." A leaking system with no coolant gets hotter at idle.
-4. Get everyone out on the passenger side, away from traffic, if the shoulder is narrow. See [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) for positioning.
+4. Get everyone out on the passenger side, away from traffic, if the shoulder is narrow. See [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) for positioning.
 
 If you're in a live lane with no shoulder, such as a stalled car in the left lane, get out and behind a barrier before doing anything else. The [stalled in left lane guide](/car-stalled-in-left-lane-highway-what-to-do/) covers that situation.
 
@@ -71,7 +71,7 @@ If the temperature needle spiked into the red or the warning light came on, assu
 
 Tow it if coolant is pouring out, steam returns after a restart, the gauge hits red again, or you see milky oil. Driving a car that's low on coolant can turn a $150 hose into a $3,000 engine replacement.
 
-Check your options before paying out of pocket. Many insurers and membership plans cover towing, and mileage limits matter: see [how far will AAA tow my car for free](/how-far-will-aaa-tow-my-car-for-free/). If you pay cash, a flatbed is safer than a hook tow for a hot, leaking vehicle. Tell the dispatcher it's overheating and leaking so they bring the right truck.
+Check your options before paying out of pocket. Many insurers and membership plans cover towing, and mileage limits matter: see [how far will AAA tow my car for free](/how-far-will-aaa-tow-your-car-for-free/). If you pay cash, a flatbed is safer than a hook tow for a hot, leaking vehicle. Tell the dispatcher it's overheating and leaking so they bring the right truck.
 
 
 ![tow truck road](/images/car-losing-coolant-steam-from-hood-pull-over/bottom.jpg)

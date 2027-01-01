@@ -68,11 +68,11 @@ If you stall, make one attempt at restarting only if you can see in both directi
 
 ## Who Pays to Tow a Car Off Railroad Tracks?
 
-You usually pay the tow, and the wrecker has to wait for the railroad to clear the crossing first. A recovery from tracks often runs a standard local tow rate plus extra for a flatbed or winch work if the car is hung up. Insurance roadside coverage or AAA may cover the haul, but confirm the limits before you call. Our breakdown of [what AAA covers on towing distance](/how-far-will-aaa-tow-my-car-for-free/) and [how roadside assistance wait times actually work](/roadside-assistance-how-long-do-you-have-to-wait/) can help you decide who to call after the scene is safe.
+You usually pay the tow, and the wrecker has to wait for the railroad to clear the crossing first. A recovery from tracks often runs a standard local tow rate plus extra for a flatbed or winch work if the car is hung up. Insurance roadside coverage or AAA may cover the haul, but confirm the limits before you call. Our breakdown of [what AAA covers on towing distance](/how-far-will-aaa-tow-your-car-for-free/) and [how roadside assistance wait times actually work](/roadside-assistance-how-long-do-you-have-to-wait/) can help you decide who to call after the scene is safe.
 
 If the train strikes the car, that becomes an accident claim. Talk to your insurer and see [who pays for towing after a car accident](/who-pays-for-towing-after-a-car-accident-not-my-fault/).
 
-While you wait for the tow, stay well back from the road and the crossing. Our guide on [staying safe while waiting for a tow](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) applies here too.
+While you wait for the tow, stay well back from the road and the crossing. Our guide on [staying safe while waiting for a tow](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) applies here too.
 
 
 ![roadside assistance car](/images/car-stalled-on-railroad-tracks-what-to-do/bottom.jpg)

@@ -43,7 +43,7 @@ When you call for a tow, tell the dispatcher immediately:
 2. The garage's clearance height if you can find it posted near the entrance.
 3. What level you're on.
 
-A reputable towing company will send a low-clearance wheel-lift truck or a specialized flatbed that can stay on street level while they roll your car to the exit. If you're on an upper level, they may need to jump-start the car first just to move it, then tow from outside. Know what you're asking for before they show up with the wrong equipment. [Understanding whether you need a flatbed](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) can help you ask the right questions.
+A reputable towing company will send a low-clearance wheel-lift truck or a specialized flatbed that can stay on street level while they roll your car to the exit. If you're on an upper level, they may need to jump-start the car first just to move it, then tow from outside. Know what you're asking for before they show up with the wrong equipment. [Understanding whether you need a flatbed](/how-to-know-if-my-car-needs-a-flatbed-tow/) can help you ask the right questions.
 
 ## Who Do I Call When My Car Won't Start in a Parking Garage?
 

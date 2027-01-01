@@ -63,7 +63,7 @@ If you pay out of pocket, keep the itemized receipt, the tow company's name, and
 
 ## What If I Have AAA or Roadside Coverage Through My Own Insurer?
 
-AAA membership follows you, not the car, so it generally works in a rental. The tow still counts against your plan's mileage limits, so check those before dispatching. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/) for plan-by-plan distances.
+AAA membership follows you, not the car, so it generally works in a rental. The tow still counts against your plan's mileage limits, so check those before dispatching. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/) for plan-by-plan distances.
 
 Call the rental company first anyway. If their program covers it free, you save your AAA service call for something else. If they take too long or can't help, AAA is your backup.
 

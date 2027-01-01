@@ -46,7 +46,7 @@ Don't try to work on the car with a passenger standing next to traffic. Their sa
 You do, through one of four sources. Check them in this order:
 
 - **Your personal auto policy's roadside add-on.** Many standard policies include towing only if you purchased the endorsement. Here's the catch for drivers: some personal policies exclude or limit coverage while you're working for a rideshare platform. Read the wording on commercial use.
-- **A membership like AAA.** AAA covers the car, not your job status, but check your plan's mileage cap. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/).
+- **A membership like AAA.** AAA covers the car, not your job status, but check your plan's mileage cap. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/).
 - **Your credit card benefits.** Some cards offer roadside dispatch or reimbursement. Details vary widely. See [whether your credit card covers roadside assistance towing](/does-my-credit-card-cover-roadside-assistance-towing/).
 - **Out of pocket.** With no coverage, a local tow typically runs $75 to $150 for the first several miles plus per-mile charges after that. Prices climb at night, in bad weather, and on highways.
 

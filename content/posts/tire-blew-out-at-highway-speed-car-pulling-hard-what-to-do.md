@@ -69,7 +69,7 @@ Yes, in most cases. A blown tire shreds the rubber, and in many cases damages th
 
 If you have a full-size spare in good condition and can safely change it off the highway, you may not need a tow. A donut spare gets you to a tire shop, but keep your speed under 50 mph and do not use it for more than 50 miles total.
 
-If you drove any distance on the flat before stopping, assume the wheel needs inspection before you put weight on it. Request a flatbed tow rather than a wheel-lift tow if you suspect rim damage, since lifting by that axle can cause additional damage. You can check [how to tell if your car needs a flatbed tow](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) if you are unsure what to ask for.
+If you drove any distance on the flat before stopping, assume the wheel needs inspection before you put weight on it. Request a flatbed tow rather than a wheel-lift tow if you suspect rim damage, since lifting by that axle can cause additional damage. You can check [how to tell if your car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/) if you are unsure what to ask for.
 
 ---
 

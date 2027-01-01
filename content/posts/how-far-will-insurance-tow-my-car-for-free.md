@@ -16,7 +16,7 @@ faq:
   - q: "Can I use my own tow company and get reimbursed?"
     a: "Sometimes, but many insurers only reimburse their network and only up to the cap. Keep the itemized receipt and confirm reimbursement rules before you pay."
   - q: "Does AAA tow farther than my insurance does?"
-    a: "Often yes. Standard AAA plans commonly cover about 5 to 7 miles and upgraded tiers cover 100 miles or more, but the exact figure depends on your membership level. Check your tier. See [Does AAA Cover Towing After an Accident or Only Breakdowns?](/does-aaa-cover-towing-cost-after-accident-or-only-breakdowns/) for the limits."
+    a: "Often yes. Standard AAA plans commonly cover about 5 to 7 miles and upgraded tiers cover 100 miles or more, but the exact figure depends on your membership level. Check your tier. See [Does AAA Cover Towing After an Accident or Only Breakdowns?](/does-aaa-cover-towing-after-accident-or-only-breakdowns/) for the limits."
 ---
 
 > **Quick Answer:** There is no single number. Insurance-based roadside towing commonly covers anywhere from 5 to 100 miles, or a flat dollar cap like $50 to $150, depending on your insurer and plan. Many policies have no roadside add-on at all. Check your policy documents or insurer app for your exact limit before the driver hooks up, because anything past it comes out of your pocket.
@@ -99,7 +99,7 @@ A: Pause the tow and call your insurer from the roadside to confirm. Get the cov
 A: Sometimes, but many insurers only reimburse their network and only up to the cap. Keep the itemized receipt and confirm reimbursement rules before you pay.
 
 **Q: Does AAA tow farther than my insurance does?**
-A: Often yes. Standard AAA plans commonly cover about 5 to 7 miles and upgraded tiers cover 100 miles or more, but the exact figure depends on your membership level. Check your tier. See [Does AAA Cover Towing After an Accident or Only Breakdowns?](/does-aaa-cover-towing-cost-after-accident-or-only-breakdowns/) for the limits.
+A: Often yes. Standard AAA plans commonly cover about 5 to 7 miles and upgraded tiers cover 100 miles or more, but the exact figure depends on your membership level. Check your tier. See [Does AAA Cover Towing After an Accident or Only Breakdowns?](/does-aaa-cover-towing-after-accident-or-only-breakdowns/) for the limits.
 
 ---
 

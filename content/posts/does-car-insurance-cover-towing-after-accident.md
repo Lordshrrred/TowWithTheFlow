@@ -54,7 +54,7 @@ GEICO, for example, caps their roadside assistance towing reimbursement at a spe
 
 ## What If My Policy Does Not Cover the Full Tow Cost?
 
-Pay the balance, get the receipt, and keep it. You have a few options to recover the difference. If the other driver was at fault, include it in your property damage demand. If you have a [roadside assistance membership like AAA](/does-aaa-cover-towing-after-accident-or-just-breakdowns/), they may cover what your insurance does not, since the two can stack in some situations. Some credit cards also carry roadside assistance benefits that reimburse towing costs independently of your auto policy.
+Pay the balance, get the receipt, and keep it. You have a few options to recover the difference. If the other driver was at fault, include it in your property damage demand. If you have a [roadside assistance membership like AAA](/does-aaa-cover-towing-after-accident-or-only-breakdowns/), they may cover what your insurance does not, since the two can stack in some situations. Some credit cards also carry roadside assistance benefits that reimburse towing costs independently of your auto policy.
 
 If you think the tow bill itself was inflated, you can dispute it. Tow companies that work accident scenes are sometimes known to charge above-market rates. Document the charges itemized, compare them to standard local rates, and push back in writing if the markup is significant.
 

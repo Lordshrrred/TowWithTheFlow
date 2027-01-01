@@ -31,7 +31,7 @@ Do not drive it, even if it does start. An open exhaust pipe under the hood or m
 
 ## What Kind of Tow Truck Do I Need for a Stolen Catalytic Converter?
 
-A standard wheel-lift tow is usually fine unless your vehicle has all-wheel drive or the theft caused additional undercarriage damage. If the thieves left cut metal protruding or damaged brake lines or fuel lines in the process, a flatbed is the safer call because nothing on the undercarriage will drag or snag during loading. When you call the tow company, tell them the catalytic converter was cut out and describe what you can see underneath. Let them decide on the equipment. If you're not sure whether you need a flatbed, [this breakdown of when your car needs flatbed towing](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) covers it in detail.
+A standard wheel-lift tow is usually fine unless your vehicle has all-wheel drive or the theft caused additional undercarriage damage. If the thieves left cut metal protruding or damaged brake lines or fuel lines in the process, a flatbed is the safer call because nothing on the undercarriage will drag or snag during loading. When you call the tow company, tell them the catalytic converter was cut out and describe what you can see underneath. Let them decide on the equipment. If you're not sure whether you need a flatbed, [this breakdown of when your car needs flatbed towing](/how-to-know-if-my-car-needs-a-flatbed-tow/) covers it in detail.
 
 ## What Do I Do Right Now at the Scene?
 

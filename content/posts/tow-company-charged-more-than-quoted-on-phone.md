@@ -74,7 +74,7 @@ Send complaints to your state attorney general's consumer division, the state ag
 
 Get the quote in writing before the truck leaves the yard. Ask for a text or email with the total, the per-mile rate, and a note that the price includes hook-up and any fees. Ask: "Is that the out-the-door price?" A legitimate dispatcher will say yes or explain what could change.
 
-If you have roadside coverage, use it first. It removes the pricing guesswork entirely. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/) or [what to do when roadside assistance won't come](/tow-truck-wont-come-roadside-assistance-what-to-do/). If you're stuck paying out of pocket, [can you negotiate tow truck price](/can-you-negotiate-tow-truck-price/) covers what actually works before the hook-up. And if the tow stems from a private lot, know [who is responsible in private property towing](/private-property-towing-rules-who-is-responsible/), because those rates are often capped by law.
+If you have roadside coverage, use it first. It removes the pricing guesswork entirely. See [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/) or [what to do when roadside assistance won't come](/tow-truck-wont-come-roadside-assistance-what-to-do/). If you're stuck paying out of pocket, [can you negotiate tow truck price](/can-you-negotiate-tow-truck-price/) covers what actually works before the hook-up. And if the tow stems from a private lot, know [who is responsible in private property towing](/private-property-towing-rules-who-is-responsible/), because those rates are often capped by law.
 
 
 ![roadside assistance highway](/images/tow-company-charged-more-than-quoted-on-phone/bottom.jpg)

@@ -55,7 +55,7 @@ Turn the engine off. Running the engine while the transmission is slipping keeps
 
 Call a tow. Do not try a transmission fluid top-off on the shoulder as a fix. Low fluid can cause slipping, but if the transmission is slipping badly, you do not know whether low fluid is the cause or a symptom of a leak, and adding fluid on the roadside does not address the underlying damage.
 
-If you are wondering whether your car needs a flatbed or a standard tow for a transmission problem, the short answer is: [a flatbed is the safer choice for a front-wheel drive or all-wheel drive vehicle with transmission issues.](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) Wheel-lift towing a front-wheel drive car with a bad transmission puts the driven wheels on the ground and can cause further damage.
+If you are wondering whether your car needs a flatbed or a standard tow for a transmission problem, the short answer is: [a flatbed is the safer choice for a front-wheel drive or all-wheel drive vehicle with transmission issues.](/how-to-know-if-my-car-needs-a-flatbed-tow/) Wheel-lift towing a front-wheel drive car with a bad transmission puts the driven wheels on the ground and can cause further damage.
 
 ## What Is a Slipping Transmission Going to Cost to Fix?
 

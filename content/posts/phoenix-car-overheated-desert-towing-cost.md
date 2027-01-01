@@ -68,7 +68,7 @@ Waiting in 110°F weather is the dangerous part, not the breakdown. Surface temp
 - **Drink water.** If you don't have any, call 911 rather than gambling on it. Heat illness escalates quickly.
 - **Don't leave kids or pets in the car**, not even briefly.
 
-If you feel dizzy, nauseous, or stop sweating, call 911 immediately. For general shoulder safety, read [how to stay safe waiting for a tow on a highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/).
+If you feel dizzy, nauseous, or stop sweating, call 911 immediately. For general shoulder safety, read [how to stay safe waiting for a tow on a highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 
 ## Why Do Cars Overheat So Often in Phoenix?
 

@@ -66,7 +66,7 @@ Call for a tow if you'd have to merge onto a highway, make sharp turns, drive th
 
 Also tow if the belt is shredded, the car is overheating, or the steering suddenly went heavy without any warning sound, which can point to electric power steering motor failure or a lost steering angle sensor.
 
-Expect a local tow to run roughly $75 to $150 for the first few miles in most metro areas, more at night or on the interstate. A pump replacement typically runs several hundred dollars installed. A steering rack replacement costs more, often well into four figures depending on the vehicle. A tow is cheap next to a collision. If you're stuck on a fast road, see [car died on highway shoulder, is it safe to wait for a tow truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) and call 911 if you can't get clear of traffic.
+Expect a local tow to run roughly $75 to $150 for the first few miles in most metro areas, more at night or on the interstate. A pump replacement typically runs several hundred dollars installed. A steering rack replacement costs more, often well into four figures depending on the vehicle. A tow is cheap next to a collision. If you're stuck on a fast road, see [car died on highway shoulder, is it safe to wait for a tow truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) and call 911 if you can't get clear of traffic.
 
 
 ![tow truck road](/images/power-steering-failed-while-driving-is-it-safe-to-drive-home/bottom.jpg)

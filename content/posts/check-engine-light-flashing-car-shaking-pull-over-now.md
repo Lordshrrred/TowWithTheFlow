@@ -54,7 +54,7 @@ On a four-cylinder engine, losing one cylinder means 25 percent of your power ou
 ![mechanic obd scanner](/images/check-engine-light-flashing-car-shaking-pull-over-now/mid.jpg)
 *Photo: Pexels*
 
-If the shaking is severe and the car also feels like it lost significant power, or you smell something burning, there may be a secondary issue like an engine running lean due to a vacuum leak or a failing fuel pump. A [fuel pump failure on the highway](/fuel-pump-failed-on-highway-signs-and-next-steps-2/) can produce similar symptoms and also requires a tow.
+If the shaking is severe and the car also feels like it lost significant power, or you smell something burning, there may be a secondary issue like an engine running lean due to a vacuum leak or a failing fuel pump. A [fuel pump failure on the highway](/fuel-pump-failed-on-highway-signs-and-next-steps/) can produce similar symptoms and also requires a tow.
 
 ## How Much Will the Tow and Repair Cost Me?
 

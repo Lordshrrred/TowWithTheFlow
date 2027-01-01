@@ -27,7 +27,7 @@ Yes, a car with a seized engine can be towed safely on a flatbed. A wheel-lift o
 
 Here is why it matters. A seized engine means the pistons, crankshaft, or bearings have locked up, usually from oil starvation or severe overheating. In a manual car, the engine is tied directly to the drive wheels, so the wheels may refuse to turn at all. In an automatic, the transmission's internals are dragged along, and towing with the drive wheels down can destroy the transmission even if the wheels do turn.
 
-A flatbed removes all of that. All four wheels leave the ground, nothing spins, and nothing drags. If you're unsure whether your car qualifies, [here's how to tell if you need a flatbed tow](/how-do-i-know-if-my-car-needs-a-flatbed-tow/).
+A flatbed removes all of that. All four wheels leave the ground, nothing spins, and nothing drags. If you're unsure whether your car qualifies, [here's how to tell if you need a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/).
 
 ## How Do I Know My Engine Is Actually Seized?
 
@@ -49,7 +49,7 @@ Then work through this list:
 
 1. **Shut the ignition off** and leave it off.
 2. **Turn on hazards** and, if it's dark, any interior light that helps you be seen.
-3. **Get everyone out and away from traffic** if you're on a highway shoulder. Stand behind the guardrail if one exists, not beside the car. [Waiting safely on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) covers the details.
+3. **Get everyone out and away from traffic** if you're on a highway shoulder. Stand behind the guardrail if one exists, not beside the car. [Waiting safely on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) covers the details.
 4. **Don't open the hood right away** if you saw smoke or the temperature gauge was maxed out. Wait for it to cool.
 5. **Check the dipstick once it cools.** Bone dry or sludgy oil confirms what likely happened, and it's useful for any warranty or repair conversation.
 6. **Take photos** of the dash, the dipstick, and anything leaking.

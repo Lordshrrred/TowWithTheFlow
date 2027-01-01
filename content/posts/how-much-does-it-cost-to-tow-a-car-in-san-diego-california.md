@@ -43,10 +43,20 @@ Freeway breakdowns in San Diego can cost more. If you cannot move your vehicle o
 
 A tow yard may add fees such as an after-hours release charge. Storage is usually billed by the day, so ask for the daily rate and move the car as soon as you can.
 
-If you're sitting on a highway shoulder and unsure whether to stay with the car, the article on [whether it's safe to wait for a tow on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) has direct guidance on that decision.
+If you're sitting on a highway shoulder and unsure whether to stay with the car, the article on [whether it's safe to wait for a tow on a highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) has direct guidance on that decision.
 
 ![tow truck loading car](/images/how-much-does-it-cost-to-tow-a-car-in-san-diego-california/mid.jpg)
 *Photo: Pexels*
+
+## What Should I Ask Before I Agree to a Tow?
+
+Give your pickup spot and destination, and ask for the total with every fee listed:
+
+- How many loaded miles the base fee includes.
+- Whether a night, weekend or holiday surcharge applies.
+- Whether a ditch, a parking garage or seized wheels add recovery or dolly charges.
+
+For a long haul, such as to the Los Angeles area, ask for a flat quote in writing rather than only a per-mile rate. Do not assume your auto policy includes towing, even with full coverage: check your declarations page for roadside assistance.
 
 ## What If I Do Not Have Insurance or Roadside Assistance?
 

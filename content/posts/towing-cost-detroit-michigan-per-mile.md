@@ -35,7 +35,7 @@ Before you agree, give the dispatcher your pickup spot and destination and ask f
 
 Ask whether the hook-up fee is charged if you cancel after the driver arrives. A tow from the I-75 and I-94 interchange out to Warren or Dearborn covers more miles than a short city move.
 
-Flatbed towing may cost more. If your car is all-wheel drive, lowered, or has a seized wheel, you may need one. If you're unsure whether your car qualifies for a flatbed, [this breakdown explains exactly when you need one](/how-do-i-know-if-my-car-needs-a-flatbed-tow/).
+Flatbed towing may cost more. If your car is all-wheel drive, lowered, or has a seized wheel, you may need one. If you're unsure whether your car qualifies for a flatbed, [this breakdown explains exactly when you need one](/how-to-know-if-my-car-needs-a-flatbed-tow/).
 
 ## What Pushes the Bill Higher on Detroit Highways and Surface Streets?
 

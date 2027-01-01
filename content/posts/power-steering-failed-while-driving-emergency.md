@@ -67,7 +67,7 @@ No. Pull over and call a tow, even if the assist comes back after restarting.
 
 A car with failing steering assist can lose it again mid-turn or mid-lane change, and a belt failure can cascade into overheating and a dead engine. You will also get sloppier and slower reactions in an emergency maneuver. Trading a tow bill for a collision is a bad bet.
 
-If you are stopped on a busy highway, stay safe while you wait. Get out on the passenger side if you can do so safely, stand well away from traffic, and review [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/). If you can't safely exit the vehicle or you feel unsafe, call 911.
+If you are stopped on a busy highway, stay safe while you wait. Get out on the passenger side if you can do so safely, stand well away from traffic, and review [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/). If you can't safely exit the vehicle or you feel unsafe, call 911.
 
 When you call the tow company, tell the dispatcher it's a steering failure so they send a flatbed if possible. Dragging a car on its front wheels with a damaged steering system is a bad idea.
 

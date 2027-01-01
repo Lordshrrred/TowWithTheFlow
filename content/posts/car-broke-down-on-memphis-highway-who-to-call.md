@@ -34,7 +34,7 @@ If your car is in a live lane or you cannot safely exit the vehicle, call 911 fi
 
 Pull as far right as possible onto the shoulder, past the white fog line, and get away from the travel lanes. On I-240 near the I-55 interchange (one of the busiest merges in the city), shoulders can be narrow, so every extra foot of clearance matters. On I-40 heading toward the Shelby Drive or Whitten Road exits, there are wider paved shoulders.
 
-Once stopped, turn on your hazard lights immediately. If you have road flares or a reflective triangle, set them out at least 100 feet behind the car. Get all passengers out of the vehicle and over the guardrail or as far from traffic as the terrain allows. Waiting inside a stopped car on an active highway shoulder is one of the most dangerous things you can do. See [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) for more on this.
+Once stopped, turn on your hazard lights immediately. If you have road flares or a reflective triangle, set them out at least 100 feet behind the car. Get all passengers out of the vehicle and over the guardrail or as far from traffic as the terrain allows. Waiting inside a stopped car on an active highway shoulder is one of the most dangerous things you can do. See [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) for more on this.
 
 ## What Will a Tow in Memphis Cost Me?
 

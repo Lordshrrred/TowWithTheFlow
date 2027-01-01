@@ -2,7 +2,7 @@
 image: "/images/how-far-will-insurance-tow-my-car-after-a-breakdown/hero.jpg"
 title: "How Far Will Insurance Tow My Car After a Breakdown?"
 date: 2026-11-11
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 description: "Some policies tow only to the nearest qualified shop, others set limits. Here is how to check before the truck arrives."
 tags: ["insurance towing", "roadside assistance", "towing distance", "breakdown", "towing coverage"]
 slug: "how-far-will-insurance-tow-my-car-after-a-breakdown"
@@ -41,9 +41,12 @@ Get safe first. If you cannot get off the road, stay in the vehicle with your se
 Once you're safe:
 
 1. Open your insurer's app or policy and find the roadside section.
-2. Look for the towing limit: miles, dollars, or "nearest facility."
+2. Look for the towing limit: miles, dollars, or "nearest facility." It may be listed as "towing and labor" or "roadside assistance" on your declarations page.
 3. Request service through the insurer.
-4. Tell the dispatcher your destination before the truck leaves.
+4. Ask three things: is there a mileage cap, is there a dollar cap, and does your chosen shop fall inside them?
+5. Tell the dispatcher your destination before the truck leaves.
+
+If your policy has no towing benefit, check whether a credit card, vehicle warranty or motor club membership includes one.
 
 If you call a company yourself, ask your insurer whether and how much it will reimburse.
 

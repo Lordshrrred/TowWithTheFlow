@@ -46,7 +46,7 @@ You need a tow if the brakes feel different in any way besides the noise. Specif
 
 A constant grind with no brake input can mean a seized caliper or a failing wheel bearing. Both can lock up a wheel or overheat it. Neither is a limp-home situation.
 
-If you're on a highway shoulder, get the car fully off the road and read [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/). Towing a car with bad brakes is cheap compared to a collision. If you aren't sure what your plan covers, check [how far AAA will tow your car for free](/how-far-will-aaa-tow-my-car-for-free/) before you call.
+If you're on a highway shoulder, get the car fully off the road and read [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/). Towing a car with bad brakes is cheap compared to a collision. If you aren't sure what your plan covers, check [how far AAA will tow your car for free](/how-far-will-aaa-tow-your-car-for-free/) before you call.
 
 ## What Is Actually Causing the Grinding?
 

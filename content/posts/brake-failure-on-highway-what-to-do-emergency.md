@@ -60,7 +60,7 @@ The most common cause of sudden total brake failure is a ruptured brake line or 
 
 Brake fade, which is different, happens when brake pads and rotors overheat from sustained heavy use, such as descending a long mountain grade. The pads stop gripping effectively. This is temporary but equally dangerous in the moment. The technique is the same: engine braking first, parking brake second.
 
-Either way, do not drive the car after getting it stopped. Have it flatbedded to a shop. If you are not sure whether you need a flatbed versus a standard tow, [here is how to tell](/how-do-i-know-if-my-car-needs-a-flatbed-tow/).
+Either way, do not drive the car after getting it stopped. Have it flatbedded to a shop. If you are not sure whether you need a flatbed versus a standard tow, [here is how to tell](/how-to-know-if-my-car-needs-a-flatbed-tow/).
 
 ---
 

@@ -43,7 +43,7 @@ Outside and behind the guardrail is safer than inside the car on an active inter
 
 The one exception: if there is no barrier, no embankment, no safe place to stand, and you are on a high-speed rural interstate with no shoulder, staying belted inside with hazards running may be the least-bad option until help arrives. In that case, move to the passenger side, away from the travel lane, and stay low.
 
-For a fuller breakdown of this specific judgment call, see [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/).
+For a fuller breakdown of this specific judgment call, see [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow/).
 
 ## Who Do I Call and How Long Will It Take to Get Help?
 

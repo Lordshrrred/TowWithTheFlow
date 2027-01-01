@@ -44,7 +44,7 @@ If you can move safely:
 3. Move well off the shoulder, behind a guardrail if there is one.
 4. Photograph the car's position, the road, skid marks, and any damage before anything is moved.
 
-Do not agree to a tow company until police or your insurer's dispatch confirms who is coming. Unsolicited trucks that show up at crash scenes are a known problem. Our guide on [staying safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) covers where to stand and what to avoid.
+Do not agree to a tow company until police or your insurer's dispatch confirms who is coming. Unsolicited trucks that show up at crash scenes are a known problem. Our guide on [staying safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) covers where to stand and what to avoid.
 
 ## Who Pays for a Rollover Tow, Me or My Insurance?
 

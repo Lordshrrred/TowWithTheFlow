@@ -46,7 +46,7 @@ In most cases, a standard wheel-lift tow is fine if the car can roll freely in n
 ![tow truck loading car](/images/timing-chain-snapped-can-i-drive-need-tow/mid.jpg)
 *Photo: Pexels*
 
-If you are not sure whether your car needs a flatbed, read [how do I know if my car needs a flatbed tow](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) before you call. It will save you a potential argument with the tow driver.
+If you are not sure whether your car needs a flatbed, read [how do I know if my car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/) before you call. It will save you a potential argument with the tow driver.
 
 If you are on a highway, get as far onto the shoulder as you can, turn on your hazards, and stay behind the guardrail while you wait. For more on staying safe in that situation, see [how to stay safe waiting for a tow truck on the highway](/how-to-stay-safe-waiting-for-tow-truck-on-highway/).
 

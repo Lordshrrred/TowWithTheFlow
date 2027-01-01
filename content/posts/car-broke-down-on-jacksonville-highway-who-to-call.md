@@ -34,7 +34,7 @@ If Road Rangers don't materialize, call your insurer's roadside line, AAA, or se
 
 Get out of the car and move behind the guardrail if you're on a high-speed highway like I-95 or I-295. Staying in the driver's seat while semis blow past at 70 mph is more dangerous than standing 20 feet off the roadway.
 
-If you're on a surface road like US-1 through Riverside or US-17 near Orange Park, staying near the car is usually fine as long as you're fully onto the shoulder. Turn on your hazard lights the moment you feel something wrong. Once stopped, set road flares or reflective triangles at least 100 feet behind the vehicle if you have them. At night on any Jacksonville interstate, standing behind a guardrail is the right call. For more detail on this, see [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/)
+If you're on a surface road like US-1 through Riverside or US-17 near Orange Park, staying near the car is usually fine as long as you're fully onto the shoulder. Turn on your hazard lights the moment you feel something wrong. Once stopped, set road flares or reflective triangles at least 100 feet behind the vehicle if you have them. At night on any Jacksonville interstate, standing behind a guardrail is the right call. For more detail on this, see [Car Died on Highway Shoulder: Is It Safe to Wait for a Tow Truck?](/car-died-on-highway-shoulder-safe-to-wait-for-tow/)
 
 ## How Much Will a Tow Cost Me in Jacksonville Without Roadside Coverage?
 

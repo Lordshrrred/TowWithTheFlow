@@ -72,7 +72,7 @@ Say these things:
 - Your exact location: highway and mile marker, nearest exit, or cross streets.
 - If the brakes feel soft, tell them. The driver needs to know before loading.
 
-If you're on a highway shoulder, stay out of the vehicle and behind the guardrail when possible. See [car died on highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) for how long to wait and where to stand.
+If you're on a highway shoulder, stay out of the vehicle and behind the guardrail when possible. See [car died on highway shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) for how long to wait and where to stand.
 
 ## How Much Will the Tow and the Repair Cost?
 

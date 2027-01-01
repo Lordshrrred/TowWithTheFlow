@@ -37,7 +37,7 @@ Get the car off live traffic if it still drives, turn on hazards, and stay insid
 4. **Call 911** if anyone is hurt, the deer is blocking a lane, or the car is in a travel lane.
 5. **Photograph everything:** the damage, the road, your location, and the deer if it is safe to do so.
 
-Our guide on [what to do right now after hitting a deer](/tow-after-hitting-deer-what-to-do/) covers the scene in more detail, and [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway-shoulder/) matters if you are stuck on a fast road at night.
+Our guide on [what to do right now after hitting a deer](/tow-after-hitting-deer-what-to-do/) covers the scene in more detail, and [how to stay safe waiting for a tow truck on the highway shoulder](/how-to-stay-safe-waiting-for-tow-truck-on-highway/) matters if you are stuck on a fast road at night.
 
 ## Should I Call My Insurer Before Calling a Tow Truck?
 

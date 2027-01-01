@@ -27,7 +27,7 @@ faq:
 
 A hook-up fee is commonly the baseline, covering the truck showing up and loading your car, with per-mile charges on top. A short hop within the city will cost much less than a haul from a breakdown on I-93 near the Braintree split to a dealer in Burlington.
 
-Flatbed towing, which you may need for all-wheel-drive vehicles, lowered cars, and many luxury or sports cars, can cost more than a wheel-lift on the same route. If you are not sure whether your car needs a flatbed, [this breakdown will help you decide](/how-do-i-know-if-my-car-needs-a-flatbed-tow/).
+Flatbed towing, which you may need for all-wheel-drive vehicles, lowered cars, and many luxury or sports cars, can cost more than a wheel-lift on the same route. If you are not sure whether your car needs a flatbed, [this breakdown will help you decide](/how-to-know-if-my-car-needs-a-flatbed-tow/).
 
 ## What Can Push Up Towing Costs in Boston?
 

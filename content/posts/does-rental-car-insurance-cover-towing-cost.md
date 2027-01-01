@@ -62,7 +62,7 @@ Possibly, but only for the right situation, and it depends on what you carry.
 
 Your personal auto policy may extend liability to a rental, but roadside and towing coverage is a separate add-on that often does not follow you into a rental car. Read your declarations page, or call your insurer. For how those add-ons typically work, see [does car insurance cover roadside assistance if I add it](/does-car-insurance-cover-roadside-assistance-if-i-add-it/).
 
-A membership like AAA is tied to you as a member, not to a specific car, so it can often cover a tow in a rental. Mileage limits depend on your plan, covered in [how far will AAA tow my car for free](/how-far-will-aaa-tow-my-car-for-free/).
+A membership like AAA is tied to you as a member, not to a specific car, so it can often cover a tow in a rental. Mileage limits depend on your plan, covered in [how far will AAA tow my car for free](/how-far-will-aaa-tow-your-car-for-free/).
 
 Many credit cards that offer rental coverage focus on collision and theft. Some include roadside dispatch, usually pay-per-use rather than free. Check your card's benefits guide before you count on it. More on that in [does my credit card cover roadside assistance towing](/does-my-credit-card-cover-roadside-assistance-towing/).
 

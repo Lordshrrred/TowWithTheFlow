@@ -39,7 +39,7 @@ Do it in this order:
 
 If the first company already dispatched a truck, ask whether a cancellation fee applies. Some charge one if the driver is en route, but you can usually dispute it if they were 45 minutes late.
 
-Ask about flatbed versus wheel-lift too. All-wheel-drive and many automatic transmission cars need a flatbed, and a driver who shows up with the wrong truck means another delay. Details in [how to know if your car needs a flatbed tow](/how-do-i-know-if-my-car-needs-a-flatbed-tow/).
+Ask about flatbed versus wheel-lift too. All-wheel-drive and many automatic transmission cars need a flatbed, and a driver who shows up with the wrong truck means another delay. Details in [how to know if your car needs a flatbed tow](/how-to-know-if-my-car-needs-a-flatbed-tow/).
 
 ## What If I Called Through AAA or My Insurance?
 
@@ -59,7 +59,7 @@ Get out of the car and stand well away from traffic if you're on a highway shoul
 ![tow truck loading car](/images/tow-truck-taking-too-long-what-are-my-options-roadside/mid.jpg)
 *Photo: Pexels*
 
-If it's dark, you have kids, or the shoulder is narrow, treat it as an emergency and call 911. Police can block a lane or arrive faster than a tow truck. More on this in [whether it's safe to wait for a tow on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) and [what to do with kids in the car at night](/car-broke-down-with-kids-in-the-car-at-night-what-to-do/).
+If it's dark, you have kids, or the shoulder is narrow, treat it as an emergency and call 911. Police can block a lane or arrive faster than a tow truck. More on this in [whether it's safe to wait for a tow on the shoulder](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) and [what to do with kids in the car at night](/car-broke-down-with-kids-in-the-car-at-night-what-to-do/).
 
 Be aware of how long you can sit there. Highway patrol may tag or tow an abandoned vehicle, which is covered in [how long you can wait before police tow your car](/how-long-can-you-wait-on-side-of-road-before-police-tow-your-car/).
 

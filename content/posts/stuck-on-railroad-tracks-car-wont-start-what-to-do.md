@@ -54,7 +54,7 @@ Do not go back for anything inside the car. Not your phone, not your wallet, not
 
 Your car will need to be towed. Railroad crossing incidents, even when no collision occurs, typically require police to clear the scene before a tow truck can move in. Do not attempt to push the car off the tracks yourself after the fact without verifying the area is safe and cleared by law enforcement.
 
-When the officer clears the scene, a flatbed tow truck is almost always the right call here. If the car stalled due to a mechanical failure, having it dragged on its wheels risks damaging the drivetrain further. [A flatbed is the right move](/how-do-i-know-if-my-car-needs-a-flatbed-tow/) when you do not know what caused the stall and you do not want to compound the problem.
+When the officer clears the scene, a flatbed tow truck is almost always the right call here. If the car stalled due to a mechanical failure, having it dragged on its wheels risks damaging the drivetrain further. [A flatbed is the right move](/how-to-know-if-my-car-needs-a-flatbed-tow/) when you do not know what caused the stall and you do not want to compound the problem.
 
 Your insurance company will need to be contacted if the car was struck. If a collision did occur, the railroad may also be involved in liability discussions, though that is a conversation for after you are safe.
 

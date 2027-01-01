@@ -77,7 +77,7 @@ Use these questions:
 - Are there fees for after-hours, fuel, or "heat"?
 - How long until the truck arrives?
 
-Be careful with unsolicited trucks that pull up on I-17 or the Loop 101 offering help. Accepting one without agreeing on price is how $120 tows become $400 bills. If you have roadside coverage through your insurer, AAA, or a credit card, call them first. Dispatched tows often cost you nothing out of pocket. Check [how far AAA tows for free](/how-far-will-aaa-tow-my-car-for-free/) and see [can you negotiate tow truck price](/can-you-negotiate-tow-truck-price/) if you're paying cash.
+Be careful with unsolicited trucks that pull up on I-17 or the Loop 101 offering help. Accepting one without agreeing on price is how $120 tows become $400 bills. If you have roadside coverage through your insurer, AAA, or a credit card, call them first. Dispatched tows often cost you nothing out of pocket. Check [how far AAA tows for free](/how-far-will-aaa-tow-your-car-for-free/) and see [can you negotiate tow truck price](/can-you-negotiate-tow-truck-price/) if you're paying cash.
 
 
 ![roadside assistance highway](/images/towing-cost-phoenix-arizona-heat/bottom.jpg)

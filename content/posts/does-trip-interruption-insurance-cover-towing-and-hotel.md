@@ -27,7 +27,7 @@ Usually not directly. Towing is typically covered by the roadside assistance par
 
 Where the line gets blurry is that the same provider often bundles both. An auto club membership, a premium credit card, or an auto policy rider may list "towing" and "trip interruption" as separate benefits with separate limits. Read them as two different buckets.
 
-If your car needs a tow, start with the towing benefit. See [how far insurance will tow your car after a breakdown](/how-far-will-insurance-tow-my-car-after-breakdown/) for the mileage limits that usually apply before you start worrying about the hotel.
+If your car needs a tow, start with the towing benefit. See [how far insurance will tow your car after a breakdown](/how-far-will-insurance-tow-my-car-after-a-breakdown/) for the mileage limits that usually apply before you start worrying about the hotel.
 
 ## Does Trip Interruption Insurance Cover a Hotel After a Breakdown?
 

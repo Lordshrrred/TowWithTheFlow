@@ -62,7 +62,7 @@ Waiting beside live traffic is the most dangerous part of any breakdown. On fast
 ![tow truck loading car](/images/towing-cost-in-austin-texas-after-breakdown-no-insurance/mid.jpg)
 *Photo: Pexels*
 
-If you are on a congested stretch of I-35, your safest move may be to stay put with your seatbelt on and call for help rather than walking along the shoulder. Judge it by traffic speed and shoulder width. If a tow is going to take a while, [this guide on waiting safely for a truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow-truck/) covers what to do, and [if your tow is running late](/tow-truck-taking-too-long-what-are-my-options-roadside/), your options are covered there too.
+If you are on a congested stretch of I-35, your safest move may be to stay put with your seatbelt on and call for help rather than walking along the shoulder. Judge it by traffic speed and shoulder width. If a tow is going to take a while, [this guide on waiting safely for a truck](/car-died-on-highway-shoulder-safe-to-wait-for-tow/) covers what to do, and [if your tow is running late](/tow-truck-taking-too-long-what-are-my-options-roadside/), your options are covered there too.
 
 Call 911 if you are in a travel lane or feel unsafe. You do not need to be in an accident for that.
 
