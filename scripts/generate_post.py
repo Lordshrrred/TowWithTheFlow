@@ -104,6 +104,7 @@ This block is mandatory. Never omit it. Place it as the very last lines of the p
 
 OTHER RULES:
 - Return ONLY valid Hugo markdown with frontmatter
+- Roadside safety: the default is to stay in the car, belted, away from traffic. Never say to get out without saying when (for example if you cannot get clear of traffic or may be struck), and then exit on the side away from traffic.
 - Frontmatter fields: title, date (today), description (under 155 chars), tags (array of 3-5 relevant tags), slug
 - NEVER use em dashes (—) under any circumstances. Use periods, commas, or colons instead.
 - Do not use double hyphens (--) as em dashes either.

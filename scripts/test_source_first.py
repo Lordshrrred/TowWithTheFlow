@@ -1,6 +1,6 @@
 import unittest
 
-from source_first import matching_sources, parse_review, problems, split_evidence
+from source_first import matching_sources, parse_review, problems, split_evidence, unsafe_advice
 
 SOURCES = [{"url": "https://www.ready.gov/car", "text": "Keep an emergency kit in your car with jumper cables and a flashlight.", "retrieved": "2026-12-27"}]
 QUOTE = {"claim": "Keep a kit", "url": "https://www.ready.gov/car", "quote": "Keep an emergency kit in your car"}
@@ -27,6 +27,12 @@ class SourceFirstTest(unittest.TestCase):
     def test_evidence_is_split_off(self):
         article, evidence = split_evidence('Body\n===EVIDENCE===\n[{"claim": "a"}]')
         self.assertEqual((article, len(evidence)), ("Body", 1))
+
+
+class LeavingTheCar(unittest.TestCase):
+    def test_get_out_needs_a_condition(self):
+        self.assertTrue(unsafe_advice("Get everyone out of the car and wait behind the guardrail."))
+        self.assertFalse(unsafe_advice("If you may be struck, get out on the side away from traffic."))
 
 
 if __name__ == "__main__":

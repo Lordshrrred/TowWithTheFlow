@@ -87,6 +87,15 @@ FIGURE = re.compile(
 PHONE = re.compile(r"\b(?:1[-. ])?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b")
 
 
+# Official guidance is to stay belted unless staying is unsafe, so "get out" must always say when.
+GET_OUT = re.compile(r"\b(get (yourself |everyone |them )?out\b|exit (the|your|from|on)\b|leave (the|your) (car|vehicle)(?! in\b)|(move|walk) (well )?away from (the|your) (car|vehicle)|do not (wait|stay|sit) (in|inside))", re.IGNORECASE)
+CONDITION = re.compile(r"\b(if|unless|when|only|once|before you|whether|never leave|do not leave|should (i|you)|in that case|(do not|don't|never|not to) get out|on the (right |left )?shoulder,)\b|\?$", re.IGNORECASE)
+
+
+def unsafe_advice(text: str) -> list[str]:
+    return [s for s in re.split(r"(?<=[.!?:])\s+|\n+", text) if GET_OUT.search(s) and not CONDITION.search(s)]
+
+
 def problems(article: str, evidence: list[dict], sources: list[dict]) -> list[str]:
     """Checks that need no model. An empty list means the draft may go to the support review."""
     found = []
@@ -104,6 +113,8 @@ def problems(article: str, evidence: list[dict], sources: list[dict]) -> list[st
         found.append("Claims personal experience or testing")
     if PHONE.search(body):
         found.append("Contains a phone number")
+    for sentence in unsafe_advice(body):
+        found.append(f"Says to leave the car without saying when: {sentence.strip()[:90]}")
     if not evidence:
         found.append("No evidence was supplied")
     for e in evidence:
@@ -117,7 +128,8 @@ def problems(article: str, evidence: list[dict], sources: list[dict]) -> list[st
 REVIEW_PROMPT = (
     "You check a roadside-help article against its sources before it is published. List every factual claim "
     "(prices, laws, insurance terms, safety instructions, causes of faults) that the sources do not support, and "
-    "any place the article or sources contradict each other. Ignore plain common-sense actions such as pulling "
+    "any place the article or sources contradict each other. Advice on staying in or leaving a vehicle needs a "
+    "source and the same conditions the source gives. Ignore plain common-sense actions such as pulling "
     'over, hazard lights and calling 911. Reply with JSON only: {"unsupported": [], "contradictions": []}'
 )
 
