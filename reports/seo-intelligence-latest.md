@@ -1,20 +1,21 @@
 # TWTF SEO Intelligence Report
 
-Generated: 2026-12-31T14:53:25.156996+00:00
+Generated: 2027-01-01T15:21:51.446577+00:00
 
 ## 1. Data Connection/Freshness
 
-- **search_console**: ok. Fetched Search Console query/page data. Rows: 12.
-- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 558.
+- **search_console**: ok. Fetched Search Console query/page data. Rows: 13.
+- **ga4**: ok. Fetched GA4 organic landing-page behavior. Rows: 554.
 - **Normal-run API requests**: Search Console 2; GA4 2; paid LLM/web-search/rank-check 0.
 
 ## 2. Top Organic Landing Pages
 | Page | Clicks | Impressions | CTR | Avg position |
 | --- | --- | --- | --- | --- |
 | /car-died-while-driving-what-now/ | 0 | 3 | 0.0% | 82.7 |
+| /battery-dead-but-lights-turn-on/ | 0 | 3 | 0.0% | 54.3 |
 | /what-to-do-if-your-car-breaks-down-at-night/ | 0 | 3 | 0.0% | 76.3 |
-| /battery-dead-but-lights-turn-on/ | 0 | 2 | 0.0% | 59.0 |
 | /car-wont-start-clicking-noise-what-to-do/ | 0 | 2 | 0.0% | 89.0 |
+| /how-much-does-a-tow-cost-in-colorado/ | 0 | 1 | 0.0% | 3.0 |
 
 ## 3. Top Real Queries
 | Query | Clicks | Impressions | CTR | Avg position |
@@ -26,6 +27,8 @@ Generated: 2026-12-31T14:53:25.156996+00:00
 | car dying | 0 | 1 | 0.0% | 66.0 |
 | car starting problems clicking noise | 0 | 1 | 0.0% | 92.0 |
 | clicking noise and car wont start | 0 | 1 | 0.0% | 86.0 |
+| colorado puc towing rates | 0 | 1 | 0.0% | 3.0 |
+| will dash lights come on with dead battery | 0 | 1 | 0.0% | 45.0 |
 
 ## 4. Near-Page-One Opportunities
 None found with current thresholds.
@@ -36,22 +39,22 @@ None found with current thresholds.
 ## 6. Engagement Winners
 | Page | Sessions | Engagement rate | Avg seconds | Views |
 | --- | --- | --- | --- | --- |
-| /tools/tow-cost-estimator/ | 54 | 68.5% | 179.4 | 57 |
-| /car-doors-wont-unlock-battery-dead-stranded-inside/ | 31 | 71.0% | 82.6 | 35 |
-| /run-flat-tire-completely-flat-can-i-still-drive/ | 21 | 66.7% | 254.4 | 22 |
-| /power-steering-went-out-while-driving-is-it-safe-to-drive/ | 18 | 77.8% | 283.7 | 23 |
+| /tools/tow-cost-estimator/ | 51 | 66.7% | 148.8 | 54 |
+| /car-doors-wont-unlock-battery-dead-stranded-inside/ | 34 | 67.6% | 76.2 | 38 |
+| /power-steering-went-out-while-driving-is-it-safe-to-drive/ | 19 | 78.9% | 270.1 | 24 |
+| /run-flat-tire-completely-flat-can-i-still-drive/ | 19 | 57.9% | 275.6 | 20 |
 | /locked-keys-in-car-with-engine-running-what-to-do/ | 10 | 80.0% | 104.3 | 11 |
+| /car-stuck-in-mud-on-side-of-road-who-to-call/ | 9 | 66.7% | 29.3 | 9 |
 | /how-long-can-you-wait-for-aaa-tow-truck/ | 9 | 55.6% | 104.4 | 9 |
-| /car-wont-start-after-rain-flooded-engine-what-to-do/ | 8 | 75.0% | 89.6 | 10 |
-| /how-long-can-you-drive-with-bad-alternator/ | 7 | 85.7% | 252.1 | 8 |
-| /progressive-insurance-towing-coverage-how-much-will-they-pay/ | 7 | 71.4% | 154.7 | 9 |
-| /progressive-insurance-towing-reimbursement-amount/ | 6 | 83.3% | 403.9 | 13 |
+| /does-usaa-roadside-assistance-cover-towing-cost/ | 8 | 75.0% | 62.2 | 9 |
+| /progressive-insurance-towing-coverage-how-much-will-they-pay/ | 8 | 75.0% | 143.0 | 10 |
+| /car-hit-pothole-now-making-noise-should-i-drive-it/ | 8 | 62.5% | 155.0 | 8 |
 
 ## 7. Weak-Engagement Pages
 | Page | Sessions | Engagement rate | Avg seconds |
 | --- | --- | --- | --- |
 | /(not set)/ | 23 | 0.0% | 0.0 |
-| /car-wont-shift-out-of-park-what-to-do/ | 8 | 12.5% | 5.5 |
+| /car-wont-shift-out-of-park-what-to-do/ | 7 | 0.0% | 0.0 |
 | /car-stuck-in-snow-tow-truck-vs-roadside-assistance/ | 4 | 25.0% | 15.8 |
 | /does-aaa-cover-towing-for-flat-tire/ | 4 | 25.0% | 119.3 |
 | /car-wont-go-over-30-mph-limp-mode/ | 3 | 0.0% | 0.0 |
@@ -73,20 +76,24 @@ No city/local opportunities found with current thresholds.
 | /car-died-while-driving-what-now/ | 3 | 4 | 3 | 0 |
 | /what-to-do-if-your-car-breaks-down-at-night/ | 3 | 4 | 3 | 0 |
 | /car-wont-start-clicking-noise-what-to-do/ | 3 | 3 | 2 | 0 |
-| /battery-dead-but-lights-turn-on/ | 2 | 2 | 2 | 0 |
+| /how-much-does-a-tow-cost-in-colorado/ | 3 | 4 | 1 | 0 |
+| /battery-dead-but-lights-turn-on/ | 2 | 2 | 3 | 0 |
 
 ## 11. Recommended Authority Assets
-No Search Console asset-pattern evidence yet. Backlog order remains the fallback.
+| Asset | Impressions | Clicks | Backlog | Priority |
+| --- | --- | --- | --- | --- |
+| Tow Cost Estimator | 1 | 0 | live | 1 |
 
 ## 12. Top Five Actions
-1. **Use engagement winner as an internal-link hub: /tools/tow-cost-estimator/** — 54 organic sessions with 68.5% engagement. Next: Add contextual links to the closest authority asset or cluster page.
+1. **Build or refine authority asset: Tow Cost Estimator** — 1 Search Console impressions match this asset pattern. Next: Use the authority backlog and build as a separate scoped asset.
+2. **Use engagement winner as an internal-link hub: /tools/tow-cost-estimator/** — 51 organic sessions with 66.7% engagement. Next: Add contextual links to the closest authority asset or cluster page.
 
 ## 13. Tool Engine Usage
 - Calculator opens: 1 · Completions: 0 · Completion rate: 0.0%
 | Event | Count |
 | --- | --- |
-| field_change | 108 |
-| tool_view | 2 |
+| field_change | 99 |
+| tool_view | 4 |
 | tool_result | 1 |
 | tool_start | 1 |
 

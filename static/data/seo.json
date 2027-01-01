@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:53:25.239281+00:00",
+  "generated_at": "2027-01-01T15:21:51.534541+00:00",
   "keywords": {
     "total": 1314,
     "live": 966,
@@ -69,17 +69,17 @@
     {
       "slug": "towing-cost",
       "label": "Towing Cost & Pricing",
-      "count": 359
+      "count": 357
     },
     {
       "slug": "engine-mechanical",
       "label": "Engine & Mechanical Breakdown",
-      "count": 141
+      "count": 140
     },
     {
       "slug": "insurance-coverage",
       "label": "Insurance & Roadside Coverage",
-      "count": 133
+      "count": 129
     },
     {
       "slug": "battery-starting",
@@ -89,7 +89,7 @@
     {
       "slug": "highway-safety",
       "label": "Highway & Freeway Safety",
-      "count": 60
+      "count": 58
     },
     {
       "slug": "roadside-help",
@@ -99,7 +99,7 @@
     {
       "slug": "tire-wheel",
       "label": "Tire & Wheel Issues",
-      "count": 41
+      "count": 40
     },
     {
       "slug": "accident-liability",
@@ -156,11 +156,11 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2026-12-31T10:41:21.458538+00:00",
+    "generated_at": "2027-01-01T10:57:08.413679+00:00",
     "platforms": {
       "blog": {
-        "checked": 0,
-        "verified": 0
+        "checked": 23,
+        "verified": 23
       },
       "feeder": {
         "checked": 938,
@@ -180,7 +180,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 10,
-    "generated_at": "2026-12-31T14:53:25.156996+00:00",
+    "generated_at": "2027-01-01T15:21:51.446577+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -192,14 +192,14 @@
       {
         "cached": false,
         "message": "Fetched Search Console query/page data.",
-        "rows": 12,
+        "rows": 13,
         "source": "search_console",
         "status": "ok"
       },
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 558,
+        "rows": 554,
         "source": "ga4",
         "status": "ok"
       }
@@ -210,11 +210,11 @@
       "opens": 1,
       "top_events": [
         {
-          "count": 108,
+          "count": 99,
           "event": "field_change"
         },
         {
-          "count": 2,
+          "count": 4,
           "event": "tool_view"
         },
         {
@@ -229,17 +229,22 @@
     },
     "top_actions": [
       {
+        "next_action": "Use the authority backlog and build as a separate scoped asset.",
+        "reason": "1 Search Console impressions match this asset pattern.",
+        "title": "Build or refine authority asset: Tow Cost Estimator"
+      },
+      {
         "next_action": "Add contextual links to the closest authority asset or cluster page.",
-        "reason": "54 organic sessions with 68.5% engagement.",
+        "reason": "51 organic sessions with 66.7% engagement.",
         "title": "Use engagement winner as an internal-link hub: /tools/tow-cost-estimator/"
       }
     ],
-    "top_landing_page_count": 4,
-    "top_query_count": 7,
+    "top_landing_page_count": 5,
+    "top_query_count": 9,
     "winning_page_count": 20
   },
   "strategy": {
-    "generatedAt": "2026-12-31T14:53:25.280922+00:00",
+    "generatedAt": "2027-01-01T15:21:51.575809+00:00",
     "keywordGeneration": {
       "currentInventory": 348,
       "liveKeywords": 966,
@@ -253,16 +258,16 @@
     "backlinks": {
       "backlogPosts": 12,
       "backlogUnits": 19,
-      "verificationGaps": 940,
+      "verificationGaps": 917,
       "requiredPlatformsPerPost": 4,
-      "generatedAt": "2026-12-31T10:41:21.458538+00:00",
+      "generatedAt": "2027-01-01T10:57:08.413679+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 4.3,
+      "completedPerDay": 3.7,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 16.0,
-      "netBacklinkUnitsPerDay": 11.7,
+      "netBacklinkUnitsPerDay": 12.3,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 11.7 platform links/day at the current rate."
+      "reason": "Backlog is growing by 12.3 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
