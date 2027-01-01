@@ -89,7 +89,7 @@ PHONE = re.compile(r"\b(?:1[-. ])?\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b")
 
 # Official guidance is to stay belted unless staying is unsafe, so "get out" must always say when.
 GET_OUT = re.compile(r"\b(get (yourself |everyone |them )?out\b|exit (the|your|from|on)\b|leave (the|your) (car|vehicle)(?! in\b)|(move|walk) (well )?away from (the|your) (car|vehicle)|do not (wait|stay|sit) (in|inside))", re.IGNORECASE)
-CONDITION = re.compile(r"\b(if|unless|when|only|once|before you|whether|never leave|do not leave|should (i|you)|in that case|(do not|don't|never|not to) get out|on the (right |left )?shoulder,)\b|\?$", re.IGNORECASE)
+CONDITION = re.compile(r"\b(if|unless|when|only|once|before you|whether|never leave|do not leave|should (i|you)|in that case|(do not|don't|never|not to) get out|cannot get)\b|\bon the (right |left )?shoulder,|\bin those cases\b|\?$", re.IGNORECASE)
 
 
 def unsafe_advice(text: str) -> list[str]:
