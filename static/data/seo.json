@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:11:39.622773+00:00",
+  "generated_at": "2027-01-02T14:02:16.657647+00:00",
   "keywords": {
     "total": 1314,
     "live": 966,
@@ -156,11 +156,11 @@
     "results": []
   },
   "backlinks": {
-    "generated_at": "2027-01-01T10:57:08.413679+00:00",
+    "generated_at": "2027-01-02T10:14:10.010235+00:00",
     "platforms": {
       "blog": {
-        "checked": 23,
-        "verified": 23
+        "checked": 40,
+        "verified": 40
       },
       "feeder": {
         "checked": 938,
@@ -180,7 +180,7 @@
     "cannibalization_count": 0,
     "ctr_opportunity_count": 0,
     "declining_page_count": 10,
-    "generated_at": "2027-01-01T15:21:51.446577+00:00",
+    "generated_at": "2027-01-02T14:02:16.591138+00:00",
     "impression_growth_count": 5,
     "near_page_one_count": 0,
     "report_path": "reports/seo-intelligence-latest.md",
@@ -199,31 +199,35 @@
       {
         "cached": false,
         "message": "Fetched GA4 organic landing-page behavior.",
-        "rows": 554,
+        "rows": 544,
         "source": "ga4",
         "status": "ok"
       }
     ],
     "tool_engine": {
-      "completes": 0,
-      "completion_rate": 0.0,
-      "opens": 1,
+      "completes": 1,
+      "completion_rate": 0.5,
+      "opens": 2,
       "top_events": [
         {
           "count": 99,
           "event": "field_change"
         },
         {
-          "count": 4,
+          "count": 7,
           "event": "tool_view"
         },
         {
-          "count": 1,
+          "count": 2,
           "event": "tool_result"
         },
         {
-          "count": 1,
+          "count": 2,
           "event": "tool_start"
+        },
+        {
+          "count": 1,
+          "event": "tool_complete"
         }
       ]
     },
@@ -240,11 +244,11 @@
       }
     ],
     "top_landing_page_count": 5,
-    "top_query_count": 9,
+    "top_query_count": 8,
     "winning_page_count": 20
   },
   "strategy": {
-    "generatedAt": "2027-01-01T16:11:39.661767+00:00",
+    "generatedAt": "2027-01-02T14:02:16.680229+00:00",
     "keywordGeneration": {
       "currentInventory": 348,
       "liveKeywords": 966,
@@ -258,16 +262,16 @@
     "backlinks": {
       "backlogPosts": 12,
       "backlogUnits": 19,
-      "verificationGaps": 917,
+      "verificationGaps": 900,
       "requiredPlatformsPerPost": 4,
-      "generatedAt": "2027-01-01T10:57:08.413679+00:00",
+      "generatedAt": "2027-01-02T10:14:10.010235+00:00",
       "source": "backlink_audit.json",
-      "completedPerDay": 3.7,
+      "completedPerDay": 3.1,
       "newPostsPerDay": 4.0,
       "newBacklinkUnitsPerDay": 16.0,
-      "netBacklinkUnitsPerDay": 12.3,
+      "netBacklinkUnitsPerDay": 12.9,
       "estimatedCatchUpDays": null,
-      "reason": "Backlog is growing by 12.3 platform links/day at the current rate."
+      "reason": "Backlog is growing by 12.9 platform links/day at the current rate."
     },
     "curatedExpansion": {
       "supported": true,
